@@ -1,0 +1,20 @@
+{"r": [
+{"y0": -221, "y1": -210, "n": "Цинь Шихуанди", "ne": "Qin Shi Huang", "t": "император (завоевание Линнани, 214 до н. э.)", "te": "Emperor (conquest of Lingnan, 214 BC)", "s": "Империя Цинь", "se": "Qin dynasty"},
+{"y0": -204, "y1": -137, "n": "Чжао То", "ne": "Zhao Tuo", "t": "ван, основатель", "te": "King, founder", "s": "Наньюэ", "se": "Nanyue"},
+{"y0": -141, "y1": -87, "n": "Хань У-ди", "ne": "Emperor Wu of Han", "t": "император (присоединение Наньюэ, 111 до н. э.)", "te": "Emperor (annexed Nanyue, 111 BC)", "s": "Империя Хань", "se": "Han dynasty"},
+{"y0": 1278, "y1": 1279, "n": "Чжао Бин", "ne": "Zhao Bing", "t": "император (последний; бегство через район Гонконга)", "te": "Emperor (last; fled through the Hong Kong area)", "s": "Империя Сун", "se": "Song dynasty"},
+{"y0": 1820, "y1": 1842, "n": "Даогуан", "ne": "Daoguang Emperor", "t": "император (уступка Гонконга по Нанкинскому договору)", "te": "Emperor (ceded Hong Kong by the Treaty of Nanking)", "s": "Империя Цин", "se": "Qing dynasty"},
+{"y0": 1841, "y1": 1901, "n": "Виктория", "ne": "Victoria", "t": "королева (британская власть с 1841)", "te": "Queen (British rule from 1841)", "s": "Британский Гонконг", "se": "British Hong Kong"},
+{"y0": 1901, "y1": 1910, "n": "Эдуард VII", "ne": "Edward VII", "t": "король", "te": "King", "s": "Британский Гонконг", "se": "British Hong Kong"},
+{"y0": 1910, "y1": 1936, "n": "Георг V", "ne": "George V", "t": "король", "te": "King", "s": "Британский Гонконг", "se": "British Hong Kong"},
+{"y0": 1936, "y1": 1936, "n": "Эдуард VIII", "ne": "Edward VIII", "t": "король", "te": "King", "s": "Британский Гонконг", "se": "British Hong Kong"},
+{"y0": 1936, "y1": 1952, "n": "Георг VI", "ne": "George VI", "t": "король", "te": "King", "s": "Британский Гонконг", "se": "British Hong Kong"},
+{"y0": 1941, "y1": 1945, "n": "Сёва (Хирохито)", "ne": "Shōwa (Hirohito)", "t": "император (японская оккупация)", "te": "Emperor (Japanese occupation)", "s": "Японская империя", "se": "Empire of Japan"},
+{"y0": 1952, "y1": 1997, "n": "Елизавета II", "ne": "Elizabeth II", "t": "королева", "te": "Queen", "s": "Британский Гонконг", "se": "British Hong Kong"},
+{"y0": 1992, "y1": 1997, "n": "Крис Паттен", "ne": "Chris Patten", "t": "губернатор (последний)", "te": "Governor (last)", "s": "Британский Гонконг", "se": "British Hong Kong"},
+{"y0": 1997, "y1": 2005, "n": "Дун Цзяньхуа", "ne": "Tung Chee-hwa", "t": "глава администрации", "te": "Chief Executive", "s": "САР Гонконг (КНР)", "se": "Hong Kong SAR (PRC)"},
+{"y0": 2005, "y1": 2012, "n": "Дональд Цанг", "ne": "Donald Tsang", "t": "глава администрации", "te": "Chief Executive", "s": "САР Гонконг (КНР)", "se": "Hong Kong SAR (PRC)"},
+{"y0": 2012, "y1": 2017, "n": "Лян Чжэньин", "ne": "Leung Chun-ying", "t": "глава администрации", "te": "Chief Executive", "s": "САР Гонконг (КНР)", "se": "Hong Kong SAR (PRC)"},
+{"y0": 2017, "y1": 2022, "n": "Кэрри Лам", "ne": "Carrie Lam", "t": "глава администрации", "te": "Chief Executive", "s": "САР Гонконг (КНР)", "se": "Hong Kong SAR (PRC)"},
+{"y0": 2022, "y1": null, "n": "Джон Ли", "ne": "John Lee", "t": "глава администрации", "te": "Chief Executive", "s": "САР Гонконг (КНР)", "se": "Hong Kong SAR (PRC)"}
+]}

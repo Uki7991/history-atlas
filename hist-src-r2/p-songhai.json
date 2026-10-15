@@ -1,0 +1,18 @@
+{"key": "p:Songhai", "r": [
+{"y0": 1000, "y1": 1020, "c": 1, "n": "За Косой", "ne": "Za Kusoy", "t": "царь (за), первый правитель-мусульманин", "te": "King (Za), first Muslim ruler", "s": "Гао, династия За (Дья)", "se": "Gao, Za (Dia) dynasty"},
+{"y0": 1275, "y1": 1300, "c": 1, "n": "Сонни Али Колон", "ne": "Sonni Ali Kolon", "t": "сонни, основатель династии", "te": "Sonni, dynasty founder", "s": "Сонгай, династия Сонни", "se": "Songhai, Sonni dynasty"},
+{"y0": 1460, "y1": 1464, "c": 1, "n": "Сонни Сулейман Дама", "ne": "Sonni Sulayman Dama", "t": "сонни", "te": "Sonni", "s": "Сонгай, династия Сонни", "se": "Songhai, Sonni dynasty"},
+{"y0": 1464, "y1": 1492, "n": "Сонни Али Бер", "ne": "Sonni Ali Ber", "t": "сонни", "te": "Sonni", "s": "Сонгай, династия Сонни", "se": "Songhai, Sonni dynasty"},
+{"y0": 1492, "y1": 1493, "n": "Сонни Бару", "ne": "Sonni Baru", "t": "сонни", "te": "Sonni", "s": "Сонгай, династия Сонни", "se": "Songhai, Sonni dynasty"},
+{"y0": 1493, "y1": 1528, "n": "Аския Мухаммед I Великий", "ne": "Askia Muhammad I the Great", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1528, "y1": 1531, "n": "Аския Муса", "ne": "Askia Musa", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1531, "y1": 1537, "n": "Аския Мухаммед II Бенкан", "ne": "Askia Muhammad II Benkan", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1537, "y1": 1539, "n": "Аския Исмаил", "ne": "Askia Ismail", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1539, "y1": 1549, "n": "Аския Исхак I", "ne": "Askia Ishaq I", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1549, "y1": 1582, "n": "Аския Дауд", "ne": "Askia Dawud", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1582, "y1": 1586, "n": "Аския Мухаммед III аль-Хадж", "ne": "Askia Muhammad III al-Hajj", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1586, "y1": 1588, "n": "Аския Мухаммед IV Бани", "ne": "Askia Muhammad IV Bani", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1588, "y1": 1591, "n": "Аския Исхак II", "ne": "Askia Ishaq II", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1591, "y1": 1591, "n": "Аския Мухаммед Гао", "ne": "Askia Muhammad Gao", "t": "аския", "te": "Askia", "s": "Сонгай, династия Аскиев", "se": "Songhai, Askia dynasty"},
+{"y0": 1591, "y1": 1599, "n": "Аския Нух", "ne": "Askia Nuh", "t": "аския", "te": "Askia", "s": "Денди (остаток Сонгай)", "se": "Dendi (rump Songhai)"}
+]}

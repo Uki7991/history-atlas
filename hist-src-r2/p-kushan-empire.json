@@ -1,0 +1,16 @@
+{"key": "p:Kushan Empire", "r": [
+{"y0": 30, "y1": 80, "c": 1, "n": "Куджула Кадфиз", "ne": "Kujula Kadphises", "t": "царь", "te": "King", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 80, "y1": 95, "c": 1, "n": "Вима Такто", "ne": "Vima Takto", "t": "царь царей", "te": "King of Kings", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 95, "y1": 127, "c": 1, "n": "Вима Кадфиз", "ne": "Vima Kadphises", "t": "царь царей", "te": "King of Kings", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 127, "y1": 150, "c": 1, "n": "Канишка I", "ne": "Kanishka I", "t": "царь царей", "te": "King of Kings", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 150, "y1": 155, "c": 1, "n": "Васишка", "ne": "Vasishka", "t": "царь царей", "te": "King of Kings", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 155, "y1": 190, "c": 1, "n": "Хувишка", "ne": "Huvishka", "t": "царь царей", "te": "King of Kings", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 190, "y1": 230, "c": 1, "n": "Васудева I", "ne": "Vasudeva I", "t": "царь царей", "te": "King of Kings", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 230, "y1": 247, "c": 1, "n": "Канишка II", "ne": "Kanishka II", "t": "царь царей", "te": "King of Kings", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 247, "y1": 267, "c": 1, "n": "Васишка II", "ne": "Vashishka", "t": "царь царей", "te": "King of Kings", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 267, "y1": 270, "c": 1, "n": "Канишка III", "ne": "Kanishka III", "t": "царь царей", "te": "King of Kings", "s": "Кушанское царство", "se": "Kushan Empire"},
+{"y0": 270, "y1": 300, "c": 1, "n": "Васудева II", "ne": "Vasudeva II", "t": "царь", "te": "King", "s": "Кушанское царство (поздние кушаны)", "se": "Kushan Empire (Later Kushans)"},
+{"y0": 300, "y1": 305, "c": 1, "n": "Махи", "ne": "Mahi", "t": "царь", "te": "King", "s": "Кушанское царство (поздние кушаны)", "se": "Kushan Empire (Later Kushans)"},
+{"y0": 305, "y1": 335, "c": 1, "n": "Шака", "ne": "Shaka", "t": "царь", "te": "King", "s": "Кушанское царство (поздние кушаны)", "se": "Kushan Empire (Later Kushans)"},
+{"y0": 335, "y1": 350, "c": 1, "n": "Кипунада", "ne": "Kipunada", "t": "царь", "te": "King", "s": "Кушанское царство (поздние кушаны)", "se": "Kushan Empire (Later Kushans)"}
+]}

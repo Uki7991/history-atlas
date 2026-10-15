@@ -1,0 +1,19 @@
+{"key": "p:Merina Kingdom", "r": [
+{"y0": 1540, "y1": 1575, "c": 1, "n": "Андриаманело", "ne": "Andriamanelo", "t": "король", "te": "King", "s": "Имерина", "se": "Imerina"},
+{"y0": 1575, "y1": 1612, "c": 1, "n": "Ралямбу", "ne": "Ralambo", "t": "король", "te": "King", "s": "Имерина", "se": "Imerina"},
+{"y0": 1612, "y1": 1630, "c": 1, "n": "Андрианджака", "ne": "Andrianjaka", "t": "король", "te": "King", "s": "Имерина", "se": "Imerina"},
+{"y0": 1630, "y1": 1650, "c": 1, "n": "Андриантситакатрандриана", "ne": "Andriantsitakatrandriana", "t": "король", "te": "King", "s": "Имерина", "se": "Imerina"},
+{"y0": 1650, "y1": 1670, "c": 1, "n": "Андриантсимитовиаминандриандехибе", "ne": "Andriantsimitoviaminandriandehibe", "t": "король", "te": "King", "s": "Имерина", "se": "Imerina"},
+{"y0": 1670, "y1": 1675, "c": 1, "n": "Разакатситакатрандриана", "ne": "Razakatsitakatrandriana", "t": "король", "te": "King", "s": "Имерина", "se": "Imerina"},
+{"y0": 1675, "y1": 1710, "c": 1, "n": "Андриамасинавалуна", "ne": "Andriamasinavalona", "t": "король", "te": "King", "s": "Имерина", "se": "Imerina"},
+{"y0": 1730, "y1": 1770, "c": 1, "n": "Андриамбеломасина", "ne": "Andriambelomasina", "t": "король Аваррадрану", "te": "King of Avaradrano", "s": "Имерина (Аваррадрану)", "se": "Imerina (Avaradrano)"},
+{"y0": 1770, "y1": 1787, "c": 1, "n": "Андрианджафи", "ne": "Andrianjafy", "t": "король Аваррадрану", "te": "King of Avaradrano", "s": "Имерина (Аваррадрану)", "se": "Imerina (Avaradrano)"},
+{"y0": 1787, "y1": 1810, "c": 1, "n": "Андрианампуинимерина", "ne": "Andrianampoinimerina", "t": "король, объединитель Имерины", "te": "King, unifier of Imerina", "s": "Королевство Мерина", "se": "Merina Kingdom"},
+{"y0": 1810, "y1": 1828, "n": "Радама I", "ne": "Radama I", "t": "король Мадагаскара", "te": "King of Madagascar", "s": "Королевство Мерина", "se": "Merina Kingdom"},
+{"y0": 1828, "y1": 1861, "n": "Ранавалуна I", "ne": "Ranavalona I", "t": "королева", "te": "Queen", "s": "Королевство Мерина", "se": "Merina Kingdom"},
+{"y0": 1861, "y1": 1863, "n": "Радама II", "ne": "Radama II", "t": "король", "te": "King", "s": "Королевство Мерина", "se": "Merina Kingdom"},
+{"y0": 1863, "y1": 1868, "n": "Расухерина", "ne": "Rasoherina", "t": "королева", "te": "Queen", "s": "Королевство Мерина", "se": "Merina Kingdom"},
+{"y0": 1864, "y1": 1895, "n": "Райнилайаривуни", "ne": "Rainilaiarivony", "t": "премьер-министр, фактический правитель", "te": "Prime Minister, de facto ruler", "s": "Королевство Мерина", "se": "Merina Kingdom"},
+{"y0": 1868, "y1": 1883, "n": "Ранавалуна II", "ne": "Ranavalona II", "t": "королева", "te": "Queen", "s": "Королевство Мерина", "se": "Merina Kingdom"},
+{"y0": 1883, "y1": 1897, "n": "Ранавалуна III", "ne": "Ranavalona III", "t": "королева (последняя)", "te": "Queen (last)", "s": "Королевство Мерина", "se": "Merina Kingdom"}
+]}

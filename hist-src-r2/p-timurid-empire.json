@@ -1,0 +1,16 @@
+{"key": "p:Timurid Empire", "r": [
+  {"y0": 1370, "y1": 1405, "n": "Тимур (Тамерлан)", "ne": "Timur (Tamerlane)", "t": "великий эмир", "te": "Great Amir", "s": "Держава Тимуридов", "se": "Timurid Empire"},
+  {"y0": 1405, "y1": 1407, "n": "Пир-Мухаммад", "ne": "Pir Muhammad", "t": "наследник (Балх, Кандагар)", "te": "Heir (Balkh, Kandahar)", "s": "Держава Тимуридов", "se": "Timurid Empire"},
+  {"y0": 1405, "y1": 1409, "n": "Халиль-Султан", "ne": "Khalil Sultan", "t": "правитель Самарканда", "te": "Ruler of Samarkand", "s": "Держава Тимуридов", "se": "Timurid Empire"},
+  {"y0": 1405, "y1": 1447, "n": "Шахрух", "ne": "Shah Rukh", "t": "султан (Герат)", "te": "Sultan (Herat)", "s": "Держава Тимуридов", "se": "Timurid Empire"},
+  {"y0": 1447, "y1": 1449, "n": "Улугбек", "ne": "Ulugh Beg", "t": "султан", "te": "Sultan", "s": "Держава Тимуридов", "se": "Timurid Empire"},
+  {"y0": 1449, "y1": 1450, "n": "Абд аль-Латиф", "ne": "Abd al-Latif", "t": "султан", "te": "Sultan", "s": "Держава Тимуридов", "se": "Timurid Empire"},
+  {"y0": 1450, "y1": 1451, "n": "Абдаллах-мирза", "ne": "Abdallah Mirza", "t": "султан", "te": "Sultan", "s": "Держава Тимуридов", "se": "Timurid Empire"},
+  {"y0": 1451, "y1": 1469, "n": "Абу Саид", "ne": "Abu Sa'id Mirza", "t": "султан", "te": "Sultan", "s": "Держава Тимуридов", "se": "Timurid Empire"},
+  {"y0": 1469, "y1": 1506, "n": "Султан Хусейн Байкара", "ne": "Sultan Husayn Bayqara", "t": "султан", "te": "Sultan", "s": "Тимуриды Герата", "se": "Timurids of Herat"},
+  {"y0": 1469, "y1": 1494, "n": "Султан Ахмед-мирза", "ne": "Sultan Ahmad Mirza", "t": "султан", "te": "Sultan", "s": "Тимуриды Мавераннахра", "se": "Timurids of Transoxiana"},
+  {"y0": 1494, "y1": 1495, "n": "Султан Махмуд-мирза", "ne": "Sultan Mahmud Mirza", "t": "султан", "te": "Sultan", "s": "Тимуриды Мавераннахра", "se": "Timurids of Transoxiana"},
+  {"y0": 1495, "y1": 1500, "n": "Байсонкур-мирза", "ne": "Baysonghur Mirza", "t": "султан", "te": "Sultan", "s": "Тимуриды Мавераннахра", "se": "Timurids of Transoxiana"},
+  {"y0": 1500, "y1": 1500, "n": "Бабур", "ne": "Babur", "t": "султан", "te": "Sultan", "s": "Тимуриды Мавераннахра", "se": "Timurids of Transoxiana"},
+  {"y0": 1506, "y1": 1507, "n": "Бади аз-Заман", "ne": "Badi al-Zaman", "t": "султан", "te": "Sultan", "s": "Тимуриды Герата", "se": "Timurids of Herat"}
+]}

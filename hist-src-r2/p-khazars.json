@@ -1,0 +1,12 @@
+{"key": "p:Khazars", "r": [
+{"y0": 626, "y1": 630, "c": 1, "n": "Зиебил", "ne": "Ziebel", "t": "правитель хазар (союзник Ираклия)", "te": "Khazar ruler (ally of Heraclius)", "s": "Хазарский каганат", "se": "Khazar Khaganate"},
+{"y0": 690, "y1": 715, "c": 1, "n": "Ибузир Глиаван (Бусир)", "ne": "Busir (Ibuzir Glavan)", "t": "каган", "te": "Khagan", "s": "Хазарский каганат", "se": "Khazar Khaganate"},
+{"y0": 730, "y1": 732, "c": 1, "n": "Бихар", "ne": "Bihar", "t": "каган (отец Чичак, жены Константина V)", "te": "Khagan (father of Tzitzak)", "s": "Хазарский каганат", "se": "Khazar Khaganate"},
+{"y0": 740, "y1": 760, "c": 1, "n": "Булан", "ne": "Bulan", "t": "бек (принятие иудаизма)", "te": "Bek (conversion to Judaism)", "s": "Хазарский каганат", "se": "Khazar Khaganate"},
+{"y0": 760, "y1": 765, "c": 1, "n": "Багатур", "ne": "Baghatur", "t": "каган", "te": "Khagan", "s": "Хазарский каганат", "se": "Khazar Khaganate"},
+{"y0": 799, "y1": 810, "c": 1, "n": "Обадия", "ne": "Obadiah", "t": "бек (царь)", "te": "Bek (King)", "s": "Хазарский каганат (дом Булана)", "se": "Khazar Khaganate (House of Bulan)"},
+{"y0": 880, "y1": 900, "c": 1, "n": "Вениамин", "ne": "Benjamin", "t": "бек (царь)", "te": "Bek (King)", "s": "Хазарский каганат (дом Булана)", "se": "Khazar Khaganate (House of Bulan)"},
+{"y0": 900, "y1": 920, "c": 1, "n": "Аарон II", "ne": "Aaron II", "t": "бек (царь)", "te": "Bek (King)", "s": "Хазарский каганат (дом Булана)", "se": "Khazar Khaganate (House of Bulan)"},
+{"y0": 920, "y1": 965, "c": 1, "n": "Иосиф", "ne": "Joseph", "t": "бек (царь)", "te": "Bek (King)", "s": "Хазарский каганат (дом Булана)", "se": "Khazar Khaganate (House of Bulan)"},
+{"y0": 1016, "y1": 1016, "n": "Георгий Цула", "ne": "Georgius Tzul", "t": "архонт хазар (взят в плен византийцами и русами)", "te": "Archon of the Khazars (captured 1016)", "s": "Хазары в Крыму", "se": "Khazars in Crimea"}
+]}

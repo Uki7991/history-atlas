@@ -1,0 +1,14 @@
+{"r": [
+  {"y0": 320, "y1": 360, "c": 1, "n": "Эзана", "ne": "Ezana", "t": "царь Аксума (порт Адулис)", "te": "King of Aksum (port of Adulis)", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+  {"y0": 510, "y1": 540, "c": 1, "n": "Калеб (Элла Асбеха)", "ne": "Kaleb (Ella Asbeha)", "t": "царь Аксума", "te": "King of Aksum", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+  {"y0": 1540, "y1": 1578, "c": 1, "n": "Йисхак", "ne": "Yeshaq", "t": "бахр-нэгаш (правитель приморья)", "te": "Bahr Negash (ruler of the coast)", "s": "Мэдри-Бахри", "se": "Medri Bahri"},
+  {"y0": 1555, "y1": 1560, "n": "Оздемир-паша", "ne": "Özdemir Pasha", "t": "бейлербей Хабеша (Массауа)", "te": "Beylerbey of Habesh (Massawa)", "s": "Османская империя, эялет Хабеш", "se": "Ottoman Empire, Habesh Eyalet"},
+  {"y0": 1890, "y1": 1900, "n": "Умберто I", "ne": "Umberto I", "t": "король Италии", "te": "King of Italy", "s": "Итальянская Эритрея", "se": "Italian Eritrea"},
+  {"y0": 1892, "y1": 1896, "n": "Орест Баратьери", "ne": "Oreste Baratieri", "t": "губернатор", "te": "Governor", "s": "Итальянская Эритрея", "se": "Italian Eritrea"},
+  {"y0": 1897, "y1": 1907, "n": "Фердинандо Мартини", "ne": "Ferdinando Martini", "t": "губернатор", "te": "Governor", "s": "Итальянская Эритрея", "se": "Italian Eritrea"},
+  {"y0": 1900, "y1": 1941, "n": "Виктор Эммануил III", "ne": "Victor Emmanuel III", "t": "король Италии, с 1936 — император Эфиопии", "te": "King of Italy, Emperor of Ethiopia from 1936", "s": "Итальянская Эритрея; с 1936 — Итальянская Восточная Африка", "se": "Italian Eritrea; Italian East Africa from 1936"},
+  {"y0": 1941, "y1": 1952, "n": "Британская военная администрация", "ne": "British Military Administration", "t": "оккупационное управление", "te": "Occupation administration", "s": "Британская администрация Эритреи", "se": "British Administration of Eritrea"},
+  {"y0": 1952, "y1": 1974, "n": "Хайле Селассие I", "ne": "Haile Selassie I", "t": "император Эфиопии (федерация, с 1962 — аннексия)", "te": "Emperor of Ethiopia (federation, annexed 1962)", "s": "Эфиопская империя (Эритрея в федерации, затем провинция)", "se": "Ethiopian Empire (Eritrea federated, then a province)"},
+  {"y0": 1977, "y1": 1991, "n": "Менгисту Хайле Мариам", "ne": "Mengistu Haile Mariam", "t": "глава Эфиопии", "te": "Leader of Ethiopia", "s": "Эфиопия (Дерг)", "se": "Ethiopia (Derg)"},
+  {"y0": 1991, "y1": null, "n": "Исайяс Афеворки", "ne": "Isaias Afwerki", "t": "глава временного правительства, с 1993 — президент", "te": "Head of Provisional Government, President from 1993", "s": "Эритрея", "se": "Eritrea"}
+]}

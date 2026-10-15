@@ -1,0 +1,15 @@
+{"key": "p:Ostrogoths", "r": [
+{"y0": 350, "y1": 376, "c": 1, "n": "Германарих", "ne": "Ermanaric", "t": "король грейтунгов", "te": "King of the Greuthungi", "s": "Готы-грейтунги (Причерноморье)", "se": "Greuthungi Goths (Pontic steppe)"},
+{"y0": 376, "y1": 376, "c": 1, "n": "Витимир", "ne": "Vithimiris", "t": "король", "te": "King", "s": "Готы-грейтунги (Причерноморье)", "se": "Greuthungi Goths (Pontic steppe)"},
+{"y0": 447, "y1": 465, "c": 1, "n": "Валамир", "ne": "Valamir", "t": "король остготов", "te": "King of the Ostrogoths", "s": "Остготы в Паннонии (Амалы)", "se": "Ostrogoths in Pannonia (Amali)"},
+{"y0": 465, "y1": 474, "c": 1, "n": "Теодемир", "ne": "Theodemir", "t": "король остготов", "te": "King of the Ostrogoths", "s": "Остготы в Паннонии (Амалы)", "se": "Ostrogoths in Pannonia (Amali)"},
+{"y0": 474, "y1": 526, "n": "Теодорих Великий", "ne": "Theodoric the Great", "t": "король остготов, с 493 — король Италии", "te": "King of the Ostrogoths, King of Italy from 493", "s": "Остготское королевство (Амалы)", "se": "Ostrogothic Kingdom (Amali)"},
+{"y0": 526, "y1": 534, "n": "Аталарих", "ne": "Athalaric", "t": "король", "te": "King", "s": "Остготское королевство (Амалы)", "se": "Ostrogothic Kingdom (Amali)"},
+{"y0": 526, "y1": 535, "n": "Амаласунта", "ne": "Amalasuntha", "t": "регент, с 534 — королева", "te": "Regent, Queen from 534", "s": "Остготское королевство (Амалы)", "se": "Ostrogothic Kingdom (Amali)"},
+{"y0": 534, "y1": 536, "n": "Теодахад", "ne": "Theodahad", "t": "король", "te": "King", "s": "Остготское королевство", "se": "Ostrogothic Kingdom"},
+{"y0": 536, "y1": 540, "n": "Витигес", "ne": "Witiges", "t": "король", "te": "King", "s": "Остготское королевство", "se": "Ostrogothic Kingdom"},
+{"y0": 540, "y1": 541, "n": "Ильдибад", "ne": "Ildibad", "t": "король", "te": "King", "s": "Остготское королевство", "se": "Ostrogothic Kingdom"},
+{"y0": 541, "y1": 541, "n": "Эрарих", "ne": "Eraric", "t": "король", "te": "King", "s": "Остготское королевство", "se": "Ostrogothic Kingdom"},
+{"y0": 541, "y1": 552, "n": "Тотила", "ne": "Totila", "t": "король", "te": "King", "s": "Остготское королевство", "se": "Ostrogothic Kingdom"},
+{"y0": 552, "y1": 553, "n": "Тейя", "ne": "Teia", "t": "король", "te": "King", "s": "Остготское королевство", "se": "Ostrogothic Kingdom"}
+]}

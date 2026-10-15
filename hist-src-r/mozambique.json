@@ -1,0 +1,14 @@
+{"r": [
+  {"y0": 1430, "y1": 1450, "c": 1, "n": "Ньяцимба Мутота", "ne": "Nyatsimba Mutota", "t": "мвене-мутапа", "te": "Mwenemutapa", "s": "Государство Мономотапа", "se": "Kingdom of Mutapa"},
+  {"y0": 1450, "y1": 1480, "c": 1, "n": "Матопе", "ne": "Matope", "t": "мвене-мутапа", "te": "Mwenemutapa", "s": "Государство Мономотапа", "se": "Kingdom of Mutapa"},
+  {"y0": 1505, "y1": 1975, "n": "Португальская колониальная власть", "ne": "Portuguese colonial rule", "t": "колония (с 1505 — Софала, постепенное расширение)", "te": "Colony (from 1505 at Sofala, gradual expansion)", "s": "Португальский Мозамбик", "se": "Portuguese Mozambique"},
+  {"y0": 1821, "y1": 1858, "c": 1, "n": "Сошангане", "ne": "Soshangane", "t": "инкоси (король)", "te": "Inkosi (King)", "s": "Империя Газа", "se": "Gaza Empire"},
+  {"y0": 1861, "y1": 1884, "n": "Мзила", "ne": "Mzila", "t": "инкоси (король)", "te": "Inkosi (King)", "s": "Империя Газа", "se": "Gaza Empire"},
+  {"y0": 1884, "y1": 1895, "n": "Гунгуньяна", "ne": "Ngungunhane", "t": "инкоси (король)", "te": "Inkosi (King)", "s": "Империя Газа", "se": "Gaza Empire"},
+  {"y0": 1896, "y1": 1898, "n": "Жоаким Аугушту Музинью ди Албукерке", "ne": "Joaquim Augusto Mouzinho de Albuquerque", "t": "генерал-губернатор, королевский комиссар", "te": "Governor-General, Royal Commissioner", "s": "Португальский Мозамбик", "se": "Portuguese Mozambique"},
+  {"y0": 1975, "y1": 1986, "n": "Самора Машел", "ne": "Samora Machel", "t": "президент", "te": "President", "s": "Народная Республика Мозамбик", "se": "People's Republic of Mozambique"},
+  {"y0": 1986, "y1": 2005, "n": "Жоаким Чиссано", "ne": "Joaquim Chissano", "t": "президент", "te": "President", "s": "Мозамбик (с 1990 — Республика Мозамбик)", "se": "Mozambique (Republic of Mozambique from 1990)"},
+  {"y0": 2005, "y1": 2015, "n": "Арманду Гебуза", "ne": "Armando Guebuza", "t": "президент", "te": "President", "s": "Республика Мозамбик", "se": "Republic of Mozambique"},
+  {"y0": 2015, "y1": 2025, "n": "Филипе Ньюси", "ne": "Filipe Nyusi", "t": "президент", "te": "President", "s": "Республика Мозамбик", "se": "Republic of Mozambique"},
+  {"y0": 2025, "y1": null, "n": "Даниэл Чапу", "ne": "Daniel Chapo", "t": "президент", "te": "President", "s": "Республика Мозамбик", "se": "Republic of Mozambique"}
+]}

@@ -1,0 +1,157 @@
+{"a":{
+  "n": "Costa Rica",
+  "sum": "Before AD 1000 the lands of Costa Rica were home first to hunters and then to farmers who spoke mostly Chibchan languages, the ancestors of the Bribri, the Cabécar and other peoples. The north belonged to the cultural area of Greater Nicoya, linked with Mesoamerica, while the centre and south belonged to the world of the isthmus chiefdoms, famous for their jade and gold.",
+  "ev": [
+    {"y": -11000, "yl": "c. 13,000 years ago", "k": "move",
+     "t": "The Guardiría workshop",
+     "d": "The first people reached the lands of Costa Rica around 13,000 years ago. At the Guardiría site near Turrialba archaeologists found stone \"fishtail\" points and a workshop where they were made from local chert. The hunters pursued big game, gathered fruit and moved on along the isthmus to the south, into South America.",
+     "p": [-83.68, 9.9], "pl": "Turrialba",
+     "am": [["#a0522d", [[-86.5, 12.8], [-85.0, 11.0], [-83.7, 9.9], [-82.3, 8.8]]]]},
+    {"y": -2000, "yl": "c. 2000 BC", "k": "life",
+     "t": "The first pots at Arenal",
+     "d": "By Lake Arenal, in a village archaeologists have named Tronadora, some of the oldest pottery in Central America has been found: vessels about 4,000 years old. They were made by the inhabitants of small settled villages who already grew maize and beans but still did a great deal of hunting and gathering. Eruptions of the Arenal volcano repeatedly buried the area in ash, yet people returned every time.",
+     "p": [-84.93, 10.5], "pl": "Lake Arenal"},
+    {"y": -500, "yl": "c. 500 BC – AD 1200", "k": "life",
+     "t": "Paths to the cemeteries",
+     "d": "Using satellite and aerial imagery, archaeologists discovered ancient footpaths in the Arenal area. For hundreds of years villagers walked the same straight paths to cemeteries on hilltop ridges, where they held feasts in honour of the dead. Feet and rain wore the paths down into trenches up to several metres deep. They show how stable the local communities were.",
+     "p": [-84.75, 10.48], "pl": "Arenal volcano area"},
+    {"y": -300, "yl": "c. 500 BC – AD 700", "k": "life", "x": 1,
+     "t": "The age of jade",
+     "d": "The craftsmen of the Nicoya Peninsula and the Central Valley became the finest jade carvers south of the Maya. From the green stone, often brought from the Motagua valley in Guatemala, they made pendants in the shape of birds and frogs, and \"axe-gods\", figures that turn an axe into a human or a bird. Only chiefs and shamans were allowed to wear jade. Sometimes the craftsmen reworked ancient Olmec and Maya objects.",
+     "q": "Jade linked the chiefs of the isthmus with Mesoamerica and served as a sign of power.",
+     "p": [-85.45, 10.15], "pl": "Nicoya Peninsula",
+     "am": [["#2a8a5a", [[-89.6, 15.1], [-88.0, 13.6], [-86.5, 12.0], [-85.5, 10.3]]]]},
+    {"y": 500, "yl": "c. 500–900", "k": "move", "x": 1,
+     "t": "Gold arrives from the south",
+     "d": "Around the middle of the 1st millennium AD the art of goldworking reached Costa Rica from Colombia by way of Panama. Craftsmen in the south, in the Diquís valley, learned to cast pendants by the lost-wax method: eagles, frogs and shaman figures made of gold and of tumbaga, an alloy of gold and copper. By the 9th century gold had almost replaced jade as the main sign of high rank.",
+     "p": [-83.47, 8.95], "pl": "Diquís valley",
+     "am": [["#d9a72a", [[-75.6, 6.3], [-77.5, 8.0], [-79.5, 8.7], [-81.5, 8.4], [-83.4, 8.9]]]]}
+  ]
+},"m":{
+  "n": "Costa Rica",
+  "sum": "Northwestern Costa Rica belonged to the world of Greater Nicoya, home to the Chorotega who had come from Mexico, while the centre and south belonged to the world of the Chibchan peoples: the Huetar, Bribri, Cabécar and Boruca. Dozens of chiefdoms existed here, building stone towns, paved roads and the famous stone spheres.",
+  "ev": [
+    {"y": 1000, "yl": "c. 800–1200", "k": "life", "x": 1,
+     "t": "The heyday of Guayabo de Turrialba",
+     "d": "On the slope of the Turrialba volcano stood Guayabo, the largest ancient centre in the country. At its height up to 10,000 people may have lived here. The inhabitants built round stone platforms for the chiefs' wooden houses, paved causeways (calzadas) several kilometres long with cobblestones, and built stone aqueducts and reservoirs that still work today.",
+     "q": "Guayabo is the best-known archaeological site in Costa Rica.",
+     "p": [-83.69, 9.97], "pl": "Guayabo"
+    },
+    {"y": 1100, "yl": "c. 600–1500", "k": "life", "x": 1,
+     "t": "The stone spheres of Diquís",
+     "d": "In the delta of the Diquís (Térraba) and Sierpe rivers in the south of the country, the people of the chiefdoms carved almost perfect spheres out of granite and gabbro, ranging from a few centimetres to more than two metres in diameter and weighing up to 15 tonnes. The spheres were set in rows by chiefs' houses and in plazas; their purpose is still not fully known, but they were probably symbols of power and of a connection with the sky.",
+     "q": "The settlements with stone spheres are a UNESCO World Heritage Site.",
+     "p": [-83.47, 8.96], "pl": "Palmar Sur"
+    },
+    {"y": 1250, "yl": "11th–15th centuries", "k": "life",
+     "t": "Gold instead of jade",
+     "d": "Green jade had once been the most precious material for the people of Costa Rica, but by the 11th century gold had replaced it. Craftsmen in the south, in the Diquís region, cast pendants of gold and tumbaga, an alloy of gold and copper, in the shape of frogs, eagles, crocodiles and shape-shifting men. Chiefs and warriors wore such ornaments, and they were placed in graves. The glitter of gold on Native bodies later gave the country its Spanish name, \"Rich Coast\".",
+     "p": [-83.5, 9.1], "pl": "Diquís region"
+    },
+    {"y": 1300, "yl": "13th–15th centuries", "k": "rule",
+     "t": "The Chorotega of the Nicoya Peninsula",
+     "d": "The Nicoya Peninsula and the plains of Guanacaste were occupied by the Chorotega, who had come from southern Mexico. They lived in large villages ruled by chiefs, grew maize and cotton, extracted purple dye for textiles from sea snails and made bright polychrome pottery decorated with jaguars and snakes. The strongest was the chiefdom of Nicoya, after which the peninsula was later named.",
+     "p": [-85.45, 10.15], "pl": "Nicoya"
+    },
+    {"y": 1450, "yl": "15th century", "k": "rule",
+     "t": "The Huetar and the peoples of Talamanca",
+     "d": "By the end of the 15th century Guayabo was already abandoned, and the Central Valley was divided among chiefdoms of the Huetar, who spoke a Chibchan language; later the Spanish would find the chiefs Garabito and El Guarco here. The Bribri and Cabécar lived in the Talamanca mountains and on the Caribbean slope, and the Boruca in the south. The chiefdoms fought one another and traded salt, cotton, gold and cacao.",
+     "p": [-83.92, 9.86], "pl": "Central Valley",
+     "inv": [{"label": "Talamanca mountains, lands of the Bribri and Cabécar", "ring": [[-83.7, 9.7], [-82.9, 9.8], [-82.6, 9.4], [-82.9, 9.0], [-83.4, 9.1], [-83.8, 9.4]]}]
+    }
+  ]
+},"h":{
+  "n": "Costa Rica",
+  "sum": "A small republic between Nicaragua and Panama, in colonial times a poor and remote fringe of the Spanish Empire. Coffee and bananas, early schooling and elections, followed by the civil war of 1948 and the abolition of the army, made Costa Rica the most stable democracy in Central America and a world model of nature conservation.",
+  "ev": [
+    {"y": 1502.7, "yl": "September 1502", "k": "move",
+     "t": "Columbus at Cariari",
+     "d": "Around 1500 various peoples lived here: the Chorotega on the Nicoya Peninsula, linked with the Mesoamerican world; the Huetar in the Central Valley; and the Bribri, Cabécar and Boruca in the south and on the Caribbean slope, whose culture was closer to the peoples of Panama and Colombia. In September 1502, on his fourth voyage, Columbus spent 17 days anchored off the village of Cariari (present-day Limón); the Native people's gold ornaments gave the country its name, \"Rich Coast\".",
+     "q": "The name \"Costa Rica\" proved ironic: almost no gold was ever found here.",
+     "p": [-83.03, 9.99], "pl": "Limón (Cariari)",
+     "am": [["#d9a72a", [[-83.15, 15.0], [-83.3, 12.5], [-83.6, 10.9], [-83.03, 9.99], [-81.5, 9.3]]]]
+    },
+    {"y": 1563.5, "yl": "1561–1564", "k": "move", "x": 1,
+     "t": "The founding of Cartago",
+     "d": "The first attempts to settle the country in the 1520s–1550s failed because of Native resistance and disease. Success came to Juan Vázquez de Coronado, who arrived from Nicaragua: in 1563 he founded the town of Cartago in the Central Valley, which became the capital of the province of Costa Rica for two and a half centuries. The province was subordinate to the Captaincy General of Guatemala.",
+     "p": [-83.92, 9.86], "pl": "Cartago",
+     "am": [["#d9a72a", [[-85.96, 11.93], [-85.6, 11.0], [-85.0, 10.2], [-84.3, 9.95], [-83.92, 9.86]]]]
+    },
+    {"y": 1700, "yl": "17th–18th centuries", "k": "life",
+     "t": "A poor fringe of the empire",
+     "d": "The Native population declined rapidly, and the colonists had to work the land themselves: the country lived on small peasant farms, without large estates. The only profitable crop was cacao on the Caribbean plantations of Matina, which were constantly plundered by pirates and the Miskito Sambu. Governors complained of poverty: the province did not even have its own coinage, and people paid with cacao beans.",
+     "q": "Poverty and a sparse population were later seen as one of the roots of Costa Rican egalitarianism.",
+     "p": [-83.29, 10.08], "pl": "Matina"
+    },
+    {"y": 1737, "k": "life",
+     "t": "The founding of San José",
+     "d": "In 1737 the settlement of Villa Nueva de la Boca del Monte, later named San José, grew up around a new chapel in the valley of the María Aguilar River. The town grew thanks to tobacco: at the end of the 18th century a royal tobacco factory was established here, and San José overtook old Cartago. The towns of Heredia and Alajuela arose in the same period.",
+     "p": [-84.09, 9.93], "pl": "San José"
+    },
+    {"y": 1823.25, "yl": "1821–1823", "k": "battle",
+     "t": "Independence and the Battle of Ochomogo",
+     "d": "News of the independence proclaimed in Guatemala on 15 September 1821 reached Costa Rica only a month later. The towns split: Cartago and Heredia wanted to join the Mexican Empire, while San José and Alajuela wanted a republic. On 5 April 1823 the republicans won a brief battle at Ochomogo, and the capital moved to San José. In the same year the country joined the Central American Federation.",
+     "p": [-83.95, 9.89], "pl": "Ochomogo",
+     "am": [["#3c5aa8", [[-84.09, 9.93], [-84.02, 9.91], [-83.95, 9.89]]]]
+    },
+    {"y": 1824.55, "yl": "25 July 1824", "k": "rule",
+     "t": "The annexation of Nicoya",
+     "d": "The district of Nicoya (Guanacaste), which had belonged to the Nicaraguan province, decided at assemblies of its inhabitants in 1824 to join Costa Rica in order to escape Nicaragua's civil wars. Nicaragua long disputed this border; it was finally fixed by the Cañas–Jerez Treaty of 1858. In Costa Rica 25 July is celebrated as the day of the annexation of Guanacaste.",
+     "p": [-85.44, 10.63], "pl": "Liberia (Guanacaste)",
+     "inv": [{"label": "Guanacaste, passes to Costa Rica", "ring": [[-85.95, 11.2], [-85.6, 11.2], [-85.0, 10.9], [-84.9, 10.3], [-85.2, 9.9], [-85.8, 9.7], [-85.95, 10.4]]}]
+    },
+    {"y": 1843, "yl": "1830s–1850s", "k": "life", "x": 1,
+     "t": "The coffee republic",
+     "d": "From the 1830s the government handed out land for coffee in the Central Valley; President Braulio Carrillo encouraged plantations and built roads to the port of Puntarenas. In 1843 the English captain William Le Lacheur carried the first large shipment of Costa Rican coffee to London around Cape Horn. For a century coffee was the main export, and the coffee families became the new elite; in 1848 the country officially proclaimed itself a republic.",
+     "q": "Coffee linked the small country to the world market for the first time.",
+     "p": [-84.83, 9.98], "pl": "Puntarenas",
+     "am": [["#c4302b", [[-84.83, 9.9], [-80.0, -30.0], [-67.0, -57.0], [-35.0, -25.0], [-15.0, 35.0], [-1.0, 50.5]]]]
+    },
+    {"y": 1856.3, "yl": "1856–1857", "k": "battle", "x": 1,
+     "t": "The campaign against Walker",
+     "d": "When the American adventurer William Walker seized power in Nicaragua, President Juan Rafael Mora declared war on him. On 20 March 1856 the Costa Ricans routed the filibusters at the Santa Rosa hacienda, and on 11 April they fought a battle in the Nicaraguan town of Rivas. The drummer boy Juan Santamaría gave his life setting fire to the house where the enemy had taken cover. Cholera then broke out in the army and claimed thousands of lives, but in 1857 Walker was defeated.",
+     "q": "Juan Santamaría is a national hero; the country's main airport is named after him.",
+     "p": [-85.83, 11.44], "pl": "Rivas",
+     "am": [["#3c5aa8", [[-84.09, 9.93], [-84.6, 10.1], [-85.3, 10.6], [-85.62, 10.84], [-85.83, 11.44]]]]
+    },
+    {"y": 1871.5, "yl": "1871–1899", "k": "move",
+     "t": "The railway and bananas",
+     "d": "In 1871 construction began on a railway from San José to the Caribbean port of Limón. It was led by the American Minor Cooper Keith; thousands of workers, Italians, Chinese and above all Jamaicans, died of malaria and yellow fever during the construction. Keith planted bananas along the line, and in 1899 his company merged into the famous United Fruit. The descendants of the Jamaicans formed the English-speaking Afro-Caribbean population of Limón province.",
+     "p": [-83.03, 9.99], "pl": "Limón",
+     "am": [["#c4302b", [[-76.8, 17.9], [-79.0, 14.5], [-82.0, 11.0], [-83.03, 10.0]]]]
+    },
+    {"y": 1889.85, "yl": "7 November 1889", "k": "rule",
+     "t": "Schools and elections",
+     "d": "The Constitution of 1869 made primary education free and compulsory, and the 1886 reform of minister Mauro Fernández created a secular state school system. On 7 November 1889, when the government tried to refuse to recognise the opposition's election victory, thousands of peasants took to the streets of San José and defended the result. This date is considered the birthday of Costa Rican democracy.",
+     "p": [-84.08, 9.93], "pl": "San José"
+    },
+    {"y": 1943.7, "yl": "1940–1943", "k": "rule",
+     "t": "Calderón's social reforms",
+     "d": "President Rafael Ángel Calderón Guardia, in alliance with the Catholic Church and the Communists, carried out far-reaching social reforms: the University of Costa Rica opened in 1940, the Social Security Fund was created in 1941, and in 1943 a Labour Code and \"social guarantees\" were written into the constitution. These institutions survive to this day, but the alliance with the Communists and accusations of electoral fraud divided society.",
+     "p": [-84.05, 9.94], "pl": "San José"
+    },
+    {"y": 1948.25, "yl": "March–April 1948", "k": "battle", "x": 1,
+     "t": "The Civil War of 1948",
+     "d": "When in 1948 the Congress, dominated by Calderón's supporters, annulled the election victory of the opposition candidate Otilio Ulate, the landowner José Figueres launched an uprising in the mountains south of the capital. In six weeks about 2,000 people were killed, the bloodiest war in the country's history. Figueres's forces took Cartago and Limón, and the government capitulated.",
+     "p": [-83.97, 9.65], "pl": "La Lucha",
+     "am": [["#3c5aa8", [[-83.97, 9.65], [-83.95, 9.78], [-83.92, 9.86], [-84.09, 9.93]]]]
+    },
+    {"y": 1948.92, "yl": "1 December 1948", "k": "rule", "x": 1,
+     "t": "The abolition of the army",
+     "d": "As head of the provisional junta, José Figueres on 1 December 1948 symbolically struck the wall of the Bellavista barracks with a sledgehammer and announced the disbanding of the army. The Constitution of 1949 banned a standing army, gave women and the Black inhabitants of Limón full civil rights and created an independent electoral tribunal. The money from the military budget went to schools and healthcare; the barracks became the National Museum.",
+     "q": "Costa Rica is one of the few countries in the world that has lived without an army for more than 75 years.",
+     "p": [-84.07, 9.93], "pl": "Bellavista barracks, San José"
+    },
+    {"y": 1987.6, "yl": "1987", "k": "rule",
+     "t": "The Arias Plan and the Nobel Prize",
+     "d": "In the 1980s neighbouring Nicaragua, El Salvador and Guatemala were engulfed in wars, and tens of thousands of refugees fled to Costa Rica. President Óscar Arias proposed a peace plan, and on 7 August 1987 the presidents of the five Central American countries signed the Esquipulas II agreement on a ceasefire, amnesty and free elections. In the same year Arias received the Nobel Peace Prize.",
+     "p": [-89.35, 14.56], "pl": "Esquipulas (Guatemala)",
+     "am": [["#3c5aa8", [[-84.09, 9.93], [-86.3, 12.1], [-88.0, 13.6], [-89.35, 14.56]]]]
+    },
+    {"y": 2000, "yl": "1970s–2020s", "k": "life",
+     "t": "Nature reserves and ecotourism",
+     "d": "Since 1970 the country has built a network of national parks, among them Corcovado, Tortuguero and Monteverde; about a quarter of its territory is protected. In 1996 Costa Rica became the first country to pay landowners for preserving forest, and forest cover, which had fallen to about 25% by the 1980s, has grown back to more than half the land area. Ecotourism has become the leading branch of the economy, and in 2021 the country joined the OECD.",
+     "p": [-83.60, 8.54], "pl": "Corcovado National Park"
+    }
+  ]
+}}

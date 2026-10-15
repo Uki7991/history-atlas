@@ -1,0 +1,18 @@
+{"key": "p:Ilkhanate", "r": [
+  {"y0": 1256, "y1": 1265, "n": "Хулагу", "ne": "Hulagu", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1265, "y1": 1282, "n": "Абага", "ne": "Abaqa", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1282, "y1": 1284, "n": "Текудер (Ахмад)", "ne": "Tekuder (Ahmad)", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1284, "y1": 1291, "n": "Аргун", "ne": "Arghun", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1291, "y1": 1295, "n": "Гайхату", "ne": "Gaykhatu", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1295, "y1": 1295, "n": "Байду", "ne": "Baydu", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1295, "y1": 1304, "n": "Газан", "ne": "Ghazan", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1304, "y1": 1316, "n": "Олджейту", "ne": "Öljaitü", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1316, "y1": 1335, "n": "Абу Саид", "ne": "Abu Sa'id", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1335, "y1": 1336, "n": "Арпа-хан", "ne": "Arpa Ke'un", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1336, "y1": 1337, "n": "Муса", "ne": "Musa", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1336, "y1": 1338, "n": "Мухаммад", "ne": "Muhammad", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1338, "y1": 1339, "n": "Сати-бек", "ne": "Sati Beg", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1338, "y1": 1353, "c": 1, "n": "Тога-Тимур", "ne": "Togha Temür", "t": "ильхан (Хорасан)", "te": "Ilkhan (Khorasan)", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1339, "y1": 1343, "n": "Сулейман", "ne": "Suleiman", "t": "ильхан", "te": "Ilkhan", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"},
+  {"y0": 1344, "y1": 1357, "c": 1, "n": "Ануширван", "ne": "Anushirvan", "t": "ильхан (номинальный, при Чобанидах)", "te": "Ilkhan (nominal, under Chobanids)", "s": "Хулагуиды (Ильханат)", "se": "Hulaguids (Ilkhanate)"}
+]}

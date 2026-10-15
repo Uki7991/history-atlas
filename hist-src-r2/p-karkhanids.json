@@ -1,0 +1,20 @@
+{"key": "p:Karkhanids", "r": [
+  {"y0": 940, "y1": 955, "c": 1, "n": "Сатук Богра-хан", "ne": "Satuq Bughra Khan", "t": "хан", "te": "Khan", "s": "Караханиды", "se": "Kara-Khanids"},
+  {"y0": 955, "y1": 970, "c": 1, "n": "Муса Байташ", "ne": "Musa Baytash", "t": "хан", "te": "Khan", "s": "Караханиды", "se": "Kara-Khanids"},
+  {"y0": 970, "y1": 992, "c": 1, "n": "Харун (Хасан) Богра-хан", "ne": "Harun (Hasan) Bughra Khan", "t": "хан", "te": "Khan", "s": "Караханиды", "se": "Kara-Khanids"},
+  {"y0": 992, "y1": 998, "c": 1, "n": "Али Арслан-хан", "ne": "Ali Arslan Khan", "t": "хан", "te": "Khan", "s": "Караханиды", "se": "Kara-Khanids"},
+  {"y0": 998, "y1": 1017, "c": 1, "n": "Ахмад Тоган-хан", "ne": "Ahmad Toghan Khan", "t": "хан", "te": "Khan", "s": "Караханиды", "se": "Kara-Khanids"},
+  {"y0": 999, "y1": 1012, "c": 1, "n": "Наср ибн Али (Илек-хан)", "ne": "Nasr ibn Ali (Ilek Khan)", "t": "илек-хан Мавераннахра", "te": "Ilek Khan of Transoxiana", "s": "Караханиды", "se": "Kara-Khanids"},
+  {"y0": 1017, "y1": 1024, "c": 1, "n": "Мансур Арслан-хан", "ne": "Mansur Arslan Khan", "t": "хан", "te": "Khan", "s": "Караханиды", "se": "Kara-Khanids"},
+  {"y0": 1020, "y1": 1034, "c": 1, "n": "Али-тегин", "ne": "Ali-Tegin", "t": "правитель Бухары и Самарканда", "te": "Ruler of Bukhara and Samarkand", "s": "Караханиды", "se": "Kara-Khanids"},
+  {"y0": 1024, "y1": 1032, "c": 1, "n": "Юсуф Кадыр-хан", "ne": "Yusuf Qadir Khan", "t": "хан", "te": "Khan", "s": "Караханиды", "se": "Kara-Khanids"},
+  {"y0": 1032, "y1": 1056, "c": 1, "n": "Сулейман Арслан-хан", "ne": "Sulayman Arslan Khan", "t": "хан", "te": "Khan", "s": "Восточные Караханиды", "se": "Eastern Kara-Khanids"},
+  {"y0": 1040, "y1": 1068, "c": 1, "n": "Ибрахим Тамгач-хан", "ne": "Ibrahim Tamghach Khan", "t": "хан", "te": "Khan", "s": "Западные Караханиды", "se": "Western Kara-Khanids"},
+  {"y0": 1068, "y1": 1080, "n": "Наср Шамс аль-Мульк", "ne": "Nasr Shams al-Mulk", "t": "хан", "te": "Khan", "s": "Западные Караханиды", "se": "Western Kara-Khanids"},
+  {"y0": 1075, "y1": 1102, "c": 1, "n": "Хасан Богра-хан", "ne": "Hasan Bughra Khan", "t": "хан", "te": "Khan", "s": "Восточные Караханиды", "se": "Eastern Kara-Khanids"},
+  {"y0": 1081, "y1": 1089, "c": 1, "n": "Ахмад-хан", "ne": "Ahmad Khan", "t": "хан", "te": "Khan", "s": "Западные Караханиды", "se": "Western Kara-Khanids"},
+  {"y0": 1102, "y1": 1130, "n": "Мухаммад Арслан-хан", "ne": "Muhammad Arslan Khan", "t": "хан", "te": "Khan", "s": "Западные Караханиды", "se": "Western Kara-Khanids"},
+  {"y0": 1132, "y1": 1141, "c": 1, "n": "Махмуд", "ne": "Mahmud", "t": "хан", "te": "Khan", "s": "Западные Караханиды", "se": "Western Kara-Khanids"},
+  {"y0": 1180, "y1": 1211, "c": 1, "n": "Мухаммад II", "ne": "Muhammad II", "t": "хан", "te": "Khan", "s": "Восточные Караханиды", "se": "Eastern Kara-Khanids"},
+  {"y0": 1204, "y1": 1212, "c": 1, "n": "Усман", "ne": "Uthman", "t": "хан", "te": "Khan", "s": "Западные Караханиды", "se": "Western Kara-Khanids"}
+]}

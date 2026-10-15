@@ -1,0 +1,12 @@
+{"key": "e:huns", "r": [
+{"y0": 370, "y1": 378, "c": 1, "n": "Баламбер", "ne": "Balamber", "t": "вождь (царь) гуннов", "te": "King of the Huns", "s": "Гунны", "se": "Huns"},
+{"y0": 400, "y1": 412, "c": 1, "n": "Ульдин", "ne": "Uldin", "t": "вождь гуннов", "te": "Hunnic chieftain", "s": "Гунны", "se": "Huns"},
+{"y0": 412, "y1": 412, "c": 1, "n": "Харатон", "ne": "Charaton", "t": "царь гуннов", "te": "King of the Huns", "s": "Гунны", "se": "Huns"},
+{"y0": 420, "y1": 430, "c": 1, "n": "Октар", "ne": "Octar", "t": "соправитель", "te": "Co-ruler", "s": "Держава гуннов", "se": "Hunnic Empire"},
+{"y0": 420, "y1": 434, "c": 1, "n": "Руа (Ругила)", "ne": "Rugila (Rua)", "t": "царь гуннов", "te": "King of the Huns", "s": "Держава гуннов", "se": "Hunnic Empire"},
+{"y0": 434, "y1": 445, "n": "Бледа", "ne": "Bleda", "t": "царь (соправитель)", "te": "King (co-ruler)", "s": "Держава гуннов", "se": "Hunnic Empire"},
+{"y0": 434, "y1": 453, "n": "Аттила", "ne": "Attila", "t": "царь, с 445 — единоличный правитель", "te": "King, sole ruler from 445", "s": "Держава гуннов", "se": "Hunnic Empire"},
+{"y0": 453, "y1": 454, "n": "Эллак", "ne": "Ellac", "t": "царь", "te": "King", "s": "Держава гуннов", "se": "Hunnic Empire"},
+{"y0": 454, "y1": 469, "n": "Денгизих", "ne": "Dengizich", "t": "царь", "te": "King", "s": "Гунны (после распада державы)", "se": "Huns (after the empire's collapse)"},
+{"y0": 454, "y1": 470, "c": 1, "n": "Эрнак", "ne": "Ernak", "t": "правитель (Добруджа)", "te": "Ruler (Dobruja)", "s": "Гунны (после распада державы)", "se": "Huns (after the empire's collapse)"}
+]}

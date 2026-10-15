@@ -1,0 +1,15 @@
+{"key": "p:Safavid Empire", "r": [
+  {"y0": 1447, "y1": 1460, "c": 1, "n": "Шейх Джунайд", "ne": "Shaykh Junayd", "t": "шейх ордена Сефевие", "te": "Shaykh of the Safaviyya order", "s": "Сефевидский орден (Ардебиль)", "se": "Safavid order (Ardabil)"},
+  {"y0": 1460, "y1": 1488, "n": "Шейх Хайдар", "ne": "Shaykh Haydar", "t": "шейх ордена Сефевие", "te": "Shaykh of the Safaviyya order", "s": "Сефевидский орден (Ардебиль)", "se": "Safavid order (Ardabil)"},
+  {"y0": 1501, "y1": 1524, "n": "Исмаил I", "ne": "Ismail I", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1524, "y1": 1576, "n": "Тахмасп I", "ne": "Tahmasp I", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1576, "y1": 1577, "n": "Исмаил II", "ne": "Ismail II", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1578, "y1": 1587, "n": "Мухаммад Худабенде", "ne": "Mohammad Khodabanda", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1588, "y1": 1629, "n": "Аббас I Великий", "ne": "Abbas I the Great", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1629, "y1": 1642, "n": "Сефи I", "ne": "Safi I", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1642, "y1": 1666, "n": "Аббас II", "ne": "Abbas II", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1666, "y1": 1694, "n": "Сулейман I (Сефи II)", "ne": "Suleiman I (Safi II)", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1694, "y1": 1722, "n": "Султан Хусейн", "ne": "Sultan Husayn", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1722, "y1": 1732, "n": "Тахмасп II", "ne": "Tahmasp II", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"},
+  {"y0": 1732, "y1": 1736, "n": "Аббас III", "ne": "Abbas III", "t": "шах", "te": "Shah", "s": "Сефевиды", "se": "Safavids"}
+]}

@@ -1,0 +1,11 @@
+{"key": "p:Himyarite Kingdom", "r": [
+  {"y0": 265, "y1": 287, "c": 1, "n": "Ясир Юханим", "ne": "Yasir Yuhan'im", "t": "царь Сабы и Зу-Райдана", "te": "King of Saba and Dhu-Raydan", "s": "Химьяр", "se": "Himyar"},
+  {"y0": 275, "y1": 310, "c": 1, "n": "Шаммар Юхаришь", "ne": "Shammar Yuhar'ish", "t": "царь Сабы, Зу-Райдана, Хадрамаута и Ямната", "te": "King of Saba, Dhu-Raydan, Hadramawt and Yamnat", "s": "Химьяр", "se": "Himyar"},
+  {"y0": 375, "y1": 400, "c": 1, "n": "Малкикариб Юхамин", "ne": "Malkikarib Yuha'min", "t": "царь Сабы, Зу-Райдана, Хадрамаута и Ямната", "te": "King of Saba, Dhu-Raydan, Hadramawt and Yamnat", "s": "Химьяр", "se": "Himyar"},
+  {"y0": 400, "y1": 445, "c": 1, "n": "Абукариб Асад", "ne": "Abikarib As'ad", "t": "царь Сабы, Зу-Райдана, Хадрамаута и Ямната", "te": "King of Saba, Dhu-Raydan, Hadramawt and Yamnat", "s": "Химьяр", "se": "Himyar"},
+  {"y0": 445, "y1": 460, "c": 1, "n": "Шурахбиль Яфур", "ne": "Shurahbil Ya'fur", "t": "царь Сабы, Зу-Райдана, Хадрамаута и Ямната", "te": "King of Saba, Dhu-Raydan, Hadramawt and Yamnat", "s": "Химьяр", "se": "Himyar"},
+  {"y0": 519, "y1": 522, "c": 1, "n": "Мадикариб Яфур", "ne": "Ma'dikarib Ya'fur", "t": "царь Сабы, Зу-Райдана, Хадрамаута и Ямната", "te": "King of Saba, Dhu-Raydan, Hadramawt and Yamnat", "s": "Химьяр", "se": "Himyar"},
+  {"y0": 522, "y1": 525, "c": 1, "n": "Юсуф Асар Ясар (Зу Нувас)", "ne": "Yusuf As'ar Yath'ar (Dhu Nuwas)", "t": "царь Сабы, Зу-Райдана, Хадрамаута и Ямната", "te": "King of Saba, Dhu-Raydan, Hadramawt and Yamnat", "s": "Химьяр", "se": "Himyar"},
+  {"y0": 525, "y1": 531, "c": 1, "n": "Сумайфа Ашва", "ne": "Sumyafa' Ashwa'", "t": "царь (вассал Аксума)", "te": "King (vassal of Aksum)", "s": "Химьяр", "se": "Himyar"},
+  {"y0": 531, "y1": 570, "c": 1, "n": "Абраха", "ne": "Abraha", "t": "царь (вассал Аксума)", "te": "King (vassal of Aksum)", "s": "Химьяр", "se": "Himyar"}
+]}

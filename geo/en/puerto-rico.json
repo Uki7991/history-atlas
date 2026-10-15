@@ -1,0 +1,138 @@
+{"a":{
+  "n": "Puerto Rico",
+  "sum": "Before AD 1000 Puerto Rico was inhabited first by Archaic hunter-gatherers and then, from the 4th century BC, by Arawak-speaking farmers of the Saladoid culture who had sailed from the lower Orinoco, and by their descendants, who created the Ostionoid culture, the basis of the future Taíno world.",
+  "ev": [
+    {"y": -4000, "yl": "c. 4000 BC", "k": "move",
+     "t": "The Angostura site",
+     "d": "The earliest traces of people on Puerto Rico have been found near Barceloneta on the north coast, at the Angostura site; they are about 6,000 years old. Hunters and gatherers whom archaeologists call Archaic lived here. They arrived by canoe, either from neighbouring islands or from the South American mainland along the chain of the Lesser Antilles. They fished, gathered shellfish and wild fruit, and made tools of stone and shell.",
+     "p": [-66.55, 18.45], "pl": "Angostura (Barceloneta)",
+     "am": [["#7a4fb0", [[-61.5, 10.6], [-61.4, 13.0], [-61.2, 15.5], [-62.2, 17.2], [-65.0, 18.2], [-66.5, 18.45]]]]},
+    {"y": -2500, "yl": "3rd–2nd millennia BC", "k": "life",
+     "t": "The burials of Maruca",
+     "d": "At the Maruca site near Ponce in the south of the island archaeologists excavated the dwellings and burials of Archaic inhabitants. The dead were buried right in the settlement, sometimes with tools and necklaces. Study of the skeletons and food remains showed that people ate not only fish and shellfish but also plants, which they may already have begun to grow on small plots.",
+     "p": [-66.6, 18.03], "pl": "Maruca (Ponce)"},
+    {"y": -400, "yl": "c. 400 BC", "k": "move", "x": 1,
+     "t": "The Saladoid arrival",
+     "d": "About 2,400 years ago Arawak-speaking farmers from the lower Orinoco landed on Puerto Rico. Their culture is called Saladoid, after the Saladero site in Venezuela. The migrants paddled their canoes from island to island along the Lesser Antilles. One of their first settlements was Hacienda Grande near Loíza. They planted cassava, baked cassava bread and made elegant pottery painted white on red.",
+     "q": "The farming past of the Antilles begins with the Saladoid people.",
+     "p": [-65.9, 18.42], "pl": "Hacienda Grande (Loíza)",
+     "am": [["#d96c2a", [[-62.3, 8.6], [-61.6, 10.4], [-61.3, 12.6], [-61.1, 14.6], [-62.0, 17.0], [-65.9, 18.4]]]]},
+    {"y": -150, "yl": "c. 2nd century BC", "k": "life",
+     "t": "The craftsmen of La Hueca",
+     "d": "On the island of Vieques, off the east coast of Puerto Rico, lived people of a culture named after the La Hueca site. Their carvers made amulets of jade, carnelian, amethyst and turquoise, many of them brought from far away. Particularly famous are pendants in the shape of a bird of prey holding a human head in its talons; it resembles the Andean condor. This points to distant links with South America.",
+     "p": [-65.45, 18.12], "pl": "La Hueca (Vieques)"},
+    {"y": 600, "yl": "c. 600", "k": "turn", "x": 1,
+     "t": "The Ostionoid culture",
+     "d": "By the 6th–7th centuries a new culture had formed on Puerto Rico, called Ostionoid after the Ostiones site in the west of the island. Painted Saladoid pottery gave way to plain red polished ware. The population grew, villages spread into the valleys of the interior, and the first plazas for rituals and ball games appeared. From here migrants sailed on to Hispaniola, Jamaica and beyond.",
+     "p": [-67.19, 18.08], "pl": "Ostiones (Cabo Rojo)",
+     "am": [["#2a9aa8", [[-67.2, 18.1], [-68.2, 18.4], [-69.4, 18.8]]]]}
+  ]
+},"m":{
+  "n": "Puerto Rico",
+  "sum": "The island of Borikén was inhabited by the Taíno, who lived in chiefdoms headed by caciques; by the end of the 15th century Agüeybaná was regarded as the paramount chief among them. The eastern shores of the island suffered from raids by the Kalinago of the Lesser Antilles.",
+  "ev": [
+    {"y": 1000, "yl": "c. 600–1200", "k": "life",
+     "t": "The ceremonial centre of Tibes",
+     "d": "Near present-day Ponce lay Tibes, one of the oldest ceremonial centres of the Antilles. Its inhabitants laid out nine stone-lined plazas for ball games and rituals, one of them in the shape of a star. The dead were also buried here. Around 1200 the centre lost its importance: a new Taíno culture was taking shape on the island, and the centres of power shifted.",
+     "p": [-66.63, 18.07], "pl": "Tibes"
+    },
+    {"y": 1270, "yl": "c. 1270", "k": "life", "x": 1,
+     "t": "Caguana, plazas in the mountains",
+     "d": "In the mountains of central Borikén, near present-day Utuado, the Taíno created the ceremonial centre of Caguana around 1270. It consisted of more than ten plazas (bateyes) lined with stone slabs carved with images of spirits and ancestors. On the main plaza people played a ball game in which the ball could not be touched with the hands, and held festivals for the whole chiefdom.",
+     "q": "Caguana is the largest monument of Taíno culture in Puerto Rico.",
+     "p": [-66.78, 18.29], "pl": "Caguana"
+    },
+    {"y": 1400, "yl": "14th–15th centuries", "k": "battle",
+     "t": "Kalinago raids",
+     "d": "The eastern shores of Borikén and the neighbouring Virgin Islands were raided by the Kalinago, warriors from the Lesser Antilles. In large canoes they attacked coastal Taíno villages and carried off women and captives. The Taíno built shelters and met their enemies with macana clubs and bows. The raids continued even after the Spanish arrived, and the Kalinago sometimes acted as allies of rebellious Taíno.",
+     "p": [-65.65, 18.2], "pl": "eastern Borikén",
+     "am": [["#b03060", [[-61.6, 16.0], [-62.8, 17.0], [-64.4, 17.9], [-65.6, 18.15]]]]
+    },
+    {"y": 1480, "yl": "late 15th century", "k": "rule", "x": 1,
+     "t": "Agüeybaná the Great",
+     "d": "By the end of the 15th century Borikén was divided into about twenty chiefdoms. The most powerful ruler was Agüeybaná, cacique of Guaynía in the south of the island, near present-day Guayanilla; the other caciques acknowledged his seniority. The Taíno of Borikén lived in villages (yucayeques), grew cassava on conuco mounds and traded with their kin on Hispaniola across the Mona Passage.",
+     "q": "Agüeybaná would later receive Ponce de León's Spaniards peacefully.",
+     "p": [-66.79, 18.02], "pl": "Guayanilla"
+    }
+  ]
+},"h":{
+  "n": "Puerto Rico",
+  "sum": "The easternmost of the Greater Antilles, for four centuries a Spanish fortress guarding the entrance to the Caribbean Sea. In 1898 the island passed to the United States and became an \"unincorporated territory\": Puerto Ricans are US citizens, but the debate over the island's status, whether statehood, independence or the present \"Free Associated State\", continues to this day.",
+  "ev": [
+    {"y": 1493.88, "yl": "19 November 1493", "k": "move",
+     "t": "Columbus at Borikén",
+     "d": "The island, which the Taíno called Borikén, was divided among chiefdoms headed by the paramount cacique Agüeybaná; Caribs from the Lesser Antilles raided its eastern shores. On 19 November 1493 Columbus's fleet, on his second voyage, having sailed from Guadeloupe along the Virgin Islands, dropped anchor off the west coast of the island. Columbus named it San Juan Bautista in honour of John the Baptist.",
+     "p": [-67.18, 18.38], "pl": "West coast (Aguada)",
+     "am": [["#d9a72a", [[-61.6, 16.0], [-62.6, 17.2], [-64.6, 18.3], [-66.5, 18.1], [-67.25, 18.35]]]]
+    },
+    {"y": 1508.6, "yl": "1508–1521", "k": "rule", "x": 1,
+     "t": "Ponce de León and Caparra",
+     "d": "In 1508 Juan Ponce de León, a veteran of the conquest of Hispaniola, landed on the island, made friends with Agüeybaná and founded the settlement of Caparra by a large northern bay. He became the first governor and forced the Taíno to work the gold placers. In 1521 the settlement was moved to an islet at the entrance to the bay and named San Juan, while the whole island came to be called Puerto Rico (\"rich port\").",
+     "q": "Over time the names of the island and its capital \"swapped places\".",
+     "p": [-66.11, 18.41], "pl": "Caparra",
+     "am": [["#d9a72a", [[-68.7, 18.6], [-67.6, 18.5], [-66.8, 18.55], [-66.11, 18.47]]]]
+    },
+    {"y": 1511.1, "yl": "1511", "k": "battle",
+     "t": "The Taíno revolt",
+     "d": "Forced labour in the encomiendas drove the Taíno to despair. According to tradition, the cacique Agüeybaná II decided to test whether the Spaniards were immortal: the Native people drowned a young Spaniard, Diego Salcedo, in a river and watched the body for several days. Convinced that the newcomers were mortal, the Taíno rose up in 1511, but the Spanish crushed the revolt with firearms and cavalry. The survivors fled to the mountains or to neighbouring islands.",
+     "p": [-67.10, 18.25], "pl": "Guaorabo River"
+    },
+    {"y": 1598.45, "yl": "1595–1625", "k": "battle",
+     "t": "The fortress of San Juan under siege",
+     "d": "San Juan guarded the sea routes into the Caribbean, and from 1539 the Spanish built the fortress of El Morro. In 1595 its defenders repelled an attack by Francis Drake, but in 1598 the Earl of Cumberland took the city from the landward side and held it for several months until dysentery cut down his force. In 1625 the Dutch under Boudewijn Hendricksz burned the city, but the fortress held out. Later San Juan was surrounded by massive walls.",
+     "q": "The fortifications of San Juan are a UNESCO World Heritage Site.",
+     "p": [-66.12, 18.47], "pl": "El Morro, San Juan",
+     "am": [["#c4302b", [[-4.1, 50.3], [-25.0, 30.0], [-60.0, 18.5], [-66.1, 18.5]]], ["#e07b2a", [[-60.0, 13.0], [-63.5, 17.0], [-66.1, 18.5]]]]
+    },
+    {"y": 1815.6, "yl": "1815", "k": "move",
+     "t": "The Royal Decree of Graces",
+     "d": "In 1815 the Spanish Crown issued the Royal Decree of Graces, allowing Catholics from any country to settle in Puerto Rico and granting them land. Corsicans, Catalans, Majorcans, Canary Islanders, Irish and French came to the island, as well as royalists fleeing the wars of independence in Venezuela. The settlers developed sugar and coffee plantations, and the island's population grew rapidly.",
+     "p": [-66.61, 18.18], "pl": "Highland coffee districts",
+     "am": [["#d9a72a", [[2.2, 41.3], [-5.6, 36.0], [-20.0, 30.0], [-55.0, 20.0], [-66.1, 18.5]]], ["#9a6b2a", [[8.74, 41.9], [5.0, 39.5], [-5.6, 36.0], [-30.0, 28.0], [-66.6, 18.5]]]]
+    },
+    {"y": 1868.72, "yl": "23 September 1868", "k": "battle", "x": 1,
+     "t": "The Grito de Lares",
+     "d": "Supporters of independence led by the physician Ramón Emeterio Betances, who lived in exile, prepared an uprising. On 23 September 1868 several hundred rebels occupied the mountain town of Lares and proclaimed the Republic of Puerto Rico, but the very next day they were defeated near San Sebastián by Spanish troops. The uprising pushed Spain towards reform: slavery was abolished on the island in 1873.",
+     "q": "The Lares flag and the date of 23 September are symbols of Puerto Rican nationalism.",
+     "p": [-66.88, 18.29], "pl": "Lares"
+    },
+    {"y": 1898.56, "yl": "1897–1898", "k": "battle", "x": 1,
+     "t": "The American invasion",
+     "d": "In 1897 Spain granted Puerto Rico a Charter of Autonomy, and in 1898 the island elected its own government. But the Spanish–American War was under way: on 25 July 1898 American troops under General Nelson Miles landed at Guánica on the south coast and occupied most of the island almost without a fight. Under the Treaty of Paris Spain ceded Puerto Rico to the United States.",
+     "p": [-66.91, 17.97], "pl": "Guánica",
+     "am": [["#6a3fb0", [[-75.13, 19.85], [-73.0, 18.7], [-69.0, 17.5], [-66.91, 17.9]]]]
+    },
+    {"y": 1917.17, "yl": "2 March 1917", "k": "rule",
+     "t": "The Jones Act and US citizenship",
+     "d": "The Foraker Act of 1900 set up a civil administration on the island with a governor appointed from Washington. On 2 March 1917 the Jones Act granted Puerto Ricans US citizenship, and soon thousands of them were drafted for the First World War. American companies bought up land for sugar plantations, and English became compulsory in schools.",
+     "p": [-66.10, 18.46], "pl": "San Juan"
+    },
+    {"y": 1937.22, "yl": "1937–1950", "k": "battle",
+     "t": "The Nationalists: Ponce and Jayuya",
+     "d": "Pedro Albizu Campos's Nationalist Party demanded independence. On 21 March 1937 police opened fire on a peaceful Nationalist march in Ponce, killing 19 people (the \"Ponce massacre\"). On 30 October 1950 the Nationalists launched armed uprisings in several towns, proclaiming a republic in mountainous Jayuya; the authorities crushed them with the help of National Guard aircraft.",
+     "p": [-66.61, 18.01], "pl": "Ponce"
+    },
+    {"y": 1948, "yl": "1947–1960s", "k": "move",
+     "t": "Operation Bootstrap and the Great Migration",
+     "d": "The Operation Bootstrap programme attracted American factories with tax breaks, and the island quickly changed from agricultural to industrial. At the same time hundreds of thousands of rural people left without work flew on cheap flights to New York and other US cities. Today more Puerto Ricans live in the United States than on the island itself, and \"Nuyorican\" culture gave the world salsa.",
+     "p": [-66.08, 18.44], "pl": "San Juan",
+     "am": [["#3c5aa8", [[-66.1, 18.5], [-68.0, 28.0], [-73.9, 40.7]]], ["#3c5aa8", [[-66.1, 18.5], [-75.0, 30.0], [-87.6, 41.9]]]]
+    },
+    {"y": 1952.56, "yl": "25 July 1952", "k": "rule", "x": 1,
+     "t": "The Commonwealth",
+     "d": "In 1948 Luis Muñoz Marín became the first governor elected by the island's own people. On 25 July 1952 the constitution of the Commonwealth of Puerto Rico (in Spanish, Estado Libre Asociado, \"Free Associated State\") came into force: the island gained internal self-government but remained under the sovereignty of the US Congress, with no voting representatives in it and no part in presidential elections.",
+     "p": [-66.10, 18.46], "pl": "San Juan"
+    },
+    {"y": 2003.33, "yl": "1941–2003", "k": "turn",
+     "t": "The Vieques protests",
+     "d": "From the 1940s the US Navy occupied most of the island of Vieques off the east coast of Puerto Rico and used it as a bombing range. In 1999 a practice bomb killed a security guard, David Sanes, which sparked mass civil disobedience: protesters entered the range, and hundreds were arrested. In May 2003 the Navy left Vieques, leaving behind contaminated land.",
+     "p": [-65.44, 18.12], "pl": "Vieques",
+     "inv": [{"label": "Vieques, US Navy range", "ring": [[-65.58, 18.13], [-65.28, 18.17], [-65.27, 18.08], [-65.57, 18.08]]}]
+    },
+    {"y": 2017.72, "yl": "2016–2019", "k": "turn",
+     "t": "The debt crisis and Hurricane Maria",
+     "d": "The end of tax breaks and economic decline led to a debt of more than 70 billion dollars; in 2016 Congress set up a federal financial oversight board. On 20 September 2017 Hurricane Maria struck the island, leaving almost all its inhabitants without electricity for months; about 3,000 people are estimated to have died. In the summer of 2019 mass protests forced Governor Ricardo Rosselló to resign.",
+     "p": [-65.85, 18.00], "pl": "Yabucoa (hurricane landfall)"
+    }
+  ]
+}}

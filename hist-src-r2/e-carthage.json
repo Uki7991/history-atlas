@@ -1,0 +1,19 @@
+{"key": "e:carthage", "r": [
+{"y0": -814, "y1": -760, "c": 1, "n": "Дидона (Элисса), легендарная основательница", "ne": "Dido (Elissa), legendary founder", "t": "царица", "te": "Queen", "s": "Карфаген (ранний период)", "se": "Carthage (early period)"},
+{"y0": -560, "y1": -550, "c": 1, "n": "Малх", "ne": "Malchus", "t": "полководец, правитель", "te": "General, ruler", "s": "Карфаген (ранний период)", "se": "Carthage (early period)"},
+{"y0": -550, "y1": -530, "c": 1, "n": "Магон I", "ne": "Mago I", "t": "царь (полководец), основатель династии", "te": "King (general), dynasty founder", "s": "Карфаген, династия Магонидов", "se": "Carthage, Magonid dynasty"},
+{"y0": -530, "y1": -510, "c": 1, "n": "Гасдрубал, сын Магона", "ne": "Hasdrubal son of Mago", "t": "царь (полководец)", "te": "King (general)", "s": "Карфаген, династия Магонидов", "se": "Carthage, Magonid dynasty"},
+{"y0": -510, "y1": -480, "c": 1, "n": "Гамилькар I", "ne": "Hamilcar I", "t": "царь (полководец), погиб при Гимере", "te": "King (general), killed at Himera", "s": "Карфаген, династия Магонидов", "se": "Carthage, Magonid dynasty"},
+{"y0": -480, "y1": -440, "c": 1, "n": "Ганнон Мореплаватель", "ne": "Hanno the Navigator", "t": "царь (полководец)", "te": "King (general)", "s": "Карфаген, династия Магонидов", "se": "Carthage, Magonid dynasty"},
+{"y0": -410, "y1": -406, "n": "Ганнибал Магонид", "ne": "Hannibal Mago", "t": "царь (полководец)", "te": "King (general)", "s": "Карфаген, династия Магонидов", "se": "Carthage, Magonid dynasty"},
+{"y0": -406, "y1": -396, "n": "Гимилькон", "ne": "Himilco", "t": "царь (полководец)", "te": "King (general)", "s": "Карфаген, династия Магонидов", "se": "Carthage, Magonid dynasty"},
+{"y0": -396, "y1": -375, "c": 1, "n": "Магон II", "ne": "Mago II", "t": "царь (полководец)", "te": "King (general)", "s": "Карфаген, династия Магонидов", "se": "Carthage, Magonid dynasty"},
+{"y0": -375, "y1": -344, "c": 1, "n": "Магон III", "ne": "Mago III", "t": "царь (полководец)", "te": "King (general)", "s": "Карфаген, династия Магонидов", "se": "Carthage, Magonid dynasty"},
+{"y0": -367, "y1": -340, "c": 1, "n": "Ганнон Великий", "ne": "Hanno the Great", "t": "полководец, глава олигархии", "te": "General, oligarchic leader", "s": "Карфагенская республика", "se": "Carthaginian Republic"},
+{"y0": -308, "y1": -308, "n": "Бомилькар", "ne": "Bomilcar", "t": "полководец, попытка тирании", "te": "General, attempted tyranny", "s": "Карфагенская республика", "se": "Carthaginian Republic"},
+{"y0": -247, "y1": -228, "n": "Гамилькар Барка", "ne": "Hamilcar Barca", "t": "полководец, правитель Карфагенской Испании", "te": "General, ruler of Carthaginian Iberia", "s": "Карфагенская республика (Баркиды)", "se": "Carthaginian Republic (Barcids)"},
+{"y0": -229, "y1": -221, "n": "Гасдрубал Красивый", "ne": "Hasdrubal the Fair", "t": "полководец, правитель Карфагенской Испании", "te": "General, ruler of Carthaginian Iberia", "s": "Карфагенская республика (Баркиды)", "se": "Carthaginian Republic (Barcids)"},
+{"y0": -221, "y1": -202, "n": "Ганнибал Барка", "ne": "Hannibal Barca", "t": "главнокомандующий", "te": "Commander-in-chief", "s": "Карфагенская республика (Баркиды)", "se": "Carthaginian Republic (Barcids)"},
+{"y0": -196, "y1": -195, "n": "Ганнибал Барка", "ne": "Hannibal Barca", "t": "суффет", "te": "Suffete", "s": "Карфагенская республика", "se": "Carthaginian Republic"},
+{"y0": -149, "y1": -146, "n": "Гасдрубал Боэтарх", "ne": "Hasdrubal the Boeotarch", "t": "полководец, правитель осаждённого Карфагена", "te": "General, ruler of besieged Carthage", "s": "Карфагенская республика", "se": "Carthaginian Republic"}
+]}

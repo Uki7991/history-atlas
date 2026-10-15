@@ -1,0 +1,19 @@
+{"r": [
+{"y0": -247, "y1": -217, "n": "Аршак I", "ne": "Arsaces I", "t": "царь", "te": "King", "s": "Парфянское царство (Аршакиды, Ниса)", "se": "Parthian Empire (Arsacid, Nisa)", "c": 1},
+{"y0": -171, "y1": -132, "n": "Митридат I", "ne": "Mithridates I", "t": "царь царей", "te": "King of Kings", "s": "Парфянское царство (Аршакиды)", "se": "Parthian Empire (Arsacid)"},
+{"y0": 1040, "y1": 1060, "n": "Чагры-бек", "ne": "Chaghri Beg", "t": "правитель Хорасана (Мерв)", "te": "Ruler of Khorasan (Merv)", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
+{"y0": 1063, "y1": 1072, "n": "Алп-Арслан", "ne": "Alp Arslan", "t": "султан", "te": "Sultan", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
+{"y0": 1072, "y1": 1092, "n": "Малик-шах I", "ne": "Malik-Shah I", "t": "султан", "te": "Sultan", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
+{"y0": 1097, "y1": 1157, "n": "Санджар", "ne": "Ahmad Sanjar", "t": "правитель Хорасана, с 1118 — султан (столица — Мерв)", "te": "Ruler of Khorasan, Sultan from 1118 (capital Merv)", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
+{"y0": 1127, "y1": 1156, "n": "Атсыз", "ne": "Atsiz", "t": "хорезмшах (столица — Гургандж)", "te": "Khwarazmshah (capital Gurganj)", "s": "Государство Хорезмшахов", "se": "Khwarazmian Empire"},
+{"y0": 1156, "y1": 1172, "n": "Иль-Арслан", "ne": "Il-Arslan", "t": "хорезмшах", "te": "Khwarazmshah", "s": "Государство Хорезмшахов", "se": "Khwarazmian Empire"},
+{"y0": 1172, "y1": 1200, "n": "Текеш", "ne": "Tekish", "t": "хорезмшах", "te": "Khwarazmshah", "s": "Государство Хорезмшахов", "se": "Khwarazmian Empire"},
+{"y0": 1200, "y1": 1220, "n": "Мухаммед II", "ne": "Muhammad II of Khwarazm", "t": "хорезмшах", "te": "Khwarazmshah", "s": "Государство Хорезмшахов", "se": "Khwarazmian Empire"},
+{"y0": 1370, "y1": 1405, "n": "Тимур (Тамерлан)", "ne": "Timur (Tamerlane)", "t": "эмир", "te": "Emir", "s": "Империя Тимуридов", "se": "Timurid Empire"},
+{"y0": 1736, "y1": 1747, "n": "Надир-шах", "ne": "Nader Shah", "t": "шах", "te": "Shah", "s": "Государство Афшаридов", "se": "Afsharid dynasty"},
+{"y0": 1924, "y1": 1937, "n": "Кайгысыз Атабаев", "ne": "Kaygysyz Atabayev", "t": "председатель Совнаркома", "te": "Chairman of the Council of People's Commissars", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1969, "y1": 1985, "n": "Мухамметназар Гапуров", "ne": "Mukhamednazar Gapurov", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1985, "y1": 2006, "n": "Сапармурат Ниязов", "ne": "Saparmurat Niyazov", "t": "первый секретарь, с 1990 — президент", "te": "First Secretary, President from 1990", "s": "Туркменская ССР / Туркменистан", "se": "Turkmen SSR / Turkmenistan"},
+{"y0": 2006, "y1": 2022, "n": "Гурбангулы Бердымухамедов", "ne": "Gurbanguly Berdimuhamedow", "t": "президент (и. о. с 2006)", "te": "President (acting from 2006)", "s": "Туркменистан", "se": "Turkmenistan"},
+{"y0": 2022, "y1": null, "n": "Сердар Бердымухамедов", "ne": "Serdar Berdimuhamedow", "t": "президент", "te": "President", "s": "Туркменистан", "se": "Turkmenistan"}
+]}

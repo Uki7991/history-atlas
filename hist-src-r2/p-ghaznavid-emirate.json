@@ -1,0 +1,19 @@
+{"key": "p:Ghaznavid Emirate", "r": [
+  {"y0": 962, "y1": 963, "n": "Алп-тегин", "ne": "Alp-Tegin", "t": "правитель Газни", "te": "Ruler of Ghazni", "s": "Газни", "se": "Ghazni"},
+  {"y0": 977, "y1": 997, "n": "Себук-тегин", "ne": "Sabuktigin", "t": "эмир", "te": "Emir", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 997, "y1": 998, "n": "Исмаил", "ne": "Ismail", "t": "эмир", "te": "Emir", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 998, "y1": 1030, "n": "Махмуд Газневи", "ne": "Mahmud of Ghazni", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1030, "y1": 1031, "n": "Мухаммад", "ne": "Muhammad", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1031, "y1": 1041, "n": "Масуд I", "ne": "Mas'ud I", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1041, "y1": 1050, "n": "Маудуд", "ne": "Mawdud", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1050, "y1": 1053, "n": "Абд ар-Рашид", "ne": "Abd al-Rashid", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1053, "y1": 1053, "n": "Тогрул", "ne": "Toghrul", "t": "узурпатор", "te": "Usurper", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1053, "y1": 1059, "n": "Фаррух-зад", "ne": "Farrukh-Zad", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1059, "y1": 1099, "n": "Ибрахим", "ne": "Ibrahim", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1099, "y1": 1115, "n": "Масуд III", "ne": "Mas'ud III", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1115, "y1": 1116, "n": "Шир-зад", "ne": "Shir-Zad", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1116, "y1": 1117, "n": "Арслан-шах", "ne": "Arslan-Shah", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1117, "y1": 1157, "n": "Бахрам-шах", "ne": "Bahram-Shah", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1157, "y1": 1160, "n": "Хусрау-шах", "ne": "Khusrau Shah", "t": "султан", "te": "Sultan", "s": "Газневиды", "se": "Ghaznavids"},
+  {"y0": 1160, "y1": 1186, "n": "Хусрау-Малик", "ne": "Khusrau Malik", "t": "султан (Лахор)", "te": "Sultan (Lahore)", "s": "Газневиды", "se": "Ghaznavids"}
+]}

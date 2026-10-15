@@ -1,0 +1,170 @@
+{"a":{
+  "n": "New Zealand",
+  "sum": "Before 1000 AD New Zealand remained uninhabited: only birds, reptiles and bats lived here. Its future inhabitants — the ancestors of the Māori — were at this time settling the islands of Western and Eastern Polynesia.",
+  "ev": [
+    {"y": -80000000, "yl": "c. 85–80 million years ago", "k": "turn", "x": 1,
+     "t": "Separation from Gondwana",
+     "d": "About 85–80 million years ago the continent of Zealandia broke away from the ancient supercontinent of Gondwana and began drifting away from Australia and Antarctica. Later most of it sank beneath the sea; above water remained the mountains that form the present islands of New Zealand. Long isolation explains the country's unusual wildlife: ancient tuatara survived here, and there were no land mammals.",
+     "q": "Zealandia is sometimes called the eighth, almost entirely submerged, continent.",
+     "p": [172.5, -42.0], "pl": "South Island"},
+    {"y": -23500, "yl": "c. 25,500 years ago", "k": "turn",
+     "t": "The Oruanui super-eruption",
+     "d": "In the centre of the North Island one of the largest eruptions of the last 70,000 years took place — the Oruanui eruption. The volcano ejected more than 1,100 cubic kilometres of ash and pumice, which covered almost the entire country. Where the magma chamber collapsed, a caldera formed and later filled with water — and so Lake Taupō came into being.",
+     "p": [175.9, -38.8], "pl": "Lake Taupō"},
+    {"y": -850, "yl": "c. 850 BC", "k": "move",
+     "t": "The ancestors of the Māori in Polynesia",
+     "d": "Around 850 BC seafarers of the Lapita culture reached Tonga and Samoa. Here, over the following millennium, Polynesian culture took shape along with the Proto-Polynesian language — the common ancestor of Māori, Hawaiian and Tahitian. The islanders learned to build double-hulled canoes and to navigate the ocean by the stars, the waves and the flight of birds.",
+     "p": [-175.2, -21.1], "pl": "Tongatapu",
+     "am": [["#2e9a68", [[-178.8, -18.2], [-177.5, -19.6], [-175.2, -21.1]]]]},
+    {"y": 232, "yl": "c. 232", "k": "turn",
+     "t": "The Taupō eruption",
+     "d": "Around 232 the Taupō volcano exploded again. The Hatepe eruption was one of the most powerful on Earth in the last 5,000 years: pyroclastic flows destroyed forests over an area of about 20,000 square kilometres. There were still no people in the country, and only birds witnessed the catastrophe. The forest on the devastated land took centuries to recover.",
+     "p": [176.0, -38.82], "pl": "Taupō"}
+  ]
+},"m":{
+  "n": "New Zealand",
+  "sum": "Around 1000 the islands of New Zealand were still uninhabited; around 1250–1300 they were settled by Polynesian seafarers, the ancestors of the Māori. Within two centuries they had settled both main parts of the archipelago, hunted the moa to extinction and turned to farming, forming tribal groupings — iwi.",
+  "ev": [
+    {"y": 1000, "yl": "c. 1000", "k": "life",
+     "t": "The last uninhabited land",
+     "d": "Around 1000 New Zealand remained one of the last large uninhabited lands on the planet. There were no land mammals apart from bats; the forests were home to the giant flightless moa, up to 3.6 metres tall, and the huge Haast's eagle. Meanwhile, Polynesians on the islands of Eastern Polynesia — Tahiti, the Cook Islands and the Marquesas — were building double-hulled canoes for long voyages.",
+     "p": [172.50, -42.00], "pl": "New Zealand"},
+    {"y": 1280, "yl": "c. 1250–1300", "k": "move", "x": 1,
+     "t": "The arrival of the Māori ancestors",
+     "d": "Around 1250–1300 Polynesian seafarers in several large canoes reached the shores they named Aotearoa. The Māori preserve traditions of the legendary discoverer Kupe and of the waka (canoes) — Aotea, Tainui, Te Arawa and others — from which their kin groups trace their descent. One of the oldest settlements has been found at Wairau Bar: the graves of the first settlers contained ornaments like those of the Society Islands.",
+     "q": "New Zealand was the last large landmass to be settled by humans.",
+     "p": [174.05, -41.50], "pl": "Wairau Bar",
+     "am": [["#3c5aa8", [[179.5, -34.5], [178.9, -37.0], [177.8, -39.6], [176.2, -41.0], [174.2, -41.5]]]]},
+    {"y": 1314, "yl": "c. 1314", "k": "life",
+     "t": "The Tarawera eruption",
+     "d": "Around 1314 a powerful eruption of the Tarawera volcano took place on the North Island (the so-called Kaharoa eruption). Its ash covered a vast area. For scientists this layer became a precise time marker: traces of humans — weed pollen, charcoal from forest clearance, rat bones — are found just below or above it. This made it possible to establish that people arrived shortly before the eruption.",
+     "p": [176.50, -38.23], "pl": "Tarawera"},
+    {"y": 1400, "yl": "14th–15th centuries", "k": "turn",
+     "t": "The moa hunters",
+     "d": "The first settlers lived above all by hunting moa, seals and seabirds. They spread quickly across both islands, and hunting camps are known all along the east coast of the South Island. The prey was easy to catch and the birds bred slowly, so within about 150–200 years all nine species of moa had been wiped out. Haast's eagle disappeared along with them.",
+     "p": [171.25, -44.40], "pl": "East coast of the South Island",
+     "am": [["#3c5aa8", [[174.05, -41.50], [173.7, -42.4], [172.7, -43.6], [171.2, -44.4], [170.6, -45.9]]]]},
+    {"y": 1450, "yl": "15th century", "k": "life", "x": 1,
+     "t": "Kūmara, pā and iwi",
+     "d": "With the moa gone, the Māori turned to farming. On the warm North Island they grew kūmara, a sweet potato brought from Polynesia, and stored it in pits; they also gathered fern roots and fished. The population grew, tribes (iwi) and sub-tribes (hapū) took shape, and wars over land began. Fortified settlements called pā, with ramparts, ditches and palisades, were built on hilltops.",
+     "p": [175.30, -37.80], "pl": "North Island"}
+  ]
+},"h":{
+  "n": "New Zealand",
+  "sum": "New Zealand is an island country in the southwestern Pacific and the last large landmass settled by humans: Polynesian Māori arrived here around 1300. After the visits of Tasman and Cook came whalers, missionaries and settlers; the Treaty of Waitangi was signed in 1840, and the wars with the Māori ended with them losing most of their land. The country was the first to give women the vote, became famous for its social reforms and today is building a bicultural society.",
+  "ev": [
+    {"y": 1500, "yl": "c. 1500", "k": "life", "x": 1,
+     "t": "Māori Aotearoa",
+     "d": "Around 1250–1300 Polynesian seafarers in large double-hulled canoes sailed from Eastern Polynesia and settled the islands they named Aotearoa. By 1500 the giant moa had already been wiped out, and the Māori had turned to growing kūmara (sweet potato), fishing and gathering. Society was divided into tribes (iwi) and sub-tribes (hapū), which built fortified hilltop settlements — pā — and frequently went to war.",
+     "q": "The Māori created a distinctive culture of wood carving, moko tattooing and the haka war dance.",
+     "p": [176.25, -38.14], "pl": "Rotorua"
+    },
+    {"y": 1642.95, "yl": "18–19 December 1642", "k": "move", "x": 1,
+     "t": "Abel Tasman",
+     "d": "The Dutch navigator Abel Tasman, sent by the East India Company to look for the Southern Continent, was the first European to sight the west coast of the South Island. In a bay he named Murderers' Bay (now Golden Bay), Māori in canoes attacked a ship's boat and killed four sailors. Tasman sailed away without landing. The land was named New Zealand, after the Dutch province of Zeeland.",
+     "p": [172.8, -40.8], "pl": "Golden Bay",
+     "am": [["#e07b2a", [[147.9, -43.2], [158.0, -43.0], [168.0, -42.5], [172.8, -40.8]]]]
+    },
+    {"y": 1769.8, "yl": "October 1769 – March 1770", "k": "move", "x": 1,
+     "t": "James Cook",
+     "d": "James Cook's expedition in the Endeavour landed at Poverty Bay in October 1769; the first encounters with the Māori ended with several of them being killed. The Tahitian priest Tupaia, who understood the Māori language, helped. In six months Cook sailed round and charted both main islands, proving that they were not part of a continent. He later returned to New Zealand twice more.",
+     "p": [178.02, -38.68], "pl": "Poverty Bay (Gisborne)"
+    },
+    {"y": 1814.95, "yl": "1790s – 1830s", "k": "move",
+     "t": "Whalers and missionaries",
+     "d": "From the 1790s sealers and whalers came to the coasts, and in the Bay of Islands the rowdy port of Kororāreka grew up. The Māori traded flax, timber, pork and potatoes with them. On Christmas Day 1814 the Sydney chaplain Samuel Marsden held the first Christian service and founded a mission. The missionaries created a written form of the Māori language and translated the Bible.",
+     "p": [174.12, -35.26], "pl": "Bay of Islands",
+     "am": [["#c4302b", [[151.3, -33.85], [160.0, -34.3], [168.0, -34.8], [174.1, -35.2]]]]
+    },
+    {"y": 1821.7, "yl": "1807–1837", "k": "battle", "x": 1,
+     "t": "The Musket Wars",
+     "d": "Having obtained muskets from Europeans, the tribes began wars of extermination. The Ngāpuhi chief Hongi Hika, who had visited England and returned with hundreds of guns, led campaigns south in 1821–1823 — to Tāmaki (Auckland), Waikato and Rotorua. Over three decades an estimated 20,000 people died, and whole tribes were driven from their lands.",
+     "q": "The Musket Wars redrew the map of Māori settlement.",
+     "p": [174.76, -36.85], "pl": "Tāmaki (Auckland)",
+     "am": [["#8b5a2b", [[174.08, -35.3], [174.6, -36.3], [174.85, -36.9], [175.3, -37.8], [176.25, -38.14]]]]
+    },
+    {"y": 1840.1, "yl": "6 February 1840", "k": "rule", "x": 1,
+     "t": "The Treaty of Waitangi",
+     "d": "Fearing lawlessness and French claims, the British government instructed Captain William Hobson to obtain sovereignty over the islands. At Waitangi about 40 chiefs, and later more than 500 others, signed the treaty. According to the English text, the Māori ceded sovereignty to the Queen, but according to the Māori-language text only the right of governance (kāwanatanga), while the chiefs retained full authority over their lands.",
+     "q": "The differences between the two texts of the treaty still underlie disputes over Māori rights.",
+     "p": [174.08, -35.27], "pl": "Waitangi"
+    },
+    {"y": 1842, "yl": "1840–1850", "k": "move", "x": 1,
+     "t": "British settlers",
+     "d": "Edward Gibbon Wakefield's New Zealand Company began planned colonisation: Wellington was founded in 1840, followed by Nelson and New Plymouth. The Free Church of Scotland founded Dunedin in Otago in 1848, and the Anglican Church founded Christchurch in Canterbury in 1850. Māori land was bought up for next to nothing. By 1858 the number of settlers had equalled the number of Māori, and soon far exceeded it.",
+     "p": [174.78, -41.29], "pl": "Wellington",
+     "am": [["#c4302b", [[-1.4, 50.9], [-6.0, 49.0], [-22.0, 12.0], [18.4, -35.5], [150.0, -47.5], [174.78, -41.29]]]]
+    },
+    {"y": 1863.55, "yl": "1845–1872", "k": "battle", "x": 1,
+     "t": "The New Zealand Wars",
+     "d": "Disputes over land sales escalated into wars. In 1845–1846 the chief Hōne Heke fought the British in the north. In 1858 a number of tribes elected their own king, creating the Kīngitanga (King Movement). In July 1863 Governor George Grey sent troops into the Waikato; the Māori put up a stubborn defence at the pā of Rangiriri and Ōrākau. After the wars the government confiscated more than 1.2 million hectares of Māori land.",
+     "q": "The confiscations became the Māori's chief historical grievance.",
+     "p": [175.13, -37.43], "pl": "Rangiriri",
+     "am": [["#c4302b", [[174.76, -36.85], [175.0, -37.2], [175.13, -37.43], [175.3, -37.9]]]]
+    },
+    {"y": 1882.1, "yl": "1861–1882", "k": "life",
+     "t": "Gold and refrigeration",
+     "d": "In 1861 Gabriel Read found gold in Otago, and prospectors poured into Dunedin, many from Australia and later from China. In February 1882 the ship Dunedin, fitted with a refrigeration plant, delivered the first cargo of frozen mutton to London. Refrigerated shipping turned New Zealand into \"Britain's farm\", supplying meat, butter and wool.",
+     "p": [170.5, -45.87], "pl": "Dunedin (Port Chalmers)"
+    },
+    {"y": 1893.72, "yl": "19 September 1893", "k": "rule", "x": 1,
+     "t": "Votes for women",
+     "d": "After a long campaign by suffragists led by Kate Sheppard, who gathered a petition signed by almost a quarter of the country's adult women, the governor signed the Electoral Act. New Zealand became the first self-governing country in the world where women, including Māori women, won the right to vote in parliamentary elections. The Liberal government also introduced arbitration of labour disputes and old-age pensions (1898).",
+     "q": "Kate Sheppard's portrait appears on the 10-dollar note.",
+     "p": [174.78, -41.28], "pl": "Wellington"
+    },
+    {"y": 1907.73, "yl": "26 September 1907", "k": "rule",
+     "t": "Dominion",
+     "d": "The colony was granted the status of a dominion within the British Empire. New Zealand had declined to join the Australian federation in 1901, seeing itself as a separate country. Yet ties with Britain remained very close: Britain was regarded as \"Home\", and the country formalised full legislative independence by adopting the Statute of Westminster only in 1947.",
+     "p": [174.78, -41.28], "pl": "Wellington"
+    },
+    {"y": 1915.6, "yl": "April – December 1915", "k": "battle", "x": 1,
+     "t": "Gallipoli and Chunuk Bair",
+     "d": "New Zealanders landed at Gallipoli as part of the ANZAC corps on 25 April 1915. In August the Wellington Battalion captured the heights of Chunuk Bair but could not hold them. In eight months about 2,800 New Zealanders were killed. Altogether in the First World War about 100,000 men went to the front from a country of 1.1 million people, and about 18,000 died.",
+     "p": [26.31, 40.24], "pl": "Chunuk Bair, Gallipoli",
+     "am": [["#3c5aa8", [[174.78, -41.29], [118.0, -36.0], [75.0, -5.0], [43.4, 12.6], [32.3, 31.3], [26.3, 40.2]]]]
+    },
+    {"y": 1935.9, "yl": "1931–1938", "k": "turn",
+     "t": "Depression and the welfare state",
+     "d": "The Great Depression hit the export-dependent country hard: unemployment and the hunger riots of 1932. In 1931 the Hawke's Bay earthquake destroyed Napier, killing 256 people. The first Labour government of Michael Joseph Savage, which came to power in 1935, built state housing and in 1938 passed the Social Security Act — free healthcare and pensions for all.",
+     "p": [174.78, -41.29], "pl": "Wellington"
+    },
+    {"y": 1941.4, "yl": "1939–1945", "k": "battle",
+     "t": "The Second World War",
+     "d": "General Bernard Freyberg's New Zealand Division fought in Greece, on Crete, in North Africa at El Alamein and in Italy at Monte Cassino. The 28th Māori Battalion won particular renown. Of 1.6 million inhabitants, about 140,000 served and almost 12,000 died. The fall of Singapore showed that Britain could not defend the country, and after the war New Zealand concluded the ANZUS treaty with the United States and Australia (1951).",
+     "p": [23.82, 35.53], "pl": "Maleme, Crete"
+    },
+    {"y": 1974.8, "yl": "1960s–1970s", "k": "move",
+     "t": "Pacific migration",
+     "d": "Growing industry needed workers, and tens of thousands of people from Samoa, Tonga, the Cook Islands and Niue moved to Auckland. When the economy weakened, in 1974–1976 police carried out \"dawn raids\" on the homes of Pacific Islanders in search of visa overstayers. Today Auckland is the largest Polynesian city in the world; in 2021 the government formally apologised for the raids.",
+     "p": [174.76, -36.85], "pl": "Auckland"
+    },
+    {"y": 1975.8, "yl": "1975–1987", "k": "rule",
+     "t": "The Māori renaissance",
+     "d": "In 1975 the 79-year-old Whina Cooper led a Land March of more than 1,000 km — from the northern tip of the island to parliament in Wellington. That same year the Waitangi Tribunal was set up to investigate breaches of the treaty; since 1985 it has heard claims going back to 1840. In 1987 the Māori language became an official language. Since the 1990s the government has paid tribes compensation for confiscated land.",
+     "p": [174.78, -41.28], "pl": "Parliament Buildings, Wellington",
+     "am": [["#3c5aa8", [[173.0, -34.45], [174.08, -35.27], [174.76, -36.85], [175.3, -38.5], [175.6, -40.4], [174.78, -41.28]]]]
+    },
+    {"y": 1985.52, "yl": "1984–1987", "k": "turn", "x": 1,
+     "t": "Nuclear-free and the Rainbow Warrior",
+     "d": "David Lange's Labour government banned ships carrying nuclear weapons or powered by nuclear reactors from its ports, which led to a break in the military alliance with the United States. On 10 July 1985 French intelligence agents blew up the Greenpeace ship Rainbow Warrior in Auckland harbour as it prepared to protest against nuclear tests at Mururoa Atoll; a photographer was killed. At the same time Finance Minister Roger Douglas carried out radical market reforms.",
+     "q": "Nuclear-free status became part of the national identity.",
+     "p": [174.77, -36.84], "pl": "Auckland harbour"
+    },
+    {"y": 2011.15, "yl": "22 February 2011", "k": "life",
+     "t": "The Christchurch earthquake",
+     "d": "A shallow magnitude 6.2 earthquake directly beneath Christchurch, the country's second city, destroyed the city centre, including the cathedral. 185 people died, most of them when two office buildings collapsed. Thousands of homes in the suburbs had to be demolished because of soil liquefaction. Rebuilding the city took more than ten years.",
+     "p": [172.64, -43.53], "pl": "Christchurch"
+    },
+    {"y": 2019.2, "yl": "15 March 2019", "k": "turn",
+     "t": "The Christchurch terrorist attack",
+     "d": "An Australian far-right terrorist shot worshippers at two Christchurch mosques, livestreaming the attack on the internet; 51 people were killed. Prime Minister Jacinda Ardern, wearing a headscarf, met the families of the victims and declared: \"They are us.\" Within a month parliament almost unanimously banned military-style semi-automatic weapons.",
+     "p": [172.62, -43.53], "pl": "Al Noor Mosque, Christchurch"
+    },
+    {"y": 2023.8, "yl": "2020–2023", "k": "rule",
+     "t": "The pandemic and a change of government",
+     "d": "In 2020 Ardern's government closed the borders and imposed a strict lockdown, aiming to eliminate COVID-19 entirely; the country had one of the lowest death rates in the world. Then prices rose and discontent with the restrictions grew, and in 2023 Ardern resigned. The National Party won the October 2023 election, and Christopher Luxon became prime minister.",
+     "p": [174.78, -41.28], "pl": "Wellington"
+    }
+  ]
+}}

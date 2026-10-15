@@ -1,0 +1,21 @@
+{"key": "e:kyrgyz", "r": [
+{"y0": 690, "y1": 711, "c": 1, "n": "Барс-бек", "ne": "Bars Beg", "t": "каган кыргызов", "te": "Khagan of the Kyrgyz", "s": "Енисейские кыргызы", "se": "Yenisei Kyrgyz"},
+{"y0": 820, "y1": 847, "c": 1, "n": "Ажо", "ne": "Ajo", "t": "каган (разгромил Уйгурский каганат в 840)", "te": "Khagan (destroyed the Uyghur Khaganate in 840)", "s": "Кыргызский каганат", "se": "Kyrgyz Khaganate"},
+{"y0": 1207, "y1": 1218, "c": 1, "n": "Урус-инал", "ne": "Urus Inal", "t": "правитель кыргызов (покорился Джучи)", "te": "Kyrgyz ruler (submitted to Jochi)", "s": "Енисейские кыргызы", "se": "Yenisei Kyrgyz"},
+{"y0": 1508, "y1": 1533, "c": 1, "n": "Мухаммед-Кыргыз", "ne": "Muhammad Kyrgyz", "t": "верховный правитель тянь-шаньских кыргызов", "te": "Paramount ruler of the Tian Shan Kyrgyz", "s": "Тянь-шаньские кыргызы", "se": "Tian Shan Kyrgyz"},
+{"y0": 1620, "y1": 1650, "c": 1, "n": "Ишей", "ne": "Ishey", "t": "князь", "te": "Prince", "s": "Енисейские кыргызы (Езерский улус)", "se": "Yenisei Kyrgyz (Ezer ulus)"},
+{"y0": 1667, "y1": 1687, "c": 1, "n": "Иренек", "ne": "Irenek", "t": "князь", "te": "Prince", "s": "Енисейские кыргызы (Езерский улус)", "se": "Yenisei Kyrgyz (Ezer ulus)"},
+{"y0": 1758, "y1": 1786, "c": 1, "n": "Атаке-бий", "ne": "Atake Biy", "t": "бий (посольство в Россию 1785)", "te": "Biy", "s": "Тянь-шаньские кыргызы (сарыбагыш)", "se": "Tian Shan Kyrgyz (Sarybagysh)"},
+{"y0": 1842, "y1": 1854, "n": "Ормон-хан", "ne": "Ormon Khan", "t": "хан", "te": "Khan", "s": "Тянь-шаньские кыргызы (сарыбагыш)", "se": "Tian Shan Kyrgyz (Sarybagysh)"},
+{"y0": 1862, "y1": 1876, "n": "Курманжан-датка", "ne": "Kurmanjan Datka", "t": "датка, правительница Алая", "te": "Datka, ruler of Alay", "s": "Алайские кыргызы (Кокандское ханство)", "se": "Alay Kyrgyz (Kokand Khanate)"},
+{"y0": 1950, "y1": 1961, "n": "Исхак Раззаков", "ne": "Iskhak Razzakov", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
+{"y0": 1961, "y1": 1985, "n": "Турдакун Усубалиев", "ne": "Turdakun Usubaliyev", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
+{"y0": 1985, "y1": 1990, "n": "Абсамат Масалиев", "ne": "Absamat Masaliyev", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
+{"y0": 1990, "y1": 2005, "n": "Аскар Акаев", "ne": "Askar Akayev", "t": "президент", "te": "President", "s": "Кыргызстан", "se": "Kyrgyzstan"},
+{"y0": 2005, "y1": 2010, "n": "Курманбек Бакиев", "ne": "Kurmanbek Bakiyev", "t": "президент", "te": "President", "s": "Кыргызстан", "se": "Kyrgyzstan"},
+{"y0": 2010, "y1": 2011, "n": "Роза Отунбаева", "ne": "Roza Otunbayeva", "t": "президент (переходного периода)", "te": "President (interim)", "s": "Кыргызстан", "se": "Kyrgyzstan"},
+{"y0": 2011, "y1": 2017, "n": "Алмазбек Атамбаев", "ne": "Almazbek Atambayev", "t": "президент", "te": "President", "s": "Кыргызстан", "se": "Kyrgyzstan"},
+{"y0": 2017, "y1": 2020, "n": "Сооронбай Жээнбеков", "ne": "Sooronbay Jeenbekov", "t": "президент", "te": "President", "s": "Кыргызстан", "se": "Kyrgyzstan"},
+{"y0": 2020, "y1": 2021, "n": "Талант Мамытов", "ne": "Talant Mamytov", "t": "и. о. президента", "te": "Acting President", "s": "Кыргызстан", "se": "Kyrgyzstan"},
+{"y0": 2021, "y1": null, "n": "Садыр Жапаров", "ne": "Sadyr Japarov", "t": "президент", "te": "President", "s": "Кыргызстан", "se": "Kyrgyzstan"}
+]}

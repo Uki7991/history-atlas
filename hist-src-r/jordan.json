@@ -1,0 +1,21 @@
+{"r": [
+{"y0": -850, "y1": -830, "c": 1, "n": "Меша", "ne": "Mesha", "t": "царь Моава", "te": "King of Moab", "s": "Моав", "se": "Moab"},
+{"y0": -87, "y1": -62, "c": 1, "n": "Арета III", "ne": "Aretas III", "t": "царь набатеев", "te": "King of the Nabataeans", "s": "Набатейское царство (Петра)", "se": "Nabataean Kingdom (Petra)"},
+{"y0": -30, "y1": -9, "c": 1, "n": "Ободат III", "ne": "Obodas III", "t": "царь набатеев", "te": "King of the Nabataeans", "s": "Набатейское царство (Петра)", "se": "Nabataean Kingdom (Petra)"},
+{"y0": -9, "y1": 40, "n": "Арета IV Филопатрис", "ne": "Aretas IV Philopatris", "t": "царь набатеев", "te": "King of the Nabataeans", "s": "Набатейское царство (Петра)", "se": "Nabataean Kingdom (Petra)"},
+{"y0": 40, "y1": 70, "n": "Малих II", "ne": "Malichus II", "t": "царь набатеев", "te": "King of the Nabataeans", "s": "Набатейское царство (Петра)", "se": "Nabataean Kingdom (Petra)"},
+{"y0": 70, "y1": 106, "n": "Раббэль II", "ne": "Rabbel II Soter", "t": "царь набатеев, последний", "te": "King of the Nabataeans, the last", "s": "Набатейское царство (Петра)", "se": "Nabataean Kingdom (Petra)"},
+{"y0": 98, "y1": 117, "n": "Траян", "ne": "Trajan", "t": "римский император (провинция Аравия с 106)", "te": "Roman Emperor (province of Arabia from 106)", "s": "Римская империя", "se": "Roman Empire"},
+{"y0": 529, "y1": 569, "n": "аль-Харис ибн Джабала", "ne": "al-Harith ibn Jabalah", "t": "царь Гассанидов, союзник Византии", "te": "King of the Ghassanids, Byzantine ally", "s": "Гассаниды", "se": "Ghassanids"},
+{"y0": 634, "y1": 644, "n": "Умар ибн аль-Хаттаб", "ne": "Umar ibn al-Khattab", "t": "халиф (битва при Ярмуке 636)", "te": "Caliph (Battle of Yarmouk 636)", "s": "Праведный халифат", "se": "Rashidun Caliphate"},
+{"y0": 661, "y1": 680, "n": "Муавия I", "ne": "Muawiya I", "t": "халиф", "te": "Caliph", "s": "Омейядский халифат", "se": "Umayyad Caliphate"},
+{"y0": 1174, "y1": 1193, "n": "Салах ад-Дин (Саладин)", "ne": "Saladin (Salah ad-Din)", "t": "султан", "te": "Sultan", "s": "Айюбиды", "se": "Ayyubid Sultanate"},
+{"y0": 1177, "y1": 1187, "n": "Рено де Шатийон", "ne": "Raynald of Châtillon", "t": "сеньор Трансиордании (Керак)", "te": "Lord of Oultrejordain (Kerak)", "s": "Иерусалимское королевство", "se": "Kingdom of Jerusalem"},
+{"y0": 1260, "y1": 1277, "n": "Бейбарс I", "ne": "Baybars I", "t": "султан", "te": "Sultan", "s": "Мамлюкский султанат", "se": "Mamluk Sultanate"},
+{"y0": 1516, "y1": 1520, "n": "Селим I", "ne": "Selim I", "t": "османский султан", "te": "Ottoman Sultan", "s": "Османская империя", "se": "Ottoman Empire"},
+{"y0": 1920, "y1": 1920, "n": "Фейсал I", "ne": "Faisal I", "t": "король", "te": "King", "s": "Арабское королевство Сирия", "se": "Arab Kingdom of Syria"},
+{"y0": 1921, "y1": 1951, "n": "Абдалла I", "ne": "Abdullah I", "t": "эмир, с 1946 — король", "te": "Emir, King from 1946", "s": "Эмират Трансиордания / Иорданское Хашимитское Королевство", "se": "Emirate of Transjordan / Hashemite Kingdom of Jordan"},
+{"y0": 1951, "y1": 1952, "n": "Талал", "ne": "Talal", "t": "король", "te": "King", "s": "Иорданское Хашимитское Королевство", "se": "Hashemite Kingdom of Jordan"},
+{"y0": 1952, "y1": 1999, "n": "Хусейн", "ne": "Hussein", "t": "король", "te": "King", "s": "Иорданское Хашимитское Королевство", "se": "Hashemite Kingdom of Jordan"},
+{"y0": 1999, "y1": null, "n": "Абдалла II", "ne": "Abdullah II", "t": "король", "te": "King", "s": "Иорданское Хашимитское Королевство", "se": "Hashemite Kingdom of Jordan"}
+]}

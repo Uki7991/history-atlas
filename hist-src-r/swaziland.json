@@ -1,0 +1,15 @@
+{"r": [
+{"y0": 1745, "y1": 1780, "c": 1, "n": "Нгване III", "ne": "Ngwane III", "t": "нгвеньяма (король)", "te": "Ngwenyama (King)", "s": "Королевство Свази (династия Дламини)", "se": "Swazi Kingdom (Dlamini dynasty)"},
+{"y0": 1780, "y1": 1815, "c": 1, "n": "Ндвунгунье", "ne": "Ndvungunye", "t": "нгвеньяма", "te": "Ngwenyama", "s": "Королевство Свази (династия Дламини)", "se": "Swazi Kingdom (Dlamini dynasty)"},
+{"y0": 1815, "y1": 1839, "c": 1, "n": "Собуза I", "ne": "Sobhuza I", "t": "нгвеньяма", "te": "Ngwenyama", "s": "Королевство Свази (династия Дламини)", "se": "Swazi Kingdom (Dlamini dynasty)"},
+{"y0": 1840, "y1": 1868, "n": "Мсвати II", "ne": "Mswati II", "t": "нгвеньяма", "te": "Ngwenyama", "s": "Королевство Свази (династия Дламини)", "se": "Swazi Kingdom (Dlamini dynasty)"},
+{"y0": 1875, "y1": 1889, "n": "Мбандзени", "ne": "Mbandzeni", "t": "нгвеньяма", "te": "Ngwenyama", "s": "Королевство Свази (династия Дламини)", "se": "Swazi Kingdom (Dlamini dynasty)"},
+{"y0": 1889, "y1": 1894, "n": "Лаботсибени", "ne": "Labotsibeni", "t": "королева-мать, регент", "te": "Queen Mother, Regent", "s": "Королевство Свази (династия Дламини)", "se": "Swazi Kingdom (Dlamini dynasty)"},
+{"y0": 1895, "y1": 1899, "n": "Нгване V (Бхуну)", "ne": "Ngwane V (Bhunu)", "t": "нгвеньяма", "te": "Ngwenyama", "s": "Свазиленд (под протекторатом Трансвааля)", "se": "Swaziland (Transvaal protectorate)"},
+{"y0": 1899, "y1": 1921, "n": "Лаботсибени", "ne": "Labotsibeni", "t": "королева-мать, регент при Собузе II", "te": "Queen Mother, Regent for Sobhuza II", "s": "Свазиленд", "se": "Swaziland"},
+{"y0": 1899, "y1": 1982, "n": "Собуза II", "ne": "Sobhuza II", "t": "нгвеньяма (самостоятельно с 1921), с 1968 — король независимого государства", "te": "Ngwenyama (ruled in person from 1921), King of independent state from 1968", "s": "Свазиленд", "se": "Swaziland"},
+{"y0": 1903, "y1": 1968, "n": "Британская корона", "ne": "British Crown", "t": "британский протекторат", "te": "British protectorate", "s": "Свазиленд", "se": "Swaziland"},
+{"y0": 1982, "y1": 1983, "n": "Дзеливе Шонгве", "ne": "Dzeliwe Shongwe", "t": "королева-регент", "te": "Queen Regent", "s": "Королевство Свазиленд", "se": "Kingdom of Swaziland"},
+{"y0": 1983, "y1": 1986, "n": "Нтомби Тфвала", "ne": "Ntombi Tfwala", "t": "королева-мать, регент", "te": "Queen Mother, Regent", "s": "Королевство Свазиленд", "se": "Kingdom of Swaziland"},
+{"y0": 1986, "y1": null, "n": "Мсвати III", "ne": "Mswati III", "t": "король (нгвеньяма)", "te": "King (Ngwenyama)", "s": "Королевство Эсватини", "se": "Kingdom of Eswatini"}
+]}

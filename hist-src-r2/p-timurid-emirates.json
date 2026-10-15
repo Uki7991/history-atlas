@@ -1,0 +1,18 @@
+{"key": "p:Timurid Emirates", "r": [
+  {"y0": 1405, "y1": 1409, "n": "Халиль-Султан", "ne": "Khalil Sultan", "t": "правитель", "te": "Ruler", "s": "Самарканд (Тимуриды)", "se": "Samarkand (Timurids)"},
+  {"y0": 1405, "y1": 1447, "n": "Шахрух", "ne": "Shah Rukh", "t": "султан", "te": "Sultan", "s": "Герат (Тимуриды)", "se": "Herat (Timurids)"},
+  {"y0": 1409, "y1": 1449, "n": "Улугбек", "ne": "Ulugh Beg", "t": "правитель Мавераннахра", "te": "Ruler of Transoxiana", "s": "Самарканд (Тимуриды)", "se": "Samarkand (Timurids)"},
+  {"y0": 1409, "y1": 1414, "n": "Искандар-Султан", "ne": "Iskandar Sultan", "t": "правитель", "te": "Ruler", "s": "Фарс (Тимуриды)", "se": "Fars (Timurids)"},
+  {"y0": 1414, "y1": 1447, "n": "Ибрахим-Султан", "ne": "Ibrahim Sultan", "t": "правитель", "te": "Ruler", "s": "Фарс (Тимуриды)", "se": "Fars (Timurids)"},
+  {"y0": 1449, "y1": 1450, "n": "Абд аль-Латиф", "ne": "Abd al-Latif", "t": "султан", "te": "Sultan", "s": "Самарканд (Тимуриды)", "se": "Samarkand (Timurids)"},
+  {"y0": 1451, "y1": 1469, "n": "Абу Саид", "ne": "Abu Sa'id Mirza", "t": "султан", "te": "Sultan", "s": "Самарканд (Тимуриды)", "se": "Samarkand (Timurids)"},
+  {"y0": 1461, "y1": 1502, "n": "Улугбек Кабули", "ne": "Ulugh Beg Kabuli", "t": "правитель", "te": "Ruler", "s": "Кабул (Тимуриды)", "se": "Kabul (Timurids)"},
+  {"y0": 1469, "y1": 1494, "n": "Султан Ахмед-мирза", "ne": "Sultan Ahmad Mirza", "t": "султан", "te": "Sultan", "s": "Самарканд (Тимуриды)", "se": "Samarkand (Timurids)"},
+  {"y0": 1469, "y1": 1506, "n": "Султан Хусейн Байкара", "ne": "Sultan Husayn Bayqara", "t": "султан", "te": "Sultan", "s": "Герат (Тимуриды)", "se": "Herat (Timurids)"},
+  {"y0": 1469, "y1": 1494, "n": "Умар-шейх-мирза II", "ne": "Umar Shaikh Mirza II", "t": "правитель", "te": "Ruler", "s": "Фергана (Тимуриды)", "se": "Fergana (Timurids)"},
+  {"y0": 1494, "y1": 1495, "n": "Султан Махмуд-мирза", "ne": "Sultan Mahmud Mirza", "t": "султан", "te": "Sultan", "s": "Самарканд (Тимуриды)", "se": "Samarkand (Timurids)"},
+  {"y0": 1494, "y1": 1504, "n": "Бабур", "ne": "Babur", "t": "правитель", "te": "Ruler", "s": "Фергана (Тимуриды)", "se": "Fergana (Timurids)"},
+  {"y0": 1495, "y1": 1500, "n": "Байсонкур-мирза", "ne": "Baysonghur Mirza", "t": "султан", "te": "Sultan", "s": "Самарканд (Тимуриды)", "se": "Samarkand (Timurids)"},
+  {"y0": 1504, "y1": 1526, "n": "Бабур", "ne": "Babur", "t": "правитель", "te": "Ruler", "s": "Кабул (Тимуриды)", "se": "Kabul (Timurids)"},
+  {"y0": 1506, "y1": 1507, "n": "Бади аз-Заман", "ne": "Badi al-Zaman", "t": "султан", "te": "Sultan", "s": "Герат (Тимуриды)", "se": "Herat (Timurids)"}
+]}

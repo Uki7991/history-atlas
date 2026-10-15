@@ -1,0 +1,16 @@
+{"key": "p:Meroe", "r": [
+{"y0": -270, "y1": -260, "c": 1, "n": "Аркамани I (Эргамен)", "ne": "Arkamaniqo (Ergamenes I)", "t": "царь", "te": "King", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": -260, "y1": -250, "c": 1, "n": "Аманисло", "ne": "Amanislo", "t": "царь", "te": "King", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": -218, "y1": -200, "c": 1, "n": "Аркамани II", "ne": "Arqamani (Arkamani II)", "t": "царь", "te": "King", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": -200, "y1": -180, "c": 1, "n": "Адихаламани", "ne": "Adikhalamani", "t": "царь", "te": "King", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": -170, "y1": -150, "c": 1, "n": "Шанакдахете", "ne": "Shanakdakhete", "t": "царица (кандака)", "te": "Queen (Kandake)", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": -110, "y1": -90, "c": 1, "n": "Таньидамани", "ne": "Tanyidamani", "t": "царь", "te": "King", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": -40, "y1": -10, "c": 1, "n": "Аманиренас", "ne": "Amanirenas", "t": "царица (кандака)", "te": "Queen (Kandake)", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": -29, "y1": -25, "c": 1, "n": "Теритекас", "ne": "Teriteqas", "t": "царь", "te": "King", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": -10, "y1": 1, "c": 1, "n": "Аманишахето", "ne": "Amanishakheto", "t": "царица (кандака)", "te": "Queen (Kandake)", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": 1, "y1": 20, "c": 1, "n": "Натакамани и Аманиторе", "ne": "Natakamani and Amanitore", "t": "царь и царица-соправители", "te": "King and Queen (co-rulers)", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": 20, "y1": 30, "c": 1, "n": "Шоркарор", "ne": "Shorkaror", "t": "царь", "te": "King", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": 62, "y1": 85, "c": 1, "n": "Аманихаташан", "ne": "Amanikhatashan", "t": "царица (кандака)", "te": "Queen (Kandake)", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": 246, "y1": 266, "c": 1, "n": "Текоридеамани", "ne": "Teqorideamani", "t": "царь", "te": "King", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"},
+{"y0": 283, "y1": 300, "c": 1, "n": "Йесбохеамани", "ne": "Yesbokheamani", "t": "царь", "te": "King", "s": "Куш (Мероитское царство)", "se": "Kush (Meroitic kingdom)"}
+]}

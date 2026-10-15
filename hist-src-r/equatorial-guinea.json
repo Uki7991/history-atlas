@@ -1,0 +1,10 @@
+{"r": [
+  {"y0": 1778, "y1": 1778, "n": "Фелипе де лос Сантос, граф Архелехо", "ne": "Felipe de los Santos, Count of Argelejo", "t": "командующий испанской экспедицией (вступление во владение по договору Эль-Пардо)", "te": "Commander of the Spanish expedition (took possession under the Treaty of El Pardo)", "s": "Испанская Гвинея", "se": "Spanish Guinea"},
+  {"y0": 1835, "y1": 1898, "n": "Мока", "ne": "Moka", "t": "верховный вождь (король) буби", "te": "Paramount chief (king) of the Bubi", "s": "Королевство буби (о. Биоко)", "se": "Bubi Kingdom (Bioko)", "c": 1},
+  {"y0": 1899, "y1": 1904, "n": "Сас Эбуэра", "ne": "Sas Ebuera", "t": "король буби", "te": "King of the Bubi", "s": "Королевство буби (о. Биоко)", "se": "Bubi Kingdom (Bioko)", "c": 1},
+  {"y0": 1904, "y1": 1937, "n": "Малабо Лопело Мелака", "ne": "Malabo Lopelo Melaka", "t": "король буби", "te": "King of the Bubi", "s": "Королевство буби (о. Биоко)", "se": "Bubi Kingdom (Bioko)"},
+  {"y0": 1910, "y1": 1925, "n": "Анхель Баррера", "ne": "Ángel Barrera", "t": "генерал-губернатор", "te": "Governor-General", "s": "Испанская Гвинея", "se": "Spanish Guinea"},
+  {"y0": 1964, "y1": 1968, "n": "Бонифасио Ондо Эду", "ne": "Bonifacio Ondó Edú", "t": "председатель автономного правительства", "te": "President of the Autonomous Government", "s": "Экваториальная Гвинея (автономия)", "se": "Equatorial Guinea (autonomous)"},
+  {"y0": 1968, "y1": 1979, "n": "Франсиско Масиас Нгема", "ne": "Francisco Macías Nguema", "t": "президент", "te": "President", "s": "Республика Экваториальная Гвинея", "se": "Republic of Equatorial Guinea"},
+  {"y0": 1979, "y1": null, "n": "Теодоро Обианг Нгема Мбасого", "ne": "Teodoro Obiang Nguema Mbasogo", "t": "президент", "te": "President", "s": "Республика Экваториальная Гвинея", "se": "Republic of Equatorial Guinea"}
+]}

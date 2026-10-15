@@ -1,0 +1,16 @@
+{"r": [
+  {"y0": 1600, "y1": 1650, "c": 1, "n": "Калонга Масула", "ne": "Kalonga Masula", "t": "калонга (верховный правитель)", "te": "Kalonga (paramount ruler)", "s": "Конфедерация Марави", "se": "Maravi Confederacy"},
+  {"y0": 1855, "y1": 1891, "c": 1, "n": "Мбелва I", "ne": "M'mbelwa I", "t": "инкоси (король)", "te": "Inkosi (King)", "s": "Северные нгони", "se": "Northern Ngoni"},
+  {"y0": 1891, "y1": 1896, "n": "Гарри Джонстон", "ne": "Harry Johnston", "t": "комиссар", "te": "Commissioner", "s": "Британский Центральноафриканский протекторат", "se": "British Central Africa Protectorate"},
+  {"y0": 1953, "y1": 1963, "n": "Федерация Родезии и Ньясаленда", "ne": "Federation of Rhodesia and Nyasaland", "t": "период федерации", "te": "Federation period", "s": "Ньясаленд (в составе Федерации)", "se": "Nyasaland (within the Federation)"},
+  {"y0": 1961, "y1": 1966, "n": "Глин Джонс", "ne": "Glyn Jones", "t": "губернатор, затем генерал-губернатор", "te": "Governor, then Governor-General", "s": "Ньясаленд; Малави", "se": "Nyasaland; Malawi"},
+  {"y0": 1964, "y1": 1966, "n": "Елизавета II", "ne": "Elizabeth II", "t": "королева Малави", "te": "Queen of Malawi", "s": "Малави (доминион)", "se": "Malawi (dominion)"},
+  {"y0": 1964, "y1": 1966, "n": "Хастингс Банда", "ne": "Hastings Banda", "t": "премьер-министр", "te": "Prime Minister", "s": "Малави (доминион)", "se": "Malawi (dominion)"},
+  {"y0": 1966, "y1": 1994, "n": "Хастингс Банда", "ne": "Hastings Banda", "t": "президент (с 1971 — пожизненный)", "te": "President (for life from 1971)", "s": "Республика Малави", "se": "Republic of Malawi"},
+  {"y0": 1994, "y1": 2004, "n": "Бакили Мулузи", "ne": "Bakili Muluzi", "t": "президент", "te": "President", "s": "Республика Малави", "se": "Republic of Malawi"},
+  {"y0": 2004, "y1": 2012, "n": "Бингу ва Мутарика", "ne": "Bingu wa Mutharika", "t": "президент", "te": "President", "s": "Республика Малави", "se": "Republic of Malawi"},
+  {"y0": 2012, "y1": 2014, "n": "Джойс Банда", "ne": "Joyce Banda", "t": "президент", "te": "President", "s": "Республика Малави", "se": "Republic of Malawi"},
+  {"y0": 2014, "y1": 2020, "n": "Питер Мутарика", "ne": "Peter Mutharika", "t": "президент", "te": "President", "s": "Республика Малави", "se": "Republic of Malawi"},
+  {"y0": 2020, "y1": 2025, "n": "Лазарус Чаквера", "ne": "Lazarus Chakwera", "t": "президент", "te": "President", "s": "Республика Малави", "se": "Republic of Malawi"},
+  {"y0": 2025, "y1": null, "n": "Питер Мутарика", "ne": "Peter Mutharika", "t": "президент", "te": "President", "s": "Республика Малави", "se": "Republic of Malawi"}
+]}

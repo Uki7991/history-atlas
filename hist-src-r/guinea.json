@@ -1,0 +1,16 @@
+{"r": [
+  {"y0": 1235, "y1": 1255, "n": "Сундиата Кейта", "ne": "Sundiata Keita", "t": "манса", "te": "Mansa", "s": "Империя Мали", "se": "Mali Empire", "c": 1},
+  {"y0": 1312, "y1": 1337, "n": "Манса Муса", "ne": "Mansa Musa", "t": "манса", "te": "Mansa", "s": "Империя Мали", "se": "Mali Empire", "c": 1},
+  {"y0": 1725, "y1": 1751, "n": "Карамоко Альфа (Ибрахима Самбегу)", "ne": "Karamokho Alfa (Ibrahima Sambegu)", "t": "альмами", "te": "Almami", "s": "Имамат Фута-Джаллон", "se": "Imamate of Futa Jallon", "c": 1},
+  {"y0": 1751, "y1": 1784, "n": "Ибрахима Сори Мавдо", "ne": "Ibrahima Sori Mawdo", "t": "альмами", "te": "Almami", "s": "Имамат Фута-Джаллон", "se": "Imamate of Futa Jallon", "c": 1},
+  {"y0": 1878, "y1": 1898, "n": "Самори Туре", "ne": "Samori Touré", "t": "фаама, альмами", "te": "Faama, Almami", "s": "Империя Вассулу", "se": "Wassoulou Empire"},
+  {"y0": 1891, "y1": 1900, "n": "Ноэль Балле", "ne": "Noël Ballay", "t": "губернатор", "te": "Governor", "s": "Французская Гвинея", "se": "French Guinea"},
+  {"y0": 1895, "y1": 1896, "n": "Бокар Биро", "ne": "Bokar Biro", "t": "альмами", "te": "Almami", "s": "Имамат Фута-Джаллон", "se": "Imamate of Futa Jallon", "c": 1},
+  {"y0": 1958, "y1": 1984, "n": "Ахмед Секу Туре", "ne": "Ahmed Sékou Touré", "t": "президент", "te": "President", "s": "Гвинейская Республика", "se": "Republic of Guinea"},
+  {"y0": 1984, "y1": 1984, "n": "Луи Лансана Беавоги", "ne": "Louis Lansana Beavogui", "t": "исполняющий обязанности президента", "te": "Acting President", "s": "Гвинейская Республика", "se": "Republic of Guinea"},
+  {"y0": 1984, "y1": 2008, "n": "Лансана Конте", "ne": "Lansana Conté", "t": "президент", "te": "President", "s": "Гвинейская Республика", "se": "Republic of Guinea"},
+  {"y0": 2008, "y1": 2009, "n": "Муса Дадис Камара", "ne": "Moussa Dadis Camara", "t": "председатель военной хунты (НСДР)", "te": "Chairman of the military junta (CNDD)", "s": "Гвинейская Республика", "se": "Republic of Guinea"},
+  {"y0": 2009, "y1": 2010, "n": "Секуба Конате", "ne": "Sékouba Konaté", "t": "временный президент", "te": "Interim President", "s": "Гвинейская Республика", "se": "Republic of Guinea"},
+  {"y0": 2010, "y1": 2021, "n": "Альфа Конде", "ne": "Alpha Condé", "t": "президент", "te": "President", "s": "Гвинейская Республика", "se": "Republic of Guinea"},
+  {"y0": 2021, "y1": null, "n": "Мамади Думбуя", "ne": "Mamady Doumbouya", "t": "председатель переходного периода, президент", "te": "Transitional leader, President", "s": "Гвинейская Республика", "se": "Republic of Guinea"}
+]}

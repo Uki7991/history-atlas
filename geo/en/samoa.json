@@ -1,0 +1,120 @@
+{"a":{
+  "n": "Samoa",
+  "sum": "About 2,800 years ago Samoa was settled by seafarers of the Lapita culture. Before 1000 AD Polynesian culture took shape here, as on Tonga, and from Samoa and the neighbouring islands navigators set out to settle Eastern Polynesia.",
+  "ev": [
+    {"y": -800, "yl": "c. 800 BC", "k": "move", "x": 1,
+     "t": "The Mulifanua settlement",
+     "d": "In 1973, while the seabed was being dredged for a ferry wharf at Mulifanua in western Upolu, sherds of Lapita pottery were found. The settlement, about 2,800 years old, now lies about 2 metres under water, since the island has subsided. It is the only known Lapita site in Samoa and evidence of the arrival of the first people here from Fiji or Tonga.",
+     "q": "The history of the Samoan people begins at Mulifanua.",
+     "p": [-172.03, -13.83], "pl": "Mulifanua",
+     "am": [["#2e9a68", [[-178.6, -17.0], [-176.5, -15.6], [-174.3, -14.4], [-172.03, -13.83]]]]},
+    {"y": 300, "yl": "1st millennium AD", "k": "life",
+     "t": "The Polynesian homeland",
+     "d": "During the 1st millennium Proto-Polynesian culture took shape on Samoa and Tonga. Pottery stopped being made on Samoa in the first half of the 1st millennium AD. Samoans grew taro, yams and breadfruit, made basalt adzes that spread to neighbouring islands, and lived in villages under the authority of family chiefs — the matai.",
+     "p": [-171.75, -13.85], "pl": "Upolu"},
+    {"y": 950, "yl": "9th–10th centuries", "k": "move",
+     "t": "The route to Eastern Polynesia",
+     "d": "Seafarers from Samoa and the neighbouring islands set out east in large double-hulled canoes to the Cook and Society Islands. They took with them pigs, chickens, dogs, rats and plant tubers. The traditions of many Polynesian peoples call their ancestral homeland Hawaiki — a name that echoes that of the Samoan island of Savai'i.",
+     "p": [-172.4, -13.6], "pl": "Savai'i",
+     "am": [["#3c5aa8", [[-171.7, -14.0], [-166.0, -15.5], [-159.8, -21.2], [-151.4, -16.8]]]]}
+  ]
+},"m":{
+  "n": "Samoa",
+  "sum": "In 1000–1500 the islands of Samoa were inhabited by Polynesians governed by councils of matai chiefs; in the 13th century they freed themselves from the rule of the Tongan Tu'i Tonga, and great chiefly titles arose among them, including Malietoa.",
+  "ev": [
+    {"y": 1000, "yl": "10th–12th centuries", "k": "life",
+     "t": "Villages and star mounds",
+     "d": "Around 1000 Samoans lived on the coasts and in the interior of Upolu and Savai'i, growing taro, yams, breadfruit and coconuts. In the forests archaeologists have found hundreds of stone platforms and mounds, including star-shaped ones known as tia seu lupe. From them the nobility hunted pigeons with nets; this hunt was a prestigious contest and ritual.",
+     "p": [-171.76, -13.90], "pl": "Upolu"},
+    {"y": 1100, "yl": "11th–14th centuries", "k": "life", "x": 1,
+     "t": "The Pulemelei Mound",
+     "d": "On the island of Savai'i rises Pulemelei, the largest ancient structure in Polynesia. It is a stepped stone pyramid measuring about 65 by 60 metres and more than 12 metres high. According to excavations, it was built roughly between the 11th and 14th centuries. Around it remains of roads, walls and house platforms have been found — this was a large settlement with a numerous population.",
+     "p": [-172.53, -13.75], "pl": "Pulemelei, Savai'i"},
+    {"y": 1250, "yl": "13th century", "k": "rule",
+     "t": "Under Tongan rule",
+     "d": "According to tradition, in the 13th century the Tongan Tu'i Tonga subjugated Samoa. Their governors collected tribute and ruled the islands, and the Samoan nobility submitted to the foreigners. Traditions tell of the cruelty of the Tongan rulers, but also of marriages between Tongan and Samoan families that bound the two archipelagos together for many centuries.",
+     "p": [-171.76, -13.83], "pl": "Upolu",
+     "am": [["#a0306e", [[-175.12, -21.17], [-174.0, -18.0], [-172.5, -14.5], [-171.9, -13.95]]]]},
+    {"y": 1300, "yl": "late 13th century", "k": "battle", "x": 1,
+     "t": "Malietoa — \"brave warrior\"",
+     "d": "At the end of the 13th century the brothers Tuna and Fata of Upolu led a revolt and drove out the Tongans. According to tradition, the retreating Tongan chief cried out: \"Mālie toa, mālie tau!\" — \"Brave warriors, well fought!\" Thus arose the title Malietoa, which was given to Savea, the brother of Tuna and Fata. Malietoa became one of the four highest titles of Samoa and survives to this day.",
+     "q": "Liberation from Tonga became the foundation of Samoan national tradition.",
+     "p": [-171.85, -13.80], "pl": "Malie, Upolu",
+     "am": [["#3c5aa8", [[-171.85, -13.80], [-172.6, -15.5], [-174.0, -18.5], [-175.0, -20.8]]]]},
+    {"y": 1450, "yl": "15th century", "k": "rule",
+     "t": "Fa'amatai and the goddess Nafanua",
+     "d": "In the 14th–15th centuries the fa'amatai system took its final form: each extended family elected a matai chief, and villages and districts were governed by councils called fono. The highest titles were distributed among noble families, and wars were often fought over them. Traditions of the warrior woman Nafanua of Falealupo on Savai'i, who defeated enemies and bestowed titles, live on in Samoan memory.",
+     "p": [-172.78, -13.50], "pl": "Falealupo, Savai'i"}
+  ]
+},"h":{
+  "n": "Samoa",
+  "sum": "Samoa is a Polynesian state in the western part of the Samoan archipelago that preserves the ancient fa'amatai system of chiefs. In the 19th century the islands became an arena of rivalry between Germany, the United States and Britain and in 1899 were partitioned: the west became a German colony and later a New Zealand trust territory. The peaceful Mau movement campaigned for freedom, and in 1962 Samoa became the first of the island states of Oceania to gain independence.",
+  "ev": [
+    {"y": 1500, "yl": "c. 1500", "k": "rule", "x": 1,
+     "t": "The world of the matai",
+     "d": "Samoa was settled about 3,000 years ago and is considered one of the ancestral homelands of the Polynesians. Society was built on the fa'amatai system: each extended family elects a matai chief, and the village council of chiefs (fono) decides common affairs. According to tradition, around 1500 Queen Salamasina became the first to unite the archipelago's four highest titles in her own hands, and her reign is remembered as a time of peace.",
+     "q": "Fa'a Samoa — \"the Samoan way\" — remains the foundation of life in the country.",
+     "p": [-171.75, -13.9], "pl": "Upolu"
+    },
+    {"y": 1722.45, "yl": "1722–1787", "k": "move",
+     "t": "The first Europeans",
+     "d": "In June 1722 the Dutchman Jacob Roggeveen sighted the Manu'a Islands in the east of the archipelago. In 1768 the Frenchman Louis Antoine de Bougainville called Samoa the \"Navigators' Islands\" because of its many fast canoes. In December 1787 the expedition of La Pérouse, taking on water on the island of Tutuila, was attacked: 12 Frenchmen were killed, including Captain de Langle, after which Europeans long avoided the islands.",
+     "p": [-170.8, -14.27], "pl": "Tutuila",
+     "am": [["#e07b2a", [[-160.0, -14.5], [-164.0, -14.3], [-168.0, -14.2], [-169.5, -14.23]]]]
+    },
+    {"y": 1830.6, "yl": "August 1830", "k": "life", "x": 1,
+     "t": "The coming of Christianity",
+     "d": "John Williams, a missionary of the London Missionary Society, landed at Sapapali'i on the island of Savai'i together with Tahitian and Tongan preachers. He was supported by the powerful chief Malietoa Vainu'upo, and within a few decades almost the entire population had become Christian. The church became the centre of village life, and the missionaries created a written form of Samoan and translated the Bible into it.",
+     "p": [-172.2, -13.7], "pl": "Sapapali'i (Savai'i)",
+     "am": [["#c4302b", [[-175.2, -21.1], [-174.0, -18.0], [-172.9, -15.2], [-172.2, -13.75]]]]
+    },
+    {"y": 1857, "yl": "1850s–1880s", "k": "life",
+     "t": "Apia and the plantations",
+     "d": "At Apia harbour a settlement of European traders, consuls and sailors grew up. In 1857 the Hamburg firm of Godeffroy opened a branch here and began buying land for coconut plantations, bringing in workers from the Solomon Islands and New Guinea. Germany, the United States and Britain backed different claimants to the highest titles, fuelling civil wars between Samoan clans.",
+     "p": [-171.76, -13.83], "pl": "Apia"
+    },
+    {"y": 1889.2, "yl": "15–16 March 1889", "k": "turn", "x": 1,
+     "t": "The Apia cyclone",
+     "d": "At the height of the German-American standoff, three German and three American warships, as well as a British cruiser, lay in Apia harbour. A powerful tropical cyclone drove onto the reefs or sank all the German and American ships, and about 150 sailors died; only the British Calliope survived, managing to steam out into the open sea. The disaster cooled tempers, and that same year the powers agreed on a joint protectorate.",
+     "p": [-171.77, -13.82], "pl": "Apia harbour"
+    },
+    {"y": 1899.95, "yl": "2 December 1899", "k": "rule", "x": 1,
+     "t": "The partition of the archipelago",
+     "d": "Under the Tripartite Convention, Germany and the United States divided Samoa along the 171st meridian: the western islands of Upolu and Savai'i became a German colony, while the eastern ones — Tutuila, with its fine harbour of Pago Pago, and Manu'a — went to the United States. Britain gave up its rights in exchange for German concessions in Africa and the Solomon Islands. Governor Wilhelm Solf ruled the colony through the chiefs.",
+     "q": "The partition of 1899 still divides the Samoan people between two states.",
+     "p": [-171.76, -13.83], "pl": "Apia",
+     "inv": [{"label": "Eastern Samoa — to the United States", "ring": [[-170.9,-14.2],[-170.5,-14.2],[-169.4,-14.15],[-169.4,-14.35],[-170.9,-14.4]]}]
+    },
+    {"y": 1914.66, "yl": "29 August 1914", "k": "battle",
+     "t": "The New Zealand occupation",
+     "d": "At the beginning of the First World War a New Zealand expeditionary force of about 1,400 men occupied Apia without a fight; the small German administration surrendered. After the war the League of Nations handed Western Samoa to New Zealand as a mandated territory. The German planters were deported, and their land became state property.",
+     "p": [-171.76, -13.83], "pl": "Apia"
+    },
+    {"y": 1918.85, "yl": "November 1918", "k": "life", "x": 1,
+     "t": "The Spanish flu epidemic",
+     "d": "The New Zealand administration allowed the steamer Talune, carrying people sick with influenza, into Apia without quarantine. Within two months about 8,500 people died — more than 20% of the population, including many chiefs. In neighbouring American Samoa the governor imposed a strict quarantine, and no one died there. The tragedy caused deep Samoan distrust of New Zealand rule.",
+     "q": "It was one of the deadliest outbreaks of the 1918 pandemic anywhere in the world.",
+     "p": [-171.76, -13.84], "pl": "Apia"
+    },
+    {"y": 1929.99, "yl": "28 December 1929", "k": "turn", "x": 1,
+     "t": "Black Saturday and the Mau movement",
+     "d": "The Mau movement (\"Firm Opinion\") united chiefs and ordinary Samoans who peacefully demanded self-government: they refused to pay taxes or obey the authorities. On 28 December 1929 New Zealand police opened fire on a peaceful procession in Apia; 11 Samoans were killed, including the movement's leader, the paramount chief Tupua Tamasese Lealofi III, who before his death called for peace to be kept. In 2002 New Zealand formally apologised.",
+     "p": [-171.77, -13.83], "pl": "Apia"
+    },
+    {"y": 1962.0, "yl": "1 January 1962", "k": "rule", "x": 1,
+     "t": "Independence",
+     "d": "After a UN-supervised referendum, Western Samoa became the first island country in Oceania to gain independence. Two paramount chiefs became joint heads of state for life, and parliament was elected by matai only. A Treaty of Friendship with New Zealand preserved close ties; tens of thousands of Samoans moved to Auckland. In 1997 the country changed its name to Samoa.",
+     "p": [-171.79, -13.82], "pl": "Mulinu'u (Apia)"
+    },
+    {"y": 2011.99, "yl": "2009–2011", "k": "life",
+     "t": "A tsunami and a leap across the date line",
+     "d": "On 29 September 2009 an earthquake triggered a tsunami that struck the south coast of Upolu; about 190 people died in Samoa, American Samoa and Tonga. That same month the country switched to driving on the left so that it could import used cars from Australia and New Zealand. And in December 2011 Samoa moved its clocks across the International Date Line: 29 December was followed directly by the 31st, so that its days would match those of its main trading partners.",
+     "p": [-171.75, -14.05], "pl": "South coast of Upolu"
+    },
+    {"y": 2021.4, "yl": "2021", "k": "rule",
+     "t": "The first woman prime minister",
+     "d": "The FAST party led by Fiamē Naomi Mata'afa defeated in the April 2021 elections the Human Rights Protection Party, which had ruled for almost 40 years, and Prime Minister Tuila'epa Sailele Malielegaoi. He refused to give up power and locked the parliament building, so Mata'afa was sworn in in a tent outside its doors. In July the court recognised her government as lawful: she became Samoa's first woman prime minister.",
+     "p": [-171.79, -13.82], "pl": "Mulinu'u (Apia)"
+    }
+  ]
+}}

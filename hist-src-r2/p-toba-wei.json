@@ -1,0 +1,22 @@
+{"key": "p:Toba Wei", "r": [
+{"y0": 310, "y1": 316, "n": "Тоба Илу", "ne": "Tuoba Yilu", "t": "князь Дай", "te": "Prince of Dai", "s": "Государство Дай (табгачи)", "se": "Dai (Tuoba)"},
+{"y0": 338, "y1": 376, "n": "Тоба Шииццзянь", "ne": "Tuoba Shiyijian", "t": "князь Дай", "te": "Prince of Dai", "s": "Государство Дай (табгачи)", "se": "Dai (Tuoba)"},
+{"y0": 386, "y1": 409, "n": "Тоба Гуй (Дао-у-ди)", "ne": "Tuoba Gui (Emperor Daowu)", "t": "император (с 399)", "te": "Emperor (from 399)", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 409, "y1": 423, "n": "Тоба Сы (Мин-юань-ди)", "ne": "Tuoba Si (Emperor Mingyuan)", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 423, "y1": 452, "n": "Тоба Тао (Тай-у-ди)", "ne": "Tuoba Tao (Emperor Taiwu)", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 452, "y1": 452, "n": "Тоба Юй", "ne": "Tuoba Yu", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 452, "y1": 465, "n": "Тоба Цзюнь (Вэнь-чэн-ди)", "ne": "Tuoba Jun (Emperor Wencheng)", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 465, "y1": 471, "n": "Тоба Хун (Сянь-вэнь-ди)", "ne": "Tuoba Hong (Emperor Xianwen)", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 471, "y1": 499, "n": "Юань Хун (Сяо-вэнь-ди)", "ne": "Yuan Hong (Emperor Xiaowen)", "t": "император (до 490 — регентство вдовствующей императрицы Фэн)", "te": "Emperor (Empress Dowager Feng regent until 490)", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 499, "y1": 515, "n": "Юань Кэ (Сюань-у-ди)", "ne": "Yuan Ke (Emperor Xuanwu)", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 515, "y1": 528, "n": "Юань Сюй (Сяо-мин-ди)", "ne": "Yuan Xu (Emperor Xiaoming)", "t": "император (регентство вдовствующей императрицы Ху)", "te": "Emperor (Empress Dowager Hu regent)", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 528, "y1": 530, "n": "Юань Цзыю (Сяо-чжуан-ди)", "ne": "Yuan Ziyou (Emperor Xiaozhuang)", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 530, "y1": 531, "n": "Юань Е", "ne": "Yuan Ye", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 531, "y1": 532, "n": "Юань Гун (Цзе-минь-ди)", "ne": "Yuan Gong (Emperor Jiemin)", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 531, "y1": 532, "n": "Юань Лан", "ne": "Yuan Lang", "t": "император (соперник)", "te": "Emperor (rival)", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 532, "y1": 534, "n": "Юань Сю (Сяо-у-ди)", "ne": "Yuan Xiu (Emperor Xiaowu)", "t": "император", "te": "Emperor", "s": "Северная Вэй", "se": "Northern Wei"},
+{"y0": 534, "y1": 550, "n": "Юань Шаньцзянь (Сяо-цзин-ди)", "ne": "Yuan Shanjian (Emperor Xiaojing)", "t": "император (фактически — Гао Хуань и Гао Чэн)", "te": "Emperor (de facto Gao Huan and Gao Cheng)", "s": "Восточная Вэй", "se": "Eastern Wei"},
+{"y0": 535, "y1": 551, "n": "Юань Баоцзюй (Вэнь-ди)", "ne": "Yuan Baoju (Emperor Wen)", "t": "император (фактически — Юйвэнь Тай)", "te": "Emperor (de facto Yuwen Tai)", "s": "Западная Вэй", "se": "Western Wei"},
+{"y0": 551, "y1": 554, "n": "Юань Цинь (Фэй-ди)", "ne": "Yuan Qin (Emperor Fei)", "t": "император", "te": "Emperor", "s": "Западная Вэй", "se": "Western Wei"},
+{"y0": 554, "y1": 557, "n": "Тоба Го (Гун-ди)", "ne": "Tuoba Kuo (Emperor Gong)", "t": "император", "te": "Emperor", "s": "Западная Вэй", "se": "Western Wei"}
+]}

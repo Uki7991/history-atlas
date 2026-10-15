@@ -1,0 +1,19 @@
+{"key": "p:Elam", "r": [
+  {"y0": -2100, "y1": -2080, "c": 1, "n": "Пузур-Иншушинак", "ne": "Puzur-Inshushinak", "t": "царь Авана", "te": "King of Awan", "s": "Элам: династия Авана", "se": "Elam: Awan dynasty"},
+  {"y0": -1275, "y1": -1240, "c": 1, "n": "Унташ-Напириша", "ne": "Untash-Napirisha", "t": "царь Аншана и Суз", "te": "King of Anshan and Susa", "s": "Среднеэламское царство", "se": "Middle Elamite Kingdom"},
+  {"y0": -1185, "y1": -1155, "c": 1, "n": "Шутрук-Наххунте I", "ne": "Shutruk-Nahhunte I", "t": "царь Аншана и Суз", "te": "King of Anshan and Susa", "s": "Среднеэламское царство", "se": "Middle Elamite Kingdom"},
+  {"y0": -1155, "y1": -1150, "c": 1, "n": "Кутир-Наххунте III", "ne": "Kutir-Nahhunte III", "t": "царь Аншана и Суз", "te": "King of Anshan and Susa", "s": "Среднеэламское царство", "se": "Middle Elamite Kingdom"},
+  {"y0": -1150, "y1": -1120, "c": 1, "n": "Шилхак-Иншушинак", "ne": "Shilhak-Inshushinak", "t": "царь Аншана и Суз", "te": "King of Anshan and Susa", "s": "Среднеэламское царство", "se": "Middle Elamite Kingdom"},
+  {"y0": -1120, "y1": -1110, "c": 1, "n": "Хутелутуш-Иншушинак", "ne": "Hutelutush-Inshushinak", "t": "царь Аншана и Суз", "te": "King of Anshan and Susa", "s": "Среднеэламское царство", "se": "Middle Elamite Kingdom"},
+  {"y0": -743, "y1": -717, "n": "Хумбан-никаш I", "ne": "Humban-Nikash I", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -717, "y1": -699, "n": "Шутрук-Наххунте II", "ne": "Shutruk-Nahhunte II", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -699, "y1": -693, "n": "Халлутуш-Иншушинак", "ne": "Hallutush-Inshushinak", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -693, "y1": -692, "n": "Кутир-Наххунте", "ne": "Kutir-Nahhunte", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -692, "y1": -688, "n": "Хумбан-нимена", "ne": "Humban-nimena", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -688, "y1": -681, "n": "Хумбан-халташ I", "ne": "Humban-haltash I", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -681, "y1": -675, "n": "Хумбан-халташ II", "ne": "Humban-haltash II", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -675, "y1": -664, "n": "Уртаки", "ne": "Urtak", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -664, "y1": -653, "n": "Теумман (Тепти-Хумбан-Иншушинак)", "ne": "Teumman (Tepti-Humban-Inshushinak)", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -653, "y1": -651, "c": 1, "n": "Хумбан-никаш II (Умманигаш)", "ne": "Humban-nikash II (Ummanigash)", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"},
+  {"y0": -648, "y1": -645, "c": 1, "n": "Хумбан-халташ III", "ne": "Humban-haltash III", "t": "царь", "te": "King", "s": "Новоэламское царство", "se": "Neo-Elamite Kingdom"}
+]}

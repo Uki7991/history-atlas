@@ -1,0 +1,19 @@
+{"key": "p:Kanem-Bornu", "r": [
+{"y0": 1075, "y1": 1086, "c": 1, "n": "Хуммай (Хуме Джилми)", "ne": "Hummay (Hume Jilmi)", "t": "маи, первый правитель-мусульманин", "te": "Mai, first Muslim ruler", "s": "Канем, династия Сейфуа", "se": "Kanem, Sayfawa dynasty"},
+{"y0": 1086, "y1": 1140, "c": 1, "n": "Дунама I", "ne": "Dunama I", "t": "маи", "te": "Mai", "s": "Канем, династия Сейфуа", "se": "Kanem, Sayfawa dynasty"},
+{"y0": 1221, "y1": 1259, "c": 1, "n": "Дунама II Даббалеми", "ne": "Dunama II Dabbalemi", "t": "маи", "te": "Mai", "s": "Канем, династия Сейфуа", "se": "Kanem, Sayfawa dynasty"},
+{"y0": 1382, "y1": 1387, "c": 1, "n": "Умар ибн Идрис", "ne": "Umar ibn Idris", "t": "маи (оставил Нджими, переселился в Борну)", "te": "Mai (abandoned Njimi for Bornu)", "s": "Канем–Борну, династия Сейфуа", "se": "Kanem-Bornu, Sayfawa dynasty"},
+{"y0": 1465, "y1": 1497, "c": 1, "n": "Али Гаджи", "ne": "Ali Gaji", "t": "маи, основатель Нгазаргаму", "te": "Mai, founder of Ngazargamu", "s": "Борну, династия Сейфуа", "se": "Bornu, Sayfawa dynasty"},
+{"y0": 1497, "y1": 1519, "c": 1, "n": "Идрис Катакармаби", "ne": "Idris Katakarmabe", "t": "маи", "te": "Mai", "s": "Борну, династия Сейфуа", "se": "Bornu, Sayfawa dynasty"},
+{"y0": 1519, "y1": 1538, "c": 1, "n": "Мухаммад ибн Идрис", "ne": "Muhammad ibn Idris", "t": "маи", "te": "Mai", "s": "Борну, династия Сейфуа", "se": "Bornu, Sayfawa dynasty"},
+{"y0": 1564, "y1": 1596, "c": 1, "n": "Идрис Алаума", "ne": "Idris Alooma", "t": "маи", "te": "Mai", "s": "Борну, династия Сейфуа", "se": "Bornu, Sayfawa dynasty"},
+{"y0": 1639, "y1": 1677, "c": 1, "n": "Али ибн Умар", "ne": "Ali ibn Umar", "t": "маи", "te": "Mai", "s": "Борну, династия Сейфуа", "se": "Bornu, Sayfawa dynasty"},
+{"y0": 1808, "y1": 1817, "c": 1, "n": "Дунама Лефиями", "ne": "Dunama Lefiami", "t": "маи", "te": "Mai", "s": "Борну, династия Сейфуа", "se": "Bornu, Sayfawa dynasty"},
+{"y0": 1814, "y1": 1837, "c": 1, "n": "Мухаммад аль-Амин аль-Канеми", "ne": "Muhammad al-Amin al-Kanemi", "t": "шеху, фактический правитель", "te": "Shehu, de facto ruler", "s": "Борну, династия аль-Канеми", "se": "Bornu, al-Kanemi dynasty"},
+{"y0": 1837, "y1": 1881, "n": "Умар ибн Мухаммад аль-Амин", "ne": "Umar ibn Muhammad al-Amin", "t": "шеху (с 1846 — единоличный правитель)", "te": "Shehu (sole ruler from 1846)", "s": "Борну, династия аль-Канеми", "se": "Bornu, al-Kanemi dynasty"},
+{"y0": 1846, "y1": 1846, "n": "Али ибн Ибрахим", "ne": "Ali ibn Ibrahim", "t": "маи, последний из Сейфуа", "te": "Mai, last Sayfawa", "s": "Борну, династия Сейфуа", "se": "Bornu, Sayfawa dynasty"},
+{"y0": 1881, "y1": 1884, "n": "Букар Кура", "ne": "Bukar Kura", "t": "шеху", "te": "Shehu", "s": "Борну, династия аль-Канеми", "se": "Bornu, al-Kanemi dynasty"},
+{"y0": 1884, "y1": 1885, "n": "Ибрахим Кура", "ne": "Ibrahim Kura", "t": "шеху", "te": "Shehu", "s": "Борну, династия аль-Канеми", "se": "Bornu, al-Kanemi dynasty"},
+{"y0": 1885, "y1": 1893, "n": "Хашим", "ne": "Hashim", "t": "шеху", "te": "Shehu", "s": "Борну, династия аль-Канеми", "se": "Bornu, al-Kanemi dynasty"},
+{"y0": 1893, "y1": 1900, "n": "Рабих аз-Зубайр", "ne": "Rabih az-Zubayr", "t": "завоеватель, правитель Борну", "te": "Conqueror, ruler of Bornu", "s": "Борну (держава Рабиха)", "se": "Bornu (Rabih's state)"}
+]}

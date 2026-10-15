@@ -1,0 +1,21 @@
+{"key": "p:Numidia", "r": [
+{"y0": -250, "y1": -207, "c": 1, "n": "Гайя", "ne": "Gaia", "t": "царь массилиев", "te": "King of the Massylii", "s": "Восточная Нумидия (массилии)", "se": "Eastern Numidia (Massylii)"},
+{"y0": -215, "y1": -202, "c": 1, "n": "Сифакс", "ne": "Syphax", "t": "царь массесилиев", "te": "King of the Masaesyli", "s": "Западная Нумидия (массесилии)", "se": "Western Numidia (Masaesyli)"},
+{"y0": -207, "y1": -206, "c": 1, "n": "Эзалк", "ne": "Oezalces", "t": "царь массилиев", "te": "King of the Massylii", "s": "Восточная Нумидия (массилии)", "se": "Eastern Numidia (Massylii)"},
+{"y0": -206, "y1": -206, "c": 1, "n": "Капусса", "ne": "Capussa", "t": "царь массилиев", "te": "King of the Massylii", "s": "Восточная Нумидия (массилии)", "se": "Eastern Numidia (Massylii)"},
+{"y0": -206, "y1": -206, "c": 1, "n": "Лакумаз", "ne": "Lacumazes", "t": "царь массилиев", "te": "King of the Massylii", "s": "Восточная Нумидия (массилии)", "se": "Eastern Numidia (Massylii)"},
+{"y0": -206, "y1": -148, "n": "Масинисса", "ne": "Masinissa", "t": "царь (с 202 до н. э. — всей Нумидии)", "te": "King (of all Numidia from 202 BC)", "s": "Нумидийское царство", "se": "Kingdom of Numidia"},
+{"y0": -148, "y1": -118, "n": "Миципса", "ne": "Micipsa", "t": "царь", "te": "King", "s": "Нумидийское царство", "se": "Kingdom of Numidia"},
+{"y0": -148, "y1": -145, "c": 1, "n": "Гулусса", "ne": "Gulussa", "t": "царь-соправитель", "te": "Co-king", "s": "Нумидийское царство", "se": "Kingdom of Numidia"},
+{"y0": -148, "y1": -140, "c": 1, "n": "Мастанабал", "ne": "Mastanabal", "t": "царь-соправитель", "te": "Co-king", "s": "Нумидийское царство", "se": "Kingdom of Numidia"},
+{"y0": -118, "y1": -112, "n": "Адгербал", "ne": "Adherbal", "t": "царь-соправитель", "te": "Co-king", "s": "Нумидийское царство", "se": "Kingdom of Numidia"},
+{"y0": -118, "y1": -117, "n": "Гиемпсал I", "ne": "Hiempsal I", "t": "царь-соправитель", "te": "Co-king", "s": "Нумидийское царство", "se": "Kingdom of Numidia"},
+{"y0": -118, "y1": -105, "n": "Югурта", "ne": "Jugurtha", "t": "царь", "te": "King", "s": "Нумидийское царство", "se": "Kingdom of Numidia"},
+{"y0": -105, "y1": -88, "c": 1, "n": "Гауда", "ne": "Gauda", "t": "царь", "te": "King", "s": "Нумидийское царство", "se": "Kingdom of Numidia"},
+{"y0": -88, "y1": -60, "c": 1, "n": "Гиемпсал II", "ne": "Hiempsal II", "t": "царь", "te": "King", "s": "Нумидийское царство (восточное)", "se": "Kingdom of Numidia (eastern)"},
+{"y0": -81, "y1": -81, "c": 1, "n": "Гиарб", "ne": "Hiarbas", "t": "узурпатор", "te": "Usurper", "s": "Нумидийское царство (восточное)", "se": "Kingdom of Numidia (eastern)"},
+{"y0": -81, "y1": -46, "c": 1, "n": "Масинисса II", "ne": "Masinissa II", "t": "царь", "te": "King", "s": "Западная Нумидия", "se": "Western Numidia"},
+{"y0": -60, "y1": -46, "n": "Юба I", "ne": "Juba I", "t": "царь", "te": "King", "s": "Нумидийское царство (восточное)", "se": "Kingdom of Numidia (eastern)"},
+{"y0": -44, "y1": -40, "n": "Арабион", "ne": "Arabio", "t": "царь", "te": "King", "s": "Западная Нумидия", "se": "Western Numidia"},
+{"y0": -30, "y1": -25, "c": 1, "n": "Юба II", "ne": "Juba II", "t": "царь (затем царь Мавретании)", "te": "King (later King of Mauretania)", "s": "Нумидийское царство (клиент Рима)", "se": "Kingdom of Numidia (Roman client)"}
+]}

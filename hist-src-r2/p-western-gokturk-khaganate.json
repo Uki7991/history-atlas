@@ -1,0 +1,16 @@
+{"key": "p:Western Gokturk Khaganate", "r": [
+{"y0": 552, "y1": 576, "c": 1, "n": "Истеми", "ne": "Istämi", "t": "ябгу-каган", "te": "Yabgu Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 576, "y1": 603, "c": 1, "n": "Тарду (Датоу)", "ne": "Tardu", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 603, "y1": 611, "c": 1, "n": "Чуло (Хешана)", "ne": "Heshana (Chuluo) Khagan", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 611, "y1": 618, "c": 1, "n": "Шегуй", "ne": "Shekui", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 618, "y1": 628, "n": "Тон-ябгу", "ne": "Tong Yabghu", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 628, "y1": 630, "n": "Кюлюг Сибир", "ne": "Külüg Sibir", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 630, "y1": 632, "c": 1, "n": "Ирбис Боло Шегуй (Сы-ябгу)", "ne": "Irbis Bolun Yabgu", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 633, "y1": 634, "c": 1, "n": "Дулу-каган (Ашина Нишу)", "ne": "Duolu Khagan (Ashina Nishu)", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 634, "y1": 638, "c": 1, "n": "Ишбара Толис", "ne": "Ishbara Tolis", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 638, "y1": 642, "c": 1, "n": "Юкук-шад (Ирбис Дулу)", "ne": "Yukuk Shad (Irbis Dulu)", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 642, "y1": 651, "c": 1, "n": "Ирбис Шегуй", "ne": "Irbis Seguy", "t": "каган", "te": "Khagan", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 651, "y1": 657, "n": "Ашина Хэлу", "ne": "Ashina Helu", "t": "каган (последний независимый)", "te": "Khagan (last independent)", "s": "Западный Тюркский каганат (Ашина)", "se": "Western Turkic Khaganate (Ashina)"},
+{"y0": 657, "y1": 662, "c": 1, "n": "Ашина Мише", "ne": "Ashina Mishe", "t": "каган (вассал Тан)", "te": "Khagan (Tang vassal)", "s": "Западные тюрки под протекторатом Тан", "se": "Western Turks under Tang protectorate"},
+{"y0": 657, "y1": 667, "c": 1, "n": "Ашина Бучжэнь", "ne": "Ashina Buzhen", "t": "каган (вассал Тан)", "te": "Khagan (Tang vassal)", "s": "Западные тюрки под протекторатом Тан", "se": "Western Turks under Tang protectorate"}
+]}

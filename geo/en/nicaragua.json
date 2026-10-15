@@ -1,0 +1,179 @@
+{"a":{
+  "n": "Nicaragua",
+  "sum": "Before AD 1000 the lands of Nicaragua were home to hunters and farmers linked at times with Mesoamerica to the north and at times with the Chibchan peoples to the south. The Pacific plains around the lakes belonged to the cultural area of Greater Nicoya, while the rainforests of the Caribbean coast were occupied by the ancestors of the Mayangna and Rama peoples.",
+  "ev": [
+    {"y": -11000, "yl": "c. 13,000 years ago", "k": "move",
+     "t": "Hunters head south",
+     "d": "The narrow strip of land between Mexico and Colombia was the only overland route by which the first Americans reached South America. Around 13,000 years ago bands of hunters armed with stone spear points passed through what is now Nicaragua. They hunted big game and gathered fruit, moving from one valley to the next along the volcanic mountains.",
+     "p": [-85.95, 12.6], "pl": "Pacific plains",
+     "am": [["#a0522d", [[-90.5, 15.5], [-87.5, 13.8], [-85.9, 12.4], [-84.3, 10.4], [-82.0, 8.9]]]]},
+    {"y": -100, "yl": "c. 2,100 years ago", "k": "life", "x": 1,
+     "t": "The footprints of Acahualinca",
+     "d": "On the shore of Lake Managua a group of more than a dozen people, adults and children, walked across a fresh layer of volcanic mud after an eruption. The mud hardened, and the prints of their bare feet have survived to this day. They were discovered in 1874 in the Acahualinca district of present-day Managua. The tracks all lead in one direction, towards the lake, and the strides are even: apparently the people were walking calmly rather than fleeing the eruption.",
+     "q": "Among the oldest human footprints in Central America, and an open-air museum in the capital.",
+     "p": [-86.29, 12.16], "pl": "Acahualinca (Managua)"},
+    {"y": 300, "yl": "1st millennium BC – 1st millennium AD", "k": "life",
+     "t": "The petroglyphs of Ometepe",
+     "d": "Farmers were already living on Ometepe, an island formed by two volcanoes in the middle of Lake Nicaragua, a thousand years before the Common Era. On its basalt boulders they left hundreds of petroglyphs: spirals, human figures, monkeys and snakes. They made large clay urns for their dead. The island was a sacred place and a hub of canoe traffic across the vast lake.",
+     "p": [-85.6, 11.5], "pl": "Ometepe Island"},
+    {"y": 600, "yl": "c. 500–800", "k": "life",
+     "t": "Forest peoples of the Caribbean coast",
+     "d": "The eastern half of the country, the rainforests and lagoons of the Mosquito Coast, lived differently from the west. It was home to peoples who spoke Chibchan languages related to those of Costa Rica and Panama, the ancestors of the Mayangna (Sumu) and the Rama. They grew cassava and the peach palm (pejibaye), caught fish and turtles in the lagoons, and travelled in dugout canoes along the rivers and the coast.",
+     "p": [-83.68, 12.34], "pl": "Pearl Lagoon"},
+    {"y": 800, "yl": "c. 800", "k": "move", "x": 1,
+     "t": "Greater Nicoya at the crossroads",
+     "d": "By the 8th century Pacific Nicaragua and the Nicoya Peninsula in Costa Rica formed a single cultural area, Greater Nicoya. Local chiefs traded with Mesoamerica and with the south of the isthmus: obsidian, jade and later gold came in, while salt, shells and purple dye made from sea snails went out. In the 9th century Mesoamerican peoples began migrating here from the north and transformed the region.",
+     "p": [-85.9, 11.45], "pl": "Isthmus of Rivas",
+     "am": [["#c0562a", [[-92.5, 16.5], [-89.5, 14.2], [-87.3, 13.0], [-85.9, 11.6]]]]}
+  ]
+},"m":{
+  "n": "Nicaragua",
+  "sum": "Pacific Nicaragua was settled by the Chorotega and the Nicarao, who had come from Mexico and built chiefdoms with markets and cacao money, while the forests of the Caribbean slope belonged to the Chibchan-speaking Matagalpa, Sumu and Rama. There were no states in the European sense: the country was divided among dozens of chiefdoms.",
+  "ev": [
+    {"y": 1000, "yl": "9th–11th centuries", "k": "move",
+     "t": "The Chorotega on the Pacific coast",
+     "d": "Around the 9th century the Chorotega arrived from southern Mexico, from Chiapas and Soconusco. They spoke Mangue, a language of the Oto-Manguean family. They settled the fertile volcanic plains around Lakes Managua and Nicaragua and grew maize, beans and cotton. The Chorotega became part of the Greater Nicoya cultural area, which they shared with northwestern Costa Rica, and were famous for their painted polychrome pottery.",
+     "p": [-86.09, 11.97], "pl": "Masaya",
+     "am": [["#c46a2a", [[-92.3, 14.9], [-90.0, 13.8], [-88.0, 13.2], [-86.5, 12.4]]]]
+    },
+    {"y": 1100, "yl": "c. 800–1200", "k": "life",
+     "t": "The stone idols of Zapatera",
+     "d": "On Zapatera Island in Lake Nicaragua and on neighbouring Ometepe dozens of basalt statues up to two metres tall have survived: a man sits on a pillar, with a jaguar, a crocodile or an eagle on his shoulders or head. Shrines and hundreds of petroglyphs with spirals and human figures have been found nearby. The islands were sacred places to which people from the shore paddled for rituals and burials.",
+     "q": "The Zapatera statues are the chief monument of pre-Hispanic art in Nicaragua.",
+     "p": [-85.82, 11.75], "pl": "Zapatera Island"
+    },
+    {"y": 1250, "yl": "12th–14th centuries", "k": "move", "x": 1,
+     "t": "The arrival of the Nicarao",
+     "d": "In the 13th century the Nicarao came from Central Mexico by way of Soconusco. They spoke Nahuat, a language close to that of the Aztecs. They pushed back the Chorotega and occupied the narrow Isthmus of Rivas between Lake Nicaragua and the Pacific Ocean. According to legend, they left their homeland to escape oppression by their neighbours. The Spanish later named both the lake and the whole country after their chief.",
+     "q": "The name \"Nicaragua\" goes back to the name of a Nicarao chief.",
+     "p": [-85.83, 11.44], "pl": "Isthmus of Rivas",
+     "am": [["#8b4fc8", [[-98.5, 19.0], [-94.5, 16.5], [-92.3, 14.9], [-88.5, 13.3], [-85.9, 11.5]]]]
+    },
+    {"y": 1400, "yl": "14th–15th centuries", "k": "rule", "x": 1,
+     "t": "Chiefdoms and cacao money",
+     "d": "By the 15th century Pacific Nicaragua was divided among Nicarao and Chorotega chiefdoms. A chief ruled together with a council of elders, and villages held markets where cacao beans served as money: according to Spanish records, 100 beans could buy a slave. The Nicarao kept records in books made of deerskin, worshipped gods similar to those of Mexico and performed the rite of the \"flying men\" from a tall pole.",
+     "p": [-85.83, 11.44], "pl": "Rivas"
+    },
+    {"y": 1450, "yl": "15th century", "k": "life",
+     "t": "Peoples of the Caribbean forests",
+     "d": "The central highlands and the rainy Caribbean coast were home to peoples speaking Chibchan languages, related to the inhabitants of Costa Rica and Panama: the Matagalpa, the Sumu (Mayangna), the Rama and the Kukra. They lived in small communities along the rivers, grew cassava and peach palm in forest clearings, caught fish and turtles and travelled in dugout canoes. No large chiefdoms arose here, and these lands long remained beyond Spanish control.",
+     "p": [-84.2, 12.6], "pl": "Caribbean coast",
+     "inv": [{"label": "Forests of the Sumu, Rama and Matagalpa peoples", "ring": [[-85.9, 14.9], [-83.2, 15.0], [-83.4, 11.0], [-84.6, 11.0], [-85.6, 12.5], [-86.2, 13.8]]}]
+    }
+  ]
+},"h":{
+  "n": "Nicaragua",
+  "sum": "The largest country in Central America, lying between the Pacific Ocean and the Caribbean Sea. Its last 500 years include the Spanish conquest and the enslavement and export of Native people, a British protectorate on the Mosquito Coast, the great powers' rivalry over an interoceanic route, US intervention, the Somoza dictatorship and the Sandinista revolution.",
+  "ev": [
+    {"y": 1502.7, "yl": "1502", "k": "move",
+     "t": "Columbus off the Mosquito Coast",
+     "d": "Around 1500 the Pacific part of the country was inhabited by the Nicarao (who spoke a Nahua language related to Aztec) and the Chorotega, living in large settlements by Lakes Nicaragua and Managua; the humid Caribbean coast was home to the Miskito, Sumu and Rama. In September 1502, on his fourth voyage, Christopher Columbus sailed along the Caribbean shore and rounded a cape he named Gracias a Dios (\"Thanks be to God\").",
+     "p": [-83.15, 14.99], "pl": "Cape Gracias a Dios",
+     "am": [["#d9a72a", [[-85.9, 16.0], [-84.3, 15.9], [-83.15, 15.0], [-83.3, 12.5], [-83.6, 10.9]]]]
+    },
+    {"y": 1524.3, "yl": "1524", "k": "move", "x": 1,
+     "t": "The founding of Granada and León",
+     "d": "As early as 1522 an expedition led by Gil González Dávila met the chief Nicarao, whose name, according to tradition, gave the country its name. In 1524 Francisco Hernández de Córdoba, sent from Panama by Governor Pedrarias Dávila, founded the towns of Granada and León on the shores of the lakes. Pedrarias soon had him executed for acting on his own and became the first governor of Nicaragua himself.",
+     "q": "For three centuries Granada and León were the country's rival centres, conservative and liberal.",
+     "p": [-85.96, 11.93], "pl": "Granada",
+     "am": [["#d9a72a", [[-79.52, 8.9], [-80.4, 7.2], [-83.5, 7.8], [-85.9, 9.9], [-85.96, 11.9]]]]
+    },
+    {"y": 1530, "yl": "1527–1550", "k": "move", "x": 1,
+     "t": "The slave trade in Native people",
+     "d": "Nicaragua turned out to have little gold, and the colony's main \"commodity\" became the Native people themselves. Thousands were shipped from the Pacific port of Realejo to Panama and to newly conquered Peru. Historians estimate that between 200,000 and 500,000 people were carried off within two or three decades; together with epidemics, this reduced the population of Pacific Nicaragua many times over.",
+     "q": "One of the greatest population catastrophes of colonial America.",
+     "p": [-87.17, 12.54], "pl": "Realejo",
+     "am": [["#7a4a2a", [[-87.17, 12.5], [-85.0, 6.0], [-81.5, -3.0], [-77.2, -12.0]]], ["#7a4a2a", [[-87.17, 12.5], [-83.0, 8.5], [-79.6, 8.9]]]]
+    },
+    {"y": 1610.1, "yl": "1610", "k": "life",
+     "t": "The fall of León Viejo",
+     "d": "León, the first capital of the province, stood at the foot of the Momotombo volcano on the shore of Lake Managua. In 1610, after strong earthquakes and eruptions, its inhabitants abandoned the town and moved it 30 km to the west, to the site of present-day León. The ruins of the old town, buried under ash, were excavated only in 1967; today they are a UNESCO World Heritage Site.",
+     "p": [-86.62, 12.40], "pl": "León Viejo",
+     "am": [["#3c5aa8", [[-86.62, 12.4], [-86.75, 12.42], [-86.88, 12.43]]]]
+    },
+    {"y": 1687, "yl": "17th–18th centuries", "k": "rule",
+     "t": "The Miskito Kingdom",
+     "d": "The Spanish never managed to settle the Caribbean coast. Here the Miskito people, who had intermixed with runaway Africans, formed an alliance with the English of Jamaica: the English supplied them with muskets, and Miskito \"kings\" were crowned in Jamaica. The Miskito raided Spanish settlements and captured Native people to sell as slaves. From the 1740s Britain declared the Mosquito Coast its protectorate, centred on Bluefields.",
+     "p": [-83.77, 12.01], "pl": "Bluefields",
+     "am": [["#c4302b", [[-76.8, 17.9], [-79.5, 16.5], [-82.5, 14.0], [-83.6, 12.1]]]],
+     "inv": [{"label": "Mosquito Coast, British protectorate", "ring": [[-83.2, 15.0], [-84.6, 14.9], [-84.9, 13.0], [-84.4, 11.1], [-83.6, 10.9], [-83.4, 12.5]]}]
+    },
+    {"y": 1780.3, "yl": "1780", "k": "battle",
+     "t": "Nelson's San Juan expedition",
+     "d": "The San Juan River, which flows from Lake Nicaragua into the Caribbean Sea, was the key to the country; in 1675 the Spanish built the fortress of El Castillo on it. In 1762 it was defended against the British by 19-year-old Rafaela Herrera. In 1780 British forces from Jamaica, among them the young captain Horatio Nelson, took the fortress, but tropical diseases killed some 2,500 men and they were forced to withdraw.",
+     "p": [-84.40, 11.02], "pl": "El Castillo",
+     "am": [["#c4302b", [[-76.8, 17.9], [-80.0, 14.0], [-83.4, 11.2], [-83.7, 10.92], [-84.4, 11.02]]]]
+    },
+    {"y": 1838.3, "yl": "1821–1838", "k": "rule",
+     "t": "Independence",
+     "d": "On 15 September 1821 Central America declared independence from Spain, briefly joined Iturbide's Mexican Empire and in 1823 formed the United Provinces of Central America. The federation was torn apart by wars between liberals and conservatives. On 30 April 1838 Nicaragua left it and became an independent republic; the feud between León and Granada continued, and in 1852 Managua became the capital as a compromise.",
+     "p": [-86.27, 12.13], "pl": "Managua"
+    },
+    {"y": 1851, "yl": "1849–1856", "k": "move",
+     "t": "The Gold Rush transit",
+     "d": "The discovery of gold in California made Nicaragua a shortcut from New York to San Francisco. Cornelius Vanderbilt's company carried passengers by steamboat up the San Juan River and across Lake Nicaragua, then 20 km by stagecoach to the port of San Juan del Sur. Within a few years tens of thousands of gold seekers passed through, and the United States and Britain competed over a future canal.",
+     "q": "Since those years the idea of a Nicaraguan canal has never left the country.",
+     "p": [-85.87, 11.25], "pl": "San Juan del Sur",
+     "am": [["#6a3fb0", [[-83.7, 10.92], [-84.4, 11.02], [-84.9, 11.15], [-85.6, 11.4], [-85.87, 11.25]]]]
+    },
+    {"y": 1856.7, "yl": "1855–1857", "k": "battle", "x": 1,
+     "t": "William Walker and the National War",
+     "d": "In 1855 the liberals of León invited the American adventurer William Walker and his band of mercenaries. He seized Granada, proclaimed himself president in 1856, restored slavery and introduced English as an official language. All the countries of Central America united against him. On 14 September 1856 Nicaraguans defeated his force at the San Jacinto hacienda; as he retreated, Walker burned Granada. In May 1857 he surrendered.",
+     "q": "For Nicaraguans the victory over Walker became a symbol of national unity.",
+     "p": [-86.13, 12.25], "pl": "San Jacinto",
+     "am": [["#6a3fb0", [[-122.4, 37.8], [-112.0, 22.0], [-95.0, 13.0], [-87.2, 12.4]]], ["#1b8a9a", [[-84.09, 9.93], [-85.0, 10.5], [-85.62, 10.84], [-85.83, 11.44]]]]
+    },
+    {"y": 1894.1, "yl": "1893–1909", "k": "rule",
+     "t": "Santos Zelaya and the Mosquitia",
+     "d": "The liberal president José Santos Zelaya built railways and schools, separated church and state and encouraged coffee plantations. In 1894 his troops occupied Bluefields, and the Mosquito Coast, which had remained autonomous after the British withdrew in 1860, was finally incorporated into Nicaragua. Zelaya's independent course and his canal negotiations with Japan and Germany alarmed the United States, and in 1909 he was overthrown.",
+     "p": [-83.77, 12.01], "pl": "Bluefields",
+     "am": [["#3c5aa8", [[-86.27, 12.13], [-85.3, 12.3], [-84.3, 12.1], [-83.77, 12.01]]]]
+    },
+    {"y": 1912.6, "yl": "1912–1933", "k": "battle",
+     "t": "The US occupation",
+     "d": "In August 1912 US Marines landed in Nicaragua to protect the conservative government of Adolfo Díaz. Apart from a short break in 1925–1926, they remained in the country until 1933, controlling its customs and finances. The Bryan–Chamorro Treaty of 1914 gave the United States the exclusive right to build a canal across Nicaragua, so that no one could build a rival to the Panama Canal.",
+     "p": [-87.17, 12.48], "pl": "Corinto",
+     "am": [["#6a3fb0", [[-79.6, 8.9], [-82.0, 7.5], [-86.0, 10.5], [-87.17, 12.48]]]]
+    },
+    {"y": 1927.5, "yl": "1927–1934", "k": "battle", "x": 1,
+     "t": "Sandino's war",
+     "d": "The liberal general Augusto César Sandino refused to lay down his arms and began a guerrilla war against the US Marines in the mountains of Segovia. At the Battle of Ocotal on 16 July 1927 the Americans were among the first to use dive bombers against insurgents. Sandino achieved the American withdrawal in 1933, but on 21 February 1934 he was murdered on the orders of Anastasio Somoza, commander of the National Guard.",
+     "q": "Sandino's name later gave the Sandinista movement its name.",
+     "p": [-86.48, 13.63], "pl": "Ocotal"
+    },
+    {"y": 1937, "yl": "1937–1979", "k": "rule",
+     "t": "The Somoza dynasty",
+     "d": "In 1937 Anastasio Somoza García became president and turned the country into a family estate: he owned plantations, factories and an airline. In 1956 he was shot in León by the poet Rigoberto López Pérez, but power passed to his sons, first Luis and then Anastasio Somoza Debayle. The regime rested on the National Guard at home and on the support of the United States abroad.",
+     "p": [-86.88, 12.43], "pl": "León"
+    },
+    {"y": 1972.98, "yl": "23 December 1972", "k": "turn",
+     "t": "The Managua earthquake",
+     "d": "On the night of 23 December 1972 an earthquake destroyed the centre of Managua; about 10,000 people died and hundreds of thousands were left homeless. Much of the international aid was embezzled by Somoza and his circle, and the city centre was never rebuilt. This angered even the business elite and won new supporters for the Sandinista National Liberation Front (FSLN).",
+     "p": [-86.27, 12.15], "pl": "Managua"
+    },
+    {"y": 1979.55, "yl": "19 July 1979", "k": "turn", "x": 1,
+     "t": "The Sandinista revolution",
+     "d": "The murder of the opposition journalist Pedro Joaquín Chamorro in January 1978 sparked a general strike and uprisings in the cities. The FSLN went on the offensive from the south, from the Costa Rican border, and from the north. On 17 July 1979 Somoza fled to Miami, and on 19 July the guerrillas entered Managua. The new government carried out a land reform and a literacy campaign; Daniel Ortega became its leader.",
+     "q": "The last victorious armed revolution in 20th-century Latin America.",
+     "p": [-86.27, 12.13], "pl": "Managua",
+     "am": [["#3c5aa8", [[-85.65, 11.05], [-85.83, 11.44], [-86.1, 11.97], [-86.27, 12.13]]], ["#3c5aa8", [[-86.48, 13.63], [-86.4, 12.9], [-86.27, 12.13]]]]
+    },
+    {"y": 1982, "yl": "1981–1990", "k": "battle", "x": 1,
+     "t": "The Contra War",
+     "d": "The Reagan administration began funding and arming the Contras, bands of former guardsmen and discontented peasants operating from bases in Honduras and Costa Rica; some of the Miskito joined them. The CIA mined Nicaraguan harbours, for which the International Court of Justice ruled in 1986 that the United States had violated international law. The Iran–Contra affair exposed the illegal financing of the war. About 30,000 people were killed.",
+     "p": [-86.0, 13.5], "pl": "Northern Nicaragua",
+     "am": [["#8a2b6e", [[-86.5, 14.3], [-86.2, 13.6], [-85.6, 13.0]]], ["#8a2b6e", [[-84.4, 15.0], [-84.0, 14.0]]]]
+    },
+    {"y": 1990.15, "yl": "25 February 1990", "k": "rule",
+     "t": "The election of Violeta Chamorro",
+     "d": "The Esquipulas peace process made free elections possible. On 25 February 1990 the Sandinistas unexpectedly lost: Violeta Barrios de Chamorro, widow of the murdered journalist and head of an opposition coalition, became president. Ortega accepted defeat, the Contras disarmed and the army was cut several times over. The country, ruined by war and inflation, moved to a market economy.",
+     "p": [-86.27, 12.13], "pl": "Managua"
+    },
+    {"y": 2018.3, "yl": "2007–2024", "k": "turn",
+     "t": "Ortega's return and the 2018 protests",
+     "d": "In 2007 Daniel Ortega returned to power and later abolished presidential term limits; his wife Rosario Murillo became vice-president and, from 2025, co-president. In April 2018 protests against a pension reform were crushed, and more than 300 people were killed. Before the 2021 election opposition candidates were arrested; in 2023, 222 political prisoners were expelled to the United States and stripped of their citizenship.",
+     "p": [-86.27, 12.13], "pl": "Managua",
+     "am": [["#555555", [[-86.27, 12.13], [-85.4, 11.2], [-84.1, 9.95]]]]
+    }
+  ]
+}}

@@ -1,0 +1,203 @@
+{"a":{
+  "n": "Cuba",
+  "sum": "Before AD 1000 Cuba was inhabited by the descendants of ancient seafaring hunters and gatherers who had arrived about 6,000 years earlier, the ancestors of the peoples the Spanish would call the Guanahatabey and the Ciboney. By the end of the 1st millennium AD the first potters and farmers, linked with neighbouring Hispaniola, had appeared in the east of the island.",
+  "ev": [
+    {"y": -4000, "yl": "c. 4000 BC", "k": "move", "x": 1,
+     "t": "The first people in Cuba",
+     "d": "About 6,000 years ago the first people sailed to Cuba. Most likely they came from the Yucatán Peninsula or the coast of Belize, crossing the Yucatán Channel, some 200 km wide, by canoe. One of the oldest sites is the Levisa rock shelter in the east of the island. The newcomers made long, blade-like flakes of flint, hunted, fished and gathered shellfish.",
+     "q": "One of the first sea-borne settlements of the Americas: people deliberately sailed towards a distant land beyond the horizon.",
+     "p": [-75.6, 20.7], "pl": "Levisa",
+     "am": [["#a0522d", [[-87.8, 18.0], [-86.8, 21.0], [-85.6, 21.8], [-82.0, 22.3], [-78.0, 21.6], [-75.6, 20.8]]]]},
+    {"y": -2400, "yl": "3rd millennium BC", "k": "turn",
+     "t": "The disappearance of the sloths",
+     "d": "Before humans arrived, Cuba was home to ground sloths, from small species to the bear-sized Megalocnus, as well as giant owls and crocodiles. Within one or two millennia of the arrival of humans the large sloths had vanished: their latest bones date to roughly the 4th–3rd millennia BC. They were probably wiped out by hunters, with changes in the environment doing the rest.",
+     "p": [-79.9, 22.3], "pl": "Central Cuba"},
+    {"y": -1000, "yl": "2nd millennium BC – 1st millennium AD", "k": "life",
+     "t": "Gatherers of the sea",
+     "d": "For thousands of years the people of Cuba lived without farming. They roamed along the coasts and rivers, lived in caves and rock shelters and ate shellfish, fish, turtles, hutias and birds. From large conch shells they made vessels, chisels and axes, and from stone, grinders and balls. Sites with huge shell heaps are found from Cape San Antonio to Guantánamo.",
+     "p": [-77.9, 21.4], "pl": "Coast of Cuba"},
+    {"y": 500, "yl": "1st millennium AD", "k": "life",
+     "t": "The Punta del Este cave",
+     "d": "On the Isla de la Juventud (Isle of Pines), south of Cuba, ancient gatherers painted the ceiling of the Punta del Este cave with red and black concentric circles, more than two hundred of them. According to one theory, this is an ancient calendar, with images of the sun, the moon and the changing seasons tied to the light falling into the cave through openings in its roof. The exact age of the paintings is unknown.",
+     "p": [-82.55, 21.57], "pl": "Punta del Este (Isla de la Juventud)"},
+    {"y": 850, "yl": "9th–10th centuries", "k": "move",
+     "t": "The first potters of the east",
+     "d": "By the 9th–10th centuries the first communities able to make clay vessels had appeared in eastern Cuba, in the Mayarí area. Some archaeologists believe they were local gatherers who learned pottery from their neighbours on Hispaniola; others think they were the first migrants from there. Soon cassava-growing farmers would also be paddling across the Windward Passage to Cuba.",
+     "p": [-75.68, 20.66], "pl": "Mayarí",
+     "am": [["#2a9aa8", [[-72.6, 19.9], [-73.6, 20.0], [-74.6, 20.3], [-75.6, 20.6]]]]}
+  ]
+},"m":{
+  "n": "Cuba",
+  "sum": "Western Cuba was inhabited by the Guanahatabey, ancient hunters and gatherers, while the centre and east belonged to Taíno farmers who had migrated from Hispaniola and lived under the rule of caciques. There were no states on the island: it was divided among some thirty chiefdoms (cacicazgos).",
+  "ev": [
+    {"y": 1000, "yl": "10th–11th centuries", "k": "life",
+     "t": "The Guanahatabey, the oldest inhabitants",
+     "d": "The oldest inhabitants of Cuba were descendants of the people who had sailed to the island several thousand years earlier. By around 1000 their groups, whom the Spanish later called the Guanahatabey and the Ciboney, lived in the west of the island and on the small southern islands. They knew neither farming nor pottery; they gathered shellfish, fished, made tools of shell and stone and often lived in caves.",
+     "p": [-84.6, 21.9], "pl": "Guanahacabibes Peninsula"
+    },
+    {"y": 1200, "yl": "11th–13th centuries", "k": "move", "x": 1,
+     "t": "Farmers arrive from Hispaniola",
+     "d": "Across the Windward Passage, about 80 km wide, farmers speaking Arawakan languages, the ancestors of the Taíno, migrated to eastern Cuba. They brought with them cassava, pottery and a village way of life. Gradually the farmers advanced westwards into the centre of the island, pushing back and partly absorbing the ancient gatherers. Their ties with their kin on Hispaniola continued until the Spanish arrived.",
+     "p": [-74.5, 20.2], "pl": "Windward Passage",
+     "am": [["#2a9a9a", [[-72.9, 19.8], [-74.0, 20.0], [-75.2, 20.3], [-76.6, 20.6], [-78.5, 21.6]]]]
+    },
+    {"y": 1350, "yl": "13th–15th centuries", "k": "life",
+     "t": "Conucos, cassava and tobacco",
+     "d": "The Taíno grew cassava on raised mounds called conucos and baked the poisonous tubers into flat cassava bread (casabe) that kept for months. They also planted sweet potatoes, maize, cotton and tobacco. They lived in villages of round huts (bohíos) around a plaza where they played ball and performed ritual dances called areítos. They slept in hammocks and travelled in canoes hollowed out of a single trunk, holding dozens of paddlers.",
+     "q": "The words \"hammock\", \"canoe\", \"tobacco\" and \"hurricane\" entered European languages from Taíno.",
+     "p": [-76.25, 20.89], "pl": "Holguín"
+    },
+    {"y": 1450, "yl": "15th century", "k": "rule",
+     "t": "The chiefdoms of eastern Cuba",
+     "d": "By the second half of the 15th century Cuba was divided into dozens of chiefdoms: Baracoa, Maisí, Bayamo, Maniabón, Camagüey and others. A cacique ruled together with the nobility (nitaínos) and priests (behiques). The largest settlement was in the area of present-day Banes: at the Chorro de Maíta cemetery archaeologists found more than a hundred burials, some with ornaments of guanín, an alloy of gold and copper.",
+     "p": [-75.72, 20.96], "pl": "Banes"
+    },
+    {"y": 1494.45, "yl": "April–September 1494", "k": "move", "x": 1,
+     "t": "Columbus off the south coast of Cuba",
+     "d": "On his second voyage Columbus sailed with three ships along the south coast of Cuba, discovering Jamaica and the Isle of Pines (Isla de la Juventud) on the way. A maze of shoals and islets exhausted the crews. Having passed the Gulf of Batabanó, near the western part of the island on 12 June 1494, the admiral made his sailors swear on oath that Cuba was not an island but the mainland of Asia, and turned back.",
+     "q": "Until the end of his life Columbus believed he had found a route to Asia.",
+     "p": [-83.75, 22.05], "pl": "Cortés Bay"
+     ,"am": [["#d9a72a", [[-74.4, 19.9], [-77.0, 19.8], [-78.5, 20.6], [-80.5, 21.7], [-82.5, 22.1], [-83.3, 21.9]]]]
+    }
+  ]
+},"h":{
+  "n": "Cuba",
+  "sum": "The largest island in the Caribbean, for almost four centuries the \"pearl\" of the Spanish Crown and the hub of its fleets. Sugar and slavery, a long struggle for independence, dependence on the United States and then Fidel Castro's revolution turned Cuba into a socialist state off the coast of America, placed at the centre of the Cold War.",
+  "ev": [
+    {"y": 1492.82, "yl": "28 October 1492", "k": "move",
+     "t": "Columbus off the coast of Cuba",
+     "d": "The island was inhabited by the Taíno, farmers who grew cassava and tobacco and lived in villages ruled by caciques; in the west lived the older Guanahatabey tribes. On 28 October 1492 Columbus landed on the northeastern coast, in Bariay Bay, and decided that he had reached Asia. His companions saw for the first time how the Native people smoked rolled tobacco leaves. In 1508 Sebastián de Ocampo sailed around Cuba and proved that it was an island.",
+     "p": [-75.78, 21.07], "pl": "Bariay Bay",
+     "am": [["#d9a72a", [[-74.5, 24.0], [-75.3, 22.8], [-75.78, 21.1]]]]
+    },
+    {"y": 1511.5, "yl": "1511–1514", "k": "battle", "x": 1,
+     "t": "The conquest of Cuba",
+     "d": "In 1511 Diego Velázquez crossed from Hispaniola with 300 Spaniards and founded Baracoa, the first town on the island. Resistance was led by the cacique Hatuey, who had fled from Hispaniola; in 1512 he was captured and burned at the stake. The troops of Pánfilo de Narváez massacred entire villages, as Bartolomé de las Casas, who took part in the campaign, described with horror. By 1514 the first seven towns had been founded, including Santiago and Trinidad.",
+     "q": "Hatuey is regarded as the first hero of Cuban history.",
+     "p": [-74.50, 20.35], "pl": "Baracoa",
+     "am": [["#d9a72a", [[-73.75, 18.25], [-73.5, 19.6], [-74.1, 20.2], [-74.5, 20.35]]], ["#d9a72a", [[-74.5, 20.35], [-75.8, 20.0], [-78.5, 21.2], [-80.0, 21.8]]]]
+    },
+    {"y": 1519.1, "yl": "1519", "k": "move",
+     "t": "Havana and Cortés's expedition",
+     "d": "Around 1519 the town of San Cristóbal de La Habana was moved to the north coast beside a convenient deep bay. In February of that year Hernán Cortés set sail from Cuba with 11 ships and about 500 men, a force that went on to conquer the Aztec Empire. Spaniards left the island in large numbers for the riches of Mexico and Peru; Cuba's population fell, and the Taíno almost disappeared through disease and forced labour.",
+     "p": [-82.36, 23.13], "pl": "Havana",
+     "am": [["#d9a72a", [[-84.95, 21.85], [-86.95, 20.42], [-91.0, 21.5], [-96.13, 19.2]]]]
+    },
+    {"y": 1561, "yl": "1561–1630", "k": "life",
+     "t": "Havana, assembly point of the fleets",
+     "d": "From 1561 all Spanish ships carrying silver from Mexico and Peru gathered in Havana to sail together through the Florida Straits to Seville. The city grew rich on supplying the fleets and on shipbuilding; in 1607 it became the island's capital. Against pirates and rivals the mighty fortresses of La Fuerza, El Morro and La Punta were built, turning Havana into the \"key to the New World\".",
+     "q": "Havana's coat of arms still shows a key and three fortress towers.",
+     "p": [-82.36, 23.15], "pl": "El Morro fortress, Havana",
+     "am": [["#d9a72a", [[-82.36, 23.2], [-79.8, 25.5], [-70.0, 32.0], [-40.0, 38.0], [-9.5, 37.0], [-6.3, 36.8]]]]
+    },
+    {"y": 1628.7, "yl": "September 1628", "k": "battle",
+     "t": "Piet Hein in Matanzas Bay",
+     "d": "In September 1628 the Dutch admiral Piet Hein, serving the West India Company, intercepted the Spanish silver fleet off the north coast of Cuba and drove it into Matanzas Bay. The Spanish surrendered almost without a fight. The booty, some 11 million guilders in silver, gold, indigo and cochineal, allowed the company to pay its shareholders a 50% dividend and to finance the Netherlands' war against Spain.",
+     "p": [-81.58, 23.05], "pl": "Matanzas Bay",
+     "am": [["#e07b2a", [[-70.0, 21.0], [-78.0, 23.8], [-81.58, 23.1]]]]
+    },
+    {"y": 1762.6, "yl": "June–August 1762", "k": "battle", "x": 1,
+     "t": "The British take Havana",
+     "d": "During the Seven Years' War a British fleet of more than 50 warships and 150 troop transports sailed through the Old Bahama Channel and in June 1762 laid siege to Havana. After a two-month siege and the blowing up of the walls of El Morro, the city surrendered on 13 August. During the 11 months of occupation hundreds of merchant ships and thousands of slaves arrived in the port. In 1763 Spain got Havana back, ceding Florida to Britain.",
+     "q": "The brief occupation opened Cuba's eyes to the benefits of free trade.",
+     "p": [-82.36, 23.15], "pl": "Havana",
+     "am": [["#c4302b", [[-61.0, 14.6], [-68.0, 19.5], [-74.0, 21.8], [-78.0, 22.8], [-82.3, 23.2]]]]
+    },
+    {"y": 1800, "yl": "1790–1867", "k": "move", "x": 1,
+     "t": "Sugar and the slave trade",
+     "d": "After the slave revolt in Haiti (1791) Cuba took the place of Saint-Domingue as the world's leading supplier of sugar. Plantations and steam-powered sugar mills spread around Matanzas and Trinidad, and the slave trade continued even after Spain banned it in 1820. In all, about 780,000 Africans were brought to Cuba, more than to the United States; the last slave ship arrived in 1867.",
+     "q": "Afro-Cuban culture, including the Santería religion, rumba and son, was born of this forced migration.",
+     "p": [-81.10, 22.95], "pl": "Matanzas sugar plain",
+     "am": [["#7a4a2a", [[2.4, 6.3], [-10.0, 3.0], [-35.0, 8.0], [-60.0, 16.0], [-75.0, 20.5], [-81.0, 23.0]]], ["#7a4a2a", [[12.3, -6.0], [-5.0, -5.0], [-35.0, 5.0], [-62.0, 16.0], [-74.5, 20.0], [-80.0, 22.0]]]]
+    },
+    {"y": 1837.88, "yl": "19 November 1837", "k": "life",
+     "t": "The first railway",
+     "d": "On 19 November 1837 the Havana–Bejucal railway, about 27 km long and built to carry sugar, opened to traffic. It was the first railway in Latin America and in all of Spain's possessions, 11 years earlier than in Spain itself. Soon rails linked the plantations with the ports, and Cuba became one of the most technologically advanced sugar-producing countries.",
+     "p": [-82.39, 22.93], "pl": "Bejucal",
+     "am": [["#3c5aa8", [[-82.36, 23.13], [-82.38, 23.03], [-82.39, 22.93]]]]
+    },
+    {"y": 1847.5, "yl": "1847–1874", "k": "move",
+     "t": "Chinese coolies",
+     "d": "When the British navy began intercepting slave ships, planters started importing indentured labourers from China. From 1847 to 1874 about 125,000 Chinese were brought to Cuba from Macau and Amoy; many died on the voyage, and on the plantations their condition differed little from slavery. An investigation by a Chinese commission in 1874 put an end to this flow. The descendants of the coolies created Havana's Chinatown.",
+     "p": [-82.36, 23.14], "pl": "Havana",
+     "am": [["#c06a1a", [[113.55, 22.2], [105.0, -6.5], [60.0, -35.0], [18.5, -36.0], [-20.0, 0.0], [-75.0, 20.5]]]]
+    },
+    {"y": 1868.78, "yl": "10 October 1868", "k": "battle", "x": 1,
+     "t": "The Ten Years' War",
+     "d": "On 10 October 1868 the planter Carlos Manuel de Céspedes freed the slaves on his estate of La Demajagua and called for independence (the \"Cry of Yara\"). Thus began the Ten Years' War, in which the generals Máximo Gómez and Antonio Maceo won fame. The rebels controlled the east but could not carry the war to the west. The Pact of Zanjón in 1878 brought an amnesty, and slavery was finally abolished in 1886.",
+     "p": [-77.15, 20.29], "pl": "La Demajagua",
+     "q": "10 October is a national holiday in Cuba, marking the start of the struggle for independence."
+    },
+    {"y": 1895.15, "yl": "1895–1898", "k": "battle", "x": 1,
+     "t": "The War of Independence and José Martí",
+     "d": "The poet and journalist José Martí, who had founded the Cuban Revolutionary Party in exile, launched a new war on 24 February 1895. He himself was killed in his very first battle, at Dos Ríos on 19 May. Maceo and Gómez marched from the east to the west of the island, burning plantations. In response the Spanish general Valeriano Weyler herded peasants into \"reconcentration\" camps, where tens of thousands died.",
+     "p": [-76.11, 20.28], "pl": "Dos Ríos",
+     "am": [["#3c5aa8", [[-76.0, 20.3], [-78.0, 21.5], [-80.0, 22.2], [-82.3, 22.8], [-84.29, 22.29]]]]
+    },
+    {"y": 1898.5, "yl": "1898", "k": "battle",
+     "t": "The Spanish–American War",
+     "d": "On 15 February 1898 the American battleship Maine exploded in Havana harbour, and the United States declared war on Spain. American troops landed near Santiago, took San Juan Hill on 1 July, and on 3 July the Spanish squadron was destroyed as it tried to break out of the bay. Spain capitulated; under the Treaty of Paris it gave up Cuba, which passed under temporary US administration.",
+     "p": [-75.82, 20.02], "pl": "Santiago de Cuba",
+     "am": [["#6a3fb0", [[-82.5, 27.6], [-80.5, 24.5], [-77.0, 23.0], [-74.3, 20.3], [-75.63, 19.9]]]]
+    },
+    {"y": 1902.38, "yl": "20 May 1902", "k": "rule",
+     "t": "A republic under US tutelage",
+     "d": "On 20 May 1902 the Republic of Cuba was proclaimed, but its constitution included the Platt Amendment, which gave the United States the right to intervene in Cuba's internal affairs and to lease naval bases. In 1903 the United States obtained Guantánamo Bay, which it holds to this day. American capital bought up the sugar mills, and US Marines landed on the island in 1906–1909, 1912 and 1917.",
+     "p": [-75.13, 19.91], "pl": "Guantánamo",
+     "inv": [{"label": "US base at Guantánamo", "ring": [[-75.25, 19.97], [-75.08, 19.97], [-75.08, 19.88], [-75.25, 19.88]]}]
+    },
+    {"y": 1933.68, "yl": "1933", "k": "turn",
+     "t": "The Revolution of 1933",
+     "d": "The world depression brought down sugar prices, and President Gerardo Machado ruled by terror. In August 1933 a general strike forced him to flee. On 4 September the \"Sergeants' Revolt\" led by Fulgencio Batista brought to power the reformist government of Ramón Grau San Martín, which Batista soon overthrew. In 1934 the United States repealed the Platt Amendment, and for a quarter of a century Batista was the dominant force in the country.",
+     "p": [-82.38, 23.13], "pl": "Havana"
+    },
+    {"y": 1953.57, "yl": "26 July 1953", "k": "battle",
+     "t": "The attack on the Moncada Barracks",
+     "d": "On 10 March 1952 Batista staged a military coup and cancelled the elections. On 26 July 1953 a young lawyer, Fidel Castro, and 160 comrades attacked the Moncada Barracks in Santiago. The assault failed, and many of the prisoners were killed. At his trial Castro delivered the speech \"History Will Absolve Me\" and was sentenced to 15 years, but in 1955 he was amnestied and left for Mexico.",
+     "q": "The date of the attack gave its name to the \"26th of July Movement\".",
+     "p": [-75.82, 20.03], "pl": "Moncada Barracks, Santiago de Cuba"
+    },
+    {"y": 1956.92, "yl": "2 December 1956", "k": "move",
+     "t": "The landing of the Granma",
+     "d": "On 25 November 1956, 82 rebels, among them Fidel and Raúl Castro and the Argentine Ernesto \"Che\" Guevara, set out from the Mexican port of Tuxpan aboard the overloaded yacht Granma. On 2 December they landed at Las Coloradas, fell into an ambush, and only about twenty men reached the Sierra Maestra mountains. From there, over two years, the guerrillas waged a war supported by an urban underground.",
+     "p": [-77.68, 19.88], "pl": "Las Coloradas",
+     "am": [["#3c5aa8", [[-97.4, 20.95], [-91.0, 22.5], [-86.0, 21.7], [-84.5, 21.0], [-80.0, 19.6], [-77.7, 19.88]]]]
+    },
+    {"y": 1959, "yl": "1 January 1959", "k": "turn", "x": 1,
+     "t": "The victory of the revolution",
+     "d": "At the end of 1958 Che Guevara's column took Santa Clara, and on the night of 1 January 1959 Batista fled. Fidel Castro became head of the government. The agrarian reform of 1959 and the nationalisation of American companies in 1960 led to a break with the United States and closer ties with the USSR. In 1961 a mass literacy campaign was carried out, and hundreds of thousands of Cubans emigrated to Miami.",
+     "p": [-79.96, 22.41], "pl": "Santa Clara",
+     "am": [["#3c5aa8", [[-76.6, 20.1], [-77.9, 21.4], [-79.0, 21.9], [-79.96, 22.41], [-82.36, 23.13]]]]
+    },
+    {"y": 1961.29, "yl": "17–19 April 1961", "k": "battle",
+     "t": "The Bay of Pigs",
+     "d": "On 17 April 1961 about 1,400 Cuban exiles trained by the CIA, having sailed from Puerto Cabezas in Nicaragua, landed in the Bay of Pigs (Bahía de Cochinos) at Playa Girón. President Kennedy refused to give them air cover, and within three days the landing force was crushed. The victory strengthened the power of Castro, who soon declared the revolution socialist.",
+     "p": [-81.03, 22.07], "pl": "Playa Girón",
+     "am": [["#6a3fb0", [[-83.38, 14.03], [-82.8, 17.0], [-81.4, 20.5], [-81.03, 22.0]]]]
+    },
+    {"y": 1962.8, "yl": "October 1962", "k": "turn", "x": 1,
+     "t": "The Cuban Missile Crisis",
+     "d": "In the summer of 1962, in Operation Anadyr, the USSR secretly moved about 40,000 troops and medium-range missiles to Cuba. On 14 October an American reconnaissance plane photographed launch sites near San Cristóbal. Kennedy announced a naval blockade, and for 13 days the world stood on the brink of nuclear war. On 28 October Khrushchev agreed to remove the missiles in exchange for a guarantee not to invade Cuba and the secret withdrawal of American missiles from Turkey.",
+     "q": "The most dangerous moment of the Cold War.",
+     "p": [-83.05, 22.71], "pl": "San Cristóbal",
+     "am": [["#b0303f", [[33.4, 69.1], [15.0, 71.5], [-5.0, 62.0], [-30.0, 45.0], [-65.0, 27.0], [-82.3, 23.2]]]]
+    },
+    {"y": 1980.4, "yl": "April–October 1980", "k": "move",
+     "t": "The Mariel boatlift",
+     "d": "In the spring of 1980 thousands of Cubans took refuge in the Peruvian embassy, and Castro allowed anyone who wished to leave through the port of Mariel. Within six months about 125,000 people crossed to Key West in boats sent by relatives in Florida. It was the largest wave of emigration, and the Cuban diaspora in Miami became an influential force in US politics.",
+     "p": [-82.75, 23.02], "pl": "Mariel",
+     "am": [["#3c5aa8", [[-82.75, 23.1], [-82.2, 24.0], [-81.78, 24.55]]]]
+    },
+    {"y": 1991.5, "yl": "1991–2000s", "k": "turn",
+     "t": "The \"Special Period\"",
+     "d": "The collapse of the USSR deprived Cuba of cheap oil, subsidies and 80% of its foreign trade; the economy shrank by more than a third. The \"Special Period in Time of Peace\" began: rolling blackouts, food shortages, bicycles instead of cars. In the summer of 1994 more than 30,000 balseros fled to the United States on rafts. The authorities legalised the dollar, small private businesses and foreign tourism; from 2000 aid came from Venezuela.",
+     "p": [-82.37, 23.13], "pl": "Havana",
+     "am": [["#3c5aa8", [[-82.36, 23.2], [-81.9, 24.0], [-81.4, 25.0]]]]
+    },
+    {"y": 2014.96, "yl": "2014–2024", "k": "rule",
+     "t": "A thaw and a new crisis",
+     "d": "In 2008 Fidel Castro handed power to his brother Raúl. On 17 December 2014 Cuba and the United States announced the restoration of relations; embassies reopened in 2015, and in 2016 Barack Obama visited Havana; Fidel died that same year. In 2018 Miguel Díaz-Canel became president. The pandemic, new sanctions and an energy crisis led to mass protests on 11 July 2021 and the largest emigration in the country's history.",
+     "p": [-82.36, 23.14], "pl": "Havana"
+    }
+  ]
+}}

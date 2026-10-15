@@ -1,0 +1,13 @@
+{"key": "p:Hejaz", "r": [
+  {"y0": 1201, "y1": 1220, "n": "Катада ибн Идрис", "ne": "Qatada ibn Idris", "t": "шариф Мекки", "te": "Sharif of Mecca", "s": "Мекканский шерифат", "se": "Sharifate of Mecca"},
+  {"y0": 1254, "y1": 1301, "c": 1, "n": "Абу Нумайй I", "ne": "Abu Numayy I", "t": "шариф Мекки", "te": "Sharif of Mecca", "s": "Мекканский шерифат", "se": "Sharifate of Mecca"},
+  {"y0": 1497, "y1": 1525, "n": "Баракат II", "ne": "Barakat II", "t": "шариф Мекки", "te": "Sharif of Mecca", "s": "Мекканский шерифат", "se": "Sharifate of Mecca"},
+  {"y0": 1525, "y1": 1584, "n": "Абу Нумайй II", "ne": "Abu Numayy II", "t": "шариф Мекки", "te": "Sharif of Mecca", "s": "Мекканский шерифат", "se": "Sharifate of Mecca"},
+  {"y0": 1788, "y1": 1813, "n": "Галиб ибн Мусаид", "ne": "Ghalib ibn Musa'id", "t": "шариф Мекки", "te": "Sharif of Mecca", "s": "Мекканский шерифат", "se": "Sharifate of Mecca"},
+  {"y0": 1827, "y1": 1851, "n": "Мухаммад ибн Абд аль-Муин", "ne": "Muhammad ibn Abd al-Mu'in", "t": "шариф Мекки", "te": "Sharif of Mecca", "s": "Мекканский шерифат", "se": "Sharifate of Mecca"},
+  {"y0": 1882, "y1": 1905, "n": "Аун ар-Рафик", "ne": "Awn al-Rafiq", "t": "шариф Мекки", "te": "Sharif of Mecca", "s": "Мекканский шерифат", "se": "Sharifate of Mecca"},
+  {"y0": 1908, "y1": 1916, "n": "Хусейн ибн Али", "ne": "Hussein bin Ali", "t": "шариф Мекки", "te": "Sharif of Mecca", "s": "Мекканский шерифат", "se": "Sharifate of Mecca"},
+  {"y0": 1916, "y1": 1924, "n": "Хусейн ибн Али", "ne": "Hussein bin Ali", "t": "король", "te": "King", "s": "Королевство Хиджаз", "se": "Kingdom of Hejaz"},
+  {"y0": 1924, "y1": 1925, "n": "Али ибн Хусейн", "ne": "Ali bin Hussein", "t": "король", "te": "King", "s": "Королевство Хиджаз", "se": "Kingdom of Hejaz"},
+  {"y0": 1926, "y1": 1932, "n": "Абдул-Азиз ибн Сауд", "ne": "Abdulaziz ibn Saud", "t": "король Хиджаза и султан (с 1927 — король) Неджда", "te": "King of Hejaz and Sultan (from 1927 King) of Nejd", "s": "Королевство Хиджаз и Неджд", "se": "Kingdom of Hejaz and Nejd"}
+]}

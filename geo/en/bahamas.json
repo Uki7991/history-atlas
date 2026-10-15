@@ -1,0 +1,114 @@
+{"a":{
+  "n": "Bahamas",
+  "sum": "Almost until the end of the 1st millennium AD the Bahamas remained uninhabited; only in the 8th–9th centuries did Arawak-speaking farmers, the ancestors of the Lucayans, begin crossing here from Hispaniola and Cuba.",
+  "ev": [
+    {"y": -18000, "yl": "c. 20,000 years ago", "k": "life",
+     "t": "Islands in the shallows",
+     "d": "The Bahamas are the tops of vast limestone banks. During the Ice Age, when sea level was 120 m lower, the Great Bahama Bank and the Little Bahama Bank were extensive dry plains. As the glaciers melted, the sea flooded them, leaving hundreds of low islands, while deep shafts called \"blue holes\" remained in the limestone, their waters preserving ancient remains.",
+     "p": [-77.6, 24.6], "pl": "Great Bahama Bank"},
+    {"y": -1000, "yl": "before the arrival of humans", "k": "life",
+     "t": "Secrets of a blue hole",
+     "d": "In the Sawmill Sink blue hole on Abaco, oxygen-free water preserved the bones of animals that lived on the islands before humans: giant tortoises, Cuban crocodiles, hutias, extinct owls and other birds. These finds show what the world of the Bahamas was like without people. Many of these species disappeared soon after the first settlers reached the islands.",
+     "p": [-77.2, 26.25], "pl": "Sawmill Sink (Abaco)"},
+    {"y": 650, "yl": "6th–7th centuries", "k": "move", "x": 1,
+     "t": "Neighbours to the south",
+     "d": "By the 6th–7th centuries Hispaniola and eastern Cuba were home to Arawak-speaking farmers of the Ostionoid culture, descendants of migrants from the Orinoco. They knew how to build large canoes and sail the open sea. To head north to the Bahamas they had to cross some 90–100 km of open sea to Great Inagua and the Caicos Islands, and such voyages soon began.",
+     "p": [-72.8, 20.0], "pl": "Windward Passage",
+     "am": [["#2a9aa8", [[-72.5, 19.9], [-73.2, 20.6], [-73.6, 21.2]]]]}
+  ]
+},"m":{
+  "n": "Bahamas",
+  "sum": "The Bahamas were inhabited by the Lucayans, a branch of the Taíno who had sailed from Hispaniola and Cuba and lived by fishing, gathering shellfish and growing cassava. There were no states here; in October 1492 the islands became the first land in the Americas seen by Columbus.",
+  "ev": [
+    {"y": 1000, "yl": "8th–11th centuries", "k": "move",
+     "t": "The Lucayans settle the archipelago",
+     "d": "Around the 8th–9th centuries the first farmers crossed by canoe from Hispaniola and Cuba to the southern Bahamas. Over the following centuries their descendants, the Lucayans, spread across the entire archipelago as far as Grand Bahama and Abaco in the north. Early sites have been found on the Caicos Islands and on San Salvador, where one of the oldest settlements lies by Pigeon Creek.",
+     "p": [-74.45, 24.0], "pl": "Pigeon Creek, San Salvador",
+     "am": [["#2a9a9a", [[-75.7, 20.9], [-75.4, 22.3], [-74.9, 23.4], [-74.5, 24.0], [-76.3, 25.2], [-77.5, 26.5]]]]
+    },
+    {"y": 1300, "yl": "11th–15th centuries", "k": "life", "x": 1,
+     "t": "The life of the Lucayans",
+     "d": "On the poor soils of the coral islands the Lucayans grew cassava and cotton, but their main food was fish, turtles and the queen conch. They made tools from shells and wove hammocks and nets from cotton. The Lucayans boiled down sea salt and traded it and shells on Hispaniola. The dead were buried in caves, as at Preacher's Cave on Eleuthera; caciques sat on carved wooden seats called duhos.",
+     "p": [-76.32, 25.53], "pl": "Eleuthera"
+    },
+    {"y": 1492.8, "yl": "14–24 October 1492", "k": "move",
+     "t": "Columbus's route through the Bahamas",
+     "d": "After leaving Guanahani, Columbus spent ten days sailing through the archipelago, taking Lucayans as guides. He named the islands Santa María de la Concepción (Rum Cay), Fernandina (Long Island) and Isabela (Crooked Island). On Fernandina the Spanish saw hammocks for the first time. The Lucayans spoke of a large land called Cuba to the south, and on 24 October the flotilla set off for it, passing the Ragged Islands.",
+     "q": "Columbus hoped that Cuba was Japan (Cipangu).",
+     "p": [-75.1, 23.3], "pl": "Long Island",
+     "am": [["#d9a72a", [[-74.48, 24.05], [-74.85, 23.68], [-75.1, 23.3], [-74.25, 22.75], [-75.6, 22.2], [-75.64, 21.15]]]]
+    }
+  ]
+},"h":{
+  "n": "Bahamas",
+  "sum": "An archipelago of hundreds of low coral islands north of Cuba, where Columbus first set foot in the Americas. The native Lucayans were carried off into slavery and disappeared, and the islands became an English colony, a pirate republic, a refuge for Loyalists and a base for smugglers. Independent since 1973, the Bahamas live on tourism and financial services.",
+  "ev": [
+    {"y": 1492.78, "yl": "12 October 1492", "k": "move", "x": 1,
+     "t": "Columbus lands on Guanahani",
+     "d": "The islands were inhabited by the Lucayans, a branch of the Taíno who lived by fishing and growing cassava; they numbered an estimated several tens of thousands. At dawn on 12 October 1492, after 33 days of sailing from the Canary Islands, a sailor on the Pinta sighted land. Columbus landed on an island the Lucayans called Guanahani and named it San Salvador. From here he headed for Cuba, visiting several more islands of the archipelago along the way.",
+     "q": "The day of Columbus's landing is regarded as the date of the discovery of America.",
+     "p": [-74.48, 24.06], "pl": "San Salvador (Guanahani)",
+     "am": [["#d9a72a", [[-17.1, 28.1], [-35.0, 28.0], [-55.0, 26.0], [-74.4, 24.1], [-75.3, 22.8]]]]
+    },
+    {"y": 1513, "yl": "1509–1520", "k": "move",
+     "t": "The Lucayans carried off into slavery",
+     "d": "When the Taíno of Hispaniola began to die out, the Spanish started raiding the neighbouring \"useless islands\", which had no gold. Within a few years almost all the Lucayans, tens of thousands of people, had been shipped to the mines and plantations of Hispaniola, and the best divers were sold to the island of Cubagua off the coast of Venezuela to work the pearl beds. By about 1520 no one was left in the Bahamas, and the islands stood empty for more than a century.",
+     "q": "The first people to meet Columbus were among the first to vanish.",
+     "p": [-75.80, 23.50], "pl": "Central Bahamas",
+     "am": [["#d9a72a", [[-75.8, 23.6], [-73.0, 21.5], [-72.0, 20.0], [-70.6, 19.8]]], ["#d9a72a", [[-74.0, 22.5], [-68.0, 17.0], [-64.15, 10.9]]]]
+    },
+    {"y": 1648, "yl": "1648", "k": "move",
+     "t": "The Eleutheran Adventurers",
+     "d": "In 1648 the Bermudian Puritan William Sayle and a group of like-minded people seeking religious freedom sailed from Bermuda and founded the first English colony on an island they named Eleuthera (Greek for \"freedom\"). Their ship was wrecked on a reef, and at first the settlers lived in a cave now called Preacher's Cave. The colony was poor, but it marked the beginning of the English Bahamas.",
+     "p": [-76.65, 25.53], "pl": "North Eleuthera",
+     "am": [["#c4302b", [[-64.75, 32.3], [-70.0, 29.0], [-76.6, 25.6]]]]
+    },
+    {"y": 1718.55, "yl": "1706–1718", "k": "turn", "x": 1,
+     "t": "The Republic of Pirates",
+     "d": "Around 1670 the small town of Charles Town arose on the island of New Providence; in 1695 it was renamed Nassau. After it was sacked by the French and Spanish in 1703, Nassau became a free haven for pirates: Blackbeard, Charles Vane, \"Calico Jack\" Rackham, Anne Bonny and Mary Read were based here. In July 1718 Governor Woodes Rogers arrived with a royal pardon and warships; most of the pirates surrendered, and the stubborn ones were hanged.",
+     "q": "Until 1973 the colony's motto read: \"Pirates expelled, commerce restored\".",
+     "p": [-77.35, 25.08], "pl": "Nassau",
+     "am": [["#c4302b", [[-1.1, 50.8], [-15.0, 45.0], [-50.0, 32.0], [-77.3, 25.1]]]]
+    },
+    {"y": 1776.2, "yl": "1776–1783", "k": "battle",
+     "t": "Nassau in the American War of Independence",
+     "d": "On 3–4 March 1776 a Continental Navy squadron under Commodore Esek Hopkins landed Marines at Nassau, the first amphibious operation of the American Marines, and carried off guns and powder from the forts. In 1782 Spain seized the Bahamas, but in April 1783 the Loyalist Andrew Deveaux with a small force tricked the Spanish into surrendering. The Peace of Paris of 1783 returned the islands to Britain.",
+     "p": [-77.34, 25.08], "pl": "Nassau",
+     "am": [["#6a3fb0", [[-75.5, 38.8], [-72.0, 32.0], [-76.0, 26.5], [-77.3, 25.1]]]]
+    },
+    {"y": 1784.5, "yl": "1783–1790s", "k": "move",
+     "t": "Loyalists and cotton",
+     "d": "After the British defeat in the War of Independence, thousands of American Loyalists from New York, Georgia and East Florida moved to the Bahamas, bringing their slaves with them. The islands' population tripled, and Black people became the majority. The Loyalists laid out cotton plantations on Exuma, Long Island and Cat Island, but exhausted soils and pests had ruined them by the early 19th century.",
+     "p": [-75.90, 23.52], "pl": "Exuma",
+     "am": [["#c4302b", [[-81.31, 29.9], [-80.0, 27.5], [-77.5, 25.5], [-75.9, 23.6]]], ["#c4302b", [[-74.0, 40.5], [-72.0, 32.0], [-76.5, 26.0], [-77.3, 25.1]]]]
+    },
+    {"y": 1834.6, "yl": "1834–1838", "k": "rule",
+     "t": "The abolition of slavery",
+     "d": "On 1 August 1834 slavery was abolished in the British Empire, and in 1838 the transitional \"apprenticeship\" ended. In these years the Royal Navy landed thousands of Africans in Nassau, freed from intercepted slave ships; the villages of Grant's Town, Carmichael and Adelaide were founded for them. Even earlier, Black Seminoles from Florida had fled to the island of Andros.",
+     "p": [-77.34, 25.06], "pl": "Grant's Town, Nassau"
+    },
+    {"y": 1862, "yl": "1861–1865", "k": "move",
+     "t": "Running the blockade",
+     "d": "During the American Civil War the Union navy blockaded the ports of the Confederacy. Nassau became the main base for blockade runners, fast low-lying steamers that carried British weapons and goods to Wilmington and Charleston and brought cotton back. The trade yielded huge profits, and Nassau enjoyed a brief boom that ended with the defeat of the South.",
+     "p": [-77.35, 25.08], "pl": "Nassau",
+     "am": [["#555555", [[-77.3, 25.1], [-77.8, 29.0], [-77.95, 33.9]]], ["#555555", [[-77.3, 25.1], [-78.5, 28.5], [-79.9, 32.75]]]]
+    },
+    {"y": 1925, "yl": "1919–1933", "k": "life",
+     "t": "Prohibition and rum",
+     "d": "The introduction of Prohibition in the United States once again made the Bahamas a centre of smuggling. From Bimini and Grand Bahama, only 80 km from Florida, British whisky and Caribbean rum were run across in fast boats. The profits paid for improvements in Nassau. After Prohibition ended, tourism became the main industry, especially after Cuba was closed to Americans in the 1960s.",
+     "p": [-79.28, 25.73], "pl": "Bimini",
+     "am": [["#555555", [[-79.28, 25.73], [-79.8, 25.8], [-80.13, 25.8]]], ["#555555", [[-78.7, 26.6], [-79.5, 27.5], [-80.05, 26.7]]]]
+    },
+    {"y": 1973.52, "yl": "1967–1973", "k": "rule", "x": 1,
+     "t": "Majority rule and independence",
+     "d": "For a long time power and wealth on the islands were held by Nassau's white merchant elite, the \"Bay Street Boys\". The 1967 election was won by Lynden Pindling's Progressive Liberal Party, and on 10 January 1967 the Black majority came to power for the first time. On 10 July 1973 the Bahamas became an independent state within the Commonwealth; Pindling remained prime minister until 1992.",
+     "q": "Pindling is called the \"Father of the Nation\".",
+     "p": [-77.34, 25.08], "pl": "Nassau"
+    },
+    {"y": 2019.67, "yl": "1 September 2019", "k": "turn",
+     "t": "Hurricane Dorian",
+     "d": "On 1–3 September 2019 the Category 5 Hurricane Dorian stalled for almost two days over Abaco and Grand Bahama with winds of up to 295 km/h. A storm surge of up to 6 m washed away entire settlements, including the Haitian neighbourhoods of Marsh Harbour. Officially 74 people died, and hundreds were listed as missing. The damage amounted to about a quarter of the country's GDP, and rising sea levels threaten the low-lying islands in the future too.",
+     "p": [-77.06, 26.54], "pl": "Marsh Harbour, Abaco"
+    }
+  ]
+}}

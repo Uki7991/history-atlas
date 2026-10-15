@@ -1,0 +1,122 @@
+{"a":{
+  "n": "Guadeloupe",
+  "sum": "Before AD 1000 the islands of Guadeloupe were visited by Archaic seafarers, and from around the turn of the eras they were home to Arawak-speaking farmers of the Saladoid culture, who had sailed from the lower Orinoco, and to their descendants.",
+  "ev": [
+    {"y": -2500, "yl": "3rd–1st millennia BC", "k": "move",
+     "t": "Archaic sites",
+     "d": "Several thousand years BC hunters and gatherers paddling north by canoe along the Lesser Antilles left a few sites on the islands of Guadeloupe as well. They knew neither farming nor pottery: they fished and gathered shellfish and edible plants. They obtained flint for their tools from Long Island off Antigua, which lies to the north.",
+     "p": [-61.45, 16.3], "pl": "Grande-Terre",
+     "am": [["#7a4fb0", [[-61.5, 10.6], [-61.2, 14.0], [-61.3, 15.6], [-61.45, 16.25], [-61.75, 17.1]]]]},
+    {"y": 0, "yl": "turn of the eras", "k": "move", "x": 1,
+     "t": "The Morel settlement",
+     "d": "Around the turn of the eras Arawak-speaking farmers of the Saladoid culture sailed to Guadeloupe. Their settlement of Morel near Le Moule on the Atlantic coast of Grande-Terre is one of the earliest on the island. Painted pottery, burials and pendants of imported stones have been found here, similar to objects of the La Hueca culture of Puerto Rico. The inhabitants grew cassava and caught fish and crabs.",
+     "q": "Morel shows that the islands of the Lesser Antilles were linked by a maritime exchange network stretching from the Orinoco to Puerto Rico.",
+     "p": [-61.33, 16.35], "pl": "Morel (Le Moule)",
+     "am": [["#d96c2a", [[-62.3, 8.6], [-61.6, 10.4], [-61.3, 12.6], [-61.1, 14.6], [-61.3, 15.6], [-61.33, 16.3]]]]},
+    {"y": 500, "yl": "c. 400–800", "k": "life",
+     "t": "Anse à la Gourde",
+     "d": "On the eastern tip of Grande-Terre, by the bay of Anse à la Gourde, a farming village stood for several centuries. Archaeologists excavated traces of round huts on posts and many burials beneath the floors of the houses. The inhabitants ate fish, turtles and cassava. The layers of this village show how painted Saladoid pottery was replaced by plainer Troumassoid ware.",
+     "p": [-61.22, 16.27], "pl": "Anse à la Gourde"}
+  ]
+},"m":{
+  "n": "Guadeloupe",
+  "sum": "Around 1000 the islands of Guadeloupe were inhabited by Arawak-speaking farmers, who in the 14th–15th centuries were supplanted by the Kalinago, who called the main island Karukera. Columbus's ships stopped here in 1493 and 1496.",
+  "ev": [
+    {"y": 1000, "yl": "c. 600–1300", "k": "life",
+     "t": "Farmers of the Troumassoid culture",
+     "d": "Around 1000 Grande-Terre, Basse-Terre and Marie-Galante were home to Arawak-speaking farmers, descendants of migrants from the mainland who had arrived at the beginning of the Common Era. Their settlements, such as Morel near Le Moule, stood by the shore. They grew cassava and caught fish and crabs. Their ancestors left petroglyphs at Trois-Rivières: faces and figures of spirits carved into boulders.",
+     "p": [-61.33, 16.33], "pl": "Le Moule"
+    },
+    {"y": 1350, "yl": "14th–15th centuries", "k": "move", "x": 1,
+     "t": "The Kalinago on Karukera",
+     "d": "In the 14th–15th centuries the Kalinago, advancing from the south along the chain of the Lesser Antilles, reached the islands. They called the main island Karukera. The Kalinago settled by rivers and bays, grew cassava, fished and built large pirogues in which they raided the Taíno of Borikén and the Virgin Islands, carrying off captives, above all women.",
+     "p": [-61.6, 16.05], "pl": "Basse-Terre",
+     "am": [["#b03060", [[-61.3, 15.3], [-61.35, 15.75], [-61.5, 16.0]]]]
+    },
+    {"y": 1493.83, "yl": "3 November 1493", "k": "move",
+     "t": "The landing on Marie-Galante",
+     "d": "On the day Columbus's fleet sighted Dominica, the admiral found no harbour off its shores and sailed north to a flat island, which he named Marie-Galante after his flagship, the Mariagalante. Here the Spanish went ashore for the first time on the second voyage, raised the royal standard and declared the land a possession of Castile. The next day the fleet moved on towards Karukera.",
+     "p": [-61.27, 15.95], "pl": "Marie-Galante",
+     "am": [["#d9a72a", [[-61.0, 15.4], [-61.2, 15.8], [-61.27, 15.95], [-61.55, 16.1]]]]
+    },
+    {"y": 1496.3, "yl": "April 1496", "k": "battle",
+     "t": "Columbus back on Guadeloupe",
+     "d": "Returning to Spain with two ships, Columbus put in at Guadeloupe in April 1496 for water and provisions. On the shore the Spanish were met by Kalinago women archers, who shot at the boats. The Spanish landed, sacked a village and took prisoners, among them the wife of a local chief. Having stocked up on cassava bread, the fleet set off across the ocean.",
+     "p": [-61.72, 16.05], "pl": "Basse-Terre"
+    }
+  ]
+},"h":{
+  "n": "Guadeloupe",
+  "sum": "A butterfly-shaped archipelago in the Lesser Antilles: two main islands, Basse-Terre and Grande-Terre, and the neighbouring Marie-Galante, Les Saintes and La Désirade. A French colony since 1635, Guadeloupe lived through slavery, British occupation, the first abolition of slavery in 1794 and its brutal restoration in 1802. Since 1946 it has been an overseas department of France.",
+  "ev": [
+    {"y": 1493.84, "yl": "4 November 1493", "k": "move",
+     "t": "Columbus at Karukera",
+     "d": "The islands, which the Kalinago called Karukera (\"island of beautiful waters\"), were inhabited by Native people who had displaced the earlier Arawaks. On 4 November 1493, on his second voyage, Columbus landed on the east coast of Basse-Terre, near present-day Sainte-Marie in Capesterre-Belle-Eau, and named the island after the monastery of Santa María de Guadalupe in Extremadura. In abandoned villages the Spanish found signs of cannibalism, which reinforced the grim reputation of the Caribs.",
+     "p": [-61.56, 16.07], "pl": "Sainte-Marie, Capesterre-Belle-Eau",
+     "am": [["#d9a72a", [[-61.25, 15.42], [-61.4, 15.8], [-61.56, 16.07]]]]
+    },
+    {"y": 1635.49, "yl": "28 June 1635", "k": "move", "x": 1,
+     "t": "French colonisation",
+     "d": "On 28 June 1635 Charles Liénard de l'Olive and Jean Duplessis d'Ossonville, with some 550 colonists from Dieppe recruited by the Company of the Islands of America, landed at Pointe Allègre in the north of Basse-Terre. Hunger, disease and war with the Kalinago claimed the lives of many of the first settlers. In 1660 a peace with the Kalinago confirmed their withdrawal to Dominica and St Vincent.",
+     "p": [-61.75, 16.36], "pl": "Pointe Allègre",
+     "am": [["#3f6fd6", [[1.08, 49.93], [-5.0, 48.0], [-20.0, 32.0], [-45.0, 18.0], [-61.75, 16.4]]]]
+    },
+    {"y": 1680, "yl": "1650s–1780s", "k": "move",
+     "t": "Sugar and slavery",
+     "d": "From the mid-17th century sugar plantations spread across Guadeloupe, and enslaved Africans began to be imported in large numbers, mainly from Senegambia, the Bight of Benin and Angola. By 1789 the island had about 90,000 slaves, against 13,000 whites and some 3,000 free people of colour. Sugar, coffee, cotton and indigo were shipped to the French ports of Nantes, Bordeaux and La Rochelle.",
+     "p": [-61.45, 16.30], "pl": "Grande-Terre",
+     "am": [["#7a4a2a", [[-17.0, 14.7], [-30.0, 13.0], [-50.0, 15.0], [-61.5, 16.2]]], ["#7a4a2a", [[13.2, -8.8], [-5.0, -5.0], [-35.0, 5.0], [-55.0, 15.0], [-61.5, 16.2]]]]
+    },
+    {"y": 1759.3, "yl": "1759–1763", "k": "battle",
+     "t": "The British occupation",
+     "d": "During the Seven Years' War, after a three-month campaign, British troops forced Guadeloupe to capitulate in May 1759. During the four years of occupation British merchants imported about 18,000 slaves, and sugar production rose sharply. At the peace negotiations of 1763 France chose to get back Guadeloupe and Martinique, ceding vast Canada to Britain, so valuable were the sugar islands considered.",
+     "q": "France valued Canada's \"few acres of snow\" less than Guadeloupe.",
+     "p": [-61.73, 16.0], "pl": "Basse-Terre",
+     "am": [["#c4302b", [[-59.6, 13.1], [-60.8, 15.0], [-61.73, 16.0]]]]
+    },
+    {"y": 1794.45, "yl": "1794–1798", "k": "turn", "x": 1,
+     "t": "Victor Hugues and the first abolition of slavery",
+     "d": "In April 1794 the British seized Guadeloupe, but in June Victor Hugues, a commissioner of the National Convention, landed on the island with a small force from Rochefort, bringing the decree abolishing slavery. Relying on the freed slaves, he had driven out the British by December. Hugues ruled harshly: he guillotined royalists, obliged former slaves to work on the plantations, and his privateers captured hundreds of British and American ships.",
+     "p": [-61.53, 16.24], "pl": "Pointe-à-Pitre",
+     "am": [["#3f6fd6", [[-0.96, 45.94], [-10.0, 42.0], [-30.0, 25.0], [-50.0, 17.0], [-61.5, 16.25]]]]
+    },
+    {"y": 1802.4, "yl": "May 1802", "k": "battle", "x": 1,
+     "t": "Delgrès and the restoration of slavery",
+     "d": "Napoleon sent an expedition under General Richepance to Guadeloupe to restore the old order. The mulatto officer Louis Delgrès led the resistance under the slogan \"Live free or die\". On 28 May 1802, surrounded at the Danglemont estate near Matouba, he and some 300 comrades blew themselves up rather than surrender. In July 1802 slavery was restored on the island; the repression claimed about 10,000 lives.",
+     "q": "Delgrès and the resistance heroine Solitude are symbols of the struggle for freedom.",
+     "p": [-61.68, 16.04], "pl": "Matouba",
+     "am": [["#3f6fd6", [[-4.49, 48.3], [-12.0, 43.0], [-35.0, 25.0], [-55.0, 17.0], [-61.6, 16.1]]]]
+    },
+    {"y": 1848.4, "yl": "27 May 1848", "k": "rule", "x": 1,
+     "t": "The final abolition of slavery",
+     "d": "The decree of the Second Republic of 27 April 1848, prepared by Victor Schœlcher, finally abolished slavery in the French colonies. On learning of the uprising on Martinique, the governor of Guadeloupe on 27 May 1848, without waiting for the decree to arrive, declared some 87,000 slaves free. The former slaves received citizenship and the right to vote, and the owners received monetary compensation.",
+     "p": [-61.53, 16.24], "pl": "Pointe-à-Pitre"
+    },
+    {"y": 1854.95, "yl": "1854–1889", "k": "move",
+     "t": "Workers from India",
+     "d": "In December 1854 the ship Aurélie brought the first indentured labourers from India, and by 1889 about 42,000 Indians had arrived on Guadeloupe, mostly from southern India by way of Pondicherry and Karikal. Many died of disease and the hard labour in the sugar factories. Their descendants, who have preserved Tamil rites, form a significant part of the island's population.",
+     "p": [-61.53, 16.24], "pl": "Pointe-à-Pitre",
+     "am": [["#3f6fd6", [[79.83, 11.9], [75.0, 0.0], [55.0, -30.0], [18.0, -36.0], [-20.0, -5.0], [-61.5, 16.2]]]]
+    },
+    {"y": 1946.21, "yl": "19 March 1946", "k": "rule",
+     "t": "An overseas department",
+     "d": "By the law of 19 March 1946 Guadeloupe, like Martinique, French Guiana and Réunion, became an overseas department of France. Its inhabitants gained the same social rights as in France, and the island received French laws and public services. But the sugar economy continued to decline, unemployment was high, and in the 1960s many Guadeloupeans left to work in metropolitan France.",
+     "p": [-61.73, 15.99], "pl": "Basse-Terre (prefecture)"
+    },
+    {"y": 1967.4, "yl": "26–27 May 1967", "k": "battle",
+     "t": "May 1967",
+     "d": "In March 1967 a shop owner's racist insult to a disabled shoemaker sparked riots in Basse-Terre. On 26 May in Pointe-à-Pitre a strike by construction workers demanding higher wages turned into clashes, and the security forces opened fire on the crowd. Officially 8 people were killed, but later estimates put the toll higher, possibly several dozen. Trials of independence supporters followed.",
+     "p": [-61.53, 16.24], "pl": "Pointe-à-Pitre"
+    },
+    {"y": 1989.71, "yl": "17 September 1989", "k": "turn",
+     "t": "Hurricane Hugo",
+     "d": "On 17 September 1989 the Category 4 Hurricane Hugo passed over Guadeloupe with winds of more than 250 km/h. It destroyed thousands of houses, banana plantations and forests, especially on Grande-Terre; several people died and tens of thousands were left homeless. Reconstruction was funded by the French state and the European Union and further increased the island economy's dependence on metropolitan France.",
+     "p": [-61.45, 16.35], "pl": "Grande-Terre"
+    },
+    {"y": 2009.06, "yl": "2009–2015", "k": "turn",
+     "t": "The LKP strike and the memory of slavery",
+     "d": "On 20 January 2009 the LKP collective (Liyannaj Kont Pwofitasyon, \"Alliance against profiteering\"), led by the trade union leader Élie Domota, began a general strike against the high cost of living. It lasted 44 days and ended with an agreement on a 200-euro supplement to low wages. In 2015 the Mémorial ACTe opened in Pointe-à-Pitre, the world's largest centre for the memory of the slave trade and slavery.",
+     "p": [-61.54, 16.24], "pl": "Mémorial ACTe, Pointe-à-Pitre"
+    }
+  ]
+}}

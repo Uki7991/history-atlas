@@ -1,0 +1,118 @@
+{"a":{
+  "n": "Tonga",
+  "sum": "About 2,850 years ago Tonga was settled by seafarers of the Lapita culture. Before 1000 AD, here and on neighbouring Samoa, their culture gave rise to Polynesian civilisation — farmers, fishers and navigators ruled by noble chiefs.",
+  "ev": [
+    {"y": -850, "yl": "c. 880–850 BC", "k": "move", "x": 1,
+     "t": "Nukuleka, the first settlement",
+     "d": "About 2,850 years ago Lapita seafarers, sailing from the Lau Islands in eastern Fiji, landed in the northeast of Tongatapu, by the Fanga'uta lagoon. The settlement of Nukuleka is considered one of the oldest in Polynesia: potsherds with fine stamped decoration have been found here. Within one or two centuries the settlers had spread to the Ha'apai and Vava'u islands.",
+     "q": "Nukuleka is called the \"cradle of Polynesia\".",
+     "p": [-175.11, -21.13], "pl": "Nukuleka",
+     "am": [["#2e9a68", [[-178.8, -18.2], [-177.5, -19.6], [-176.2, -20.6], [-175.11, -21.13]]]]},
+    {"y": -700, "yl": "8th–6th centuries BC", "k": "turn",
+     "t": "People change nature",
+     "d": "The first inhabitants hunted fearless birds, turtles and iguanas, gathered shellfish in the lagoons and burned forest to make gardens. Within a few centuries many bird species disappeared from the islands — large pigeons, megapodes and rails — as well as the native iguana. The islanders came to rely more and more on growing yams, taro and bananas and raising pigs.",
+     "p": [-174.35, -19.8], "pl": "Ha'apai Islands"},
+    {"y": 300, "yl": "c. 500 BC – AD 500", "k": "life",
+     "t": "The birth of the Polynesians",
+     "d": "Over a millennium, Proto-Polynesian culture took shape on Tonga and Samoa. Decoration disappeared from pottery, and by the middle of the 1st millennium AD the Tongans had stopped making pots altogether, cooking their food in earth ovens (umu). Linguists reconstruct Proto-Polynesian words shared by all Polynesian peoples, such as tapu (sacred prohibition) and mana (a chief's power).",
+     "p": [-175.2, -21.13], "pl": "Tongatapu"}
+  ]
+},"m":{
+  "n": "Tonga",
+  "sum": "In 1000–1500 the islands of Tonga were inhabited by Polynesians ruled by sacred paramount chiefs, the Tu'i Tonga. In the 13th century their power extended to neighbouring archipelagos, and in the 15th century secular power passed to a new dynasty, the Tu'i Ha'atakalaua.",
+  "ev": [
+    {"y": 1000, "yl": "10th century", "k": "rule",
+     "t": "'Aho'eitu, the first Tu'i Tonga",
+     "d": "According to Tongan tradition, around the 10th century the first Tu'i Tonga appeared on the island of Tongatapu — 'Aho'eitu, son of the sky god Tangaloa and an earthly woman. From him descended the dynasty of sacred paramount chiefs that ruled Tonga for many centuries. Tongans lived in scattered homesteads among gardens of yams, taro and bananas, raised pigs and fished in the lagoons.",
+     "p": [-175.20, -21.15], "pl": "Tongatapu"},
+    {"y": 1200, "yl": "c. 1200", "k": "life", "x": 1,
+     "t": "Ha'amonga 'a Maui",
+     "d": "Around 1200, on the orders of the Tu'i Tonga Tu'itātui, the trilithon of Ha'amonga 'a Maui was erected in the northeast of Tongatapu — a gateway of two stone pillars about 5 metres high topped by a lintel weighing several tonnes. The coral limestone blocks were probably brought by sea. The monument's purpose is disputed: it may have been the ceremonial gateway of a royal compound or a marker of the solstices.",
+     "p": [-175.03, -21.13], "pl": "Ha'amonga 'a Maui"},
+    {"y": 1250, "yl": "13th century", "k": "move", "x": 1,
+     "t": "The maritime power of the Tu'i Tonga",
+     "d": "In the 13th century the Tu'i Tonga, who lived at Mu'a on the shore of the Tongatapu lagoon, extended their influence far beyond the archipelago. Their fleets of double-hulled canoes sailed to Samoa, 'Uvea (Wallis), Futuna, Niue and the Lau Islands of Fiji; tribute was taken from the local chiefs, and Tongan governors were sent to them. At Mu'a stone tombs called langi were built, faced with limestone slabs.",
+     "q": "The Tongan state of the 13th century is sometimes called the \"maritime empire\" of Polynesia.",
+     "p": [-175.12, -21.17], "pl": "Mu'a",
+     "am": [["#3c5aa8", [[-175.12, -21.17], [-174.0, -18.0], [-172.5, -14.5], [-172.0, -13.9]]], ["#3c5aa8", [[-175.12, -21.17], [-175.8, -17.0], [-176.2, -13.3]]], ["#3c5aa8", [[-175.12, -21.17], [-176.6, -19.8], [-178.80, -18.20]]]]},
+    {"y": 1300, "yl": "late 13th century", "k": "battle",
+     "t": "Expulsion from Samoa",
+     "d": "Tongan rule over Samoa did not last long. According to Samoan tradition, at the end of the 13th century the brothers Tuna and Fata raised a revolt and drove the Tongans out of Upolu. As he left, the Tongan chief is said to have praised the Samoans' courage with the words \"malie toa\" — \"brave warriors\"; hence the Samoan title Malietoa. Afterwards Tonga and Samoa kept up ties through marriages between noble families.",
+     "p": [-171.85, -13.80], "pl": "Upolu",
+     "am": [["#a0306e", [[-171.85, -13.80], [-172.6, -15.5], [-174.0, -18.5], [-175.12, -21.1]]]]},
+    {"y": 1470, "yl": "15th century", "k": "turn", "x": 1,
+     "t": "Two branches of power",
+     "d": "In the 15th century several Tu'i Tonga were killed by conspirators. After the murder of the Tu'i Tonga Takalaua, his son Kau'ulufonua I tracked down the assassins, pursuing them as far as 'Uvea and Futuna. To protect the sacred ruler, Kau'ulufonua handed day-to-day government to his brother, creating a new title — Tu'i Ha'atakalaua. The Tu'i Tonga remained the sacred head, while secular power passed to the new line.",
+     "p": [-175.12, -21.17], "pl": "Mu'a",
+     "am": [["#3c5aa8", [[-175.12, -21.17], [-175.9, -17.5], [-176.2, -13.3], [-178.1, -14.3]]]]}
+  ]
+},"h":{
+  "n": "Tonga",
+  "sum": "Tonga is a Polynesian kingdom of 170 islands, the only state in Oceania never to have lost its independence or become a colony. The ancient maritime power of the Tu'i Tonga survived the civil wars of the 19th century, was united by King George Tupou I, adopted the constitution of 1875 and preserved its monarchy, which has only recently become more democratic.",
+  "ev": [
+    {"y": 1500, "yl": "c. 1500", "k": "rule", "x": 1,
+     "t": "The realm of the Tu'i Tonga",
+     "d": "Around 1500 Tonga was ruled by sacred paramount chiefs, the Tu'i Tonga, whose dynasty according to tradition went back to the 10th century. Their capital, Mu'a on Tongatapu, was famed for its stone tombs, the langi. At its height Tongan power or influence extended to neighbouring islands — 'Uvea, Futuna, part of Samoa and Fiji. In the 15th–17th centuries secular power gradually passed to new lines of rulers, the Tu'i Ha'atakalaua and the Tu'i Kanokupolu.",
+     "q": "Tonga is called the \"maritime empire\" of Western Polynesia.",
+     "p": [-175.11, -21.18], "pl": "Mu'a (Lapaha)"
+    },
+    {"y": 1616.35, "yl": "1616–1643", "k": "move",
+     "t": "Dutch navigators",
+     "d": "In 1616 the Dutchmen Willem Schouten and Jacob Le Maire encountered Tongans in canoes off the northern island of Niuatoputapu and fired on them. In January 1643 Abel Tasman visited Tongatapu and Nomuka, was warmly received, and traded nails and cloth for pigs and fruit. He named Tongatapu Amsterdam Island. After that, no Europeans appeared here for more than a century.",
+     "p": [-173.78, -15.97], "pl": "Niuatoputapu",
+     "am": [["#e07b2a", [[-160.0, -15.0], [-166.0, -15.3], [-171.0, -15.6], [-173.78, -15.97]]]]
+    },
+    {"y": 1777.4, "yl": "1773–1777", "k": "move", "x": 1,
+     "t": "Cook's \"Friendly Islands\"",
+     "d": "James Cook visited Tonga three times, in 1773, 1774 and 1777, and named them the Friendly Islands for the hospitality of the inhabitants. It later became known that in 1777 the chiefs of the island of Lifuka in Ha'apai, during a lavish feast in his honour, had plotted to attack his ships but could not agree among themselves. The records of Cook and his companions preserve a description of Tongan society of the time.",
+     "p": [-174.35, -19.8], "pl": "Lifuka (Ha'apai)"
+    },
+    {"y": 1789.32, "yl": "28 April 1789", "k": "turn",
+     "t": "The mutiny on the Bounty",
+     "d": "Off the volcanic island of Tofua in Ha'apai, the master's mate Fletcher Christian and part of the crew seized the British ship Bounty, which was returning from Tahiti with breadfruit seedlings. Captain William Bligh and 18 loyal sailors were put into the launch. On Tofua the islanders killed one of them, and Bligh made his famous voyage of almost 6,700 km to Timor.",
+     "p": [-175.07, -19.75], "pl": "Tofua"
+    },
+    {"y": 1806.9, "yl": "1799–1852", "k": "battle",
+     "t": "The civil wars",
+     "d": "The murder of the Tu'i Kanokupolu in 1799 opened half a century of internecine strife. In 1806 warriors of the chief Fīnau 'Ulukālala seized the British privateer Port-au-Prince in Ha'apai and killed most of its crew. A surviving cabin boy, William Mariner, lived at Fīnau's court for four years; his account is the main source on Tonga at that time.",
+     "p": [-174.35, -19.81], "pl": "Lifuka (Ha'apai)"
+    },
+    {"y": 1845.9, "yl": "1826–1852", "k": "rule", "x": 1,
+     "t": "George Tupou I unites Tonga",
+     "d": "From 1826 Methodist missionaries were active on the islands. The chief of Ha'apai, Tāufa'āhau, was baptised in 1831 under the name George, after the British king. In 1845 he became Tu'i Kanokupolu and ruler of Tonga as George Tupou I, and by 1852, having defeated his opponents on Tongatapu, he had united the whole archipelago. He also supported the Christianisation of Fiji.",
+     "q": "Tupou I founded the dynasty that rules Tonga to this day.",
+     "p": [-175.2, -21.14], "pl": "Nuku'alofa"
+    },
+    {"y": 1875.84, "yl": "4 November 1875", "k": "rule", "x": 1,
+     "t": "The Constitution of 1875",
+     "d": "The Vava'u Code of 1839 had already limited the power of the chiefs, and in 1862 Tupou I freed commoners from forced labour for the nobility. With the help of the missionary Shirley Baker, the king granted a constitution establishing a constitutional monarchy, a parliament and guarantees of rights. Every man aged 16 and over received a plot of land, and the sale of land to foreigners was forbidden — which saved Tonga from colonisation.",
+     "q": "The Constitution of 1875, as amended, remains in force today.",
+     "p": [-175.2, -21.13], "pl": "Nuku'alofa"
+    },
+    {"y": 1900.38, "yl": "18 May 1900", "k": "rule",
+     "t": "The British protectorate",
+     "d": "Fearing German ambitions, King George Tupou II signed a Treaty of Friendship and Protection with Britain. Britain gained control over foreign policy and finances and appointed a consul as adviser, but Tonga kept its monarchy, its own government and its laws. It was a protectorate, not a colony: Tonga never came under direct British rule.",
+     "p": [-175.2, -21.14], "pl": "Nuku'alofa"
+    },
+    {"y": 1918.9, "yl": "1918–1965", "k": "life",
+     "t": "The era of Queen Sālote",
+     "d": "In 1918 the Spanish flu epidemic killed about 8% of the population; in the same year the 18-year-old Sālote Tupou III ascended the throne. During her 47-year reign she developed education and healthcare, reconciled the feuding churches and upheld Tongan traditions. She won worldwide fame at the coronation of Elizabeth II in 1953, when Sālote rode through London in an open carriage in pouring rain.",
+     "p": [-175.2, -21.14], "pl": "Nuku'alofa, Royal Palace"
+    },
+    {"y": 1970.42, "yl": "4 June 1970", "k": "rule", "x": 1,
+     "t": "Full independence",
+     "d": "Under King Tāufa'āhau Tupou IV, Sālote's son, the treaty with Britain was revised, and Tonga regained full sovereignty and joined the Commonwealth. Many Tongans began leaving to work in New Zealand, Australia and the United States; today almost as many Tongans live abroad as on the islands, and their remittances make up a large part of the economy.",
+     "p": [-175.2, -21.14], "pl": "Nuku'alofa"
+    },
+    {"y": 2006.88, "yl": "2006–2010", "k": "turn",
+     "t": "Riots and democratic reforms",
+     "d": "The pro-democracy movement led by 'Akilisi Pōhiva demanded curbs on the power of the king and the nobility: most members of parliament were appointed by the king or elected by the nobles. On 16 November 2006 protests in Nuku'alofa turned into riots; most of the town centre burned down and 8 people died. King George Tupou V agreed to reforms: in the 2010 elections most members of parliament were elected by the people for the first time, and in 2014 Pōhiva became the first commoner prime minister.",
+     "p": [-175.2, -21.13], "pl": "Nuku'alofa"
+    },
+    {"y": 2022.04, "yl": "15 January 2022", "k": "life", "x": 1,
+     "t": "The Hunga Tonga eruption",
+     "d": "The submarine volcano Hunga Tonga–Hunga Ha'apai, 65 km from Nuku'alofa, produced the most powerful eruption of the 21st century: the ash column rose to a height of about 57 km, and the shock wave was recorded all over the Earth. A tsunami swept away villages on small islands, several people died, and a damaged undersea cable left the country without internet for weeks. Aid was delayed by pandemic restrictions.",
+     "p": [-175.39, -20.55], "pl": "Hunga Tonga–Hunga Ha'apai"
+    }
+  ]
+}}

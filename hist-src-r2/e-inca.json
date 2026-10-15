@@ -1,0 +1,21 @@
+{"key": "e:inca", "r": [
+{"y0": 1200, "y1": 1230, "c": 1, "n": "Манко Капак (легендарный)", "ne": "Manco Capac (legendary)", "t": "сапа инка, основатель Куско", "te": "Sapa Inca, founder of Cusco", "s": "Царство Куско (династия Хурин)", "se": "Kingdom of Cusco (Hurin dynasty)"},
+{"y0": 1230, "y1": 1260, "c": 1, "n": "Синчи Рока", "ne": "Sinchi Roca", "t": "сапа инка", "te": "Sapa Inca", "s": "Царство Куско (династия Хурин)", "se": "Kingdom of Cusco (Hurin dynasty)"},
+{"y0": 1260, "y1": 1290, "c": 1, "n": "Льоке Юпанки", "ne": "Lloque Yupanqui", "t": "сапа инка", "te": "Sapa Inca", "s": "Царство Куско (династия Хурин)", "se": "Kingdom of Cusco (Hurin dynasty)"},
+{"y0": 1290, "y1": 1320, "c": 1, "n": "Майта Капак", "ne": "Mayta Capac", "t": "сапа инка", "te": "Sapa Inca", "s": "Царство Куско (династия Хурин)", "se": "Kingdom of Cusco (Hurin dynasty)"},
+{"y0": 1320, "y1": 1350, "c": 1, "n": "Капак Юпанки", "ne": "Capac Yupanqui", "t": "сапа инка", "te": "Sapa Inca", "s": "Царство Куско (династия Хурин)", "se": "Kingdom of Cusco (Hurin dynasty)"},
+{"y0": 1350, "y1": 1380, "c": 1, "n": "Инка Рока", "ne": "Inca Roca", "t": "сапа инка", "te": "Sapa Inca", "s": "Царство Куско (династия Ханан)", "se": "Kingdom of Cusco (Hanan dynasty)"},
+{"y0": 1380, "y1": 1410, "c": 1, "n": "Яуар Уакак", "ne": "Yahuar Huacac", "t": "сапа инка", "te": "Sapa Inca", "s": "Царство Куско (династия Ханан)", "se": "Kingdom of Cusco (Hanan dynasty)"},
+{"y0": 1410, "y1": 1438, "c": 1, "n": "Виракоча Инка", "ne": "Viracocha Inca", "t": "сапа инка", "te": "Sapa Inca", "s": "Царство Куско (династия Ханан)", "se": "Kingdom of Cusco (Hanan dynasty)"},
+{"y0": 1438, "y1": 1471, "n": "Пачакутек Юпанки", "ne": "Pachacuti Inca Yupanqui", "t": "сапа инка, создатель империи", "te": "Sapa Inca, founder of the empire", "s": "Империя инков (Тауантинсуйу)", "se": "Inca Empire (Tawantinsuyu)"},
+{"y0": 1471, "y1": 1493, "n": "Тупак Инка Юпанки", "ne": "Tupac Inca Yupanqui", "t": "сапа инка", "te": "Sapa Inca", "s": "Империя инков (Тауантинсуйу)", "se": "Inca Empire (Tawantinsuyu)"},
+{"y0": 1493, "y1": 1527, "c": 1, "n": "Уайна Капак", "ne": "Huayna Capac", "t": "сапа инка", "te": "Sapa Inca", "s": "Империя инков (Тауантинсуйу)", "se": "Inca Empire (Tawantinsuyu)"},
+{"y0": 1527, "y1": 1532, "n": "Уаскар", "ne": "Huascar", "t": "сапа инка", "te": "Sapa Inca", "s": "Империя инков (Тауантинсуйу)", "se": "Inca Empire (Tawantinsuyu)"},
+{"y0": 1532, "y1": 1533, "n": "Атауальпа", "ne": "Atahualpa", "t": "сапа инка", "te": "Sapa Inca", "s": "Империя инков (Тауантинсуйу)", "se": "Inca Empire (Tawantinsuyu)"},
+{"y0": 1533, "y1": 1533, "n": "Тупак Уальпа", "ne": "Tupac Huallpa", "t": "сапа инка (ставленник испанцев)", "te": "Sapa Inca (Spanish puppet)", "s": "Империя инков (Тауантинсуйу)", "se": "Inca Empire (Tawantinsuyu)"},
+{"y0": 1533, "y1": 1544, "n": "Манко Инка Юпанки", "ne": "Manco Inca Yupanqui", "t": "сапа инка (с 1537 — в Вилькабамбе)", "te": "Sapa Inca (in Vilcabamba from 1537)", "s": "Империя инков / Вилькабамба", "se": "Inca Empire / Vilcabamba"},
+{"y0": 1537, "y1": 1549, "n": "Паулью Инка", "ne": "Paullu Inca", "t": "инка в Куско (ставленник испанцев)", "te": "Inca in Cusco (Spanish puppet)", "s": "Куско (под властью Испании)", "se": "Cusco (under Spanish rule)"},
+{"y0": 1544, "y1": 1560, "n": "Сайри Тупак", "ne": "Sayri Tupac", "t": "сапа инка", "te": "Sapa Inca", "s": "Неоинкское государство Вилькабамба", "se": "Neo-Inca State of Vilcabamba"},
+{"y0": 1560, "y1": 1571, "n": "Титу Куси Юпанки", "ne": "Titu Cusi Yupanqui", "t": "сапа инка", "te": "Sapa Inca", "s": "Неоинкское государство Вилькабамба", "se": "Neo-Inca State of Vilcabamba"},
+{"y0": 1571, "y1": 1572, "n": "Тупак Амару I", "ne": "Tupac Amaru I", "t": "сапа инка (последний)", "te": "Sapa Inca (last)", "s": "Неоинкское государство Вилькабамба", "se": "Neo-Inca State of Vilcabamba"}
+]}

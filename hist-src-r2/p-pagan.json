@@ -1,0 +1,19 @@
+{"key": "p:Pagan", "r": [
+{"y0": 956, "y1": 1001, "c": 1, "n": "Кунсо Чаунпью", "ne": "Kunhsaw Kyaunghpyu", "t": "царь", "te": "King", "s": "Паган (ранний период)", "se": "Pagan (early period)"},
+{"y0": 1001, "y1": 1021, "c": 1, "n": "Чисо", "ne": "Kyiso", "t": "царь", "te": "King", "s": "Паган (ранний период)", "se": "Pagan (early period)"},
+{"y0": 1021, "y1": 1044, "c": 1, "n": "Сокка-те", "ne": "Sokkate", "t": "царь", "te": "King", "s": "Паган (ранний период)", "se": "Pagan (early period)"},
+{"y0": 1044, "y1": 1077, "n": "Анируддха (Анората)", "ne": "Anawrahta", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1077, "y1": 1084, "n": "Солу", "ne": "Sawlu", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1084, "y1": 1113, "n": "Тилуин Ман (Чанзитта)", "ne": "Kyansittha", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1113, "y1": 1167, "n": "Алаунситу", "ne": "Alaungsithu (Sithu I)", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1167, "y1": 1171, "n": "Нарату", "ne": "Narathu", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1171, "y1": 1174, "n": "Наратейнка", "ne": "Naratheinkha", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1174, "y1": 1211, "n": "Нарапатиситу", "ne": "Narapatisithu (Sithu II)", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1211, "y1": 1235, "n": "Хтилоунин (Нандаунмья)", "ne": "Htilominlo", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1235, "y1": 1251, "n": "Чазва", "ne": "Kyaswa", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1251, "y1": 1256, "n": "Узана", "ne": "Uzana", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1256, "y1": 1287, "n": "Наратихапате", "ne": "Narathihapate", "t": "царь", "te": "King", "s": "Паганское царство", "se": "Pagan Empire"},
+{"y0": 1289, "y1": 1297, "n": "Чозва", "ne": "Kyawswa", "t": "царь (вассал империи Юань)", "te": "King (Yuan vassal)", "s": "Паганское царство (распад)", "se": "Pagan Empire (decline)"},
+{"y0": 1297, "y1": 1325, "c": 1, "n": "Сонит", "ne": "Sawhnit", "t": "правитель Пагана (вассал Мьинзайна)", "te": "Ruler of Pagan (Myinsaing vassal)", "s": "Паган (удельное владение)", "se": "Pagan (vassal principality)"},
+{"y0": 1325, "y1": 1369, "c": 1, "n": "Сомуннит (Узана II)", "ne": "Sawmunnit", "t": "правитель Пагана", "te": "Ruler of Pagan", "s": "Паган (удельное владение)", "se": "Pagan (vassal principality)"}
+]}

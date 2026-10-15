@@ -1,0 +1,15 @@
+{"key": "p:Samanid Empire", "r": [
+  {"y0": 819, "y1": 842, "c": 1, "n": "Нух ибн Асад", "ne": "Nuh ibn Asad", "t": "правитель Самарканда", "te": "Ruler of Samarkand", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 819, "y1": 864, "c": 1, "n": "Ахмад ибн Асад", "ne": "Ahmad ibn Asad", "t": "правитель Ферганы, затем Самарканда", "te": "Ruler of Fergana, later Samarkand", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 864, "y1": 892, "n": "Наср I", "ne": "Nasr I", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 892, "y1": 907, "n": "Исмаил I Самани", "ne": "Ismail I Samani", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 907, "y1": 914, "n": "Ахмад II", "ne": "Ahmad II", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 914, "y1": 943, "n": "Наср II", "ne": "Nasr II", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 943, "y1": 954, "n": "Нух I", "ne": "Nuh I", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 954, "y1": 961, "n": "Абд аль-Малик I", "ne": "Abd al-Malik I", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 961, "y1": 976, "n": "Мансур I", "ne": "Mansur I", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 976, "y1": 997, "n": "Нух II", "ne": "Nuh II", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 997, "y1": 999, "n": "Мансур II", "ne": "Mansur II", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 999, "y1": 999, "n": "Абд аль-Малик II", "ne": "Abd al-Malik II", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 1000, "y1": 1005, "n": "Исмаил II аль-Мунтасир", "ne": "Ismail II al-Muntasir", "t": "претендент", "te": "Claimant", "s": "Саманиды", "se": "Samanids"}
+]}

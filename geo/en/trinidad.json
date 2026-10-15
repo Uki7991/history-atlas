@@ -1,0 +1,124 @@
+{"a":{
+  "n": "Trinidad",
+  "sum": "Trinidad, once part of the mainland, was the gateway to the Caribbean: both ancient hunter-gatherers and Arawak-speaking farmers of the Saladoid culture from the lower Orinoco passed through it on their way to the islands. Before AD 1000 it was home to their descendants, closely linked with the Orinoco Delta and Venezuela.",
+  "ev": [
+    {"y": -8000, "yl": "c. 10,000 years ago", "k": "turn",
+     "t": "The sea cuts off the island",
+     "d": "During the Ice Age Trinidad was part of South America, a continuation of the mountains of the Paria Peninsula, and a plain lay where the Gulf of Paria is now. As the glaciers melted and sea level rose, the water flooded the lowlands. About 10,000 years ago Trinidad became an island, separated from the mainland by the straits of the Dragon's Mouth (Boca del Dragón) and the Serpent's Mouth (Boca del Serpiente). Tobago had become separate even earlier.",
+     "p": [-61.95, 10.4], "pl": "Gulf of Paria"},
+    {"y": -5000, "yl": "c. 7,000 years ago", "k": "life", "x": 1,
+     "t": "Banwari Trace",
+     "d": "In southern Trinidad lies Banwari Trace, the oldest known site in the West Indies, about 7,000 years old. Hunters and gatherers lived here on the edge of a swamp, eating shellfish, fish, deer, peccaries and monkeys, and making tools of bone and stone. Here too \"Banwari Man\" was found, a skeleton buried several thousand years BC, one of the oldest burials in the Caribbean islands.",
+     "q": "From Trinidad, Archaic seafarers later moved north towards the Lesser Antilles.",
+     "p": [-61.55, 10.2], "pl": "Banwari Trace"},
+    {"y": -300, "yl": "c. 500–250 BC", "k": "move", "x": 1,
+     "t": "The Saladoid people at Cedros",
+     "d": "In the second half of the 1st millennium BC Arawak-speaking farmers of the Saladoid culture sailed from the Orinoco to Trinidad. Their early settlements have been found on the Cedros peninsula, the closest point to the mainland, and the Antillean branch of the culture was named Cedrosan after them. From here they moved on north by canoe, settling one island of the Lesser Antilles after another.",
+     "p": [-61.83, 10.12], "pl": "Cedros",
+     "am": [["#d96c2a", [[-62.3, 8.6], [-61.9, 9.6], [-61.83, 10.1], [-61.5, 10.9], [-61.3, 12.4]]]]},
+    {"y": 350, "yl": "c. 300–650", "k": "life",
+     "t": "Pottery with faces",
+     "d": "In the first centuries AD large farming villages stood in southern Trinidad, near Palo Seco and Erin. Under the influence of the Barrancoid culture of the lower Orinoco, their potters began decorating vessels with modelled heads of people, bats and parrots, and the necks of jars with intricate incised patterns. The island acted as a trading intermediary between the mainland and the Lesser Antilles.",
+     "p": [-61.65, 10.1], "pl": "Palo Seco"}
+  ]
+},"m":{
+  "n": "Trinidad",
+  "sum": "Trinidad was inhabited by Arawak- and Carib-speaking tribes closely linked with the coast of South America and the Orinoco Delta, and Tobago by the Kalinago. There were no states: the islands were divided among the chiefs of individual tribes and villages.",
+  "ev": [
+    {"y": 1000, "yl": "c. 650–1300", "k": "move",
+     "t": "Potters from the Orinoco",
+     "d": "Trinidad, separated from the mainland by straits in places only about 15 km wide, was always linked with South America. Around the 7th century farmers of the so-called Arauquinoid culture arrived here from the lower Orinoco, leaving pottery with modelled faces. They grew cassava, fished in the mangrove lagoons and travelled by canoe between the island, the Orinoco Delta and the Paria Peninsula.",
+     "p": [-61.5, 10.25], "pl": "southern Trinidad",
+     "am": [["#2a9a9a", [[-62.3, 9.0], [-61.9, 9.7], [-61.6, 10.1], [-61.4, 10.4]]]]
+    },
+    {"y": 1350, "yl": "13th–15th centuries", "k": "life", "x": 1,
+     "t": "The tribes of Trinidad and Tobago",
+     "d": "In the 13th–15th centuries a culture took shape on Trinidad that archaeologists link with the peoples the Spanish later encountered: the Nepoyo, Suppoyo, Yao and the Lokono Arawaks. They lived in villages along rivers and traded tobacco, cotton, pearls and gold guanín ornaments with the mainland. Neighbouring Tobago was settled by the Kalinago, related to the inhabitants of the Lesser Antilles and the Guianas.",
+     "p": [-61.25, 10.55], "pl": "Trinidad"
+    },
+    {"y": 1498.59, "yl": "1–2 August 1498", "k": "battle",
+     "t": "Arrows at Icacos Point",
+     "d": "Having rounded the island's south coast, Columbus's ships anchored off Icacos Point. A large canoe carrying twenty-four young men armed with bows and wooden shields approached them. To win them over, the admiral had a tambourine played and men dance on deck, but the Native people took this for a war dance and showered the ship with arrows. Such was the first encounter between the Spanish and the people of Trinidad.",
+     "p": [-61.92, 10.07], "pl": "Icacos Point",
+     "am": [["#d9a72a", [[-60.9, 10.1], [-61.3, 10.0], [-61.92, 10.06]]]]
+    }
+  ]
+},"h":{
+  "n": "Trinidad",
+  "sum": "A state of two islands off the coast of Venezuela, large Trinidad and small Tobago. For almost three centuries Trinidad was a neglected Spanish colony until it filled with French planters, African slaves and then Indian labourers; Tobago changed hands dozens of times. Oil, gas, calypso and the steelpan have made the country, independent since 1962, one of the richest and most multi-ethnic in the Caribbean.",
+  "ev": [
+    {"y": 1498.58, "yl": "31 July 1498", "k": "move",
+     "t": "Columbus names Trinidad",
+     "d": "The islands were inhabited by Arawaks and Caribs who traded with the peoples of the South American coast. On 31 July 1498, on his third voyage, Columbus saw three mountain peaks in the southeast of the island and named it Trinidad, after the Holy Trinity. He sailed through the Serpent's Mouth strait into the Gulf of Paria and, seeing the mouth of the Orinoco with its enormous flow of fresh water, realised that he was facing an entire continent.",
+     "p": [-61.30, 10.10], "pl": "South coast of Trinidad (Moruga)",
+     "am": [["#d9a72a", [[-23.5, 15.0], [-40.0, 10.0], [-55.0, 9.0], [-61.0, 10.0], [-61.9, 10.3]]]]
+    },
+    {"y": 1595.3, "yl": "1592–1595", "k": "battle",
+     "t": "San José de Oruña and Raleigh",
+     "d": "The Spanish were slow to settle the island. Only in 1592 did Antonio de Berrío, who was searching for the fabled land of El Dorado, found the town of San José de Oruña (present-day St Joseph). In 1595 the Englishman Walter Raleigh, who also dreamed of El Dorado, burned the town, captured Berrío and sailed up the Orinoco, but found no gold. Raleigh noted that asphalt from the Pitch Lake was excellent for caulking ships.",
+     "p": [-61.42, 10.65], "pl": "St Joseph",
+     "am": [["#c4302b", [[-4.1, 50.3], [-25.0, 25.0], [-58.0, 11.0], [-61.5, 10.6], [-62.3, 9.0]]]]
+    },
+    {"y": 1654.4, "yl": "1654–1700s", "k": "move",
+     "t": "Tobago, the island of many masters",
+     "d": "Little Tobago became a field of European rivalry: in the 17th–18th centuries it changed hands more than 30 times. In 1654 a colony of the Duchy of Courland, one of the smallest colonial powers in Europe, was founded here. Later the island was seized by the Dutch, the French and the English. Meanwhile on Trinidad in 1699 Native people driven to despair by missionaries killed the friars and the governor at the mission of San Francisco de los Arenales.",
+     "p": [-60.78, 11.22], "pl": "Plymouth, Tobago",
+     "am": [["#8a5ab0", [[21.5, 57.4], [10.8, 57.9], [3.0, 55.0], [1.5, 51.0], [-5.0, 49.3], [-60.8, 11.25]]], ["#e07b2a", [[4.8, 53.0], [-5.0, 49.0], [-30.0, 25.0], [-60.7, 11.2]]]]
+    },
+    {"y": 1783.9, "yl": "1783", "k": "move", "x": 1,
+     "t": "The Cedula of Population",
+     "d": "By the 1780s only a few thousand people lived on Trinidad. To revive the colony, the Spanish Crown issued the Cedula of Population in 1783, granting land to Catholics of any nationality, the more land the more slaves they brought. French planters and free people of colour poured onto the island from Martinique, Guadeloupe, Grenada and Saint-Domingue. The population grew several times over, and French Creole long remained the island's language.",
+     "q": "The plantation history of Trinidad began with this decree.",
+     "p": [-61.51, 10.66], "pl": "Port of Spain",
+     "am": [["#3f6fd6", [[-61.0, 14.6], [-61.4, 12.5], [-61.51, 10.7]]], ["#3f6fd6", [[-61.55, 16.2], [-62.2, 13.0], [-61.6, 10.75]]], ["#7a4a2a", [[-1.0, 5.0], [-25.0, 6.0], [-55.0, 10.0], [-61.5, 10.6]]]]
+    },
+    {"y": 1797.13, "yl": "February 1797", "k": "battle",
+     "t": "The British capture",
+     "d": "In February 1797 a British squadron under Admiral Henry Harvey with troops under General Ralph Abercromby approached Trinidad. The Spanish governor, José María Chacón, who had few soldiers, burned his ships in Chaguaramas Bay and surrendered the island without a fight. Under the Peace of Amiens of 1802 Trinidad officially passed to Great Britain and became a Crown colony without an elected assembly.",
+     "p": [-61.63, 10.68], "pl": "Chaguaramas",
+     "am": [["#c4302b", [[-61.0, 14.6], [-61.2, 12.5], [-61.75, 10.75], [-61.63, 10.68]]]]
+    },
+    {"y": 1845.41, "yl": "30 May 1845", "k": "move", "x": 1,
+     "t": "The arrival of the Indians",
+     "d": "After slavery was abolished in 1834–1838, freed people left the plantations, and the colony began importing indentured labourers. On 30 May 1845 the ship Fatel Razack brought the first 225 workers from India to Port of Spain. By 1917 about 143,000 Indians had arrived, mainly from Uttar Pradesh and Bihar by way of Calcutta; most stayed on the island. Today Indo-Trinidadians are the country's largest ethnic group.",
+     "p": [-61.52, 10.65], "pl": "Port of Spain",
+     "am": [["#c4302b", [[88.3, 21.5], [80.0, 5.0], [55.0, -30.0], [18.0, -36.0], [-20.0, -5.0], [-61.5, 10.6]]]]
+    },
+    {"y": 1889, "yl": "1 January 1889", "k": "rule",
+     "t": "Union with Tobago",
+     "d": "Tobago's sugar economy collapsed after the failure of its main trading house in 1884, and the colony could not support its own administration. On 1 January 1889 Great Britain joined Tobago to Trinidad, and in 1899 it became a ward of the united colony. Tobago has kept its distinct character, and since 1980 it has had its own House of Assembly.",
+     "p": [-60.73, 11.18], "pl": "Scarborough, Tobago"
+    },
+    {"y": 1910, "yl": "1857–1930s", "k": "life",
+     "t": "Oil and the Pitch Lake",
+     "d": "In southwestern Trinidad lies the Pitch Lake, the world's largest natural asphalt lake, whose asphalt has paved the streets of London and New York since the 19th century. The first wells were drilled near La Brea in 1857, and commercial oil production began in 1908 at Guayaguayare and Fyzabad. The Royal Navy's switch to oil fuel made Trinidadian oil a strategic resource of the empire.",
+     "p": [-61.63, 10.23], "pl": "Pitch Lake, La Brea"
+    },
+    {"y": 1937.47, "yl": "June 1937", "k": "turn", "x": 1,
+     "t": "The Butler strike",
+     "d": "Oilfield workers earned a pittance while the companies made huge profits. In June 1937 the preacher and trade union leader Tubal Uriah \"Buzz\" Butler called a strike at Fyzabad; an attempt to arrest him led to clashes, and the strike spread across the whole island. Fourteen people were killed. The unrest led to the creation of trade unions and the Moyne Commission, and Butler became a national hero.",
+     "p": [-61.55, 10.18], "pl": "Fyzabad"
+    },
+    {"y": 1945, "yl": "1930s–1940s", "k": "life",
+     "t": "Calypso and the steelpan",
+     "d": "Calypso, satirical songs in Creole and English, had been heard at the Trinidad Carnival since the 19th century. In the 1930s–1940s, in the poor districts of Port of Spain such as Laventille, musicians who were forbidden to play drums learned to draw melodies from hammered metal drums; thus the steelpan was born, the only acoustic instrument invented in the 20th century. The American base at Chaguaramas supplied plenty of oil drums and listeners.",
+     "q": "The Trinidad Carnival became the model for carnivals from London to Toronto.",
+     "p": [-61.49, 10.66], "pl": "Laventille, Port of Spain"
+    },
+    {"y": 1962.66, "yl": "31 August 1962", "k": "rule", "x": 1,
+     "t": "Independence",
+     "d": "The historian Eric Williams, author of Capitalism and Slavery, founded the People's National Movement in 1956 and became head of government. After the break-up of the West Indies Federation, whose capital was to have been Port of Spain, Trinidad and Tobago became independent on 31 August 1962. Williams led the country until his death in 1981, and in 1976 Trinidad and Tobago became a republic.",
+     "p": [-61.51, 10.67], "pl": "Port of Spain"
+    },
+    {"y": 1990.57, "yl": "1970–1990", "k": "turn",
+     "t": "Black Power and an attempted coup",
+     "d": "In February–April 1970 the Black Power movement brought thousands of people onto the streets in protest against unemployment and foreign control of the economy; part of the army mutinied. The oil boom of the 1970s provided the money for nationalisation. On 27 July 1990 the Islamist group Jamaat al Muslimeen seized the parliament and the television station, taking Prime Minister Arthur Robinson hostage; after six days the rebels surrendered.",
+     "p": [-61.51, 10.65], "pl": "Red House (parliament), Port of Spain"
+    },
+    {"y": 2000, "yl": "1999–2020s", "k": "life",
+     "t": "A gas power",
+     "d": "In 1999 Atlantic LNG's first liquefied natural gas plant began operating at Point Fortin, and Trinidad became one of the world's leading exporters of LNG, ammonia and methanol. The revenues made the country one of the richest in the Caribbean, but depleting reserves, falling prices and rising crime became the main problems of the 2010s–2020s.",
+     "p": [-61.68, 10.17], "pl": "Point Fortin"
+    }
+  ]
+}}

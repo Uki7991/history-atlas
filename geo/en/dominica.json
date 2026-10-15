@@ -1,0 +1,110 @@
+{"a":{
+  "n": "Dominica",
+  "sum": "Before AD 1000 mountainous Dominica was visited by Archaic seafarers, and from the first centuries AD it was home to Arawak-speaking farmers of the Saladoid culture, who had sailed from the lower Orinoco, and to their descendants.",
+  "ev": [
+    {"y": -2500, "yl": "3rd–1st millennia BC", "k": "move",
+     "t": "Archaic seafarers",
+     "d": "Several thousand years BC hunters and gatherers from Trinidad and the mainland began paddling north by canoe along the chain of the Lesser Antilles. Their sites are known on Antigua, Saint Martin and other islands; valuable flint from the Antiguan islet of Long Island was traded across the whole archipelago. Rocky, densely forested Dominica lay on this sea route, but almost no traces of permanent settlements from that time have been found on it.",
+     "p": [-61.37, 15.42], "pl": "Dominica",
+     "am": [["#7a4fb0", [[-61.5, 10.6], [-61.3, 12.8], [-61.2, 14.6], [-61.45, 15.4], [-61.75, 17.1]]]]},
+    {"y": 300, "yl": "c. 1st–4th centuries", "k": "move", "x": 1,
+     "t": "The village at Woodford Hill",
+     "d": "In the first centuries AD Arawak-speaking farmers of the Saladoid culture, whose ancestors had sailed from the Orinoco, reached Dominica. One of their settlements has been found at Woodford Hill on the northeast coast. On the narrow coastal plains they cleared plots for cassava, caught fish and crabs, and made white-on-red painted pottery and clay griddles for flatbread.",
+     "q": "The Saladoid people were the first to make Dominica a permanent human home.",
+     "p": [-61.33, 15.57], "pl": "Woodford Hill",
+     "am": [["#d96c2a", [[-62.3, 8.6], [-61.6, 10.4], [-61.3, 12.6], [-61.1, 14.6], [-61.3, 15.55]]]]},
+    {"y": 600, "yl": "c. 500–700", "k": "life",
+     "t": "Zemis and ancestral spirits",
+     "d": "The Saladoid inhabitants of the Lesser Antilles revered guardian spirits, which the Taíno later called zemis. They were represented in three-pointed stones, on clay vessels and in amulets shaped like frogs and bats. The dead were buried right in the village, around the central plaza. By the middle of the 1st millennium AD painted pottery was gradually giving way to plainer ware: a new, Troumassoid era was beginning.",
+     "p": [-61.27, 15.45], "pl": "East coast"}
+  ]
+},"m":{
+  "n": "Dominica",
+  "sum": "Around 1000 Dominica was inhabited by Arawak-speaking farmers, who were later supplanted by the Kalinago (Island Caribs) arriving from the south. There was no state: the Kalinago lived in independent communities headed by chiefs.",
+  "ev": [
+    {"y": 1000, "yl": "c. 600–1200", "k": "life",
+     "t": "The Igneri farmers",
+     "d": "Around 1000 mountainous, forested Dominica was inhabited by the descendants of Arawak-speaking farmers who had come from the South American mainland at the beginning of the Common Era. Europeans later called them the Igneri. They lived in villages on the narrow coastal plains, grew cassava, fished and made painted pottery that archaeologists assign to the Troumassoid culture.",
+     "p": [-61.38, 15.3], "pl": "west coast"
+    },
+    {"y": 1300, "yl": "13th–15th centuries", "k": "move", "x": 1,
+     "t": "The arrival of the Kalinago",
+     "d": "From the coast of the Guianas and the Orinoco Delta the Kalinago, warlike seafarers, advanced north along the chain of the Lesser Antilles. According to their own tradition, they killed the men of the earlier inhabitants and took the women as wives. That is why, as French missionaries later observed, Kalinago men spoke among themselves a language with Carib words, while the women spoke Arawakan.",
+     "p": [-61.27, 15.49], "pl": "Salybia",
+     "am": [["#b03060", [[-57.5, 6.5], [-60.5, 9.5], [-61.6, 12.1], [-61.2, 13.2], [-61.0, 14.0], [-61.3, 15.3]]]]
+    },
+    {"y": 1450, "yl": "15th century", "k": "life",
+     "t": "Wai'tukubuli, island of the Kalinago",
+     "d": "The Kalinago lived in clan villages: in the centre stood a large men's house (carbet), surrounded by the huts of women and children. The women grew cassava and wove hammocks, while the men fished and built dugout canoes (pirogues) holding up to 50 warriors. In these the Kalinago raided as far as Borikén and Trinidad. There was no overall ruler: on campaign, authority belonged to an elected war chief.",
+     "p": [-61.27, 15.49], "pl": "Salybia"
+    }
+  ]
+},"h":{
+  "n": "Dominica",
+  "sum": "A mountainous volcanic island in the Lesser Antilles between French Guadeloupe and Martinique. Thanks to its mountains and forests, the Kalinago resisted the Europeans here longer than anywhere else in the Caribbean, and their descendants still live in their own territory today. The island passed from France to Britain, gained independence in 1978 and remains one of the states most vulnerable to hurricanes.",
+  "ev": [
+    {"y": 1493.84, "yl": "3 November 1493", "k": "move",
+     "t": "Columbus names the island",
+     "d": "The island, which its inhabitants called Wai'tukubuli (\"tall is her body\"), was home to the Kalinago (Island Caribs), who had come from the South American mainland and displaced the Arawaks. On Sunday 3 November 1493, after 21 days of sailing from the Canary Islands, Columbus's fleet on his second voyage sighted a mountainous island and named it Dominica, from the Latin for \"Sunday\". The Spanish did not land: the dense forests and warlike inhabitants deterred them.",
+     "p": [-61.25, 15.42], "pl": "East coast of Dominica",
+     "am": [["#d9a72a", [[-17.1, 28.1], [-35.0, 22.0], [-55.0, 16.5], [-61.2, 15.45]]]]
+    },
+    {"y": 1660.2, "yl": "1660", "k": "rule", "x": 1,
+     "t": "Island of the Kalinago",
+     "d": "Throughout the 16th and early 17th centuries the Kalinago successfully repelled attempts to land and themselves attacked Spanish ships and neighbouring colonies. After exhausting wars on Guadeloupe, Martinique and St Kitts, the French and English colonists concluded a treaty with the Kalinago in 1660: Dominica and St Vincent were left to the Native people, who gave up their claims to the other islands. Kalinago from the neighbouring islands fled here.",
+     "q": "Dominica became the last refuge of the Indigenous inhabitants of the Lesser Antilles.",
+     "p": [-61.30, 15.50], "pl": "Dominica"
+    },
+    {"y": 1715, "yl": "1690s–1750s", "k": "move",
+     "t": "French settlers",
+     "d": "Despite the neutrality treaties of 1686 and 1748, French woodcutters and planters gradually moved to the island from neighbouring Martinique and Guadeloupe. They laid out small coffee and cacao plantations on the sheltered west coast, bringing African slaves. The French period left behind the Kwéyòl Creole language, Catholicism and many place names, such as Roseau, Soufrière and Scotts Head (Cachacrou).",
+     "p": [-61.39, 15.30], "pl": "Roseau",
+     "am": [["#3f6fd6", [[-61.07, 14.6], [-61.3, 15.0], [-61.39, 15.3]]], ["#3f6fd6", [[-61.7, 16.0], [-61.5, 15.7], [-61.42, 15.35]]]]
+    },
+    {"y": 1763.1, "yl": "1763–1783", "k": "rule",
+     "t": "A British colony",
+     "d": "Under the Peace of Paris of 1763, which ended the Seven Years' War, Dominica passed to Great Britain. The British auctioned off the land, expanded the sugar plantations and began importing more slaves; Roseau became the capital. In 1778, during the American War of Independence, the French under the Marquis de Bouillé seized the island by surprise, but under the Peace of Versailles of 1783 they returned it to Britain.",
+     "p": [-61.39, 15.30], "pl": "Roseau",
+     "am": [["#3f6fd6", [[-61.07, 14.6], [-61.25, 15.0], [-61.39, 15.28]]]]
+    },
+    {"y": 1782.28, "yl": "12 April 1782", "k": "battle", "x": 1,
+     "t": "The Battle of the Saintes",
+     "d": "On 12 April 1782, in the strait between Dominica and Guadeloupe near the islets of Les Saintes, the British fleet of Admiral George Rodney (36 ships of the line) met the French squadron of the Comte de Grasse, which was on its way to join the Spanish for an attack on Jamaica. Breaking through the French line, the British captured five ships, including the flagship Ville de Paris together with de Grasse himself. The expedition against Jamaica was abandoned.",
+     "q": "The largest naval battle in the history of the Caribbean.",
+     "p": [-61.60, 15.75], "pl": "Strait near Les Saintes",
+     "am": [["#3f6fd6", [[-61.07, 14.6], [-61.5, 15.2], [-61.6, 15.75]]], ["#c4302b", [[-61.0, 14.0], [-61.2, 15.0], [-61.55, 15.7]]]]
+    },
+    {"y": 1814, "yl": "1785–1814", "k": "battle",
+     "t": "The Maroon Wars",
+     "d": "In the mountain forests of Dominica there were camps of runaway slaves, the Maroons, who raided the plantations. The British authorities fought them in 1785–1786 and 1809–1814. In the second war Governor George Ainslie offered rewards for the heads of their leaders; the chief Jacko, who had led a mountain camp for many years, was killed. The memory of the Maroons is an important part of Dominican history.",
+     "p": [-61.35, 15.40], "pl": "Central mountains"
+    },
+    {"y": 1838.6, "yl": "1834–1838", "k": "rule",
+     "t": "The abolition of slavery and a \"coloured\" assembly",
+     "d": "In 1834 slavery was abolished in the British Empire, and in 1838 the transitional period ended. In the same year Dominica became the first and only British colony in the Caribbean where \"coloured\" people, free people of mixed and African descent, won a majority in the legislative assembly. Freed peasants cleared plots in the mountains, and the plantation economy declined.",
+     "p": [-61.39, 15.30], "pl": "Roseau"
+    },
+    {"y": 1903.5, "yl": "1903", "k": "rule",
+     "t": "The Kalinago Territory",
+     "d": "In 1903 the British administration set aside a reserve of about 15 km² on the east coast of the island for the descendants of the Kalinago and recognised their chief. In 1930 a police attempt to seize contraband led to a clash (the \"Carib War\"), after which the authorities briefly abolished the office of chief. Today about 3,000 people live in the Kalinago Territory, the last pre-Columbian community of the Eastern Caribbean.",
+     "p": [-61.25, 15.50], "pl": "Kalinago Territory",
+     "inv": [{"label": "Kalinago Territory", "ring": [[-61.28, 15.55], [-61.24, 15.55], [-61.22, 15.47], [-61.27, 15.46]]}]
+    },
+    {"y": 1978.84, "yl": "1978–1979", "k": "rule", "x": 1,
+     "t": "Independence and Hurricane David",
+     "d": "On 3 November 1978, the anniversary of Columbus's discovery of the island, Dominica became an independent republic within the Commonwealth, led by Patrick John. As early as 29 August 1979 the Category 4 Hurricane David destroyed most of the houses and banana plantations; more than 50 people died, and three-quarters of the population were left homeless. The crisis and scandals led to mass protests and the resignation of the government.",
+     "p": [-61.39, 15.30], "pl": "Roseau"
+    },
+    {"y": 1980.55, "yl": "1980–1995", "k": "rule",
+     "t": "Eugenia Charles",
+     "d": "In July 1980 Eugenia Charles became prime minister, the first woman head of government in the Caribbean. She survived the coup attempts of 1981, one of which was plotted together with the former prime minister Patrick John by American and Canadian neo-Nazi mercenaries (they were arrested while still in the United States), and in 1983, as chair of the Organisation of Eastern Caribbean States, she supported the US invasion of Grenada. Her government lasted 15 years.",
+     "q": "For her firmness she was called the \"Iron Lady of the Caribbean\".",
+     "p": [-61.39, 15.30], "pl": "Roseau"
+    },
+    {"y": 2017.71, "yl": "18 September 2017", "k": "turn",
+     "t": "Hurricane Maria",
+     "d": "On the night of 18 September 2017 the Category 5 Hurricane Maria passed directly over Dominica. It damaged or destroyed more than 90% of buildings and wiped out forests and agriculture; about 65 people died. The damage was estimated at about 2.25 times the country's annual GDP. The government declared its goal of making Dominica \"the world's first climate-resilient nation\" and began building a geothermal power plant.",
+     "p": [-61.39, 15.30], "pl": "Roseau"
+    }
+  ]
+}}

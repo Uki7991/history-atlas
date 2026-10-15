@@ -1,0 +1,184 @@
+{"a":{
+  "n": "Dominican Republic",
+  "sum": "Before AD 1000 the east of the island of Hispaniola was home to ancient hunters and gatherers and, from the middle of the 1st millennium AD, to Arawak-speaking farmers whose ancestors had sailed from Puerto Rico; their descendants later formed the Taíno people.",
+  "ev": [
+    {"y": -2600, "yl": "c. 2600 BC", "k": "life", "x": 1,
+     "t": "Barrera-Mordán",
+     "d": "Near present-day Azua in the south of the island lies the Barrera-Mordán site, one of the oldest on Hispaniola. Its inhabitants, descendants of seafarers who had come from the west, made large flint blades, knives and scrapers here. They hunted, fished and gathered shellfish. Their descendants were later known collectively as the \"Archaic\" peoples of the Antilles.",
+     "p": [-70.75, 18.45], "pl": "Azua",
+     "am": [["#a0522d", [[-75.5, 20.0], [-73.5, 19.7], [-72.8, 18.5], [-70.8, 18.4]]]]},
+    {"y": -300, "yl": "c. 300 BC", "k": "life",
+     "t": "El Caimito pottery",
+     "d": "In the east of the island, at the El Caimito site, archaeologists found simple pottery made before the farmers arrived. Its makers were local gatherers, who apparently learned pottery from their neighbours on Puerto Rico, where Saladoid farmers were already living at the time. Thus objects and skills were exchanged between the islands long before the Taíno.",
+     "p": [-68.8, 18.55], "pl": "East coast"},
+    {"y": 600, "yl": "c. 600", "k": "move", "x": 1,
+     "t": "Farmers across the Mona Passage",
+     "d": "Around the 6th–7th centuries Arawak-speaking farmers crossed the Mona Passage from Puerto Rico to eastern Hispaniola. Archaeologists call their culture Ostionoid. They cleared forests to grow cassava and sweet potatoes, built villages and made red polished pottery. Over the following centuries their descendants spread across the whole island, mixing with the local gatherers.",
+     "q": "The history of the Taíno people on Hispaniola begins with this wave.",
+     "p": [-68.7, 18.6], "pl": "East of the island",
+     "am": [["#2a9aa8", [[-66.6, 18.4], [-67.4, 18.3], [-68.2, 18.4], [-69.4, 18.8]]]]}
+  ]
+},"m":{
+  "n": "Dominican Republic",
+  "sum": "The east of the island of Ayiti was inhabited by the Taíno, united in the chiefdoms of Magua, Maguana and Higüey, while the warlike Ciguayo lived in the northeast. In the 1490s the first Spanish settlements arose here and the subjugation of the Taíno began.",
+  "ev": [
+    {"y": 1200, "yl": "11th–13th centuries", "k": "life",
+     "t": "The Chican culture",
+     "d": "Around the 11th–12th centuries a culture arose in the southeast of the island that archaeologists call Chican, after the settlement of Boca Chica near Santo Domingo. Its potters made vessels with modelled heads of people and animals, and its carvers made stone belts (collars) and figures of zemi spirits. From here the new Taíno culture spread across the whole island, to Puerto Rico and to eastern Cuba.",
+     "p": [-69.6, 18.45], "pl": "Boca Chica"
+    },
+    {"y": 1350, "yl": "13th–15th centuries", "k": "life",
+     "t": "Corral de los Indios",
+     "d": "In the valley of San Juan de la Maguana the Taíno laid out a huge circle of stones more than 100 metres in diameter with a stone slab at its centre. It was the sacred plaza of the chiefdom of Maguana, where rituals, areíto dances and probably ball games were held. The Taíno also left paintings and carvings in the island's caves depicting people, spirits, birds and ritual scenes.",
+     "p": [-71.2, 18.83], "pl": "San Juan de la Maguana"
+    },
+    {"y": 1450, "yl": "15th century", "k": "rule", "x": 1,
+     "t": "The caciques Guarionex and Caonabo",
+     "d": "By the second half of the 15th century the east of the island was divided among chiefdoms. The fertile Vega Real valley in the north was ruled by Guarionex of the chiefdom of Magua, and mountainous Maguana in the centre by Caonabo, who according to tradition came from the Lesser Antilles and was the most warlike of the caciques. The eastern tip was occupied by the chiefdom of Higüey, and by the Bay of Samaná lived the Ciguayo, who fought with bows and arrows.",
+     "p": [-70.53, 19.22], "pl": "Vega Real",
+     "inv": [{"label": "Chiefdom of Magua", "ring": [[-71.4, 19.6], [-69.6, 19.4], [-69.7, 19.0], [-70.6, 19.0], [-71.4, 19.3]]}]
+    },
+    {"y": 1494.2, "yl": "March 1494", "k": "move",
+     "t": "The gold of Cibao",
+     "d": "Having learned of gold in the mountains of Cibao, in March 1494 Columbus led a force of about 500 men from La Isabela across the mountains and built the fortress of Santo Tomás in the interior of the island. The Taíno were obliged to hand over gold: every adult had to bring a small hawk's bell filled with gold dust once every three months. The impossible tribute and the settlers' violence drove the Taíno to despair and flight into the mountains.",
+     "p": [-70.95, 19.22], "pl": "Fortress of Santo Tomás",
+     "am": [["#d9a72a", [[-71.1, 19.89], [-70.9, 19.6], [-70.95, 19.22]]]]
+    },
+    {"y": 1495.25, "yl": "March 1495", "k": "battle", "x": 1,
+     "t": "The Battle of the Vega Real",
+     "d": "An alliance of caciques rose against the Spanish. In March 1495 in the Vega Real valley about 200 Spaniards with horses and war dogs routed a huge but poorly armed Taíno army. Around the same time Alonso de Ojeda captured Caonabo by a trick, locking him in shiny handcuffs presented as a \"gift\". The cacique died in 1496 aboard the ship taking him to Spain.",
+     "q": "After the battle Taíno resistance was broken, and tribute was imposed on the island.",
+     "p": [-70.53, 19.25], "pl": "Santo Cerro"
+    },
+    {"y": 1496.6, "yl": "1496", "k": "rule",
+     "t": "The founding of Santo Domingo",
+     "d": "La Isabela suffered from disease, and gold had been found in the south of the island by the Haina River. In 1496 Bartholomew Columbus, who governed the island in his brother's absence, founded a new settlement, Santo Domingo, on the eastern bank of the mouth of the Ozama River. The colony's capital was soon moved there, and after the hurricane of 1502 the town was rebuilt on the western bank.",
+     "p": [-69.88, 18.48], "pl": "Santo Domingo",
+     "am": [["#d9a72a", [[-71.1, 19.89], [-70.6, 19.2], [-70.2, 18.8], [-69.88, 18.48]]]]
+    }
+  ]
+},"h":{
+  "n": "Dominican Republic",
+  "sum": "The eastern two-thirds of the island of Haiti (Hispaniola), where the first European towns of the New World arose. After a brief heyday the Spanish colony declined, then passed to France and to Haiti; the independence won in 1844 had to be defended against its neighbour and against Spain. In the 20th century the country lived through US occupation, the Trujillo dictatorship and a civil war, and then became a major tourist destination.",
+  "ev": [
+    {"y": 1494.02, "yl": "January 1494", "k": "move",
+     "t": "La Isabela, the first town",
+     "d": "The island was inhabited by the Taíno, divided into several chiefdoms: Higüey in the east, and Magua and Maguana in the centre. In December 1492 Columbus sailed along the north coast, and on his second voyage he brought 17 ships and about 1,200 people. In January 1494 he founded La Isabela, the first European town in the Americas. Hunger, disease and mutinies quickly undermined the settlement, and within a few years it was abandoned.",
+     "p": [-71.08, 19.89], "pl": "La Isabela",
+     "am": [["#d9a72a", [[-17.1, 28.1], [-40.0, 20.0], [-61.5, 16.0], [-66.5, 18.6], [-71.08, 19.95]]]]
+    },
+    {"y": 1502.3, "yl": "1496–1502", "k": "rule", "x": 1,
+     "t": "Santo Domingo, capital of the Indies",
+     "d": "Around 1496–1498 Columbus's brother Bartholomew founded the town of Santo Domingo on the south coast at the mouth of the Ozama River. In 1502 Governor Nicolás de Ovando arrived with 30 ships and 2,500 colonists and, after a hurricane, rebuilt the town on the western bank of the river. Here appeared the first cathedral in the Americas, the first audiencia (high court), a hospital and a university (1538). Expeditions to Puerto Rico, Cuba and Jamaica set out from here.",
+     "q": "The Colonial City of Santo Domingo is a UNESCO World Heritage Site.",
+     "p": [-69.88, 18.47], "pl": "Santo Domingo",
+     "am": [["#d9a72a", [[-6.35, 36.78], [-16.0, 28.0], [-45.0, 18.0], [-63.0, 16.5], [-69.88, 18.4]]]]
+    },
+    {"y": 1511.95, "yl": "December 1511", "k": "life",
+     "t": "Montesinos's sermon",
+     "d": "The Spanish distributed the Taíno under the encomienda system to work in the gold mines; by the 1510s their numbers had fallen many times over. In December 1511 the Dominican friar Antonio de Montesinos, preaching in Santo Domingo, accused the colonists of mortal sin: \"By what right do you hold these Indians in such cruel servitude?\" The sermon led to the Laws of Burgos of 1512 and influenced Bartolomé de las Casas.",
+     "q": "The beginning of the debate over the rights of the Indigenous peoples of the Americas.",
+     "p": [-69.89, 18.47], "pl": "Santo Domingo"
+    },
+    {"y": 1519.5, "yl": "1519–1533", "k": "battle",
+     "t": "Enriquillo's revolt",
+     "d": "The baptised cacique Enriquillo, raised by friars, withdrew to the Bahoruco mountains in the southwest in 1519 after suffering wrongs at the hands of his encomendero. With a band of Taíno and runaway Africans he repelled Spanish expeditions for 14 years. In 1533 Emperor Charles V sent an envoy to him, and peace was concluded: Enriquillo and his people received freedom and land. It was one of the first treaties between the Spanish and rebellious Native people.",
+     "p": [-71.40, 18.20], "pl": "Bahoruco mountains"
+    },
+    {"y": 1521.95, "yl": "1520s", "k": "move",
+     "t": "Sugar and the first Africans",
+     "d": "When the gold ran out and the Taíno had almost disappeared, the colonists built the first sugar mills (ingenios) in the Americas and began importing slaves from Africa. In December 1521 the first revolt of enslaved Africans in the Americas broke out on the plantation of Diego Columbus, the admiral's son; it was brutally suppressed. By the middle of the century thousands of Africans were labouring on the island, and many of them fled to the mountains.",
+     "p": [-69.95, 18.50], "pl": "Outskirts of Santo Domingo",
+     "am": [["#7a4a2a", [[-15.6, 11.9], [-25.0, 12.0], [-50.0, 14.0], [-64.0, 16.5], [-69.9, 18.4]]]]
+    },
+    {"y": 1586.05, "yl": "January 1586", "k": "battle",
+     "t": "Drake captures Santo Domingo",
+     "d": "In January 1586 Francis Drake's English squadron landed troops near Santo Domingo. The inhabitants fled, and the English held the city for a whole month, plundering churches and destroying some of the buildings until they received a ransom. The raid revealed the decline of the colony, which had already lost its primacy to Mexico and Peru: the fleets bypassed the island, and its population was shrinking.",
+     "p": [-69.88, 18.47], "pl": "Santo Domingo",
+     "am": [["#c4302b", [[-4.1, 50.3], [-20.0, 25.0], [-23.5, 15.0], [-60.0, 15.0], [-69.88, 18.4]]]]
+    },
+    {"y": 1606, "yl": "1605–1606", "k": "move",
+     "t": "The Devastations of Osorio",
+     "d": "To stop the contraband trade with the Dutch and English, Governor Antonio Osorio in 1605–1606 burned the towns of the northern and western coasts, Puerto Plata, Monte Cristi, Bayajá and Yaguana, and resettled their inhabitants in the new towns of Monte Plata and Bayaguana near Santo Domingo. The deserted west of the island was taken over by French buccaneers, which eventually led to the partition of Hispaniola.",
+     "q": "Osorio's decision laid the foundation of the future border with Haiti.",
+     "p": [-69.63, 18.75], "pl": "Bayaguana",
+     "am": [["#d9a72a", [[-70.69, 19.8], [-70.2, 19.3], [-69.63, 18.75]]], ["#d9a72a", [[-71.65, 19.85], [-70.9, 19.2], [-69.7, 18.8]]]]
+    },
+    {"y": 1655.3, "yl": "April 1655", "k": "battle",
+     "t": "The repulse of the Western Design",
+     "d": "Oliver Cromwell sent a fleet under Admiral Penn and an army under General Venables, some 7,000 men recruited in England and Barbados, against the Spanish West Indies. In April 1655 they landed near Santo Domingo, but the poorly supplied army, suffering from heat and dysentery, was defeated by Spanish lanceros and militiamen. Retreating, the English seized the less well defended island of Jamaica.",
+     "p": [-69.95, 18.45], "pl": "Santo Domingo",
+     "am": [["#c4302b", [[-59.6, 13.1], [-63.0, 15.5], [-68.5, 17.8], [-69.95, 18.4]]], ["#c4302b", [[-69.95, 18.4], [-73.0, 17.5], [-76.8, 17.9]]]]
+    },
+    {"y": 1795.55, "yl": "1795–1809", "k": "rule",
+     "t": "The island passes to France",
+     "d": "Under the Peace of Basel of 22 July 1795 Spain ceded its part of the island to revolutionary France. In 1801 it was occupied by Toussaint Louverture, who freed the slaves, and in 1805 the Haitian emperor Dessalines unsuccessfully besieged Santo Domingo, sacking Santiago and Moca along the way. Many noble families emigrated to Cuba and Puerto Rico. In 1808–1809 the Creoles, led by Juan Sánchez Ramírez, drove out the French and returned to Spanish rule.",
+     "p": [-69.88, 18.48], "pl": "Santo Domingo",
+     "am": [["#3c5aa8", [[-72.34, 18.55], [-71.2, 18.6], [-70.4, 18.4], [-69.95, 18.5]]]]
+    },
+    {"y": 1822.1, "yl": "1821–1844", "k": "rule", "x": 1,
+     "t": "Haitian rule",
+     "d": "On 1 December 1821 José Núñez de Cáceres proclaimed the \"Independent State of Spanish Haiti\", which lasted only nine weeks. In February 1822 the troops of the Haitian president Boyer entered Santo Domingo without a fight. The Haitian authorities abolished slavery but confiscated church lands, closed the university and taxed the inhabitants to pay the debt to France, causing growing discontent.",
+     "p": [-69.89, 18.47], "pl": "Santo Domingo",
+     "am": [["#3c5aa8", [[-72.34, 18.55], [-71.5, 18.5], [-70.6, 18.3], [-69.95, 18.47]]]]
+    },
+    {"y": 1844.15, "yl": "27 February 1844", "k": "rule", "x": 1,
+     "t": "Independence",
+     "d": "The secret society La Trinitaria, founded by Juan Pablo Duarte, prepared an uprising together with Francisco del Rosario Sánchez and Matías Ramón Mella. On the night of 27 February 1844 the conspirators seized the Puerta del Conde gate in Santo Domingo and proclaimed the Dominican Republic. The Haitian armies that invaded in March were beaten back in battles near Azua and Santiago; the wars with Haiti went on until 1856.",
+     "q": "Duarte, Sánchez and Mella are revered as the founding fathers of the republic.",
+     "p": [-69.89, 18.47], "pl": "Puerta del Conde, Santo Domingo",
+     "am": [["#b03040", [[-72.0, 18.6], [-71.2, 18.5], [-70.73, 18.45]]], ["#b03040", [[-72.2, 19.7], [-71.4, 19.5], [-70.7, 19.45]]]]
+    },
+    {"y": 1863.62, "yl": "1861–1865", "k": "battle", "x": 1,
+     "t": "The War of Restoration",
+     "d": "Fearing a new Haitian invasion, President Pedro Santana returned the country to Spanish rule in 1861. Spanish officials and soldiers provoked widespread resentment, and on 16 August 1863 the flag of revolt was raised on Capotillo hill. The guerrillas took Santiago, and the Spanish army, losing men to yellow fever, could not suppress them. In 1865 Spain withdrew, and independence was restored.",
+     "p": [-71.67, 19.43], "pl": "Capotillo",
+     "am": [["#3c5aa8", [[-71.67, 19.43], [-71.2, 19.45], [-70.7, 19.45]]]]
+    },
+    {"y": 1886, "yl": "1870s–1920s", "k": "move",
+     "t": "The sugar boom and migrants",
+     "d": "After the wars of independence began in Cuba (1868), Cuban planters with steam-powered sugar mills moved to the southeast of the island. Under the dictator Ulises Heureaux (1882–1899) foreign capital built railways and plantations around San Pedro de Macorís and La Romana. Workers from the British islands, the cocolos, and later Haitians came to do the gruelling work of cutting cane; San Pedro became famous for its baseball players.",
+     "p": [-69.30, 18.46], "pl": "San Pedro de Macorís",
+     "am": [["#3c5aa8", [[-75.8, 20.0], [-73.5, 19.0], [-70.5, 18.2], [-69.3, 18.4]]], ["#c4302b", [[-62.72, 17.3], [-65.5, 17.8], [-69.3, 18.4]]]]
+    },
+    {"y": 1916.38, "yl": "1916–1924", "k": "battle",
+     "t": "The US occupation",
+     "d": "Citing debts and political instability, in May 1916 the United States landed Marines and set up a military government. The occupiers built roads and created a National Guard, but disarmed the population and brutally suppressed the gavillero guerrillas in the east. The troops left in 1924, but the guard they had trained became a springboard to power for its commander, Rafael Trujillo.",
+     "p": [-69.90, 18.47], "pl": "Santo Domingo",
+     "am": [["#6a3fb0", [[-76.0, 25.0], [-72.0, 21.0], [-69.5, 19.0], [-69.9, 18.45]]]]
+    },
+    {"y": 1930.4, "yl": "1930–1961", "k": "rule", "x": 1,
+     "t": "The Trujillo Era",
+     "d": "In 1930 General Rafael Leónidas Trujillo seized power and ruled as dictator for 31 years. In 1936 the capital was renamed Ciudad Trujillo, and his family owned most of the economy. The regime paid off the foreign debt and built roads, but it rested on total surveillance, torture and murder. In October 1937, on Trujillo's orders, between 12,000 and 20,000 Haitians were killed in the border areas (the \"Parsley Massacre\").",
+     "p": [-69.90, 18.48], "pl": "Ciudad Trujillo (Santo Domingo)"
+    },
+    {"y": 1940.4, "yl": "1940", "k": "move",
+     "t": "Jewish refugees in Sosúa",
+     "d": "At the Évian Conference of 1938 the Dominican Republic was one of the few countries to agree to accept Jews fleeing Nazism; Trujillo hoped to improve his image and \"whiten\" the population. In 1940 the first settlers from Germany and Austria arrived in Sosúa on the north coast. In all, several hundred people settled here and established dairy and meat farms.",
+     "p": [-70.52, 19.75], "pl": "Sosúa",
+     "am": [["#6b7280", [[4.3, 51.9], [-5.0, 48.5], [-30.0, 35.0], [-60.0, 24.0], [-70.52, 19.85]]]]
+    },
+    {"y": 1965.32, "yl": "1961–1965", "k": "battle", "x": 1,
+     "t": "Civil war and the US invasion",
+     "d": "On 30 May 1961 Trujillo was assassinated by conspirators. In 1962 the writer Juan Bosch won free elections, but in 1963 he was overthrown by the military. In April 1965 the \"Constitutionalists\" of Colonel Francisco Caamaño rebelled, demanding Bosch's return, and civil war broke out. On 28 April the United States, fearing a \"second Cuba\", landed Marines; in all about 42,000 troops were sent into the country.",
+     "p": [-69.89, 18.47], "pl": "Santo Domingo",
+     "am": [["#6a3fb0", [[-75.0, 25.0], [-70.5, 21.0], [-69.0, 18.2], [-69.89, 18.45]]]]
+    },
+    {"y": 1980, "yl": "1966–2000s", "k": "move",
+     "t": "Balaguer and emigration",
+     "d": "Joaquín Balaguer, a former associate of Trujillo, ruled in 1966–1978 and 1986–1996, suppressing the opposition and building roads and housing estates. In 1978 power passed peacefully to the opposition for the first time. Poverty and unemployment drove people abroad: by the 2020s more than two million Dominicans lived in the United States, above all in New York, and their remittances became the country's most important source of income.",
+     "p": [-69.93, 18.48], "pl": "Santo Domingo",
+     "am": [["#3c5aa8", [[-69.9, 18.45], [-68.5, 20.0], [-70.0, 32.0], [-73.95, 40.7]]], ["#3c5aa8", [[-69.9, 18.45], [-67.0, 18.6], [-66.1, 18.45]]]]
+    },
+    {"y": 2005, "yl": "1990s–2020s", "k": "life",
+     "t": "Tourism and economic growth",
+     "d": "Since the 1990s hundreds of resort hotels have sprung up around Punta Cana on the east coast, and the country has become the most visited destination in the Caribbean, with more than 10 million tourists a year in the 2020s. Free trade zones, mining and emigrants' remittances have produced one of the fastest rates of economic growth in Latin America. Inequality, corruption and energy problems persist.",
+     "p": [-68.37, 18.58], "pl": "Punta Cana"
+    },
+    {"y": 2013.73, "yl": "2013–2024", "k": "turn",
+     "t": "Citizenship and the Haitian border",
+     "d": "In September 2013 the Constitutional Court ruled that the children of undocumented migrants born in the country since 1929 were not citizens; the ruling left tens of thousands of Dominicans of Haitian descent without documents and drew international criticism. Against the backdrop of the crisis in Haiti, the government of Luis Abinader, re-elected in 2024, began building a wall along the border and carrying out mass deportations.",
+     "p": [-71.71, 19.55], "pl": "Dajabón (Haitian border)"
+    }
+  ]
+}}

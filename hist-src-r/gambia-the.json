@@ -1,0 +1,12 @@
+{"r": [
+{"y0": 1312, "y1": 1337, "n": "Муса I (Канку Муса)", "ne": "Musa I (Mansa Musa)", "t": "манса", "te": "Mansa", "s": "Империя Мали (долина Гамбии)", "se": "Mali Empire (Gambia valley)", "c": 1},
+{"y0": 1651, "y1": 1661, "n": "Якоб Кетлер", "ne": "Jacob Kettler", "t": "герцог Курляндии, владелец колонии на острове Сент-Эндрю", "te": "Duke of Courland, owner of the St Andrew's Island colony", "s": "Курляндская колония", "se": "Courland colony"},
+{"y0": 1861, "y1": 1867, "n": "Маба Диаху Ба", "ne": "Maba Diakhou Bâ", "t": "альмами, вождь джихада в Бадибу", "te": "Almami, jihad leader in Badibu", "s": "Бадибу (Рип)", "se": "Badibu (Rip)"},
+{"y0": 1875, "y1": 1901, "n": "Фоде Кабба", "ne": "Fodi Kabba", "t": "марабут, вождь", "te": "Marabout, leader", "s": "Комбо и Фони", "se": "Kombo and Foni", "c": 1},
+{"y0": 1881, "y1": 1903, "n": "Муса Молло", "ne": "Musa Molloh", "t": "правитель", "te": "Ruler", "s": "Фуладу", "se": "Fuladu", "c": 1},
+{"y0": 1962, "y1": 1970, "n": "Дауда Джавара", "ne": "Dawda Jawara", "t": "премьер-министр", "te": "Prime Minister", "s": "Гамбия (доминион с 1965)", "se": "The Gambia (dominion from 1965)"},
+{"y0": 1965, "y1": 1970, "n": "Елизавета II", "ne": "Elizabeth II", "t": "королева Гамбии", "te": "Queen of the Gambia", "s": "Гамбия (доминион)", "se": "The Gambia (dominion)"},
+{"y0": 1970, "y1": 1994, "n": "Дауда Джавара", "ne": "Dawda Jawara", "t": "президент", "te": "President", "s": "Республика Гамбия", "se": "Republic of the Gambia"},
+{"y0": 1994, "y1": 2017, "n": "Яйя Джамме", "ne": "Yahya Jammeh", "t": "председатель AFPRC, с 1996 — президент", "te": "Chairman of the AFPRC, President from 1996", "s": "Республика Гамбия", "se": "Republic of the Gambia"},
+{"y0": 2017, "y1": null, "n": "Адама Бэрроу", "ne": "Adama Barrow", "t": "президент", "te": "President", "s": "Республика Гамбия", "se": "Republic of the Gambia"}
+]}

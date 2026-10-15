@@ -1,0 +1,14 @@
+{"key": "p:Axum", "r": [
+{"y0": 90, "y1": 110, "c": 1, "n": "Зоскалес", "ne": "Zoskales", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 200, "y1": 215, "c": 1, "n": "ГДРТ (Гадарат)", "ne": "GDRT (Gadarat)", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 250, "y1": 260, "c": 1, "n": "Сембрутес", "ne": "Sembrouthes", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 270, "y1": 300, "c": 1, "n": "Эндубис", "ne": "Endubis", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 300, "y1": 310, "c": 1, "n": "Афилас", "ne": "Aphilas", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 310, "y1": 330, "c": 1, "n": "Усанас (Элла Амида)", "ne": "Ousanas (Ella Amida)", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 330, "y1": 360, "c": 1, "n": "Эзана", "ne": "Ezana", "t": "царь царей", "te": "King of Kings", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 400, "y1": 420, "c": 1, "n": "Эбана", "ne": "Ebana", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 510, "y1": 540, "c": 1, "n": "Калеб (Элла Асбеха)", "ne": "Kaleb (Ella Asbeha)", "t": "царь царей", "te": "King of Kings", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 540, "y1": 550, "c": 1, "n": "Вазеб (Ваз)", "ne": "Wazeb", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 600, "y1": 614, "c": 1, "n": "Герсем", "ne": "Gersem", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
+{"y0": 614, "y1": 631, "c": 1, "n": "Армах (Ашама ибн Абджар, Наджаши)", "ne": "Armah (Ashama ibn Abjar, al-Najashi)", "t": "царь (негус)", "te": "King (Negus)", "s": "Аксумское царство", "se": "Kingdom of Aksum"}
+]}

@@ -1,0 +1,180 @@
+{"a":{
+  "n": "Panama",
+  "sum": "Before AD 1000 the Isthmus of Panama was a bridge between the Americas: the first people passed through it, and here plants were cultivated and pottery made at an early date. In the 1st millennium AD chiefdoms of Chibchan peoples, the ancestors of the Ngäbe, Guna and Emberá, arose on its lands, with the vivid cultures of Gran Coclé and Gran Chiriquí.",
+  "ev": [
+    {"y": -11500, "yl": "c. 13,000 years ago", "k": "move",
+     "t": "Hunters by Parita Bay",
+     "d": "Around 13,000 years ago hunters moving from the north into South America stopped by Parita Bay on the Pacific side of the isthmus. In the Vampiros cave and at nearby sites their stone points and flakes have been found, related to the tools of the Clovis culture in North America. Sea level was lower then, and the shoreline lay farther out than it does today.",
+     "p": [-80.45, 8.15], "pl": "Parita Bay",
+     "am": [["#a0522d", [[-84.0, 10.0], [-82.0, 8.6], [-80.4, 8.2], [-78.5, 8.6], [-77.2, 7.6]]]]},
+    {"y": -5800, "yl": "c. 7,800 years ago", "k": "life", "x": 1,
+     "t": "The first gardens",
+     "d": "Panama is one of the places in the Americas where people began cultivating plants very early. In caves and rock shelters of central Panama, such as the Aguadulce shelter, starch grains of cassava, arrowroot, yam and maize about 7,800 years old were found on grinding stones. People cleared patches of forest with fire and planted crops brought from South America and Mexico.",
+     "q": "The isthmus was not only a bridge for people but also a route along which crops spread.",
+     "p": [-80.5, 8.25], "pl": "Aguadulce"},
+    {"y": -5000, "yl": "c. 5000 BC", "k": "life",
+     "t": "The shell mound of Cerro Mangote",
+     "d": "Fishers and gatherers lived on the hill of Cerro Mangote near the mouth of the Santa María River. They left behind huge heaps of oyster and crab shells, the bones of fish and deer, and the burials of dozens of people. The skeletons show that the inhabitants lived mainly on the produce of the sea and the mangrove lagoons. It is one of the oldest permanent settlements on the isthmus.",
+     "p": [-80.47, 8.13], "pl": "Cerro Mangote"},
+    {"y": -2500, "yl": "c. 2500 BC", "k": "life",
+     "t": "Monagrillo pottery",
+     "d": "On the Azuero Peninsula, near present-day Chitré, the inhabitants of the village of Monagrillo began shaping clay vessels about 4,500 years ago. This is some of the oldest pottery in the Americas. Simple bowls were decorated with incisions and red paint. Pottery came with a more settled life: people stayed longer in one place and stored food.",
+     "p": [-80.43, 7.98], "pl": "Monagrillo"},
+    {"y": 400, "yl": "c. 300–600", "k": "life", "x": 1,
+     "t": "The statues of Barriles",
+     "d": "In western Panama, at the foot of the Barú volcano, stood the settlement of Barriles. Life-size stone statues have been found here showing one man sitting on the shoulders of another, apparently a noble chief on the back of a captive or servant. Nearby lay huge carved ceremonial grinding stones (metates). According to one theory, the inhabitants abandoned Barriles after an eruption of the Barú volcano.",
+     "p": [-82.63, 8.77], "pl": "Barriles"}
+  ]
+},"m":{
+  "n": "Panama",
+  "sum": "The Isthmus of Panama was divided among numerous chiefdoms: in the west the peoples of the Gran Chiriquí culture, ancestors of the Ngäbe; in the centre the chiefs of the Gran Coclé culture; and in the east the Cueva people. They were famous for their gold work, painted pottery and trade across the whole isthmus.",
+  "ev": [
+    {"y": 1000, "yl": "c. 700–1000", "k": "life", "x": 1,
+     "t": "The golden chiefs of Coclé",
+     "d": "In central Panama, in the valleys of the Coclé and Santa María rivers, chiefs of the Gran Coclé culture held sway. In the cemeteries of Sitio Conte and El Caño archaeologists found the burials of chiefs literally covered in gold: breastplates, helmets, bracelets and pendants depicting crocodiles and birds. Warriors and servants were buried together with the chief. At El Caño stood rows of stone columns with carved figures.",
+     "q": "The treasures of Coclé are among the richest finds of pre-Hispanic gold in the Americas.",
+     "p": [-80.52, 8.4], "pl": "El Caño"
+    },
+    {"y": 1150, "yl": "c. 800–1500", "k": "life",
+     "t": "The Gran Chiriquí culture",
+     "d": "The west of the isthmus at the foot of the Barú volcano was occupied by the peoples of the Gran Chiriquí culture, probably the ancestors of today's Ngäbe and Buglé. They lived in villages of round houses, grew maize and cassava, carved stone metates for grinding grain in the shape of jaguars and made small gold frog pendants. The chiefs of Chiriquí traded with their neighbours in Costa Rica and central Panama.",
+     "p": [-82.43, 8.43], "pl": "Chiriquí"
+    },
+    {"y": 1300, "yl": "12th–15th centuries", "k": "rule",
+     "t": "The chiefdoms of the Azuero Peninsula",
+     "d": "On the plains of the Azuero Peninsula and around Parita Bay flourished chiefdoms that the Spanish would later name after their rulers: Parita, Natá, Escoria. Farmers grew maize and fished, while potters made polychrome ware in the Parita style with red and black designs. The chiefs fought over land and turned their captives into slaves.",
+     "p": [-80.52, 7.99], "pl": "Parita"
+    },
+    {"y": 1400, "yl": "14th–15th centuries", "k": "rule", "x": 1,
+     "t": "The Cueva people of the eastern isthmus",
+     "d": "Eastern Panama, from the area of the future canal to Darién, was inhabited by the Cueva people. Their lands were divided into chiefdoms headed by rulers called quevi; the Spanish later mention the chiefs Comogre, Careta, Ponca and Pocorosa. The Cueva grew maize, cassava and cotton, panned for gold in the rivers of Darién and dived for pearls around the Pearl Islands. The nobility wore gold breastplates and nose rings.",
+     "q": "It was the Cueva chiefs who in 1513 would show Balboa the way to the Pacific Ocean.",
+     "p": [-78.2, 8.6], "pl": "Darién",
+     "inv": [{"label": "Lands of the Cueva people", "ring": [[-79.6, 9.5], [-77.9, 9.0], [-77.2, 8.6], [-77.5, 7.7], [-78.4, 8.0], [-79.6, 8.9]]}]
+    },
+    {"y": 1450, "yl": "15th century", "k": "move",
+     "t": "The trade routes of the isthmus",
+     "d": "Trade routes between two oceans and two continents ran across the narrow isthmus. The chiefs exchanged gold, salt, dried fish, cotton cloth, pearls and captives. Goldcasting techniques arrived from Colombia, while finished ornaments went west to Costa Rica. Traders paddled canoes along the Caribbean shores, and news of the strangers would later spread quickly across the entire isthmus.",
+     "p": [-79.5, 9.0], "pl": "central Panama",
+     "am": [["#2a9a9a", [[-76.5, 8.2], [-77.8, 8.5], [-79.5, 8.9], [-80.6, 8.3], [-82.4, 8.5]]]]
+    }
+  ]
+},"h":{
+  "n": "Panama",
+  "sum": "A narrow isthmus between the Atlantic and the Pacific, whose whole history has been shaped by transit. Peruvian silver bound for Spain passed through Panama, then gold seekers heading for California, and from 1914 ships through the Panama Canal. The country broke away from Colombia with US backing and spent almost a century seeking the return of the Canal Zone, which passed to it in 1999.",
+  "ev": [
+    {"y": 1501, "yl": "1501–1502", "k": "move",
+     "t": "The first Europeans on the isthmus",
+     "d": "Around 1500 the isthmus was home to the Cueva, Guna (Kuna), Ngäbe and other peoples; chiefs (caciques) ruled small domains and wore gold ornaments. In 1501 an expedition led by Rodrigo de Bastidas sailed along the Caribbean shore; it included the cartographer Juan de la Cosa and the young Vasco Núñez de Balboa. In 1502 Columbus tried to found the settlement of Belén in Veragua, but the Native people forced him to leave.",
+     "p": [-79.65, 9.55], "pl": "Caribbean coast of the isthmus",
+     "am": [["#d9a72a", [[-6.3, 36.6], [-16.0, 28.0], [-50.0, 13.0], [-70.0, 12.5], [-77.5, 9.3], [-79.6, 9.6]]]]
+    },
+    {"y": 1513.73, "yl": "September 1513", "k": "move", "x": 1,
+     "t": "Balboa discovers the Pacific",
+     "d": "In 1510 Balboa founded Santa María la Antigua del Darién, the first lasting Spanish town on the mainland. Hearing from the Native people of \"another sea\" and a rich land to the south, in September 1513 he crossed the mountains and jungles of Darién with 190 Spaniards and hundreds of Native porters. On 25 September he became the first European to see the Pacific Ocean, and on 29 September, wading into the waters of the Gulf of San Miguel, he claimed the \"South Sea\" for Castile.",
+     "q": "The discovery showed that America was a separate continent with yet another ocean beyond it.",
+     "p": [-78.45, 8.40], "pl": "Gulf of San Miguel",
+     "am": [["#d9a72a", [[-77.65, 8.95], [-77.9, 8.8], [-78.2, 8.6], [-78.45, 8.4]]]]
+    },
+    {"y": 1519.6, "yl": "15 August 1519", "k": "rule",
+     "t": "The founding of Panama City",
+     "d": "Governor Pedrarias Dávila, who had Balboa executed in 1519, founded Panama City on the Pacific coast that same year, the first European city on the Pacific Ocean. All further conquests set out from here: Nicaragua in 1524, and in 1531 Francisco Pizarro sailed south from Panama and soon destroyed the Inca Empire. The isthmus became the gateway between Spain and Peru.",
+     "p": [-79.48, 9.00], "pl": "Panamá Viejo",
+     "am": [["#d9a72a", [[-79.48, 8.95], [-80.0, 6.0], [-81.2, 0.0], [-80.45, -3.57]]]]
+    },
+    {"y": 1572.6, "yl": "1572–1573", "k": "battle",
+     "t": "Drake and the silver mule train",
+     "d": "Silver from Potosí was shipped to Panama and from there carried by mule along the Royal Road (Camino Real) to the Caribbean port of Nombre de Dios. In 1572 the English privateer Francis Drake attacked the town, and in 1573, together with the cimarrones, escaped African slaves who lived in the jungle, he captured a mule train loaded with gold and silver. The raid made Drake famous and exposed the vulnerability of the Spanish route.",
+     "p": [-79.47, 9.58], "pl": "Nombre de Dios",
+     "am": [["#c4302b", [[-4.1, 50.3], [-20.0, 30.0], [-55.0, 15.0], [-72.0, 12.5], [-79.47, 9.65]]]]
+    },
+    {"y": 1597, "yl": "1597–1739", "k": "life", "x": 1,
+     "t": "The fairs of Portobelo",
+     "d": "In 1597 the Spanish founded the fortified port of Portobelo. Every year or two the galleon fleet arrived from Seville, and at a fair lasting several weeks Peruvian silver was exchanged for European cloth, wine and iron; the rest of the time the town stood nearly empty. Enslaved Africans were also carried across the isthmus to Peru. The forts of Portobelo and San Lorenzo at the mouth of the Chagres are now a UNESCO World Heritage Site.",
+     "q": "For almost a century and a half Panama was the main crossroads of Spanish trade.",
+     "p": [-79.65, 9.55], "pl": "Portobelo",
+     "am": [["#d9a72a", [[-79.65, 9.6], [-75.6, 10.6], [-74.0, 17.0], [-82.4, 23.2], [-40.0, 37.0], [-6.3, 36.7]]], ["#d9a72a", [[-79.48, 9.0], [-79.55, 9.3], [-79.65, 9.55]]]]
+    },
+    {"y": 1671.05, "yl": "January 1671", "k": "battle",
+     "t": "Morgan sacks Panama",
+     "d": "The buccaneer Henry Morgan from Jamaica, leading some 1,400 pirates, took Fort San Lorenzo at the mouth of the Chagres River, sailed upriver and crossed the isthmus. In January 1671 he defeated the Spanish militia and captured Panama City, which burned down. Two years later the Spanish rebuilt the capital 8 km to the west on a fortified peninsula; this is today's old town, Casco Viejo.",
+     "p": [-79.48, 9.00], "pl": "Panamá Viejo",
+     "am": [["#c4302b", [[-76.8, 17.9], [-79.0, 13.0], [-79.97, 9.4], [-79.7, 9.15], [-79.48, 9.0]]]]
+    },
+    {"y": 1698.85, "yl": "1698–1700", "k": "move",
+     "t": "The Scottish colony in Darién",
+     "d": "The Company of Scotland decided to found the colony of New Caledonia in Darién in order to control trade between the two oceans. In 1698, 1,200 settlers landed in a bay they named Caledonia Bay. Disease, hunger, a lack of buyers and Spanish hostility destroyed the colony; in 1700 the survivors surrendered to the Spanish. Scotland lost about a quarter of its capital, which pushed it towards union with England in 1707.",
+     "p": [-77.62, 8.88], "pl": "Caledonia Bay",
+     "am": [["#2a7fa0", [[-3.2, 56.0], [-1.5, 59.0], [-10.0, 56.0], [-30.0, 35.0], [-60.0, 14.0], [-77.6, 8.95]]]]
+    },
+    {"y": 1739.9, "yl": "November 1739", "k": "battle",
+     "t": "Vernon takes Portobelo",
+     "d": "At the start of the War of Jenkins' Ear, the British admiral Edward Vernon with six ships swiftly captured Portobelo in November 1739 and blew up its fortifications. The victory was celebrated throughout Britain (George Washington's estate, Mount Vernon, was named in his honour). Spain switched to sending single ships around Cape Horn, the fairs were never resumed, and the isthmus fell into a long decline.",
+     "p": [-79.66, 9.56], "pl": "Portobelo",
+     "am": [["#c4302b", [[-76.8, 17.9], [-78.5, 13.0], [-79.66, 9.6]]]]
+    },
+    {"y": 1821.9, "yl": "28 November 1821", "k": "rule",
+     "t": "Independence from Spain",
+     "d": "On 28 November 1821 an assembly in Panama City proclaimed independence from Spain without bloodshed and voluntarily joined Simón Bolívar's Gran Colombia. In 1826 Bolívar convened the Congress of Panama here, the first attempt to unite the young republics of the Americas. After the break-up of Gran Colombia in 1830 Panama remained a province of New Granada (Colombia) and tried several times to secede.",
+     "p": [-79.53, 8.95], "pl": "Panama City"
+    },
+    {"y": 1855.08, "yl": "1850–1855", "k": "move",
+     "t": "The Panama Railroad",
+     "d": "The California Gold Rush turned the isthmus into a busy thoroughfare. In 1850–1855 an American company laid the first transcontinental railway, 76 km long, through swamps and jungle from Colón to Panama City. Thousands of workers brought from China, Ireland and the Caribbean islands died of malaria and cholera during the construction. In 1856 a clash with American passengers (the \"Watermelon Incident\") revealed growing tensions.",
+     "p": [-79.90, 9.36], "pl": "Colón",
+     "am": [["#6a3fb0", [[-74.0, 40.6], [-74.0, 20.0], [-79.9, 9.4], [-79.53, 8.95], [-112.0, 20.0], [-122.4, 37.8]]]]
+    },
+    {"y": 1881.1, "yl": "1881–1889", "k": "turn",
+     "t": "Lesseps's French canal",
+     "d": "Ferdinand de Lesseps, the builder of the Suez Canal, began digging a sea-level canal in 1881. Tropical diseases, landslides in the Culebra Cut and poor organisation led to disaster: some 22,000 workers died, most of them from Jamaica and other islands. In 1889 the company went bankrupt, ruining hundreds of thousands of French investors; the resounding \"Panama scandal\" shook the Third Republic.",
+     "p": [-79.65, 9.05], "pl": "Culebra Cut",
+     "am": [["#3f6fd6", [[-1.6, 46.0], [-20.0, 30.0], [-60.0, 15.0], [-79.9, 9.4]]], ["#c4302b", [[-76.8, 17.9], [-78.5, 13.0], [-79.9, 9.4]]]]
+    },
+    {"y": 1903.84, "yl": "3 November 1903", "k": "rule", "x": 1,
+     "t": "Separation from Colombia",
+     "d": "When the Colombian Senate rejected a treaty for the construction of a canal by the United States, Panama's elites rose in revolt with US support. On 3 November 1903 the Republic of Panama was proclaimed; American warships prevented Colombian troops from landing. As early as 18 November the Frenchman Philippe Bunau-Varilla signed a treaty granting the United States in perpetuity a strip 16 km wide, the Canal Zone.",
+     "q": "The Canal Zone cut the new country in two and became the main source of conflict for the entire 20th century.",
+     "p": [-79.53, 8.95], "pl": "Panama City",
+     "inv": [{"label": "Panama Canal Zone (USA)", "ring": [[-79.98, 9.38], [-79.82, 9.42], [-79.6, 9.2], [-79.45, 8.95], [-79.55, 8.85], [-79.75, 9.0], [-79.95, 9.2]]}]
+    },
+    {"y": 1914.62, "yl": "15 August 1914", "k": "life", "x": 1,
+     "t": "The opening of the Panama Canal",
+     "d": "The United States built the canal from 1904. The physician William Gorgas defeated yellow fever and malaria by destroying mosquitoes, and the engineer George Goethals chose a design with locks and the huge artificial Gatún Lake. The heaviest work was borne by tens of thousands of labourers from Barbados, Jamaica and other islands; more than 5,000 people died. On 15 August 1914 the first steamship, the Ancon, passed through the canal.",
+     "q": "The voyage from New York to San Francisco was shortened by almost 13,000 km.",
+     "p": [-79.92, 9.27], "pl": "Gatún Locks",
+     "am": [["#c4302b", [[-59.6, 13.1], [-66.0, 12.5], [-75.0, 11.0], [-79.9, 9.4]]], ["#c4302b", [[-76.8, 17.9], [-78.5, 13.0], [-79.9, 9.4]]]]
+    },
+    {"y": 1925.15, "yl": "February 1925", "k": "battle",
+     "t": "The Guna Revolution",
+     "d": "The Panamanian government tried to forcibly \"civilise\" the Guna people of the San Blas Islands, banning their traditional dress, ornaments and rituals. In February 1925 the Guna, led by Nele Kantule and Simral Colman, rose up and drove out the police. With US mediation a peace was concluded that guaranteed their customs. Later the autonomous comarca of Guna Yala was established here, one of the first Indigenous autonomies in the Americas.",
+     "p": [-78.80, 9.50], "pl": "Guna Yala (San Blas)"
+    },
+    {"y": 1964.03, "yl": "9 January 1964", "k": "turn",
+     "t": "Martyrs' Day",
+     "d": "On 9 January 1964 students of Panama's National Institute tried to raise the Panamanian flag at a school in the Canal Zone where American pupils had flown only the US flag. The flag was torn in a scuffle, and days of rioting broke out; 21 Panamanians and 4 American soldiers were killed. Panama temporarily broke off relations with the United States, and Washington agreed to revise the 1903 treaty.",
+     "p": [-79.55, 8.96], "pl": "Balboa, Canal Zone"
+    },
+    {"y": 1977.68, "yl": "1968–1977", "k": "rule", "x": 1,
+     "t": "Torrijos and the canal treaties",
+     "d": "In 1968 General Omar Torrijos seized power. A populist and nationalist, he made the return of the canal his main goal and won support around the world. On 7 September 1977 Torrijos and US President Jimmy Carter signed treaties under which the canal was to pass to Panama on 31 December 1999 while remaining neutral. In 1981 Torrijos was killed in a plane crash.",
+     "p": [-77.04, 38.90], "pl": "Washington",
+     "am": [["#3c5aa8", [[-79.53, 8.95], [-82.0, 20.0], [-77.04, 38.9]]]]
+    },
+    {"y": 1989.97, "yl": "20 December 1989", "k": "battle",
+     "t": "The US invasion",
+     "d": "General Manuel Noriega, a former CIA informant, was indicted in the United States for drug trafficking, annulled the 1989 election and declared a \"state of war\" with the United States. On 20 December 1989, 27,000 American troops invaded Panama (Operation Just Cause). Hundreds of civilians were killed, and the El Chorrillo neighbourhood burned down. On 3 January 1990 Noriega surrendered and was flown to the United States.",
+     "p": [-79.54, 8.95], "pl": "El Chorrillo, Panama City",
+     "am": [["#6a3fb0", [[-80.0, 32.0], [-78.0, 22.0], [-79.53, 9.0]]]]
+    },
+    {"y": 1999.99, "yl": "31 December 1999", "k": "rule",
+     "t": "The canal passes to Panama",
+     "d": "At noon on 31 December 1999 Panama gained full control of the canal, and the American bases were closed. Management passed to the Panama Canal Authority, and contrary to fears the canal began to operate more efficiently, earning the state billions of dollars. The former lands of the Zone became new districts of the capital, the university \"City of Knowledge\" and logistics centres.",
+     "p": [-79.57, 8.99], "pl": "Miraflores Locks"
+    },
+    {"y": 2016.48, "yl": "2016–2023", "k": "life",
+     "t": "New locks and new challenges",
+     "d": "On 26 June 2016 the expanded canal opened with a third set of locks able to handle Neopanamax ships with three times the capacity. The leak of the Panama Papers that same year revealed the country's role as an offshore haven. In 2023 a drought lowered Gatún Lake and forced restrictions on shipping, and mass protests forced the closure of the huge Cobre Panamá copper mine.",
+     "p": [-79.92, 9.25], "pl": "Agua Clara Locks"
+    }
+  ]
+}}

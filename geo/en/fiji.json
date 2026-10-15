@@ -1,0 +1,113 @@
+{"a":{
+  "n": "Fiji",
+  "sum": "About 3,000 years ago Fiji was settled by Austronesian seafarers of the Lapita culture. Before 1000 AD their descendants, mixing with new settlers from Melanesia, created a distinctive Fijian culture of farmers, fishers and potters.",
+  "ev": [
+    {"y": -1000, "yl": "c. 1000–900 BC", "k": "move", "x": 1,
+     "t": "The Lapita seafarers",
+     "d": "About 3,000 years ago seafarers of the Lapita culture landed on the coast of Viti Levu, having sailed from the west via Vanuatu and New Caledonia — more than 800 km of open ocean. One of the oldest settlements has been found at Bourewa in the southwest of the island. The settlers brought pigs, chickens, dogs and taro and yam tubers, and made pottery with fine stamped decoration.",
+     "q": "Fiji became the gateway to Polynesia: from here the Lapita people moved on to Tonga and Samoa.",
+     "p": [177.6, -18.2], "pl": "Bourewa (Viti Levu)",
+     "am": [["#2e9a68", [[167.2, -15.5], [170.0, -16.8], [174.0, -17.8], [177.6, -18.2]]]]},
+    {"y": -500, "yl": "c. 800–100 BC", "k": "life",
+     "t": "Plainware pottery",
+     "d": "A few centuries after settlement, Lapita patterns disappeared from Fijian pottery, and potters began making plain, smooth vessels. People moved from the coasts into the interior of the islands and cleared forests for gardens. Layers with potsherds of different periods are best preserved in the Sigatoka dunes, where for centuries the wind buried settlements and burial grounds under sand.",
+     "p": [177.48, -18.17], "pl": "Sigatoka dunes"},
+    {"y": 100, "yl": "c. turn of the era – 10th century", "k": "move",
+     "t": "New influences from the west",
+     "d": "Around the turn of the era, pottery decorated with impressions of a carved paddle spread across Fiji; it is linked to new settlers from Vanuatu and other parts of Melanesia. Fijians came to differ in appearance and language from their Polynesian neighbours on Tonga and Samoa, but continued to trade and intermarry with them. The population grew, and large villages appeared in the valleys.",
+     "p": [178.0, -17.6], "pl": "Viti Levu",
+     "am": [["#d4502a", [[167.5, -16.0], [171.0, -17.0], [175.0, -17.5], [177.8, -17.6]]]]}
+  ]
+},"m":{
+  "n": "Fiji",
+  "sum": "In 1000–1500 the islands of Fiji were home to Melanesian-Polynesian farmers and seafarers organised in rival chiefdoms. They built fortified settlements and traded and intermarried with the Tongans in the eastern Lau Islands.",
+  "ev": [
+    {"y": 1000, "yl": "10th–12th centuries", "k": "life",
+     "t": "Villages and potters",
+     "d": "The islands of Fiji were settled about 3,000 years ago by seafarers of the Lapita culture. By 1000 their descendants lived in villages along the coasts and in river valleys, grew taro and yams on irrigated terraces, fished, and made hand-built pottery, by which archaeologists distinguish the periods of Fijian history. Society was headed by chiefs of noble lineages whose power was regarded as sacred.",
+     "p": [177.95, -17.80], "pl": "Viti Levu"},
+    {"y": 1200, "yl": "12th–14th centuries", "k": "battle", "x": 1,
+     "t": "The age of fortifications",
+     "d": "From about the 12th century the population grew, and chiefdoms fought more and more often over land. People moved to hilltops and surrounded their villages with ditches, ramparts and palisades; in the Rewa delta and other lowlands they built villages encircled by water-filled moats. Thousands of such fortifications survive on Viti Levu and Vanua Levu. War and the rituals associated with it became an important part of the nobility's life.",
+     "p": [178.55, -18.10], "pl": "Rewa delta"},
+    {"y": 1300, "yl": "13th–15th centuries", "k": "move", "x": 1,
+     "t": "Links with Tonga",
+     "d": "The eastern Lau Islands lie halfway to Tonga, and here Fijians constantly met Tongans. Tongan chiefs took noble Fijian women as wives, and Fijian craftsmen built large double-hulled canoes for the Tongans from the durable timber of the Lau Islands. Canoes, tapa and sandalwood went from Fiji to Tonga, and fine mats and ornaments came back in return. On Lakeba and the neighbouring islands languages and customs mingled.",
+     "p": [-178.80, -18.20], "pl": "Lakeba, Lau Islands",
+     "am": [["#3c5aa8", [[-178.80, -18.20], [-177.5, -19.4], [-176.2, -20.6], [-175.2, -21.1]]]]},
+    {"y": 1450, "yl": "15th century", "k": "rule",
+     "t": "The legends of Lutunasobasoba",
+     "d": "Fijian oral traditions tell of the chief Lutunasobasoba, who sailed from the west in the canoe Kaunitoni and landed at Vuda in western Viti Levu. His descendants are said to have spread across the islands and founded the noble lineages. The chiefs of Verata in eastern Viti Levu, considered the senior branch, enjoyed special honour; by the end of the 15th century confederations of chiefdoms were taking shape here that later competed for supremacy.",
+     "p": [177.40, -17.68], "pl": "Vuda, Viti Levu"}
+  ]
+},"h":{
+  "n": "Fiji",
+  "sum": "Fiji is an archipelago of more than 300 islands in Melanesia, where the Melanesian and Polynesian worlds meet. Its warlike 19th-century chiefs adopted Christianity and in 1874 ceded the islands to Britain, which brought tens of thousands of Indians to work the sugar plantations. Independent since 1970, the country has lived through four coups driven by rivalry between Indigenous Fijians and Indo-Fijians.",
+  "ev": [
+    {"y": 1500, "yl": "c. 1500", "k": "life", "x": 1,
+     "t": "The chiefdoms of Fiji",
+     "d": "The islands of Fiji were settled about 3,000 years ago by seafarers of the Lapita culture. Around 1500 there were dozens of rival chiefdoms here, built on a hereditary nobility; villages were surrounded by ditches and palisades, and wars were accompanied by ritual cannibalism. Fijians were renowned for building large double-hulled canoes and maintained close ties with Tonga and Samoa.",
+     "p": [178.0, -17.8], "pl": "Viti Levu"
+    },
+    {"y": 1643.1, "yl": "1643–1789", "k": "move",
+     "t": "The first Europeans",
+     "d": "In February 1643 Abel Tasman sailed through the northeastern reefs of the archipelago, nearly wrecking his ships. James Cook in 1774 visited only the island of Vatoa in the south. In 1789 William Bligh, set adrift by the Bounty mutineers, sailed an open boat through the very heart of the archipelago, fleeing Fijian canoes, and was the first to chart many of the islands.",
+     "p": [179.9, -16.6], "pl": "Northeastern reefs"
+    },
+    {"y": 1808, "yl": "1804–1850", "k": "move", "x": 1,
+     "t": "Sandalwood, trepang and muskets",
+     "d": "In 1804 sandalwood, prized in China, was found on Vanua Levu, and ships from Sydney and the United States rushed here. By 1813 the sandalwood had been felled, and in 1820–1850 traders bought up trepang. European beachcombers and escaped convicts, such as the Swede Charles Savage, served the chiefs as musket-armed mercenaries. Thanks to firearms and alliances, the tiny island chiefdom of Bau rose to power.",
+     "p": [178.6, -16.8], "pl": "Bua Bay (Vanua Levu)",
+     "am": [["#c4302b", [[151.3, -33.85], [165.0, -26.0], [174.0, -20.0], [178.6, -16.8]]]]
+    },
+    {"y": 1854.3, "yl": "1835–1867", "k": "life",
+     "t": "Christianisation",
+     "d": "In 1835 the first Methodist missionaries arrived on the island of Lakeba. The turning point was the conversion in 1854 of the powerful chief of Bau, Seru Epenisa Cakobau, who had the backing of the Tongan king Tāufaʻāhau. After this Christianity spread rapidly and cannibalism disappeared. In 1867 the missionary Thomas Baker was killed and eaten in the mountains of Viti Levu — the last such case involving a European.",
+     "p": [178.61, -18.0], "pl": "Bau"
+    },
+    {"y": 1871.4, "yl": "1871", "k": "rule",
+     "t": "The Kingdom of Fiji",
+     "d": "To end the chaos, European cotton planters in Levuka helped Cakobau proclaim himself king of all Fiji, with a government of white ministers. But not all chiefs recognised the king's authority, the treasury was empty, and settlers and labour recruiters from other islands acted lawlessly. Cakobau began negotiations to hand the islands over to Britain.",
+     "p": [178.83, -17.68], "pl": "Levuka"
+    },
+    {"y": 1874.78, "yl": "10 October 1874", "k": "rule", "x": 1,
+     "t": "Cession to Britain",
+     "d": "At Levuka Cakobau and other chiefs signed the Deed of Cession of the islands to the British Crown; Fiji became a colony. In 1875 chiefs returning from Sydney brought measles, which killed about 40,000 people — almost a third of the population. Governor Arthur Gordon banned the sale of Fijian land, keeping more than 80% of the territory in communal hands, and created the Great Council of Chiefs. In 1882 the capital moved to Suva.",
+     "q": "The protection of communal land became the foundation of Indigenous Fijians' status.",
+     "p": [178.83, -17.68], "pl": "Levuka"
+    },
+    {"y": 1879.37, "yl": "1879–1916", "k": "move", "x": 1,
+     "t": "Indian indentured labourers",
+     "d": "In order not to take Fijians away from their communities, Gordon began importing workers for the sugar plantations from British India. On 14 May 1879 the first ship, the Leonidas, arrived. Until 1916 about 60,000 Indians came on five-year contracts called girmit. Conditions were harsh, but most stayed on the islands, leasing land from Fijians. The sugar business was run by the Australian company CSR.",
+     "q": "By 1946 there were more Indians in Fiji than Indigenous Fijians.",
+     "p": [177.45, -17.6], "pl": "Lautoka",
+     "am": [["#c4302b", [[88.2, 21.6], [90.0, 0.0], [115.0, -11.0], [142.0, -10.3], [163.0, -19.0], [177.45, -17.6]]]]
+    },
+    {"y": 1942.5, "yl": "1942–1945", "k": "battle",
+     "t": "The Second World War",
+     "d": "Fiji became an important Allied base on the route from the United States to Australia: the Americans built an airfield at Nadi that later became the international airport. Fijian soldiers fought bravely in the jungles of the Solomon Islands; Corporal Sefanaia Sukanaivalu was posthumously awarded the Victoria Cross. Indo-Fijians largely refused to serve, demanding pay equal to that of Europeans.",
+     "p": [177.44, -17.76], "pl": "Nadi"
+    },
+    {"y": 1970.78, "yl": "10 October 1970", "k": "rule", "x": 1,
+     "t": "Independence",
+     "d": "Exactly 96 years after the cession to Britain, Fiji became an independent state within the Commonwealth. The first prime minister was the paramount chief Ratu Kamisese Mara, who governed for almost 17 years. The constitution enshrined separate parliamentary representation for Fijians, Indo-Fijians and other communities, which preserved the ethnic division of politics.",
+     "p": [178.44, -18.14], "pl": "Suva"
+    },
+    {"y": 1987.37, "yl": "May – September 1987", "k": "turn", "x": 1,
+     "t": "Rabuka's coups",
+     "d": "When a coalition backed by Indo-Fijians won the 1987 elections, Lieutenant Colonel Sitiveni Rabuka burst into parliament with soldiers on 14 May and arrested the government of Timoci Bavadra. After a second coup in September, Fiji was proclaimed a republic and temporarily expelled from the Commonwealth. A new constitution guaranteed the dominance of Indigenous Fijians. Over the following years tens of thousands of Indo-Fijians left the country.",
+     "p": [178.43, -18.14], "pl": "Suva, Parliament building",
+     "am": [["#7a6a55", [[178.44, -18.14], [166.0, -27.0], [151.2, -33.86]]], ["#7a6a55", [[178.44, -18.14], [176.0, -28.0], [174.76, -36.85]]]]
+    },
+    {"y": 2000.38, "yl": "19 May 2000", "k": "turn",
+     "t": "Speight's coup",
+     "d": "A year after the trade union leader Mahendra Chaudhry became the first Indo-Fijian prime minister, the businessman George Speight and a group of armed men seized parliament and held members of the government hostage for 56 days. The army commander Frank Bainimarama declared martial law; Speight was arrested and convicted of treason, but Chaudhry's government was never restored.",
+     "p": [178.43, -18.14], "pl": "Suva"
+    },
+    {"y": 2006.93, "yl": "2006–2022", "k": "rule",
+     "t": "The Bainimarama regime and the return of elections",
+     "d": "In December 2006 Commodore Frank Bainimarama staged the fourth coup, accusing the government of corruption and nationalism. He abolished the Great Council of Chiefs and in 2013 adopted a constitution declaring all citizens \"Fijians\" with equal rights. Bainimarama won the elections of 2014 and 2018, and after the December 2022 election he peacefully handed power to the former coup leader Sitiveni Rabuka.",
+     "p": [178.44, -18.14], "pl": "Suva"
+    }
+  ]
+}}

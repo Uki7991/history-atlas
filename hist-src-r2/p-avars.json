@@ -1,0 +1,9 @@
+{"key": "p:Avars", "r": [
+{"y0": 562, "y1": 602, "c": 1, "n": "Баян I", "ne": "Bayan I", "t": "каган", "te": "Khagan", "s": "Аварский каганат", "se": "Avar Khaganate"},
+{"y0": 602, "y1": 617, "c": 1, "n": "Баян II (сын Баяна I; имя условно)", "ne": "Bayan II (son of Bayan I; conventional name)", "t": "каган", "te": "Khagan", "s": "Аварский каганат", "se": "Avar Khaganate"},
+{"y0": 617, "y1": 630, "c": 1, "n": "Баян III (младший сын Баяна I; имя условно)", "ne": "Bayan III (younger son of Bayan I; conventional name)", "t": "каган; осада Константинополя 626", "te": "Khagan; siege of Constantinople 626", "s": "Аварский каганат", "se": "Avar Khaganate"},
+{"y0": 795, "y1": 796, "c": 1, "n": "Зодан (тудун)", "ne": "Zodan (Tudun)", "t": "тудун, соправитель", "te": "Tudun, co-ruler", "s": "Аварский каганат", "se": "Avar Khaganate"},
+{"y0": 805, "y1": 805, "n": "Феодор (капхан)", "ne": "Theodore (Kapkhan)", "t": "капхан, вождь крещёных авар", "te": "Kapkhan, chief of baptized Avars", "s": "Авары под властью франков", "se": "Avars under Frankish rule"},
+{"y0": 805, "y1": 811, "c": 1, "n": "Авраам", "ne": "Abraham", "t": "каган (крещёный)", "te": "Khagan (baptized)", "s": "Авары под властью франков", "se": "Avars under Frankish rule"},
+{"y0": 811, "y1": 822, "c": 1, "n": "Исаак", "ne": "Isaac", "t": "каган", "te": "Khagan", "s": "Авары под властью франков", "se": "Avars under Frankish rule"}
+]}

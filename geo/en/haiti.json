@@ -1,0 +1,176 @@
+{"a":{
+  "n": "Haiti",
+  "sum": "Before AD 1000 the west of the island of Haiti (Hispaniola) was home first to hunters and gatherers who had sailed from Central America about 6,000 years earlier, and then, from the middle of the 1st millennium AD, to Arawak-speaking farmers and potters who came from the east, the ancestors of the Taíno.",
+  "ev": [
+    {"y": -4000, "yl": "c. 4000 BC", "k": "move", "x": 1,
+     "t": "Seafarers from the west",
+     "d": "About 6,000 years ago the first people sailed to the island of Haiti. As in Cuba, they apparently came from Central America, moving by canoe from island to island. They can be recognised by their large flint blades and scrapers. The newcomers found ground sloths, giant rodents and birds on the island, many of which soon disappeared.",
+     "p": [-72.6, 19.1], "pl": "Gulf of Gonâve",
+     "am": [["#a0522d", [[-87.8, 18.0], [-86.8, 21.0], [-84.9, 21.6], [-80.0, 21.0], [-75.5, 20.0], [-73.4, 19.7]]]]},
+    {"y": -2000, "yl": "3rd–1st millennia BC", "k": "life",
+     "t": "The Couri culture",
+     "d": "The descendants of the first settlers created a culture that archaeologists call the Couri culture, after the Couri site near Fort-Liberté in northeastern Haiti. Its craftsmen made polished stone axes, mortars, grinders and balls, as well as fine flint knives. People lived by the sea and at river mouths, fished, gathered shellfish and wild plants, and moved often.",
+     "p": [-71.85, 19.67], "pl": "Couri (Fort-Liberté)"},
+    {"y": 650, "yl": "c. 600–800", "k": "move", "x": 1,
+     "t": "Potters from the east",
+     "d": "Around the 7th century new people arrived in northern Haiti from the east of the island: descendants of the Arawak-speaking farmers who had once sailed to the Antilles from the lower Orinoco. Archaeologists call their culture Ostionoid, after its red polished pottery. They grew cassava, baked it into flatbread on clay griddles and lived in villages. Gradually the ancient gatherers merged into their population.",
+     "p": [-72.2, 19.75], "pl": "North coast",
+     "am": [["#2a9aa8", [[-68.8, 18.6], [-70.2, 19.3], [-71.2, 19.75], [-72.2, 19.75]]]]}
+  ]
+},"m":{
+  "n": "Haiti",
+  "sum": "The western part of the island of Ayiti was inhabited by the Taíno, farmers who created one of the most advanced cultures of the Caribbean. Here lay the chiefdoms of Marién in the north and Xaraguá in the southwest; at the end of the 15th century Columbus's Spaniards arrived.",
+  "ev": [
+    {"y": 1000, "yl": "9th–11th centuries", "k": "life",
+     "t": "Villages of the Meillac culture",
+     "d": "By 1000 the north of the island, in the valleys near present-day Cap-Haïtien, was home to farmers of a culture that archaeologists call Meillacan, after the settlement of Meillac near Limbé. They grew cassava, made simple incised pottery and built villages on hills. From these communities, mixed with migrants from the east of the island, the Taíno people later emerged.",
+     "p": [-72.4, 19.7], "pl": "Meillac"
+    },
+    {"y": 1250, "yl": "12th–14th centuries", "k": "life", "x": 1,
+     "t": "The Taíno world: zemis and cohoba",
+     "d": "In the 12th–14th centuries the so-called Chican culture flourished among the Taíno of the island: elegant pottery with modelled heads, ball courts and ritual dances called areítos. The Taíno revered spirits called zemis, which they represented in stone, wood and cotton. Priests (behiques) and caciques inhaled a hallucinogenic powder called cohoba in order to speak with spirits and ancestors. The Taíno culture of Ayiti became a model for the neighbouring islands.",
+     "p": [-72.3, 19.1], "pl": "central Ayiti"
+    },
+    {"y": 1450, "yl": "15th century", "k": "rule", "x": 1,
+     "t": "The chiefdoms of Marién and Xaraguá",
+     "d": "By the end of the 15th century the island was divided among five main chiefdoms. In the northwest lay Marién, ruled by Guacanagarí; his village has probably been excavated at En Bas Saline near Cap-Haïtien. The southwest was occupied by Xaraguá, headed by the cacique Bohechío and his sister Anacaona, a noted poet and composer of areítos. Xaraguá was considered the richest and most refined of the chiefdoms.",
+     "p": [-72.63, 18.51], "pl": "Xaraguá (Léogâne)",
+     "inv": [{"label": "Chiefdom of Xaraguá", "ring": [[-74.4, 18.5], [-72.4, 18.9], [-71.8, 18.4], [-71.8, 18.0], [-73.0, 18.1], [-74.4, 18.2]]}, {"label": "Chiefdom of Marién", "ring": [[-73.4, 19.9], [-71.7, 19.8], [-71.7, 19.3], [-72.6, 19.3], [-73.4, 19.6]]}]
+    },
+    {"y": 1497.2, "yl": "1497", "k": "move",
+     "t": "The Spanish in Xaraguá",
+     "d": "The admiral's brother Bartholomew Columbus marched with a troop from Santo Domingo to Xaraguá to impose tribute on the chiefdom. Bohechío and Anacaona received him with lavish festivities. There was no gold in Xaraguá, and the cacique agreed to pay in cotton and cassava bread. Bartholomew soon returned for the tribute and carried off a whole ship loaded with cotton and food.",
+     "p": [-72.63, 18.51], "pl": "Léogâne",
+     "am": [["#d9a72a", [[-69.9, 18.47], [-70.7, 18.5], [-71.6, 18.4], [-72.63, 18.51]]]]
+    },
+    {"y": 1498.8, "yl": "1497–1499", "k": "turn",
+     "t": "Roldán's rebellion",
+     "d": "The colony's chief justice, Francisco Roldán, led a rebellion against the Columbus brothers, and about a hundred Spaniards went with him to Xaraguá, where they lived off the Taíno. In 1498–1499 Christopher Columbus was forced to pardon the rebels and grant them land together with Native people obliged to work it. This gave rise to a system of forced labour that soon destroyed the Taíno of the island.",
+     "q": "The distribution of Native people to the rebels became the prototype of the encomienda system.",
+     "p": [-72.63, 18.51], "pl": "Xaraguá"
+    }
+  ]
+},"h":{
+  "n": "Haiti",
+  "sum": "The western third of the island of Haiti (Hispaniola), the former French colony of Saint-Domingue, the richest plantation colony of the 18th century. The only successful slave revolt in history created the world's first Black republic in 1804, but the debt to France, foreign interventions, dictatorships and natural disasters have made Haiti the poorest country in the Western Hemisphere.",
+  "ev": [
+    {"y": 1492.95, "yl": "December 1492", "k": "move",
+     "t": "Columbus and La Navidad",
+     "d": "The island, which the Taíno called Ayiti (\"mountainous land\"), was divided among five chiefdoms (cacicazgos). On 6 December 1492 Columbus reached the island's northwestern cape and named the island Hispaniola. On Christmas night his flagship, the Santa María, ran aground near present-day Cap-Haïtien; from its timbers the fort of La Navidad was built, the first European settlement in the Americas. A year later Columbus found it burned and the 39 sailors left behind dead.",
+     "p": [-72.10, 19.75], "pl": "La Navidad (near Cap-Haïtien)",
+     "am": [["#d9a72a", [[-75.0, 20.5], [-73.4, 19.9], [-72.8, 19.95], [-72.1, 19.8]]]]
+    },
+    {"y": 1503.5, "yl": "1503", "k": "battle",
+     "t": "The execution of Anacaona",
+     "d": "The chiefdom of Xaraguá in the southwest of the island was ruled by Anacaona, a poet and the sister of the chief Behechio, who had long kept the peace with the Spanish. In 1503 Governor Nicolás de Ovando came to her with a troop; during a reception he ordered the chiefs seized and burned, and Anacaona herself was later hanged. Within a few decades the Taíno of the island had almost completely disappeared through violence, forced labour and epidemics.",
+     "q": "In Haitian memory Anacaona is a symbol of Indigenous resistance.",
+     "p": [-72.63, 18.51], "pl": "Léogâne (Xaraguá)"
+    },
+    {"y": 1606, "yl": "1605–1606", "k": "move",
+     "t": "The Devastations of Osorio",
+     "d": "The inhabitants of the northern and western coasts of Hispaniola traded actively with Dutch and English smugglers. To put an end to this, Governor Antonio Osorio in 1605–1606 forcibly resettled them closer to Santo Domingo and burned the towns of Bayajá, Yaguana and others. The abandoned cattle ran wild and multiplied, and the west of the island became an empty land to which buccaneer hunters soon came.",
+     "p": [-71.84, 19.67], "pl": "Bayajá (Fort-Liberté)",
+     "am": [["#d9a72a", [[-71.84, 19.67], [-70.9, 19.2], [-69.63, 18.75]]], ["#d9a72a", [[-72.6, 18.5], [-71.2, 18.4], [-70.0, 18.6]]]]
+    },
+    {"y": 1640, "yl": "1625–1670s", "k": "move",
+     "t": "Tortuga and the buccaneers",
+     "d": "On the island of Tortuga off the northwestern coast settled French and English buccaneers, hunters of wild cattle who smoked the meat on grills called boucans, and filibusters who plundered Spanish ships. In 1665 Bertrand d'Ogeron became governor; he brought colonists from France, and even women for them, turning the pirates to farming on the neighbouring coast of Hispaniola.",
+     "p": [-72.78, 20.05], "pl": "Tortuga",
+     "am": [["#3f6fd6", [[-2.0, 48.7], [-10.0, 45.0], [-40.0, 28.0], [-65.0, 21.0], [-72.78, 20.1]]]]
+    },
+    {"y": 1697.7, "yl": "1697", "k": "rule", "x": 1,
+     "t": "The Peace of Ryswick: Saint-Domingue",
+     "d": "Under the Peace of Ryswick of 1697 Spain recognised French rule over the western third of Hispaniola, which became known as Saint-Domingue. Cap-Français (present-day Cap-Haïtien) became its capital, and Port-au-Prince was founded in 1749. The border with Spanish Santo Domingo was finally fixed in 1777. French planters began to lay out sugarcane fields on a massive scale.",
+     "p": [-72.20, 19.76], "pl": "Cap-Français",
+     "inv": [{"label": "Santo Domingo, the Spanish part of the island", "ring": [[-71.7, 19.9], [-69.0, 19.8], [-68.3, 18.6], [-70.0, 18.2], [-71.4, 17.6], [-71.8, 18.6]]}]
+    },
+    {"y": 1770, "yl": "18th century", "k": "life", "x": 1,
+     "t": "The Pearl of the Antilles",
+     "d": "By 1789 Saint-Domingue produced about 40% of the world's sugar and more than half of its coffee; almost a third of France's foreign trade passed through it. On eight thousand plantations about 500,000 slaves laboured, alongside 30,000 whites and roughly as many free people of colour. Mortality was so high that slaves were constantly imported from Africa, some 800,000 people in all. Runaways (maroons) fled to the mountains; their leader Makandal was executed in 1758.",
+     "q": "The most profitable colony in the world rested on the cruellest slavery.",
+     "p": [-72.34, 18.54], "pl": "Port-au-Prince",
+     "am": [["#7a4a2a", [[2.1, 6.35], [-8.0, 3.0], [-35.0, 8.0], [-60.0, 16.0], [-70.0, 18.0], [-72.3, 18.6]]], ["#7a4a2a", [[11.85, -4.75], [-5.0, -4.0], [-35.0, 5.0], [-62.0, 16.0], [-72.2, 19.7]]]]
+    },
+    {"y": 1791.64, "yl": "14–22 August 1791", "k": "turn", "x": 1,
+     "t": "The slave revolt",
+     "d": "On the night of 14 August 1791 a secret Vodou ceremony was held in the Bois Caïman forest in the north of the colony, at which the priest Boukman called for an uprising. On 22 August the slaves of the Northern Plain rose up and within a few weeks burned hundreds of plantations and killed many of their masters. The revolution in France, disputes over the rights of free people of colour and the intervention of Spain and Britain turned the revolt into a war lasting many years.",
+     "p": [-72.24, 19.70], "pl": "Bois Caïman"
+    },
+    {"y": 1794.1, "yl": "1793–1798", "k": "rule",
+     "t": "The abolition of slavery and Toussaint Louverture",
+     "d": "To win the rebels over against the British and the Spanish, Commissioner Sonthonax declared the slaves free in August 1793, and on 4 February 1794 the National Convention abolished slavery in all the colonies. The former slave Toussaint Louverture went over to the French side with his army and became France's chief general in the colony. In 1798 he forced the British, who had occupied the coast, to leave the island.",
+     "p": [-72.69, 19.45], "pl": "Gonaïves",
+     "am": [["#c4302b", [[-72.34, 18.6], [-74.0, 18.4], [-76.8, 17.9]]]]
+    },
+    {"y": 1801.05, "yl": "1801", "k": "rule",
+     "t": "Toussaint's constitution",
+     "d": "In January 1801 Toussaint's army occupied the Spanish part of the island, which had been ceded to France back in 1795, and freed the slaves there. In July he promulgated a constitution that made him governor for life of the whole island. Though formally still part of France, the colony became independent in all but name; Toussaint restored the plantations, obliging former slaves to work for a share of the harvest.",
+     "p": [-72.20, 19.76], "pl": "Cap-Français",
+     "am": [["#3c5aa8", [[-72.2, 19.76], [-71.5, 19.3], [-70.6, 18.9], [-69.9, 18.48]]]]
+    },
+    {"y": 1802.1, "yl": "1802–1803", "k": "battle",
+     "t": "The Leclerc expedition",
+     "d": "Napoleon decided to restore French rule over the colony and reinstate slavery. In early 1802 an army under his brother-in-law, General Leclerc, arrived at the island: some 20,000 soldiers, later reinforced. Toussaint was arrested by deception and sent to France, where he died in the Fort de Joux in April 1803. When news came that slavery had been restored in Guadeloupe, the generals Dessalines and Christophe rose up again; yellow fever cut down the French.",
+     "p": [-72.20, 19.75], "pl": "Cap-Français",
+     "am": [["#3f6fd6", [[-4.49, 48.3], [-12.0, 44.0], [-40.0, 27.0], [-65.0, 20.5], [-72.2, 19.8]]], ["#3f6fd6", [[-72.2, 19.8], [-60.0, 30.0], [-15.0, 45.0], [-4.5, 48.3]]]]
+    },
+    {"y": 1804, "yl": "18 November 1803 – 1 January 1804", "k": "rule", "x": 1,
+     "t": "Haitian independence",
+     "d": "On 18 November 1803 Jean-Jacques Dessalines's army defeated the French at Vertières near Cap-Français; the remnants of General Rochambeau's troops were evacuated. On 1 January 1804 in Gonaïves Dessalines proclaimed independence and restored to the country its Native name, Haiti. It was the first state created by rebel slaves and the second independent republic in the Americas. In the spring of 1804, on Dessalines's orders, almost all the remaining French were massacred.",
+     "q": "The Haitian Revolution shook the slave societies of the Americas and pushed Napoleon to sell Louisiana.",
+     "p": [-72.69, 19.45], "pl": "Gonaïves"
+    },
+    {"y": 1811.25, "yl": "1806–1820", "k": "rule",
+     "t": "Christophe's kingdom and the Citadel",
+     "d": "In 1806 Dessalines, who had proclaimed himself emperor, was assassinated. The country split: in the north General Henri Christophe became King Henri I in 1811, while in the south Alexandre Pétion's republic was formed. Using forced labour, Christophe built the mountaintop fortress of La Ferrière, the largest in the Western Hemisphere, and the palace of Sans-Souci. In 1820 he shot himself, and the country was reunited under Jean-Pierre Boyer.",
+     "p": [-72.24, 19.57], "pl": "Citadelle Laferrière"
+    },
+    {"y": 1825.3, "yl": "1822–1825", "k": "turn", "x": 1,
+     "t": "The unification of the island and the debt to France",
+     "d": "In 1822 Boyer occupied the Spanish part of the island and abolished slavery there; for 22 years the whole island was a single Haitian state. In 1825, under the threat of a French squadron, Boyer accepted the ordinance of Charles X: France recognised Haiti's independence in exchange for 150 million francs in compensation to the former planters (later reduced to 90 million). To pay, Haiti borrowed from French banks and kept paying off the debt until 1947.",
+     "q": "The \"double debt\" deprived the country of the means for development for a century.",
+     "p": [-72.34, 18.54], "pl": "Port-au-Prince",
+     "am": [["#3f6fd6", [[-61.0, 14.6], [-68.0, 17.0], [-72.3, 18.55]]]]
+    },
+    {"y": 1915.57, "yl": "1915–1934", "k": "battle", "x": 1,
+     "t": "The US occupation",
+     "d": "After a mob lynched President Vilbrun Guillaume Sam, US Marines landed in Port-au-Prince on 28 July 1915. The Americans controlled the customs and finances, imposed forced labour on road building and rewrote the constitution to allow foreigners to own land. The Caco rebels rose against them under Charlemagne Péralte, who was killed in 1919. The troops left in 1934.",
+     "p": [-72.34, 18.55], "pl": "Port-au-Prince",
+     "am": [["#6a3fb0", [[-79.9, 9.4], [-76.0, 15.0], [-72.34, 18.55]]]]
+    },
+    {"y": 1937.78, "yl": "October 1937", "k": "battle",
+     "t": "The Parsley Massacre",
+     "d": "In early October 1937, on the orders of the Dominican dictator Rafael Trujillo, the army and police of the Dominican Republic massacred Haitians living in the border areas. Victims were singled out by being made to pronounce the Spanish word perejil (\"parsley\"). Estimates of the dead range from 12,000 to 20,000; many bodies were thrown into the Massacre River. The Haitian government settled for monetary compensation.",
+     "p": [-71.71, 19.55], "pl": "Massacre River near Dajabón"
+    },
+    {"y": 1957.8, "yl": "1957–1971", "k": "rule",
+     "t": "\"Papa Doc\" Duvalier",
+     "d": "In 1957 the physician François Duvalier (\"Papa Doc\") was elected president. He relied on the Black middle class and Vodou imagery, created the Tonton Macoute secret police, which killed and terrorised thousands of people, and in 1964 declared himself president for life. Thousands of doctors, teachers and engineers emigrated to the United States, Canada and Africa. After his death in 1971 power passed to his 19-year-old son Jean-Claude (\"Baby Doc\").",
+     "p": [-72.34, 18.54], "pl": "Port-au-Prince",
+     "am": [["#3c5aa8", [[-72.34, 18.6], [-73.6, 20.2], [-74.5, 30.0], [-73.9, 40.6]]], ["#3c5aa8", [[-72.34, 18.6], [-73.6, 20.2], [-65.0, 35.0], [-73.6, 45.5]]]]
+    },
+    {"y": 1986.1, "yl": "7 February 1986", "k": "turn",
+     "t": "The fall of Duvalier",
+     "d": "Hunger, an outbreak of swine fever that led to the slaughter of all the peasants' pigs, and the luxury of the Duvalier family sparked uprisings that began in Gonaïves in 1985. On 7 February 1986 Jean-Claude Duvalier fled to France on an American plane. The people destroyed the symbols of the dictatorship and hunted down the Macoutes. Years of military coups followed; a new democratic constitution was adopted in 1987.",
+     "p": [-72.69, 19.45], "pl": "Gonaïves"
+    },
+    {"y": 1994.72, "yl": "1990–1994", "k": "rule",
+     "t": "Aristide and the US operation",
+     "d": "On 16 December 1990, in the first free elections, the priest Jean-Bertrand Aristide became president, but in September 1991 he was overthrown by a military coup. Tens of thousands of Haitians fled by boat towards Florida, and the US Coast Guard intercepted them at sea. In September 1994, under the threat of an American invasion, the junta gave way; 20,000 US troops landed without a fight, and Aristide returned to power.",
+     "p": [-72.34, 18.55], "pl": "Port-au-Prince",
+     "am": [["#3c5aa8", [[-72.8, 19.9], [-74.0, 21.8], [-77.5, 24.5], [-80.1, 26.0]]]]
+    },
+    {"y": 2010.03, "yl": "12 January 2010", "k": "turn", "x": 1,
+     "t": "The 2010 earthquake",
+     "d": "On 12 January 2010 a magnitude 7.0 earthquake with its epicentre near Léogâne destroyed Port-au-Prince and the surrounding towns. Estimates of the dead range from 100,000 to more than 200,000 (the government gave a figure of 316,000), and about one and a half million people were left homeless; the presidential palace, the cathedral and the parliament building collapsed. That autumn cholera, brought in by Nepalese UN peacekeepers, claimed about 10,000 more lives.",
+     "q": "One of the deadliest natural disasters of the 21st century.",
+     "p": [-72.53, 18.46], "pl": "Léogâne"
+    },
+    {"y": 2021.52, "yl": "2021–2024", "k": "turn",
+     "t": "A president's assassination and the rule of the gangs",
+     "d": "On 7 July 2021 President Jovenel Moïse was assassinated in his own home; a month later a new earthquake devastated the south of the country. Armed gangs, united in coalitions, seized most of Port-au-Prince, kidnapped people and blockaded the port and roads; hundreds of thousands of residents fled their homes. In 2024 power passed to a Transitional Presidential Council, and a Kenyan-led multinational police mission began operating in the country.",
+     "p": [-72.34, 18.54], "pl": "Port-au-Prince",
+     "am": [["#2a8a3a", [[36.8, -1.3], [10.0, 8.0], [-30.0, 14.0], [-60.0, 17.0], [-72.3, 18.55]]]]
+    }
+  ]
+}}

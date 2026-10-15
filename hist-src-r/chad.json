@@ -1,0 +1,19 @@
+{"r": [
+{"y0": 1075, "y1": 1086, "n": "Хумэ (Умме Джилми)", "ne": "Hummay (Humé Jilmi)", "t": "май, первый мусульманский правитель", "te": "Mai, first Muslim ruler", "s": "Канем (Сейфуа)", "se": "Kanem (Sayfawa dynasty)", "c": 1},
+{"y0": 1086, "y1": 1140, "n": "Дунама I", "ne": "Dunama I", "t": "май", "te": "Mai", "s": "Канем (Сейфуа)", "se": "Kanem (Sayfawa dynasty)", "c": 1},
+{"y0": 1210, "y1": 1248, "n": "Дунама Даббалеми", "ne": "Dunama Dabbalemi", "t": "май", "te": "Mai", "s": "Канем (Сейфуа)", "se": "Kanem (Sayfawa dynasty)", "c": 1},
+{"y0": 1465, "y1": 1497, "n": "Али Гаджи", "ne": "Ali Gaji", "t": "май, основатель Борну", "te": "Mai, founder of Bornu", "s": "Канем-Борну (Сейфуа)", "se": "Kanem–Bornu (Sayfawa dynasty)", "c": 1},
+{"y0": 1564, "y1": 1596, "n": "Идрис Алума", "ne": "Idris Alooma", "t": "май", "te": "Mai", "s": "Канем-Борну (Сейфуа)", "se": "Kanem–Bornu (Sayfawa dynasty)", "c": 1},
+{"y0": 1635, "y1": 1655, "n": "Абд аль-Карим", "ne": "Abd al-Karim", "t": "колак (султан), основатель", "te": "Kolak (Sultan), founder", "s": "Султанат Вадаи", "se": "Wadai Sultanate", "c": 1},
+{"y0": 1835, "y1": 1858, "n": "Мухаммад Шариф", "ne": "Muhammad al-Sharif", "t": "султан", "te": "Sultan", "s": "Султанат Вадаи", "se": "Wadai Sultanate", "c": 1},
+{"y0": 1879, "y1": 1900, "n": "Рабих аз-Зубайр", "ne": "Rabih az-Zubayr", "t": "военный правитель (с 1893 — Борну)", "te": "Warlord (ruler of Bornu from 1893)", "s": "Государство Рабиха", "se": "Rabih's state", "c": 1},
+{"y0": 1885, "y1": 1918, "n": "Гауранг II", "ne": "Gaourang II", "t": "мбанг (султан)", "te": "Mbang (Sultan)", "s": "Султанат Багирми", "se": "Sultanate of Baguirmi", "c": 1},
+{"y0": 1902, "y1": 1909, "n": "Дудмурра", "ne": "Doudmourrah", "t": "султан (последний независимый)", "te": "Sultan (last independent)", "s": "Султанат Вадаи", "se": "Wadai Sultanate"},
+{"y0": 1960, "y1": 1975, "n": "Франсуа Томбалбай", "ne": "François Tombalbaye", "t": "президент", "te": "President", "s": "Республика Чад", "se": "Republic of Chad"},
+{"y0": 1975, "y1": 1979, "n": "Феликс Маллум", "ne": "Félix Malloum", "t": "председатель Высшего военного совета, президент", "te": "Chairman of the Supreme Military Council, President", "s": "Республика Чад", "se": "Republic of Chad"},
+{"y0": 1979, "y1": 1979, "n": "Лол Махамат Шуа", "ne": "Lol Mahamat Choua", "t": "председатель Временного государственного совета", "te": "Chairman of the Provisional State Council", "s": "Республика Чад", "se": "Republic of Chad"},
+{"y0": 1979, "y1": 1982, "n": "Гукуни Уэддей", "ne": "Goukouni Oueddei", "t": "председатель Переходного правительства национального единства", "te": "President of the Transitional Government of National Unity", "s": "Республика Чад", "se": "Republic of Chad"},
+{"y0": 1982, "y1": 1990, "n": "Хиссен Хабре", "ne": "Hissène Habré", "t": "президент", "te": "President", "s": "Республика Чад", "se": "Republic of Chad"},
+{"y0": 1990, "y1": 2021, "n": "Идрис Деби", "ne": "Idriss Déby", "t": "президент", "te": "President", "s": "Республика Чад", "se": "Republic of Chad"},
+{"y0": 2021, "y1": null, "n": "Махамат Идрис Деби", "ne": "Mahamat Idriss Déby", "t": "председатель Переходного военного совета, с 2024 — президент", "te": "Chairman of the Transitional Military Council, President from 2024", "s": "Республика Чад", "se": "Republic of Chad"}
+]}

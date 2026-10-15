@@ -1,0 +1,15 @@
+{"key": "p:Tibetan Empire", "r": [
+{"y0": 570, "y1": 618, "c": 1, "n": "Намри Сонцэн", "ne": "Namri Songtsen", "t": "цэнпо", "te": "Tsenpo", "s": "Ярлунгская династия", "se": "Yarlung dynasty"},
+{"y0": 618, "y1": 650, "c": 1, "n": "Сонцэн Гампо", "ne": "Songtsen Gampo", "t": "цэнпо", "te": "Tsenpo (Emperor)", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 650, "y1": 676, "n": "Мангсонг Мангцэн", "ne": "Mangsong Mangtsen", "t": "цэнпо (регент — Гар Тонгцэн)", "te": "Tsenpo (regent Gar Tongtsen)", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 676, "y1": 704, "n": "Триду Сонцэн", "ne": "Tridu Songtsen", "t": "цэнпо", "te": "Tsenpo", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 704, "y1": 705, "c": 1, "n": "Лха Балпо", "ne": "Lha Balpo", "t": "цэнпо", "te": "Tsenpo", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 705, "y1": 755, "n": "Тридэ Цугцэн (Мэ Агцом)", "ne": "Me Agtsom (Tride Tsuktsen)", "t": "цэнпо (до 712 — регентство Трималё)", "te": "Tsenpo (regent Thrimalö until 712)", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 755, "y1": 797, "c": 1, "n": "Трисонг Дэцэн", "ne": "Trisong Detsen", "t": "цэнпо", "te": "Tsenpo", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 797, "y1": 799, "c": 1, "n": "Мунэ Цэнпо", "ne": "Muné Tsenpo", "t": "цэнпо", "te": "Tsenpo", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 799, "y1": 815, "c": 1, "n": "Тридэ Сонцэн (Садналег)", "ne": "Tride Songtsen (Sadnalegs)", "t": "цэнпо", "te": "Tsenpo", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 815, "y1": 838, "c": 1, "n": "Ралпачан", "ne": "Ralpacan", "t": "цэнпо", "te": "Tsenpo", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 838, "y1": 842, "c": 1, "n": "Лангдарма", "ne": "Langdarma", "t": "цэнпо", "te": "Tsenpo", "s": "Тибетская империя", "se": "Tibetan Empire"},
+{"y0": 842, "y1": 893, "c": 1, "n": "Осун", "ne": "Ösung", "t": "цэнпо (часть Тибета)", "te": "Tsenpo (part of Tibet)", "s": "Тибет после распада империи", "se": "Tibet after the fall of the empire"},
+{"y0": 842, "y1": 870, "c": 1, "n": "Юмтэн", "ne": "Yumtän", "t": "цэнпо (часть Тибета)", "te": "Tsenpo (part of Tibet)", "s": "Тибет после распада империи", "se": "Tibet after the fall of the empire"}
+]}

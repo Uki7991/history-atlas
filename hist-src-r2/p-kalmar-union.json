@@ -1,0 +1,14 @@
+{"key": "p:Kalmar Union", "r": [
+{"y0": 1389, "y1": 1412, "n": "Маргарита I", "ne": "Margaret I", "t": "правительница Дании, Норвегии и Швеции, основательница унии", "te": "Ruler of Denmark, Norway and Sweden, founder of the Union", "s": "Кальмарская уния", "se": "Kalmar Union"},
+{"y0": 1396, "y1": 1439, "n": "Эрик Померанский", "ne": "Eric of Pomerania", "t": "король Дании, Норвегии и Швеции (коронован в 1397)", "te": "King of Denmark, Norway and Sweden (crowned 1397)", "s": "Кальмарская уния", "se": "Kalmar Union"},
+{"y0": 1435, "y1": 1436, "n": "Энгельбрект Энгельбректссон", "ne": "Engelbrekt Engelbrektsson", "t": "вождь восстания, правитель Швеции", "te": "Rebel leader, ruler of Sweden", "s": "Швеция (вне унии)", "se": "Sweden (breakaway)"},
+{"y0": 1440, "y1": 1448, "n": "Кристофер Баварский", "ne": "Christopher of Bavaria", "t": "король Дании, Швеции и Норвегии", "te": "King of Denmark, Sweden and Norway", "s": "Кальмарская уния", "se": "Kalmar Union"},
+{"y0": 1448, "y1": 1470, "n": "Карл Кнутссон Бонде", "ne": "Charles VIII (Karl Knutsson Bonde)", "t": "король Швеции (1448–1457, 1464–1465, 1467–1470)", "te": "King of Sweden (1448–1457, 1464–1465, 1467–1470)", "s": "Швеция (вне унии)", "se": "Sweden (breakaway)"},
+{"y0": 1448, "y1": 1481, "n": "Кристиан I", "ne": "Christian I", "t": "король Дании, с 1450 — Норвегии, в 1457–1464 — Швеции", "te": "King of Denmark, of Norway from 1450, of Sweden 1457–1464", "s": "Кальмарская уния (Ольденбурги)", "se": "Kalmar Union (Oldenburg)"},
+{"y0": 1470, "y1": 1503, "n": "Стен Стуре Старший", "ne": "Sten Sture the Elder", "t": "регент Швеции (1470–1497, 1501–1503)", "te": "Regent of Sweden (1470–1497, 1501–1503)", "s": "Швеция (регенты Стуре)", "se": "Sweden (Sture regents)"},
+{"y0": 1481, "y1": 1513, "n": "Ханс (Иоанн)", "ne": "John (Hans)", "t": "король Дании и Норвегии, в 1497–1501 — Швеции", "te": "King of Denmark and Norway, of Sweden 1497–1501", "s": "Кальмарская уния (Ольденбурги)", "se": "Kalmar Union (Oldenburg)"},
+{"y0": 1504, "y1": 1512, "n": "Сванте Нильссон", "ne": "Svante Nilsson", "t": "регент Швеции", "te": "Regent of Sweden", "s": "Швеция (регенты Стуре)", "se": "Sweden (Sture regents)"},
+{"y0": 1512, "y1": 1520, "n": "Стен Стуре Младший", "ne": "Sten Sture the Younger", "t": "регент Швеции", "te": "Regent of Sweden", "s": "Швеция (регенты Стуре)", "se": "Sweden (Sture regents)"},
+{"y0": 1513, "y1": 1523, "n": "Кристиан II", "ne": "Christian II", "t": "король Дании и Норвегии, в 1520–1521 — Швеции", "te": "King of Denmark and Norway, of Sweden 1520–1521", "s": "Кальмарская уния (Ольденбурги)", "se": "Kalmar Union (Oldenburg)"},
+{"y0": 1521, "y1": 1523, "n": "Густав Ваза", "ne": "Gustav Vasa", "t": "регент Швеции, с 1523 — король", "te": "Regent of Sweden, King from 1523", "s": "Швеция (вне унии)", "se": "Sweden (breakaway)"}
+]}

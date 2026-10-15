@@ -1,0 +1,21 @@
+{"key": "p:Kazan Khanate", "r": [
+{"y0": 1438, "y1": 1445, "c": 1, "n": "Улу-Мухаммед", "ne": "Ulugh Muhammad", "t": "хан", "te": "Khan", "s": "Казанское ханство (Улу-Мухаммедовичи)", "se": "Kazan Khanate (Ulugh Muhammad's line)"},
+{"y0": 1445, "y1": 1466, "c": 1, "n": "Махмуд (Махмутек)", "ne": "Mahmud", "t": "хан", "te": "Khan", "s": "Казанское ханство (Улу-Мухаммедовичи)", "se": "Kazan Khanate (Ulugh Muhammad's line)"},
+{"y0": 1466, "y1": 1467, "n": "Халиль", "ne": "Khalil", "t": "хан", "te": "Khan", "s": "Казанское ханство (Улу-Мухаммедовичи)", "se": "Kazan Khanate (Ulugh Muhammad's line)"},
+{"y0": 1467, "y1": 1479, "n": "Ибрагим", "ne": "Ibrahim", "t": "хан", "te": "Khan", "s": "Казанское ханство (Улу-Мухаммедовичи)", "se": "Kazan Khanate (Ulugh Muhammad's line)"},
+{"y0": 1479, "y1": 1487, "n": "Ильхам (Али)", "ne": "Ilham (Ali)", "t": "хан (перерыв 1484–1485)", "te": "Khan (interrupted 1484–1485)", "s": "Казанское ханство (Улу-Мухаммедовичи)", "se": "Kazan Khanate (Ulugh Muhammad's line)"},
+{"y0": 1484, "y1": 1485, "n": "Мухаммед-Эмин", "ne": "Muhammad Amin", "t": "хан", "te": "Khan", "s": "Казанское ханство (Улу-Мухаммедовичи)", "se": "Kazan Khanate (Ulugh Muhammad's line)"},
+{"y0": 1487, "y1": 1496, "n": "Мухаммед-Эмин", "ne": "Muhammad Amin", "t": "хан (2-е правление)", "te": "Khan (2nd reign)", "s": "Казанское ханство (Улу-Мухаммедовичи)", "se": "Kazan Khanate (Ulugh Muhammad's line)"},
+{"y0": 1496, "y1": 1497, "n": "Мамук", "ne": "Mamuk", "t": "хан", "te": "Khan", "s": "Казанское ханство (Шибаниды)", "se": "Kazan Khanate (Shaybanids)"},
+{"y0": 1497, "y1": 1502, "n": "Абдул-Латиф", "ne": "Abdul-Latif", "t": "хан", "te": "Khan", "s": "Казанское ханство (Улу-Мухаммедовичи)", "se": "Kazan Khanate (Ulugh Muhammad's line)"},
+{"y0": 1502, "y1": 1518, "n": "Мухаммед-Эмин", "ne": "Muhammad Amin", "t": "хан (3-е правление)", "te": "Khan (3rd reign)", "s": "Казанское ханство (Улу-Мухаммедовичи)", "se": "Kazan Khanate (Ulugh Muhammad's line)"},
+{"y0": 1519, "y1": 1521, "n": "Шах-Али", "ne": "Shah Ali", "t": "хан (ставленник Москвы)", "te": "Khan (Moscow's appointee)", "s": "Казанское ханство (Касимовские Чингизиды)", "se": "Kazan Khanate (Qasim Chinggisids)"},
+{"y0": 1521, "y1": 1524, "n": "Сахиб Герай", "ne": "Sahib Giray", "t": "хан", "te": "Khan", "s": "Казанское ханство (Гераи)", "se": "Kazan Khanate (Giray)"},
+{"y0": 1524, "y1": 1531, "n": "Сафа Герай", "ne": "Safa Giray", "t": "хан", "te": "Khan", "s": "Казанское ханство (Гераи)", "se": "Kazan Khanate (Giray)"},
+{"y0": 1532, "y1": 1535, "n": "Джан-Али", "ne": "Jan Ali", "t": "хан (ставленник Москвы)", "te": "Khan (Moscow's appointee)", "s": "Казанское ханство (Касимовские Чингизиды)", "se": "Kazan Khanate (Qasim Chinggisids)"},
+{"y0": 1535, "y1": 1549, "n": "Сафа Герай", "ne": "Safa Giray", "t": "хан (2-е правление; кратко свергнут в 1546)", "te": "Khan (2nd reign; briefly deposed 1546)", "s": "Казанское ханство (Гераи)", "se": "Kazan Khanate (Giray)"},
+{"y0": 1546, "y1": 1546, "n": "Шах-Али", "ne": "Shah Ali", "t": "хан (2-е правление)", "te": "Khan (2nd reign)", "s": "Казанское ханство (Касимовские Чингизиды)", "se": "Kazan Khanate (Qasim Chinggisids)"},
+{"y0": 1549, "y1": 1551, "n": "Утямыш Герай (регент — Сююмбике)", "ne": "Utyamysh Giray (regent Söyembikä)", "t": "хан", "te": "Khan", "s": "Казанское ханство (Гераи)", "se": "Kazan Khanate (Giray)"},
+{"y0": 1551, "y1": 1552, "n": "Шах-Али", "ne": "Shah Ali", "t": "хан (3-е правление)", "te": "Khan (3rd reign)", "s": "Казанское ханство (Касимовские Чингизиды)", "se": "Kazan Khanate (Qasim Chinggisids)"},
+{"y0": 1552, "y1": 1552, "n": "Ядигар-Мухаммед", "ne": "Yadegar Muhammad", "t": "хан (последний)", "te": "Khan (the last)", "s": "Казанское ханство (Астраханские Чингизиды)", "se": "Kazan Khanate (Astrakhan Chinggisids)"}
+]}

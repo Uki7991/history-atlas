@@ -1,0 +1,15 @@
+{"r": [
+  {"y0": 1797, "y1": 1830, "c": 1, "n": "Юхи IV Гахиндиро", "ne": "Yuhi IV Gahindiro", "t": "мвами", "te": "Mwami", "s": "Королевство Руанда", "se": "Kingdom of Rwanda"},
+  {"y0": 1830, "y1": 1853, "c": 1, "n": "Мутара II Рвогера", "ne": "Mutara II Rwogera", "t": "мвами", "te": "Mwami", "s": "Королевство Руанда", "se": "Kingdom of Rwanda"},
+  {"y0": 1853, "y1": 1895, "c": 1, "n": "Кигели IV Рвабугири", "ne": "Kigeli IV Rwabugiri", "t": "мвами", "te": "Mwami", "s": "Королевство Руанда", "se": "Kingdom of Rwanda"},
+  {"y0": 1895, "y1": 1896, "n": "Мибамбве IV Рутариндва", "ne": "Mibambwe IV Rutarindwa", "t": "мвами", "te": "Mwami", "s": "Королевство Руанда", "se": "Kingdom of Rwanda"},
+  {"y0": 1896, "y1": 1931, "n": "Юхи V Мусинга", "ne": "Yuhi V Musinga", "t": "мвами (под германским, с 1916 — бельгийским контролем)", "te": "Mwami (under German, from 1916 Belgian control)", "s": "Королевство Руанда (Германская Восточная Африка; Руанда-Урунди)", "se": "Kingdom of Rwanda (German East Africa; Ruanda-Urundi)"},
+  {"y0": 1931, "y1": 1959, "n": "Мутара III Рудахигва", "ne": "Mutara III Rudahigwa", "t": "мвами", "te": "Mwami", "s": "Королевство Руанда (Руанда-Урунди)", "se": "Kingdom of Rwanda (Ruanda-Urundi)"},
+  {"y0": 1959, "y1": 1961, "n": "Кигели V Ндахиндурва", "ne": "Kigeli V Ndahindurwa", "t": "мвами", "te": "Mwami", "s": "Королевство Руанда (Руанда-Урунди)", "se": "Kingdom of Rwanda (Ruanda-Urundi)"},
+  {"y0": 1961, "y1": 1961, "n": "Доминик Мбоньюмутва", "ne": "Dominique Mbonyumutwa", "t": "временный президент", "te": "Provisional President", "s": "Республика Руанда", "se": "Republic of Rwanda"},
+  {"y0": 1961, "y1": 1973, "n": "Грегуар Кайибанда", "ne": "Grégoire Kayibanda", "t": "президент", "te": "President", "s": "Республика Руанда", "se": "Republic of Rwanda"},
+  {"y0": 1973, "y1": 1994, "n": "Жювеналь Хабиаримана", "ne": "Juvénal Habyarimana", "t": "президент", "te": "President", "s": "Республика Руанда", "se": "Republic of Rwanda"},
+  {"y0": 1994, "y1": 1994, "n": "Теодор Синдикубвабо", "ne": "Théodore Sindikubwabo", "t": "временный президент (период геноцида)", "te": "Interim President (genocide period)", "s": "Республика Руанда", "se": "Republic of Rwanda"},
+  {"y0": 1994, "y1": 2000, "n": "Пастёр Бизимунгу", "ne": "Pasteur Bizimungu", "t": "президент", "te": "President", "s": "Республика Руанда", "se": "Republic of Rwanda"},
+  {"y0": 2000, "y1": null, "n": "Поль Кагаме", "ne": "Paul Kagame", "t": "президент (фактический лидер с 1994)", "te": "President (de facto leader since 1994)", "s": "Республика Руанда", "se": "Republic of Rwanda"}
+]}

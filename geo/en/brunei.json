@@ -1,0 +1,133 @@
+{"a":{
+  "n": "Brunei",
+  "sum": "Before 1000 AD northwestern Borneo was home to Austronesian peoples — farmers, fishermen and forest hunters, ancestors of today's Malays, Kedayan, Dusun and Murut. At the end of the 1st millennium AD trading ports known to Chinese merchants arose on Brunei Bay.",
+  "ev": [
+    {"y": -2500, "yl": "3rd–2nd millennium BC", "k": "move", "x": 1,
+     "t": "The coming of the Austronesians",
+     "d": "Around 3000–2000 BC Austronesians — seafarers in outrigger canoes — came to northern Borneo from the Philippines. They brought rice, pigs, polished stone axes and red-slipped pottery and mixed with the local hunter-gatherers. The languages of all of Brunei's indigenous peoples descend from theirs.",
+     "p": [114.9, 4.9], "pl": "Brunei Bay",
+     "am": [["#2e9a68", [[121.0, 18.0], [119.5, 13.0], [117.5, 9.5], [116.0, 6.8], [114.9, 4.9]]]]},
+    {"y": 520, "yl": "6th–7th centuries", "k": "life",
+     "t": "The land of Poli",
+     "d": "Chinese chronicles of the Liang and Sui dynasties tell of the land of Poli on an island southeast of Indochina, whose ruler sent embassies bearing gifts. Some historians identify Poli with the shores of Brunei Bay, others with Sumatra or Bali; the question remains disputed. One thing is clear: the coasts of Borneo had already been drawn into maritime trade.",
+     "p": [114.95, 4.95], "pl": "Brunei Bay"},
+    {"y": 950, "yl": "10th century", "k": "life",
+     "t": "The port of Sungai Limau Manis",
+     "d": "On the Limau Manis River, in the upper reaches of the Brunei River, archaeologists have excavated a settlement of the late 1st – early 2nd millennium AD. Thousands of fragments of Chinese ceramics, glass beads, coins and traces of metalworking have been found here. The inhabitants obtained camphor, beeswax and aromatic resins from the forest peoples and sold them to visiting merchants.",
+     "p": [114.83, 4.82], "pl": "Sungai Limau Manis",
+     "am": [["#c0392b", [[113.26, 23.13], [114.5, 18.0], [115.0, 11.0], [114.9, 6.5], [114.85, 4.9]]]]}
+  ]
+},"m":{
+  "n": "Brunei",
+  "sum": "In 1000–1500 northwestern Borneo was the seat of a trading state known to the Chinese as Boni (Po-ni), which paid tribute at times to China and at times to Javanese Majapahit. In the 14th–15th centuries its rulers adopted Islam, and Brunei became a sultanate.",
+  "ev": [
+    {"y": 1000, "yl": "10th–11th centuries", "k": "move",
+     "t": "Boni, a port on Borneo",
+     "d": "Chronicles of China's Song dynasty report a land of Boni on the northwest coast of Borneo. In 977 its ruler sent an embassy to China with camphor, tortoiseshell and ivory. The people of Brunei Bay lived in stilt houses over the water, traded forest products gathered by the Dayaks of the interior, and bought Chinese porcelain and silk.",
+     "p": [114.97, 4.88], "pl": "Kota Batu",
+     "am": [["#c9a227", [[114.97, 4.88], [113.0, 8.0], [112.5, 13.0], [113.5, 19.0], [116.0, 22.5], [118.6, 24.9]]]]},
+    {"y": 1225, "k": "life",
+     "t": "Zhao Rugua's description",
+     "d": "In 1225 Zhao Rugua, a customs official in the Chinese port of Quanzhou, described Boni in his book on foreign lands. According to him, the city was surrounded by a wooden palisade, the ruler rode in a litter surrounded by an armed retinue, and the state had many warships. Merchants brought gold, ceramics and textiles, exchanging them for camphor and beeswax.",
+     "p": [114.97, 4.88], "pl": "Kota Batu"},
+    {"y": 1264, "k": "life",
+     "t": "A Chinese tombstone",
+     "d": "A tombstone of a certain Mr Pu, dated 1264, has been found in Brunei — the oldest Chinese inscription in the country. Judging by his surname, he may have been a Muslim from Quanzhou's community of foreign merchants. The find suggests that foreign traders were already living in Boni at that time, and that Islam was reaching the area through them.",
+     "p": [114.95, 4.90], "pl": "Bandar Seri Begawan"},
+    {"y": 1365, "k": "rule",
+     "t": "A vassal of Majapahit",
+     "d": "The Javanese poem Nagarakretagama of 1365 names Barune among the lands that paid tribute to Majapahit. Brunei traditions preserve stories of an annual tribute — a jar of camphor — and of Javanese raids. Later, as Majapahit weakened, Brunei freed itself from this dependence and sought the patronage of China.",
+     "p": [114.97, 4.88], "pl": "Kota Batu",
+     "am": [["#6a3fb0", [[112.38, -7.56], [111.0, -5.5], [109.5, -2.0], [109.5, 1.5], [112.0, 3.0], [114.9, 4.85]]]]},
+    {"y": 1371, "yl": "1368–1371", "k": "rule", "x": 1,
+     "t": "Muhammad Shah, the first sultan",
+     "d": "According to Brunei tradition, the ruler Awang Alak Betatar adopted Islam and the name Muhammad Shah, becoming the first sultan. Chinese annals report that in 1371 a ruler of Boni named Mahamosha sent an embassy to the first emperor of the Ming dynasty. From this time on, the adoption of Islam linked Brunei with the Muslim trading cities of Malacca and Java.",
+     "q": "Brunei's present dynasty traces its descent from Muhammad Shah.",
+     "p": [114.97, 4.88], "pl": "Kota Batu"},
+    {"y": 1408, "k": "move", "x": 1,
+     "t": "The king of Boni in Nanjing",
+     "d": "In 1408 the ruler of Boni, Ma-na-re-jia-na (probably Maharaja Karna), sailed to Nanjing with his family and a retinue of 150 people to visit the Yongle Emperor. There he fell ill and died, and at his own wish he was buried in China. The emperor gave him a magnificent funeral and sent the ruler's son home with gifts. The tomb of the Bruneian king in Nanjing survives to this day.",
+     "p": [118.80, 32.06], "pl": "Nanjing",
+     "am": [["#3c5aa8", [[114.97, 4.88], [113.0, 10.0], [115.5, 20.0], [120.5, 27.0], [122.0, 31.0], [118.8, 32.06]]]]},
+    {"y": 1430, "yl": "15th century", "k": "life",
+     "t": "Sharif Ali and Islamic law",
+     "d": "According to tradition, in the 15th century Sharif Ali, an Arab from Taif and a descendant of the Prophet Muhammad, came to Brunei. He married the sultan's daughter and himself became the third sultan under the name Berkat, \"the Blessed\". He is credited with building the first mosque and introducing Islamic law. Under his successors Brunei grew into a powerful Muslim state.",
+     "p": [114.97, 4.88], "pl": "Kota Batu"}
+  ]
+},"h":{
+  "n": "Brunei",
+  "sum": "Brunei is a tiny sultanate on the north coast of Borneo, heir to a maritime power that around 1500 held the coasts of Borneo and part of the Philippines. Over the following centuries it lost almost all its lands, became a British protectorate in 1888, and the discovery of oil in 1929 made it one of the richest countries in the world. It has been independent since 1984.",
+  "ev": [
+    {"y": 1500, "yl": "c. 1500", "k": "rule", "x": 1,
+     "t": "The golden age of the sultanate",
+     "d": "Around 1500, under Sultan Bolkiah — according to tradition a sea warrior nicknamed the \"Singing Captain\" — Brunei reached the height of its power. Its influence extended over the coasts of Borneo, the Sulu archipelago and even Maynila (the future Manila) on Luzon. The capital, built on stilts over the water, was a centre of the trade in camphor, pepper and Chinese porcelain and an important centre of Islam.",
+     "q": "According to a widespread theory, the name of the whole island — Borneo — comes from the name Brunei.",
+     "p": [114.94, 4.89], "pl": "Kampong Ayer (Brunei)",
+     "inv": [{"label": "Brunei's sphere of influence", "ring": [[109.6,1.8],[113.0,3.2],[116.0,6.9],[119.3,5.4],[121.1,6.0],[120.0,14.6],[119.6,10.0],[117.3,8.4]]}]
+    },
+    {"y": 1521.55, "yl": "July 1521", "k": "move",
+     "t": "Magellan's ships",
+     "d": "After Ferdinand Magellan's death in the Philippines, the surviving ships of his expedition called at Brunei. The chronicler Antonio Pigafetta described a huge city of 25,000 houses on the water, the sultan's splendid court, elephants in silk caparisons and bronze cannon. This is the first European description of Brunei. The Spaniards left, having seized several junks.",
+     "p": [114.94, 4.89], "pl": "Brunei",
+     "am": [["#d9a72a", [[123.9, 10.3], [121.5, 9.0], [118.5, 9.4], [116.5, 6.8], [115.0, 5.0]]]]
+    },
+    {"y": 1578.3, "yl": "1578", "k": "battle", "x": 1,
+     "t": "The Castilian War",
+     "d": "The Spanish Governor of the Philippines, Francisco de Sande, seeking to undermine Muslim influence, sent a fleet from Manila in April 1578 that captured Brunei's capital. Sultan Saiful Rijal withdrew inland. A few months later an epidemic of cholera and dysentery forced the Spaniards to leave. Brunei kept its independence but lost its influence in the Philippines.",
+     "p": [114.94, 4.89], "pl": "Brunei",
+     "am": [["#d9a72a", [[120.97, 14.6], [120.3, 12.5], [118.8, 10.0], [116.5, 6.8], [115.0, 5.0]]]]
+    },
+    {"y": 1665, "yl": "1660–1673", "k": "turn",
+     "t": "The civil war",
+     "d": "A struggle for the throne between Sultan Abdul Hakkul Mubin and Muhyiddin split the country for a decade. According to tradition, Muhyiddin promised the Sultan of Sulu the northeastern part of Borneo — the future Sabah — in return for help in the war. From this time on Brunei began slowly to weaken, and its outlying possessions fell away one after another.",
+     "p": [115.24, 5.3], "pl": "Pulau Chermin"
+    },
+    {"y": 1846.5, "yl": "1841–1848", "k": "rule",
+     "t": "Sarawak and Labuan",
+     "d": "In 1841 the sultan ceded the region of Sarawak to the Englishman James Brooke. In 1846, after palace intrigues, the British fleet bombarded the capital, and Sultan Omar Ali Saifuddin II was forced to give Britain the island of Labuan, which in 1848 became a colony and coaling station. Brunei's territory shrank under pressure from the \"White Rajahs\" of Sarawak.",
+     "p": [115.24, 5.3], "pl": "Labuan",
+     "am": [["#c4302b", [[110.35, 1.55], [111.5, 2.8], [113.5, 4.2], [114.9, 4.9]]]],
+     "inv": [{"label": "Labuan — to Britain (1846)", "ring": [[115.15,5.37],[115.3,5.37],[115.3,5.22],[115.15,5.22]]}]
+    },
+    {"y": 1888.7, "yl": "17 September 1888", "k": "rule", "x": 1,
+     "t": "The British protectorate",
+     "d": "Fearing complete absorption by Sarawak, Sultan Hashim Jalilul Alam signed a treaty establishing a British protectorate. This did not prevent further losses: in 1890 Sarawak seized the Limbang district, cutting Brunei into two separate parts. From 1906 the country was effectively run by a British Resident, while the sultan dealt only with matters of Islam and custom.",
+     "q": "The protectorate preserved Brunei as a state, albeit within tiny borders.",
+     "p": [114.94, 4.89], "pl": "Brunei",
+     "inv": [{"label": "Limbang — seized by Sarawak (1890)", "ring": [[114.75,4.85],[115.2,4.95],[115.4,4.3],[115.2,3.9],[114.8,4.2]]}]
+    },
+    {"y": 1929.3, "yl": "April 1929", "k": "life", "x": 1,
+     "t": "Oil at Seria",
+     "d": "The British Malayan Petroleum Company (part of the Shell group) discovered oil near the village of Seria in the west of the country. In the 1930s the field became one of the largest in the British Empire, and later oil and gas production began offshore. Oil revenues turned the poor sultanate into a wealthy state with free education and healthcare and no income tax.",
+     "q": "Oil and gas still provide most of the country's revenue.",
+     "p": [114.32, 4.61], "pl": "Seria"
+    },
+    {"y": 1941.96, "yl": "1941–1945", "k": "battle",
+     "t": "The Japanese occupation",
+     "d": "On 16 December 1941 Japanese troops landed near Kuala Belait to seize the oilfields, which the British had managed partly to set on fire. The occupation lasted three and a half years. On 10 June 1945 the Australian 9th Division landed in Muara Bay during Operation Oboe Six and liberated the country, but the capital was badly damaged by bombing.",
+     "p": [114.19, 4.58], "pl": "Kuala Belait",
+     "am": [["#c23b6b", [[109.2, 11.6], [113.0, 6.5], [114.19, 4.6]]], ["#1b7f8e", [[119.8, -0.8], [117.5, 3.5], [116.0, 5.5], [115.05, 5.05]]]]
+    },
+    {"y": 1962.94, "yl": "8 December 1962", "k": "battle", "x": 1,
+     "t": "The Brunei Revolt",
+     "d": "The Brunei People's Party led by A. M. Azahari, which had won the 1962 elections, opposed joining Malaysia and favoured a united state of northern Borneo. Its armed wing attacked police stations and the Seria oilfields. British troops, including Gurkhas flown in from Singapore, put down the revolt within a few days. A state of emergency has remained in force in the country ever since.",
+     "p": [114.32, 4.61], "pl": "Seria",
+     "am": [["#c4302b", [[103.85, 1.29], [108.0, 3.0], [112.5, 4.5], [114.94, 4.89]]]]
+    },
+    {"y": 1963.5, "yl": "1963–1967", "k": "rule",
+     "t": "Brunei says no to Malaysia",
+     "d": "Sultan Omar Ali Saifuddin III negotiated joining the Federation of Malaysia but pulled out in July 1963 — the disagreements concerned oil revenues and the sultan's place among the Malay rulers. Brunei remained a British protectorate. In 1967 the sultan abdicated in favour of his son Hassanal Bolkiah, who reigns to this day.",
+     "p": [114.94, 4.89], "pl": "Bandar Seri Begawan"
+    },
+    {"y": 1984.0, "yl": "1 January 1984", "k": "rule", "x": 1,
+     "t": "Independence",
+     "d": "Under a 1979 treaty with Britain, Brunei Darussalam (\"Abode of Peace\") became a fully independent state and soon joined ASEAN and the UN. Sultan Hassanal Bolkiah is at the same time head of state, prime minister and minister of defence and finance; the country is an absolute monarchy that follows the ideology of \"Malay Islamic Monarchy\".",
+     "p": [114.94, 4.89], "pl": "Bandar Seri Begawan"
+    },
+    {"y": 2014.3, "yl": "2014–2019", "k": "rule",
+     "t": "The sharia penal code",
+     "d": "In 2014 Brunei became the first country in East Asia to begin introducing a criminal code based on sharia, and in 2019 its harshest provisions came into force. This provoked international protests and boycotts of hotels owned by the sultan. At the same time the country is trying to reduce its dependence on oil: in 2020 a bridge about 30 km long opened across Brunei Bay, linking the capital with the cut-off district of Temburong.",
+     "p": [114.94, 4.89], "pl": "Bandar Seri Begawan"
+    }
+  ]
+}}

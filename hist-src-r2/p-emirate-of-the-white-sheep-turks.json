@@ -1,0 +1,16 @@
+{"key": "p:Emirate of the White Sheep Turks", "r": [
+  {"y0": 1340, "y1": 1362, "c": 1, "n": "Тур-Али-бек", "ne": "Tur Ali Bey", "t": "бек", "te": "Bey", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1362, "y1": 1389, "c": 1, "n": "Кутлу-бек", "ne": "Qutlu Bey", "t": "бек", "te": "Bey", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1389, "y1": 1435, "c": 1, "n": "Кара Юлук Осман-бек", "ne": "Qara Yuluk Osman Bey", "t": "бек", "te": "Bey", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1435, "y1": 1438, "n": "Али-бек", "ne": "Ali Bey", "t": "бек", "te": "Bey", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1438, "y1": 1444, "n": "Хамза-бек", "ne": "Hamza Bey", "t": "бек", "te": "Bey", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1444, "y1": 1453, "n": "Джихангир", "ne": "Jahangir", "t": "бек", "te": "Bey", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1453, "y1": 1478, "n": "Узун-Хасан", "ne": "Uzun Hasan", "t": "султан", "te": "Sultan", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1478, "y1": 1478, "n": "Султан Халил", "ne": "Sultan Khalil", "t": "султан", "te": "Sultan", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1478, "y1": 1490, "n": "Якуб-бек", "ne": "Yaqub Beg", "t": "султан", "te": "Sultan", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1490, "y1": 1492, "n": "Байсонкур", "ne": "Baysunghur", "t": "султан", "te": "Sultan", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1492, "y1": 1497, "n": "Рустам-бек", "ne": "Rustam Beg", "t": "султан", "te": "Sultan", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1497, "y1": 1497, "n": "Ахмад-бек Гёвде", "ne": "Ahmad Beg Gövde", "t": "султан", "te": "Sultan", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1497, "y1": 1504, "c": 1, "n": "Альванд", "ne": "Alvand", "t": "султан", "te": "Sultan", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"},
+  {"y0": 1497, "y1": 1508, "c": 1, "n": "Мурад", "ne": "Murad", "t": "султан", "te": "Sultan", "s": "Ак-Коюнлу", "se": "Aq Qoyunlu"}
+]}
