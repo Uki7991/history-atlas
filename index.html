@@ -318,8 +318,8 @@ body.rec #recov{display:block}
 #recov .ryear .e{display:block;font-family:var(--f-ui);font-size:calc(var(--u)*20);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:calc(var(--u)*10)}
 #recov .ryear .n{font-size:calc(var(--u)*150);font-variant-numeric:tabular-nums}
 #recov .ryear .s{font-size:calc(var(--u)*40);margin-left:calc(var(--u)*12);color:var(--ink-2)}
-#recov .rcap{position:absolute;right:calc(var(--u)*56);bottom:calc(var(--u)*56);width:min(calc(var(--u)*880),58%);padding:calc(var(--u)*26) calc(var(--u)*32);border-radius:calc(var(--u)*20);background:rgba(8,14,22,.78);border:1px solid var(--line);box-shadow:var(--shadow);transition:opacity .5s var(--ease),transform .5s var(--ease)}
-#recov .rcap.off{opacity:0;transform:translateY(calc(var(--u)*16))}
+#recov .rcap{position:absolute;right:calc(var(--u)*56);bottom:calc(var(--u)*56);width:min(calc(var(--u)*880),58%);padding:calc(var(--u)*26) calc(var(--u)*32);border-radius:calc(var(--u)*20);background:rgba(8,14,22,.78);border:1px solid var(--line);box-shadow:var(--shadow);opacity:0}
+body.recexp *{transition:none!important;animation:none!important}
 #recov .rcap b{display:block;font-family:var(--f-display);font-weight:400;font-size:calc(var(--u)*40);line-height:1.1;color:var(--ink)}
 #recov .rcap p{margin:calc(var(--u)*12) 0 0;font-size:calc(var(--u)*24);line-height:1.4;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 #recov .rcap .k{display:inline-block;font-size:calc(var(--u)*16);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:calc(var(--u)*8)}
@@ -347,6 +347,15 @@ body.rec #reccard.show{display:block}
 #reccard .go .start{background:var(--accent);color:#1a1408}
 #reccard .go .exit{background:var(--hover);border:1px solid var(--line)}
 #reccard .hint{margin-top:12px;color:var(--muted);font-size:12px;line-height:1.5}
+#reccard .go .export{background:var(--accent-soft);border:1px solid var(--accent);color:var(--accent)}
+body.recexp #map{pointer-events:none}
+#recprog{position:fixed;z-index:9;left:50%;bottom:24px;transform:translateX(-50%);width:min(420px,calc(100vw - 32px));padding:16px 18px;border-radius:14px;font-size:13.5px}
+#recprog .bar{height:6px;border-radius:3px;background:var(--hover);margin:10px 0 12px;overflow:hidden}
+#recprog .bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+#recprog .btns{display:flex;gap:8px}
+#recprog button{flex:1;border:1px solid var(--line);background:var(--hover);border-radius:9px;padding:8px;cursor:pointer}
+#recprog button.pri{background:var(--accent);color:#1a1408;border:0;font-weight:600}
+#recprog small{color:var(--muted)}
 #reccard kbd{font:inherit;font-size:11px;padding:1px 5px;border:1px solid var(--line);border-radius:4px}
 </style>
 
@@ -375,8 +384,9 @@ body.rec #reccard.show{display:block}
 
 <aside id="panel" class="glass" aria-live="polite"></aside>
 <dialog id="about" aria-labelledby="abouth"><div class="ab glass"></div></dialog>
-<div id="recov" aria-hidden="true"><div class="rname"></div><div class="rwm"></div><div class="ryear"></div><div class="rcap off"></div><div class="rcount" hidden></div></div>
+<div id="recov" aria-hidden="true"><div class="rname"></div><div class="rwm"></div><div class="ryear"></div><div class="rcap"></div><div class="rcount" hidden></div></div>
 <div id="reccard" class="glass" role="dialog" aria-labelledby="rech"></div>
+<div id="recprog" class="glass" role="status" hidden></div>
 
 <div id="yearbox" aria-hidden="true"></div>
 <div class="legend">
@@ -405,6 +415,18 @@ body.rec #reccard.show{display:block}
 <div id="tip" hidden></div>
 <div id="loader"><div><div class="lt">Атлас народов и эпох</div><div class="ls" id="lmsg">Загружаем карты эпох…</div><div class="bar"><i></i></div></div></div>
 
+<script>
+// d3 запоминает requestAnimationFrame при загрузке; обёртка позволяет экспорту видео вести кадры самому
+(function(){
+  const raf = window.requestAnimationFrame.bind(window), pend = new Map(); let n = 0;
+  window.requestAnimationFrame = cb => {
+    if (window.__rafHook) return window.__rafHook(cb);
+    const id = ++n; pend.set(id, cb); raf(t => { if (pend.delete(id)) cb(t); }); return id;
+  };
+  // экспорт забирает ещё не случившиеся кадры себе: иначе d3 ждёт кадра, которого в фоновой вкладке нет
+  window.__rafTake = () => { const cbs = [...pend.values()]; pend.clear(); return cbs; };
+})();
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script>
@@ -2328,7 +2350,12 @@ function flyTo(b, maxF = 16){
   svg.interrupt().transition().duration(dur).ease(d3.easeCubicInOut).call(zoom.transform, t);
 }
 function homeTransform(){ return transformFor([[0, 0], [1000, 520]], 1.4); }
-function flyHome(){ const vb = visibleBox(); homeK = Math.min((vb.right - vb.left) / 1000, (vb.bottom - vb.top) / 520) / .8; flyTo([[0, 10], [1000, 500]], 1.3); }
+function flyHome(){
+  const vb = visibleBox(); homeK = Math.min((vb.right - vb.left) / 1000, (vb.bottom - vb.top) / 520) / .8;
+  // вертикальный кадр (Shorts): весь мир вышел бы узкой полоской — показываем Европу, Азию и Африку
+  if (REC.on && REC.r.h > REC.r.w) flyTo([[440, 60], [880, 400]], 8);
+  else flyTo([[0, 10], [1000, 500]], 1.3);
+}
 function unionBounds(list){
   let b = null;
   list.forEach(x => { if (!x) return; b = b ? [[Math.min(b[0][0], x[0][0]), Math.min(b[0][1], x[0][1])], [Math.max(b[1][0], x[1][0]), Math.max(b[1][1], x[1][1])]] : x; });
@@ -3066,7 +3093,7 @@ document.addEventListener('keydown', ev => {
    Прячет интерфейс, оставляет карту, крупный год и подписи событий в кадре 16:9 / 9:16.
    Мир проигрывается от года до года, сюжет — от первого события до последнего. */
 const REC = {on:false, run:false, paused:false, cd:0, ct:0, r:{x:0, y:0, w:innerWidth, h:innerHeight},
-  s:{fmt:'16:9', from:-1000, to:NOW_Y, sp:1, cap:'full', title:'', wm:true, wmt:L('Атлас народов и эпох', 'Atlas of Peoples and Eras'), count:true}};
+  s:{fmt:'16:9', from:-1000, to:NOW_Y, sp:1, cap:'full', title:'', wm:true, res:1080, wmt:L('Атлас народов и эпох', 'Atlas of Peoples and Eras'), count:true}};
 try { Object.assign(REC.s, JSON.parse(localStorage.getItem('atlas-rec') || '{}')); } catch {}
 const recSave = () => { try { localStorage.setItem('atlas-rec', JSON.stringify(REC.s)); } catch {} };
 function recStage(){
@@ -3098,14 +3125,16 @@ function recCaption(){
   const ov = $('#recov'), cap = ov.querySelector('.rcap'), title = REC.s.title.trim();
   ov.querySelector('.rname').innerHTML = cur ? `<small>${esc(TYPES[cur.type] || '')}</small>${esc(title || cur.name)}` : title ? esc(title) : '';
   ov.querySelector('.rwm').textContent = REC.s.wm ? REC.s.wmt : '';
-  clearTimeout(REC.ct);
-  if (!cur || REC.s.cap === 'none'){ cap.classList.add('off'); return; }
+  // плашка появляется через d3-переход, а не CSS: так её анимация попадает и в экспорт видео
+  const sel = d3.select(cap), u = parseFloat(ov.style.getPropertyValue('--u')) || 1, down = `translateY(${16 * u}px)`;
+  sel.interrupt();
+  const out = sel.transition().duration(+sel.style('opacity') > .01 ? 260 : 0).style('opacity', 0).style('transform', down);
+  if (!cur || REC.s.cap === 'none') return;
   const ev = cur.ev[idx], k = KIND[ev.k];
-  cap.classList.add('off');
-  REC.ct = setTimeout(() => {
+  out.on('end', () => {
     cap.innerHTML = `${k ? `<span class="k" style="color:var(${k[1]})">${esc(k[0])}${ev.pl ? ' · ' + esc(ev.pl) : ''}</span>` : ''}<b>${esc(ev.t)}</b>${REC.s.cap === 'full' && ev.d ? `<p>${esc(ev.d)}</p>` : ''}`;
-    cap.classList.remove('off');
-  }, 380);
+    sel.transition().delay(120).duration(480).ease(d3.easeCubicOut).style('opacity', 1).style('transform', 'translateY(0px)');
+  });
 }
 function recDuration(){
   const sp = REC.s.sp;
@@ -3132,8 +3161,11 @@ function recCard(show){
   <div class="row"><label><input type="checkbox" data-f="wm" ${s.wm ? 'checked' : ''}> ${L('Подпись канала', 'Channel tag')}</label><input type="text" data-f="wmt" value="${esc(s.wmt)}"></div>
   <div class="row"><label><input type="checkbox" data-f="count" ${s.count ? 'checked' : ''}> ${L('Отсчёт 3-2-1 перед стартом', '3-2-1 countdown before start')}</label></div>
   <div class="go"><button class="start">● ${L('Начать', 'Start')}</button><button class="exit">${L('Выйти', 'Exit')}</button></div>
-  <div class="hint">${L('Разверните браузер на весь экран (<kbd>F11</kbd>), включите запись экрана (OBS, Xbox Game Bar — <kbd>Win</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd>) и нажмите «Начать». Во время записи курсор скрыт. <kbd>Пробел</kbd> — пауза, <kbd>H</kbd> — скрыть это окно, <kbd>Esc</kbd> — стоп / выход.',
-    'Make the browser full screen (<kbd>F11</kbd>), start screen recording (OBS, Xbox Game Bar — <kbd>Win</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd>) and press Start. The cursor is hidden while recording. <kbd>Space</kbd> pause, <kbd>H</kbd> hide this card, <kbd>Esc</kbd> stop / exit.')}</div>`;
+  <div class="row" style="margin-top:14px"><span>${L('Видео MP4', 'MP4 video')}</span>${seg('res', [[720, '720p'], [1080, '1080p']])}</div>
+  <div class="go" style="margin-top:6px"><button class="export">⤓ ${L('Экспортировать MP4', 'Export MP4')} · ${recOutSize().join('×')}</button></div>
+  <div class="hint">${L('Экспорт сам проиграет ролик и соберёт файл, запись экрана не нужна. Пока идёт экспорт, не сворачивайте вкладку.', 'Export plays the video by itself and builds the file: no screen recording needed. Keep the tab open while it runs.')}</div>
+  <div class="hint">${L('Или запишите экран сами. Разверните браузер на весь экран (<kbd>F11</kbd>), включите запись экрана (OBS, Xbox Game Bar — <kbd>Win</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd>) и нажмите «Начать». Во время записи курсор скрыт. <kbd>Пробел</kbd> — пауза, <kbd>H</kbd> — скрыть это окно, <kbd>Esc</kbd> — стоп / выход.',
+    'Or record the screen yourself. Make the browser full screen (<kbd>F11</kbd>), start screen recording (OBS, Xbox Game Bar — <kbd>Win</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd>) and press Start. The cursor is hidden while recording. <kbd>Space</kbd> pause, <kbd>H</kbd> hide this card, <kbd>Esc</kbd> stop / exit.')}</div>`;
 }
 function recApply(refit){
   recSave(); recCaption(); recCard(true);
@@ -3143,9 +3175,10 @@ $('#reccard').addEventListener('click', ev => {
   const b = ev.target.closest('button'); if (!b) return;
   if (b.classList.contains('start')) return recStart();
   if (b.classList.contains('exit')) return recExit();
+  if (b.classList.contains('export')) return recExport();
   const sg = b.closest('.seg'); if (!sg) return;
   const k = sg.dataset.k, v = b.dataset.v;
-  REC.s[k] = k === 'sp' ? +v : v;
+  REC.s[k] = k === 'sp' || k === 'res' ? +v : v;
   recApply(k === 'fmt' || k === 'cap');
 });
 $('#reccard').addEventListener('change', ev => {
@@ -3202,10 +3235,11 @@ function recFinish(){
   REC.run = false;
   document.body.classList.remove('recrun');
   const my = REC.cd;
-  setTimeout(() => { if (REC.on && !REC.run && my === REC.cd) recCard(true); }, 3000);
+  if (!EXP.on) setTimeout(() => { if (REC.on && !REC.run && !EXP.on && my === REC.cd) recCard(true); }, 3000);
 }
 function recKey(ev){
   const k = ev.key;
+  if (EXP.on){ if (k === 'Escape'){ ev.preventDefault(); EXP.cancel = true; } else ev.preventDefault(); return true; }
   if (k === 'Escape'){
     ev.preventDefault();
     if (REC.run || REC.paused || !$('#recov .rcount').hidden){ recAbort(); recCard(true); } else recExit();
@@ -3223,6 +3257,312 @@ function recKey(ev){
   if (k === 'r' || k === 'R' || k === 'к' || k === 'К'){ ev.preventDefault(); if (!REC.run) recExit(); return true; }
   if (k === '/') return true;
   return false;
+}
+/* ---------- экспорт MP4 без записи экрана ----------
+   Время страницы подменяется виртуальным (performance.now, Date.now, setTimeout), ролик проигрывается
+   кадр за кадром с шагом 1/30 с, каждый кадр перерисовывается из SVG карты и слоя подписей на canvas
+   в нужном разрешении и кодируется WebCodecs (H.264) в MP4 (mp4-muxer). */
+const EXP = {on:false, cancel:false, blob:null, name:''};
+const FPS = 30;
+function recOutSize(){
+  const {w, h} = REC.r, base = REC.s.res === 720 ? 720 : 1080, even = v => Math.max(2, Math.round(v / 2) * 2);
+  if (REC.s.fmt === '16:9') return [even(base * 16 / 9), base];
+  if (REC.s.fmt === '9:16') return [base, even(base * 16 / 9)];
+  const s = base / Math.min(w || 1, h || 1);
+  return [even(w * s), even(h * s)];
+}
+const VT = {on:false, t:0, q:[], id:0, o:null};
+function vtStart(){
+  const o = VT.o = {now: performance.now.bind(performance), dnow: Date.now, st: window.setTimeout.bind(window), ct: window.clearTimeout.bind(window), st0: window.setTimeout, ct0: window.clearTimeout};
+  VT.t = o.now(); VT.base = o.dnow() - VT.t; VT.q = []; VT.raf = []; VT.on = true;
+  window.__rafHook = cb => { VT.raf.push(cb); return 0; };
+  if (window.__rafTake) VT.raf.push(...window.__rafTake());
+  performance.now = () => VT.t;
+  Date.now = () => Math.round(VT.base + VT.t);
+  window.setTimeout = (fn, ms, ...a) => { const id = 2e9 + (++VT.id); VT.q.push({id, at: VT.t + Math.max(0, +ms || 0), fn: typeof fn === 'function' ? () => fn(...a) : () => {}}); return id; };
+  window.clearTimeout = id => { if (id > 2e9) VT.q = VT.q.filter(x => x.id !== id); else o.ct(id); };
+}
+function vtAdvance(dt){
+  const end = VT.t + dt;
+  for (let n = 0; n < 10000; n++){
+    let k = -1; for (let i = 0; i < VT.q.length; i++) if (VT.q[i].at <= end && (k < 0 || VT.q[i].at < VT.q[k].at)) k = i;
+    if (k < 0) break;
+    const it = VT.q.splice(k, 1)[0]; VT.t = Math.max(VT.t, it.at);
+    try { it.fn(); } catch (e) { console.error(e); }
+  }
+  VT.t = end;
+  // кадр анимации: d3 и всё, что ждало requestAnimationFrame
+  const fr = VT.raf; VT.raf = [];
+  for (const cb of fr){ try { cb(VT.t); } catch (e) { console.error(e); } }
+}
+function vtStop(){
+  if (!VT.on) return;
+  const o = VT.o, pending = VT.q, fr = VT.raf; VT.on = false; VT.q = []; VT.raf = [];
+  window.__rafHook = null;
+  delete performance.now; Date.now = o.dnow; window.setTimeout = o.st0; window.clearTimeout = o.ct0;
+  for (const it of pending) o.st(it.fn, Math.max(0, it.at - VT.t));   // недоигранные таймеры — в реальное время
+  for (const cb of fr) requestAnimationFrame(cb);
+}
+const realWait = ms => new Promise(r => (VT.on ? VT.o.st : setTimeout)(r, ms));
+// уступить очередь без setTimeout: в фоновой вкладке таймеры замедляются до 1 раза в секунду, сообщения — нет
+const yieldNow = () => new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = () => { c.port1.close(); r(); }; c.port2.postMessage(0); });
+
+/* --- отрисовка SVG карты на canvas --- */
+const P2D = new Map();
+const path2d = d => { let p = P2D.get(d); if (!p){ p = new Path2D(d); if (P2D.size > 4000) P2D.clear(); P2D.set(d, p); } return p; };
+const cssNum = (v, fs) => { if (v == null || v === '' || v === 'none') return 0; const n = parseFloat(v); return /em$/.test(v) ? n * fs : n || 0; };
+const urlId = v => { const m = /url\(["']?#([^"')]+)["']?\)/.exec(v || ''); return m ? m[1] : null; };
+let hatchCanvas = null;
+function paintFor(ctx, v, el){
+  const id = urlId(v); if (!id) return v;
+  const ref = document.getElementById(id); if (!ref) return 'transparent';
+  if (ref.tagName === 'pattern'){
+    if (!hatchCanvas){ hatchCanvas = document.createElement('canvas'); hatchCanvas.width = hatchCanvas.height = 7; }
+    const c = hatchCanvas.getContext('2d'), ln = ref.querySelector('path'), cs = ln ? getComputedStyle(ln) : null;
+    c.clearRect(0, 0, 7, 7); c.globalAlpha = cs ? +cs.strokeOpacity : .5; c.strokeStyle = cs ? cs.stroke : '#888'; c.lineWidth = cs ? cssNum(cs.strokeWidth) : 1;
+    c.beginPath(); c.moveTo(0, 7); c.lineTo(7, 0); c.stroke();
+    return ctx.createPattern(hatchCanvas, 'repeat');
+  }
+  if (ref.tagName === 'linearGradient'){
+    const a = n => +ref.getAttribute(n) || 0, g = ctx.createLinearGradient(a('x1'), a('y1'), a('x2'), a('y2'));
+    for (const st of ref.querySelectorAll('stop')){
+      const c = d3.color(st.getAttribute('stop-color') || '#000'); if (!c) continue;
+      c.opacity = st.getAttribute('stop-opacity') == null ? 1 : +st.getAttribute('stop-opacity');
+      g.addColorStop(Math.max(0, Math.min(1, +st.getAttribute('offset') || 0)), c.formatRgb());
+    }
+    return g;
+  }
+  return 'transparent';
+}
+function setM(ctx, el, s){ const m = el.getCTM(); if (!m) return 1; ctx.setTransform(s * m.a, s * m.b, s * m.c, s * m.d, s * m.e, s * m.f); return Math.hypot(m.a, m.b) || 1; }
+function shapePath(el, cs){
+  const t = el.tagName;
+  if (t === 'path'){ const d = el.getAttribute('d'); return d ? path2d(d) : null; }
+  if (t === 'circle'){ const r = cssNum(cs.r) || +el.getAttribute('r') || 0; if (r <= 0) return null; const p = new Path2D(); p.arc(cssNum(cs.cx) || +el.getAttribute('cx') || 0, cssNum(cs.cy) || +el.getAttribute('cy') || 0, r, 0, Math.PI * 2); return p; }
+  if (t === 'rect'){ const p = new Path2D(); p.rect(+el.getAttribute('x') || 0, +el.getAttribute('y') || 0, +el.getAttribute('width') || 0, +el.getAttribute('height') || 0); return p; }
+  if (t === 'line'){ const p = new Path2D(), a = n => +el.getAttribute(n) || 0; p.moveTo(a('x1'), a('y1')); p.lineTo(a('x2'), a('y2')); return p; }
+  return null;
+}
+function applyClip(ctx, el, v, s){
+  const cp = document.getElementById(urlId(v)); if (!cp) return;
+  setM(ctx, el, s);
+  const p = new Path2D(); let rule = 'nonzero';
+  for (const ch of cp.children){ const sp = shapePath(ch, getComputedStyle(ch)); if (sp) p.addPath(sp); if ((ch.getAttribute('clip-rule') || getComputedStyle(ch).clipRule) === 'evenodd') rule = 'evenodd'; }
+  ctx.clip(p, rule);
+}
+function strokeSetup(ctx, cs, k){
+  const ns = cs.vectorEffect === 'non-scaling-stroke', f = ns ? 1 / k : 1;
+  ctx.lineWidth = cssNum(cs.strokeWidth) * f;
+  ctx.setLineDash(cs.strokeDasharray && cs.strokeDasharray !== 'none' ? cs.strokeDasharray.split(/[\s,]+/).map(v => cssNum(v) * f) : []);
+  ctx.lineDashOffset = cssNum(cs.strokeDashoffset) * f;
+  ctx.lineJoin = cs.strokeLinejoin || 'miter'; ctx.lineCap = cs.strokeLinecap || 'butt';
+}
+function drawShape(ctx, el, cs, o, s){
+  const p = shapePath(el, cs); if (!p) return;
+  const k = setM(ctx, el, s);
+  if (cs.fill && cs.fill !== 'none'){ ctx.globalAlpha = o * +cs.fillOpacity; ctx.fillStyle = paintFor(ctx, cs.fill, el); ctx.fill(p, cs.fillRule === 'evenodd' ? 'evenodd' : 'nonzero'); }
+  if (cs.stroke && cs.stroke !== 'none' && cssNum(cs.strokeWidth) > 0){ ctx.globalAlpha = o * +cs.strokeOpacity; ctx.strokeStyle = paintFor(ctx, cs.stroke, el); strokeSetup(ctx, cs, k); ctx.stroke(p); }
+}
+function caseText(t, tt){ return tt === 'uppercase' ? t.toUpperCase() : tt === 'lowercase' ? t.toLowerCase() : t; }
+function drawText(ctx, el, cs, o, s){
+  const txt = caseText(el.textContent || '', cs.textTransform); if (!txt.trim()) return;
+  const k = setM(ctx, el, s), fs = cssNum(cs.fontSize);
+  ctx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  ctx.letterSpacing = cs.letterSpacing === 'normal' ? '0px' : cs.letterSpacing;
+  ctx.textAlign = cs.textAnchor === 'middle' ? 'center' : cs.textAnchor === 'end' ? 'right' : 'left';
+  const db = cs.dominantBaseline; ctx.textBaseline = db === 'central' || db === 'middle' ? 'middle' : db === 'hanging' ? 'hanging' : 'alphabetic';
+  const x = cssNum(el.getAttribute('x')) + cssNum(el.getAttribute('dx'), fs), y = cssNum(el.getAttribute('y')) + cssNum(el.getAttribute('dy'), fs);
+  const hasStroke = cs.stroke && cs.stroke !== 'none' && cssNum(cs.strokeWidth) > 0;
+  const doStroke = () => { if (!hasStroke) return; ctx.globalAlpha = o * +cs.strokeOpacity; ctx.strokeStyle = paintFor(ctx, cs.stroke, el); strokeSetup(ctx, cs, k); ctx.setLineDash([]); ctx.lineJoin = 'round'; ctx.strokeText(txt, x, y); };
+  const doFill = () => { if (!cs.fill || cs.fill === 'none') return; ctx.globalAlpha = o * +cs.fillOpacity; ctx.fillStyle = paintFor(ctx, cs.fill, el); ctx.fillText(txt, x, y); };
+  if (/^stroke/.test(cs.paintOrder)){ doStroke(); doFill(); } else { doFill(); doStroke(); }
+}
+const SKIP_TAGS = new Set(['defs', 'clipPath', 'pattern', 'linearGradient', 'radialGradient', 'mask', 'title', 'desc', 'style', 'filter', 'marker']);
+function walkSVG(ctx, node, o, s){
+  for (const el of node.children){
+    if (SKIP_TAGS.has(el.tagName)) continue;
+    const cs = getComputedStyle(el);
+    if (cs.display === 'none' || cs.visibility === 'hidden' && el.tagName !== 'g') continue;
+    const oo = o * (+cs.opacity); if (!(oo > .003)) continue;
+    const cp = el.getAttribute('clip-path') || (cs.clipPath && cs.clipPath !== 'none' ? cs.clipPath : null);
+    if (cp){ ctx.save(); applyClip(ctx, el, cp, s); }
+    const t = el.tagName;
+    if (t === 'g' || t === 'svg' || t === 'a') walkSVG(ctx, el, oo, s);
+    else if (t === 'text') drawText(ctx, el, cs, oo, s);
+    else drawShape(ctx, el, cs, oo, s);
+    if (cp) ctx.restore();
+  }
+}
+/* --- слой подписей (#recov): плашки и текст по реальной раскладке страницы --- */
+function shadowOf(cs, s){ const m = /(rgba?\([^)]*\)|#[0-9a-f]+)\s+(-?[\d.]+)px\s+(-?[\d.]+)px\s+([\d.]+)px/i.exec(cs.textShadow || ''); return m ? {c: m[1], x: +m[2] * s, y: +m[3] * s, b: +m[4] * s} : null; }
+function opacityChain(el, root){ let o = 1; for (let e = el; e && e !== root.parentNode; e = e.parentElement){ const cs = getComputedStyle(e); if (cs.display === 'none' || e.hidden) return 0; o *= +cs.opacity; } return o; }
+function paintOverlay(ctx, root, s){
+  const rr = root.getBoundingClientRect(), X = x => (x - rr.left) * s, Y = y => (y - rr.top) * s;
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  for (const el of root.querySelectorAll('*')){
+    const cs = getComputedStyle(el), bg = d3.color(cs.backgroundColor);
+    if (!bg || !(bg.opacity > 0)) continue;
+    const o = opacityChain(el, root); if (!(o > .003)) continue;
+    const b = el.getBoundingClientRect(), r = cssNum(cs.borderTopLeftRadius) * s;
+    ctx.globalAlpha = o; ctx.shadowColor = 'rgba(0,0,0,.4)'; ctx.shadowBlur = 30 * s; ctx.shadowOffsetY = 8 * s;
+    ctx.beginPath(); ctx.roundRect(X(b.left), Y(b.top), b.width * s, b.height * s, r); ctx.fillStyle = bg.formatRgb(); ctx.fill();
+    ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+    if (cssNum(cs.borderTopWidth) > 0){ ctx.lineWidth = cssNum(cs.borderTopWidth) * s; ctx.strokeStyle = cs.borderTopColor; ctx.stroke(); }
+  }
+  const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), range = document.createRange();
+  for (let n = tw.nextNode(); n; n = tw.nextNode()){
+    const txt = n.nodeValue; if (!txt.trim()) continue;
+    const el = n.parentElement, o = opacityChain(el, root); if (!(o > .003)) continue;
+    const cs = getComputedStyle(el);
+    let clip = null; for (let e = el; e && e !== root; e = e.parentElement) if (getComputedStyle(e).overflow === 'hidden'){ clip = e.getBoundingClientRect(); break; }
+    ctx.font = `${cs.fontStyle} ${cs.fontWeight} ${cssNum(cs.fontSize) * s}px ${cs.fontFamily}`;
+    ctx.letterSpacing = cs.letterSpacing === 'normal' ? '0px' : cssNum(cs.letterSpacing) * s + 'px';
+    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'; ctx.fillStyle = cs.color; ctx.globalAlpha = o;
+    const sh = shadowOf(cs, s);
+    const re = /\S+/g; let m;
+    while ((m = re.exec(txt))){
+      range.setStart(n, m.index); range.setEnd(n, m.index + m[0].length);
+      const word = caseText(m[0], cs.textTransform), rects = range.getClientRects();
+      if (!rects.length) continue;
+      const rc = rects[0];
+      if (clip && (rc.bottom > clip.bottom + 1 || rc.top < clip.top - 1)) continue;
+      const mt = ctx.measureText(word), y = Y(rc.top) + (rc.height * s - (mt.fontBoundingBoxAscent + mt.fontBoundingBoxDescent)) / 2 + mt.fontBoundingBoxAscent;
+      if (sh){ ctx.shadowColor = sh.c; ctx.shadowBlur = sh.b; ctx.shadowOffsetX = sh.x; ctx.shadowOffsetY = sh.y; ctx.fillText(word, X(rc.left), y); }
+      ctx.fillText(word, X(rc.left), y);
+      ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
+    }
+  }
+  range.detach();
+}
+function drawFrame(ctx, cw, ch, s){
+  const root = getComputedStyle(document.documentElement);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.setLineDash([]);
+  ctx.fillStyle = root.getPropertyValue('--ocean').trim() || '#0a121c'; ctx.fillRect(0, 0, cw, ch);
+  walkSVG(ctx, $('#map'), 1, s);
+  // виньетка, как у #vignette: radial-gradient(120% 90% at 45% 50%, transparent 55%, ocean-deep 140%)
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
+  const rx = cw * 1.2, ry = ch * .9;
+  ctx.save(); ctx.translate(cw * .45, ch * .5); ctx.scale(1, ry / rx);
+  const g = ctx.createRadialGradient(0, 0, 0, 0, 0, rx * 1.4), deep = d3.color(root.getPropertyValue('--ocean-deep').trim() || '#03070c');
+  const t = deep.copy({opacity: 0});
+  g.addColorStop(.55 / 1.4, t.formatRgb()); g.addColorStop(1, deep.formatRgb());
+  ctx.fillStyle = g; ctx.fillRect(-cw, -ch * rx / ry, cw * 2.2, ch * 2.2 * rx / ry);
+  ctx.restore();
+  paintOverlay(ctx, $('#recov'), s);
+}
+/* --- кодирование и сохранение --- */
+let muxerP = null;
+const loadMuxer = () => muxerP || (muxerP = new Promise((res, rej) => {
+  if (window.Mp4Muxer) return res(window.Mp4Muxer);
+  const sc = document.createElement('script'); sc.src = 'https://cdn.jsdelivr.net/npm/mp4-muxer@5.2.1/build/mp4-muxer.min.js';
+  sc.onload = () => window.Mp4Muxer ? res(window.Mp4Muxer) : rej(new Error('mp4-muxer')); sc.onerror = () => { muxerP = null; rej(new Error('mp4-muxer')); };
+  document.head.append(sc);
+}));
+async function pickCodec(w, h){
+  if (typeof VideoEncoder === 'undefined') return null;
+  for (const codec of ['avc1.640033', 'avc1.4d0033', 'avc1.42003e', 'avc1.640028']){
+    const cfg = {codec, width: w, height: h, bitrate: w * h * FPS * .14, framerate: FPS, avc: {format: 'avc'}};
+    try { if ((await VideoEncoder.isConfigSupported(cfg)).supported) return cfg; } catch {}
+  }
+  return null;
+}
+function progUI(html){ const p = $('#recprog'); p.hidden = !html; if (html) p.innerHTML = html; }
+async function saveVideo(){
+  if (!EXP.blob) return;
+  try {
+    const dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null;
+    if (dl){ await dl.save({filename: EXP.name, data: EXP.blob}); return true; }
+  } catch (e) { if (e && e.code === 'declined') return false; if (e && e.code && e.code !== 'unavailable' && e.code !== 'not_granted') { console.warn(e); } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(EXP.blob); a.download = EXP.name; document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 120000);
+  return true;
+}
+function showSaved(ok){
+  const mb = (EXP.blob.size / 1048576).toFixed(1);
+  progUI(`<b>${ok === false ? L('Файл не сохранён', 'File not saved') : L('Видео готово', 'Video ready')}</b> <small>· ${esc(EXP.name)} · ${mb} ${L('МБ', 'MB')}</small>
+    <div class="btns" style="margin-top:12px"><button class="pri" data-a="save">⤓ ${L('Сохранить ещё раз', 'Save again')}</button><button data-a="close">${L('Закрыть', 'Close')}</button></div>`);
+}
+$('#recprog').addEventListener('click', async ev => {
+  const a = ev.target.closest('button') && ev.target.closest('button').dataset.a;
+  if (a === 'cancel') EXP.cancel = true;
+  else if (a === 'save') showSaved(await saveVideo());
+  else if (a === 'close'){ progUI(null); if (REC.on) recCard(true); }
+});
+async function recExport(){
+  if (EXP.on) return;
+  const [ow, oh] = recOutSize();
+  const cfg = await pickCodec(ow, oh);
+  if (!cfg){ progUI(`<b>${L('Этот браузер не умеет кодировать видео', 'This browser cannot encode video')}</b><p><small>${L('Откройте атлас в Chrome или Edge последней версии.', 'Open the atlas in an up-to-date Chrome or Edge.')}</small></p><div class="btns"><button data-a="close">${L('Закрыть', 'Close')}</button></div>`); recCard(false); return; }
+  recCard(false); recAbort(); stop();
+  EXP.on = true; EXP.cancel = false; EXP.blob = null;
+  document.body.classList.add('recexp');
+  const voice0 = voiceOn; voiceOn = false;
+  let enc = null, failed = null;
+  try {
+    progUI(`<b>${L('Готовим экспорт…', 'Preparing export…')}</b><div class="bar"><i></i></div>`);
+    const Mx = await loadMuxer();
+    await document.fonts.ready;
+    // заранее грузим карты эпох, чтобы в кадре не было пустых лет
+    const span = cur ? [cur.span[0], cur.span[1]] : [REC.s.from, REC.s.to];
+    const need = SNAPS.filter(v => v >= snapFor(span[0]) && v <= span[1] + 1e-9);
+    for (let i = 0; i < need.length && !EXP.cancel; i++){
+      progUI(`<b>${L('Загружаем карты эпох', 'Loading era maps')} ${i + 1}/${need.length}</b><div class="bar"><i style="width:${Math.round((i + 1) / need.length * 100)}%"></i></div><div class="btns"><button data-a="cancel">${L('Отмена', 'Cancel')}</button></div>`);
+      await loadSnap(need[i]).catch(() => {});
+    }
+    if (EXP.cancel) throw 'cancel';
+    const muxer = new Mx.Muxer({target: new Mx.ArrayBufferTarget(), video: {codec: 'avc', width: ow, height: oh}, fastStart: 'in-memory'});
+    enc = new VideoEncoder({output: (chunk, meta) => muxer.addVideoChunk(chunk, meta), error: e => { failed = e; }});
+    enc.configure(cfg);
+    const cv = document.createElement('canvas'); cv.width = ow; cv.height = oh;
+    const ctx = cv.getContext('2d', {alpha: false}), s = ow / REC.r.w;
+    speed = REC.s.sp; renderPlayer();
+    vtStart();
+    const dt = 1000 / FPS, LEAD = 1200, TAIL = 2200;
+    const total = Math.ceil((LEAD + recDuration() * 1000 + TAIL) / dt * 1.04);
+    if (cur) goTo(0); else { setYear(REC.s.from); renderYear(false); flyHome(); }
+    recCaption();
+    const t0 = VT.o.now();
+    let i = 0, phase = 'lead', phaseT = 0, lastUI = 0;
+    const maxFrames = FPS * 60 * 30;
+    while (i < maxFrames){
+      if (EXP.cancel) throw 'cancel';
+      if (failed) throw failed;
+      vtAdvance(dt); phaseT += dt;
+      if (phase === 'lead' && phaseT >= LEAD){ phase = 'play'; phaseT = 0; REC.run = true; play(); }
+      else if (phase === 'play' && (!REC.run || phaseT > recDuration() * 1500 + 15000)){ phase = 'tail'; phaseT = 0; }
+      else if (phase === 'tail' && phaseT >= TAIL) break;
+      // отдаём управление: обещания (загрузки, async-отрисовка) и кнопка «Отмена» успевают сработать
+      await yieldNow();
+      drawFrame(ctx, ow, oh, s);
+      const fr = new VideoFrame(cv, {timestamp: Math.round(i * 1e6 / FPS), duration: Math.round(1e6 / FPS)});
+      enc.encode(fr, {keyFrame: i % (FPS * 2) === 0}); fr.close();
+      while (enc.encodeQueueSize > 6) await yieldNow();
+      i++;
+      const now = VT.o.now();
+      if (now - lastUI > 400){
+        lastUI = now;
+        const pc = Math.min(99, Math.round(i / total * 100)), el = (now - t0) / 1000, left = i > 30 ? el / i * Math.max(0, total - i) : 0;
+        progUI(`<b>${L('Экспорт видео', 'Exporting video')} · ${pc}%</b> <small>${ow}×${oh} · ${(i / FPS).toFixed(0)} ${L('с', 's')}${left ? ' · ' + L('осталось', 'left') + ' ~' + fmtDur(left) : ''}</small><div class="bar"><i style="width:${pc}%"></i></div><div class="btns"><button data-a="cancel">${L('Отмена (Esc)', 'Cancel (Esc)')}</button></div>`);
+      }
+    }
+    vtStop(); REC.run = false; stop();
+    progUI(`<b>${L('Собираем файл…', 'Building the file…')}</b><div class="bar"><i style="width:100%"></i></div>`);
+    await enc.flush(); if (failed) throw failed;
+    muxer.finalize();
+    EXP.blob = new Blob([muxer.target.buffer], {type: 'video/mp4'});
+    const base = (REC.s.title.trim() || (cur ? cur.name : L('история мира', 'world history'))).replace(/[\\/:*?"<>|]+/g, ' ').trim().slice(0, 80);
+    EXP.name = `${base} ${REC.s.fmt === '9:16' ? '9x16' : REC.s.fmt === '16:9' ? '16x9' : ow + 'x' + oh}.mp4`;
+  } catch (e) {
+    if (e !== 'cancel'){ console.error(e); failed = failed || e; }
+  } finally {
+    vtStop(); REC.run = false; REC.paused = false; stop();
+    try { if (enc && enc.state !== 'closed') enc.close(); } catch {}
+    EXP.on = false; voiceOn = voice0;
+    document.body.classList.remove('recexp');
+  }
+  if (EXP.blob){ showSaved(await saveVideo()); }
+  else if (EXP.cancel){ progUI(null); recCard(true); }
+  else { progUI(`<b>${L('Не удалось собрать видео', 'Could not build the video')}</b><p><small>${esc(String(failed && failed.message || failed || ''))}</small></p><div class="btns"><button data-a="close">${L('Закрыть', 'Close')}</button></div>`); }
 }
 $('#recbtn').onclick = recEnter;
 $('#recbtn').title = L('Режим записи (R)', 'Recording mode (R)'); $('#recbtn').setAttribute('aria-label', L('Режим записи для видео', 'Recording mode for video'));
