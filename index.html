@@ -305,6 +305,49 @@ button{font:inherit;color:inherit}
 #about a{color:var(--accent)}
 #about .x{position:absolute;top:10px;right:10px}
 #about .sub{color:var(--muted);font-size:13px;margin-bottom:10px}
+/* режим записи: только карта, год и подписи, кадр 16:9 или 9:16 */
+body.rec{background:#000}
+body.rec .top,body.rec #panel,body.rec .legend,body.rec .player,body.rec #yearbox,body.rec #tip{display:none!important}
+body.rec.recrun,body.rec.recrun *{cursor:none!important}
+body.rec.recrun #map{pointer-events:none}
+#recov{position:fixed;z-index:7;pointer-events:none;display:none;overflow:hidden;--u:1px}
+body.rec #recov{display:block}
+#recov .rname{position:absolute;left:calc(var(--u)*56);top:calc(var(--u)*48);right:calc(var(--u)*56);font-family:var(--f-display);font-size:calc(var(--u)*46);line-height:1.05;color:var(--ink);text-shadow:0 0 calc(var(--u)*24) var(--ocean),0 0 calc(var(--u)*6) var(--ocean)}
+#recov .rname small{display:block;font-family:var(--f-ui);font-size:calc(var(--u)*18);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:calc(var(--u)*8)}
+#recov .ryear{position:absolute;left:calc(var(--u)*56);bottom:calc(var(--u)*48);font-family:var(--f-display);line-height:.85;color:var(--ink);text-shadow:0 0 calc(var(--u)*30) var(--ocean),0 0 calc(var(--u)*8) var(--ocean)}
+#recov .ryear .e{display:block;font-family:var(--f-ui);font-size:calc(var(--u)*20);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:calc(var(--u)*10)}
+#recov .ryear .n{font-size:calc(var(--u)*150);font-variant-numeric:tabular-nums}
+#recov .ryear .s{font-size:calc(var(--u)*40);margin-left:calc(var(--u)*12);color:var(--ink-2)}
+#recov .rcap{position:absolute;right:calc(var(--u)*56);bottom:calc(var(--u)*56);width:min(calc(var(--u)*880),58%);padding:calc(var(--u)*26) calc(var(--u)*32);border-radius:calc(var(--u)*20);background:rgba(8,14,22,.78);border:1px solid var(--line);box-shadow:var(--shadow);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+#recov .rcap.off{opacity:0;transform:translateY(calc(var(--u)*16))}
+#recov .rcap b{display:block;font-family:var(--f-display);font-weight:400;font-size:calc(var(--u)*40);line-height:1.1;color:var(--ink)}
+#recov .rcap p{margin:calc(var(--u)*12) 0 0;font-size:calc(var(--u)*24);line-height:1.4;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+#recov .rcap .k{display:inline-block;font-size:calc(var(--u)*16);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:calc(var(--u)*8)}
+#recov .rwm{position:absolute;right:calc(var(--u)*56);top:calc(var(--u)*52);font-size:calc(var(--u)*20);letter-spacing:.08em;color:var(--ink);opacity:.55;text-shadow:0 0 calc(var(--u)*8) var(--ocean)}
+#recov.tall .ryear{bottom:auto;top:calc(var(--u)*150)}
+#recov.tall .ryear .n{font-size:calc(var(--u)*170)}
+#recov.tall .rcap{left:calc(var(--u)*44);right:calc(var(--u)*44);bottom:calc(var(--u)*120);width:auto}
+#recov.tall .rcap b{font-size:calc(var(--u)*50)}
+#recov.tall .rcap p{font-size:calc(var(--u)*30)}
+#recov.tall .rwm{top:auto;bottom:calc(var(--u)*50);right:0;left:0;text-align:center}
+#recov .rcount{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-size:calc(var(--u)*260);color:var(--accent);text-shadow:0 0 calc(var(--u)*40) var(--ocean)}
+#reccard{position:fixed;z-index:8;left:50%;top:50%;transform:translate(-50%,-50%);width:min(440px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;padding:22px 24px;border-radius:18px;display:none;font-size:13.5px}
+body.rec #reccard.show{display:block}
+#reccard h2{margin:0 0 4px;font-size:20px}
+#reccard .sub{color:var(--muted);margin:0 0 14px;line-height:1.45}
+#reccard .row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:10px 0}
+#reccard .row > span{color:var(--ink-2)}
+#reccard .seg{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+#reccard .seg button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 11px;cursor:pointer;font-size:12.5px}
+#reccard .seg button.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+#reccard input[type=number],#reccard input[type=text]{width:92px;background:var(--hover);border:1px solid var(--line);border-radius:8px;padding:5px 8px;color:inherit;font:inherit}
+#reccard input[type=text]{width:190px}
+#reccard .go{display:flex;gap:8px;margin-top:16px}
+#reccard .go button{flex:1;border:0;border-radius:10px;padding:10px;cursor:pointer;font-weight:600}
+#reccard .go .start{background:var(--accent);color:#1a1408}
+#reccard .go .exit{background:var(--hover);border:1px solid var(--line)}
+#reccard .hint{margin-top:12px;color:var(--muted);font-size:12px;line-height:1.5}
+#reccard kbd{font:inherit;font-size:11px;padding:1px 5px;border:1px solid var(--line);border-radius:4px}
 </style>
 
 <svg id="map" aria-label="Историческая карта">
@@ -320,6 +363,7 @@ button{font:inherit;color:inherit}
     <div class="glass sfield">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--muted);flex:none" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <label class="brand" for="q"><small>Атлас народов и эпох</small><input id="q" type="search" autocomplete="off" placeholder="Народ, страна, личность, битва…"></label>
+      <button class="iconbtn" id="recbtn" title="Режим записи (R)" aria-label="Режим записи для видео"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/><circle cx="9.5" cy="12" r="2" fill="currentColor" stroke="none"/></svg></button>
       <button class="iconbtn" id="aboutbtn" title="О проекте" aria-label="О проекте и источниках"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
       <button class="iconbtn langbtn" id="lang" title="English" aria-label="Switch to English">EN</button>
       <button class="iconbtn" id="qclear" title="Весь мир" aria-label="Показать весь мир"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></button>
@@ -331,6 +375,8 @@ button{font:inherit;color:inherit}
 
 <aside id="panel" class="glass" aria-live="polite"></aside>
 <dialog id="about" aria-labelledby="abouth"><div class="ab glass"></div></dialog>
+<div id="recov" aria-hidden="true"><div class="rname"></div><div class="rwm"></div><div class="ryear"></div><div class="rcap off"></div><div class="rcount" hidden></div></div>
+<div id="reccard" class="glass" role="dialog" aria-labelledby="rech"></div>
 
 <div id="yearbox" aria-hidden="true"></div>
 <div class="legend">
@@ -2258,6 +2304,7 @@ function updateOverlay(){
 /* ---------- камера ---------- */
 const isMobile = () => innerWidth <= 900;
 function visibleBox(){
+  if (REC.on) return recBox();
   const top = document.querySelector('.top').getBoundingClientRect().bottom + 16;
   let bottom = document.querySelector('.player').getBoundingClientRect().top - 16;
   let left = 16, right = innerWidth - 16;
@@ -2408,6 +2455,7 @@ function goTo(i, opts = {}){
   panelKey = null;
   renderPanel(); renderPlayer(); moveCursor(true); renderYear(true);
   renderEntity(opts.animate !== false, opts.fly !== false);
+  if (REC.on) recCaption();
   // браузер разрешает речь только после действия пользователя
   const active = navigator.userActivation ? navigator.userActivation.hasBeenActive : true;
   if (voiceOn && !playing && active) narrate(cur.ev[idx]);
@@ -2690,7 +2738,8 @@ function play(){
     };
     tick();
   } else {
-    if (year >= NOW_Y) year = -1000;
+    const endY = REC.on ? REC.s.to : NOW_Y;
+    if (year >= endY - .5) year = REC.on ? REC.s.from : -1000;
     let last = null;
     gTimer = d3.timer(el => {
       if (last == null) last = el;
@@ -2698,7 +2747,7 @@ function play(){
       const rate = (year < 0 ? 40 : year < 1500 ? 28 : 14) * speed;
       const ny = year + dt * rate;
       const ni = SNAPS.findIndex(s => s > ny); if (ni >= 0) loadSnap(SNAPS[ni]).catch(() => {});
-      if (ny >= NOW_Y){ setYear(NOW_Y); stop(); return; }
+      if (ny >= endY){ setYear(endY); stop(); return; }
       setYear(ny);
       ringTo((year + 1000) / 3025, 0);
     });
@@ -2711,6 +2760,7 @@ function stop(){
   if (gTimer){ gTimer.stop(); gTimer = null; }
   ringTo(0, 0);
   renderPlayer();
+  if (REC.run && !REC.paused) recFinish();
 }
 function renderPlayer(){
   $('#playicon').innerHTML = playing ? '<path d="M6.5 4h4v16h-4zM13.5 4h4v16h-4z"/>' : '<path d="M7 4v16l13-8z"/>';
@@ -2737,6 +2787,7 @@ let shownYear = null;
 function setYearText(n, label){
   const box = $('#yearbox');
   box.innerHTML = `<span class="era">${era(n)}</span><span class="n">${n < 0 ? -n : n}</span><span class="s">${n < 0 ? L('до н. э.', 'BC') : L('н. э.', 'AD')}</span>${label ? `<span class="l">${esc(label)}</span>` : ''}`;
+  if (REC.on) recYear(n);
 }
 function renderYear(animate){
   const target = Math.floor(year);
@@ -3002,6 +3053,8 @@ q.addEventListener('keydown', ev => {
 $('#qclear').onclick = () => { closeResults(); showWorld(year); };
 document.addEventListener('keydown', ev => {
   if (ev.target.matches('input')) return;
+  if (REC.on && recKey(ev)) return;
+  if ((ev.key === 'r' || ev.key === 'R' || ev.key === 'к' || ev.key === 'К') && !ev.ctrlKey && !ev.metaKey && !ev.altKey){ ev.preventDefault(); recEnter(); return; }
   if (ev.key === ' '){ ev.preventDefault(); play(); }
   else if (ev.key === 'ArrowRight'){ ev.preventDefault(); step(1); }
   else if (ev.key === 'ArrowLeft'){ ev.preventDefault(); step(-1); }
@@ -3009,9 +3062,175 @@ document.addEventListener('keydown', ev => {
   else if (ev.key === 'Escape' && cur){ showWorld(year); }
 });
 
+/* ---------- режим записи для видео ----------
+   Прячет интерфейс, оставляет карту, крупный год и подписи событий в кадре 16:9 / 9:16.
+   Мир проигрывается от года до года, сюжет — от первого события до последнего. */
+const REC = {on:false, run:false, paused:false, cd:0, ct:0, r:{x:0, y:0, w:innerWidth, h:innerHeight},
+  s:{fmt:'16:9', from:-1000, to:NOW_Y, sp:1, cap:'full', title:'', wm:true, wmt:L('Атлас народов и эпох', 'Atlas of Peoples and Eras'), count:true}};
+try { Object.assign(REC.s, JSON.parse(localStorage.getItem('atlas-rec') || '{}')); } catch {}
+const recSave = () => { try { localStorage.setItem('atlas-rec', JSON.stringify(REC.s)); } catch {} };
+function recStage(){
+  const f = REC.s.fmt, iw = innerWidth, ih = innerHeight;
+  let w = iw, h = ih;
+  if (f === '16:9'){ w = Math.min(iw, ih * 16 / 9); h = w * 9 / 16; }
+  else if (f === '9:16'){ h = ih; w = h * 9 / 16; if (w > iw){ w = iw; h = w * 16 / 9; } }
+  w = Math.round(w); h = Math.round(h);
+  const x = Math.round((iw - w) / 2), y = Math.round((ih - h) / 2);
+  REC.r = {x, y, w, h};
+  for (const el of [$('#map'), $('#vignette'), $('#recov')]) Object.assign(el.style, {left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px', right: 'auto', bottom: 'auto'});
+  const tall = h > w, ov = $('#recov');
+  ov.classList.toggle('tall', tall);
+  ov.style.setProperty('--u', (tall ? w / 1080 : Math.min(h / 1080, w / 1920)) + 'px');
+}
+function recUnstage(){
+  for (const el of [$('#map'), $('#vignette'), $('#recov')]) for (const p of ['left', 'top', 'width', 'height', 'right', 'bottom']) el.style[p] = '';
+}
+function recBox(){
+  const {w, h} = REC.r, tall = h > w, cap = cur && REC.s.cap !== 'none';
+  if (tall) return {left: w * .05, right: w * .95, top: h * (cur ? .3 : .26), bottom: h * (cap ? .6 : .88)};
+  if (!cur) return {left: w * .03, right: w * .97, top: h * (REC.s.title ? .14 : .05), bottom: h * .95};
+  return {left: w * .04, right: w * .96, top: h * .17, bottom: h * (cap ? .7 : .8)};
+}
+function recYear(n){
+  $('#recov .ryear').innerHTML = `<span class="e">${era(n)}</span><span class="n">${Math.abs(n)}</span><span class="s">${n < 0 ? L('до н. э.', 'BC') : L('н. э.', 'AD')}</span>`;
+}
+function recCaption(){
+  const ov = $('#recov'), cap = ov.querySelector('.rcap'), title = REC.s.title.trim();
+  ov.querySelector('.rname').innerHTML = cur ? `<small>${esc(TYPES[cur.type] || '')}</small>${esc(title || cur.name)}` : title ? esc(title) : '';
+  ov.querySelector('.rwm').textContent = REC.s.wm ? REC.s.wmt : '';
+  clearTimeout(REC.ct);
+  if (!cur || REC.s.cap === 'none'){ cap.classList.add('off'); return; }
+  const ev = cur.ev[idx], k = KIND[ev.k];
+  cap.classList.add('off');
+  REC.ct = setTimeout(() => {
+    cap.innerHTML = `${k ? `<span class="k" style="color:var(${k[1]})">${esc(k[0])}${ev.pl ? ' · ' + esc(ev.pl) : ''}</span>` : ''}<b>${esc(ev.t)}</b>${REC.s.cap === 'full' && ev.d ? `<p>${esc(ev.d)}</p>` : ''}`;
+    cap.classList.remove('off');
+  }, 380);
+}
+function recDuration(){
+  const sp = REC.s.sp;
+  if (cur) return cur.ev.reduce((t, ev) => t + (ev.m ? 5.6 : 4.4), 0) / sp;
+  let t = 0;
+  for (const [a, b, r] of [[-1000, 0, 40], [0, 1500, 28], [1500, NOW_Y, 14]]){ const lo = Math.max(a, REC.s.from), hi = Math.min(b, REC.s.to); if (hi > lo) t += (hi - lo) / r; }
+  return t / sp;
+}
+const fmtDur = s => { s = Math.round(s); const m = Math.floor(s / 60); return m ? L(`${m} мин ${s % 60} с`, `${m} min ${s % 60} s`) : L(`${s} с`, `${s} s`); };
+function recCard(show){
+  const c = $('#reccard');
+  c.classList.toggle('show', !!show);
+  if (!show) return;
+  const s = REC.s, seg = (key, opts) => `<div class="seg" data-k="${key}">${opts.map(([v, t]) => `<button data-v="${v}" class="${String(s[key]) === String(v) ? 'on' : ''}">${t}</button>`).join('')}</div>`;
+  c.innerHTML = `<h2 id="rech">${L('Режим записи', 'Recording mode')}</h2>
+  <p class="sub">${cur ? L(`Сюжет: <b>${esc(cur.name)}</b>, событий: ${cur.ev.length}.`, `Story: <b>${esc(cur.name)}</b>, ${cur.ev.length} events.`)
+    : L('Весь мир: границы меняются год за годом. Чтобы снять сюжет народа или страны, выйдите, откройте его через поиск и снова включите запись.', 'The whole world: borders change year by year. To film a story of a people or country, exit, open it via search and turn recording on again.')}
+    ${L('Длительность', 'Length')} ≈ <b>${fmtDur(recDuration())}</b>.</p>
+  <div class="row"><span>${L('Кадр', 'Frame')}</span>${seg('fmt', [['full', L('Весь экран', 'Full screen')], ['16:9', '16:9'], ['9:16', '9:16 Shorts']])}</div>
+  ${cur ? '' : `<div class="row"><span>${L('Годы', 'Years')}</span><span><input type="number" data-f="from" value="${s.from}" min="-1000" max="${NOW_Y}" step="50"> – <input type="number" data-f="to" value="${s.to}" min="-1000" max="${NOW_Y}" step="50"></span></div>`}
+  <div class="row"><span>${L('Скорость', 'Speed')}</span>${seg('sp', [[0.5, '0.5×'], [1, '1×'], [2, '2×'], [4, '4×']])}</div>
+  ${cur ? `<div class="row"><span>${L('Подписи', 'Captions')}</span>${seg('cap', [['full', L('Заголовок и текст', 'Title + text')], ['title', L('Заголовок', 'Title')], ['none', L('Нет', 'None')]])}</div>` : ''}
+  <div class="row"><span>${L('Название в кадре', 'On-screen title')}</span><input type="text" data-f="title" value="${esc(s.title)}" placeholder="${cur ? esc(cur.name) : L('необязательно', 'optional')}"></div>
+  <div class="row"><label><input type="checkbox" data-f="wm" ${s.wm ? 'checked' : ''}> ${L('Подпись канала', 'Channel tag')}</label><input type="text" data-f="wmt" value="${esc(s.wmt)}"></div>
+  <div class="row"><label><input type="checkbox" data-f="count" ${s.count ? 'checked' : ''}> ${L('Отсчёт 3-2-1 перед стартом', '3-2-1 countdown before start')}</label></div>
+  <div class="go"><button class="start">● ${L('Начать', 'Start')}</button><button class="exit">${L('Выйти', 'Exit')}</button></div>
+  <div class="hint">${L('Разверните браузер на весь экран (<kbd>F11</kbd>), включите запись экрана (OBS, Xbox Game Bar — <kbd>Win</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd>) и нажмите «Начать». Во время записи курсор скрыт. <kbd>Пробел</kbd> — пауза, <kbd>H</kbd> — скрыть это окно, <kbd>Esc</kbd> — стоп / выход.',
+    'Make the browser full screen (<kbd>F11</kbd>), start screen recording (OBS, Xbox Game Bar — <kbd>Win</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd>) and press Start. The cursor is hidden while recording. <kbd>Space</kbd> pause, <kbd>H</kbd> hide this card, <kbd>Esc</kbd> stop / exit.')}</div>`;
+}
+function recApply(refit){
+  recSave(); recCaption(); recCard(true);
+  if (refit){ onResize(); if (cur) goTo(idx, {animate: false}); else flyHome(); }
+}
+$('#reccard').addEventListener('click', ev => {
+  const b = ev.target.closest('button'); if (!b) return;
+  if (b.classList.contains('start')) return recStart();
+  if (b.classList.contains('exit')) return recExit();
+  const sg = b.closest('.seg'); if (!sg) return;
+  const k = sg.dataset.k, v = b.dataset.v;
+  REC.s[k] = k === 'sp' ? +v : v;
+  recApply(k === 'fmt' || k === 'cap');
+});
+$('#reccard').addEventListener('change', ev => {
+  const el = ev.target, f = el.dataset.f; if (!f) return;
+  if (el.type === 'checkbox') REC.s[f] = el.checked;
+  else if (f === 'from' || f === 'to'){
+    const v = Math.round(+el.value);
+    if (f === 'from') REC.s.from = Math.max(-1000, Math.min(NOW_Y - 10, isFinite(v) ? v : -1000));
+    else REC.s.to = Math.max(-990, Math.min(NOW_Y, isFinite(v) ? v : NOW_Y));
+    if (REC.s.to <= REC.s.from) REC.s.to = Math.min(NOW_Y, REC.s.from + 100);
+  } else REC.s[f] = el.value;
+  recApply(f === 'title');
+});
+$('#reccard').addEventListener('keydown', ev => { if (ev.key !== 'Escape') ev.stopPropagation(); });
+function recEnter(){
+  if (REC.on) return;
+  stop(); closeResults(); if ($('#about').open) $('#about').close();
+  REC.on = true; document.body.classList.add('rec');
+  onResize(); recYear(Math.floor(year)); recCaption(); recCard(true);
+  if (cur) goTo(idx, {animate: false}); else flyHome();
+}
+function recAbort(){
+  REC.cd++; $('#recov .rcount').hidden = true;
+  REC.paused = false;
+  if (REC.run){ REC.run = false; stop(); }
+  document.body.classList.remove('recrun');
+}
+function recExit(){
+  recAbort(); recCard(false);
+  REC.on = false; document.body.classList.remove('rec');
+  recUnstage(); onResize();
+  if (cur) goTo(idx, {animate: false}); else flyHome();
+}
+async function recStart(){
+  recCard(false); recAbort(); stop();
+  speed = REC.s.sp; renderPlayer();
+  document.body.classList.add('recrun');
+  const my = ++REC.cd;
+  if (cur) goTo(0);
+  else {
+    await loadSnap(snapFor(REC.s.from)).catch(() => {});
+    if (my !== REC.cd) return;
+    setYear(REC.s.from); renderYear(false); flyHome();
+  }
+  if (REC.s.count){
+    const el = $('#recov .rcount'); el.hidden = false;
+    for (const n of [3, 2, 1]){ el.textContent = n; await new Promise(r => setTimeout(r, 1000)); if (my !== REC.cd) return; }
+    el.hidden = true;
+  } else await new Promise(r => setTimeout(r, 600));
+  if (my !== REC.cd || !REC.on) return;
+  REC.run = true; play();
+}
+function recFinish(){
+  REC.run = false;
+  document.body.classList.remove('recrun');
+  const my = REC.cd;
+  setTimeout(() => { if (REC.on && !REC.run && my === REC.cd) recCard(true); }, 3000);
+}
+function recKey(ev){
+  const k = ev.key;
+  if (k === 'Escape'){
+    ev.preventDefault();
+    if (REC.run || REC.paused || !$('#recov .rcount').hidden){ recAbort(); recCard(true); } else recExit();
+    return true;
+  }
+  if (k === ' '){
+    ev.preventDefault();
+    if (!$('#recov .rcount').hidden) return true;
+    if (REC.run && playing){ REC.paused = true; stop(); }
+    else if (REC.paused){ REC.paused = false; play(); }
+    else recStart();
+    return true;
+  }
+  if (k === 'h' || k === 'H' || k === 'р' || k === 'Р'){ ev.preventDefault(); recCard(!$('#reccard').classList.contains('show')); return true; }
+  if (k === 'r' || k === 'R' || k === 'к' || k === 'К'){ ev.preventDefault(); if (!REC.run) recExit(); return true; }
+  if (k === '/') return true;
+  return false;
+}
+$('#recbtn').onclick = recEnter;
+$('#recbtn').title = L('Режим записи (R)', 'Recording mode (R)'); $('#recbtn').setAttribute('aria-label', L('Режим записи для видео', 'Recording mode for video'));
+
 /* ---------- запуск ---------- */
 function onResize(){
-  W = innerWidth; H = innerHeight;
+  if (REC.on) recStage();
+  W = REC.on ? REC.r.w : innerWidth; H = REC.on ? REC.r.h : innerHeight;
   svg.attr('viewBox', `0 0 ${W} ${H}`);
   const vb = visibleBox(); homeK = Math.min((vb.right - vb.left) / 1000, (vb.bottom - vb.top) / 520) / .8;
   if (!(homeK > 0)) homeK = Math.max(.3, Math.min(W, 1000) / 1000);
@@ -3057,6 +3276,7 @@ async function boot(){
     return;
   }
   setTimeout(() => $('#loader').classList.add('done'), 250);
+  if (/[?&]rec\b/.test(location.search)) recEnter();
 }
 boot();
 </script>
