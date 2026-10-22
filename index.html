@@ -466,6 +466,12 @@ body.recexp #map{pointer-events:none}
    ====================================================================== */
 // Адрес для кнопки «Сообщить об ошибке»: 'mailto:адрес@домен' или ссылка на форму/трекер. Пусто — кнопка скрыта.
 const REPORT_URL = '';
+// Токен Cloudflare Web Analytics (без cookies): Cloudflare → Web Analytics → Add site → token. Пусто — ничего не загружается.
+const ANALYTICS_TOKEN = '';
+if (ANALYTICS_TOKEN) addEventListener('load', () => {
+  const s = document.createElement('script'); s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', JSON.stringify({token: ANALYTICS_TOKEN})); document.head.appendChild(s);
+});
 const NOW_Y = Math.max(2025, new Date().getFullYear());   // «сегодня» для лент и сюжетов
 // Язык интерфейса: сохранённый выбор, иначе по языку браузера. Смена языка перезагружает страницу.
 let LANG = 'ru';
