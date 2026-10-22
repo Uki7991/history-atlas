@@ -87,7 +87,7 @@
   "ev": [
     {"y": 1500, "yl": "1457–1504", "k": "rule",
      "t": "Stephen’s Principality of Moldavia",
-     "d": "Around 1500 the lands of present-day Moldova were part of the Principality of Moldavia, with its capital at Suceava, ruled by Stephen III the Great. He strengthened the Dniester line with the fortresses of Khotyn, Soroca and Bilhorod (Cetatea Albă). However, in 1484 the Ottomans took Moldavia’s Black Sea ports of Kiliya and Bilhorod, and after Stephen’s death in 1504 the principality acknowledged itself a tributary of the sultan.",
+     "d": "Around 1500 the lands of present-day Moldova were part of the Principality of Moldavia, with its capital at Suceava, ruled by Stephen III the Great. He strengthened the Dniester line with the fortresses of Khotyn, Soroca and Bilhorod (Cetatea Albă). However, in 1484 the Ottomans took Moldavia’s Black Sea ports of Kiliya and Bilhorod, and Moldavia resumed paying tribute to the sultan while Stephen was still alive; under his son Bogdan III (1512) dependence on the Porte became established.",
      "p": [28.30, 48.16], "pl": "Soroca"},
     {"y": 1538.7, "yl": "1538", "k": "rule", "x": 1,
      "t": "Suleiman’s Campaign and Bender",
@@ -187,6 +187,10 @@
     {"y": 2024.8, "yl": "October–November 2024", "k": "rule",
      "t": "The EU Referendum",
      "d": "On 20 October 2024, together with the first round of the presidential election, a referendum was held on enshrining the goal of EU membership in the constitution. The amendment was supported by 50.35% of participants; the votes of the diaspora proved decisive. The authorities and observers reported a large-scale vote-buying scheme. On 3 November President Maia Sandu was re-elected in the second round. In June 2024 EU accession negotiations had begun.",
+     "p": [28.86, 47.01], "pl": "Chișinău"},
+    {"y": 2026.55, "yl": "2025–2026", "k": "rule",
+     "t": "The 2025 Election and a Change of Government",
+     "d": "In the parliamentary election of 28 September 2025 President Maia Sandu’s Party of Action and Solidarity (PAS) won about 50% of the vote and 55 of the 101 seats, keeping its majority; the Moldovan authorities and Western observers accused Russia of interfering in the election, which Moscow denies. Alexandru Munteanu became head of government, but on 3 July 2026 he unexpectedly resigned. On 21 July 2026 parliament approved the non-party economist Vasile Tofan as prime minister; his government aims for EU membership by 2030.",
      "p": [28.86, 47.01], "pl": "Chișinău"}
   ]
 }}
