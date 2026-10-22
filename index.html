@@ -168,6 +168,7 @@ button{font:inherit;color:inherit}
 .badge i{width:8px;height:8px;border-radius:2px;background:var(--c)}
 .ph .span{font-family:var(--f-mono);font-size:11.5px}
 .ph .iconbtn{margin-left:auto;width:30px;height:30px}
+.ph .iconbtn+.iconbtn{margin-left:0}
 .title{font-family:var(--f-display);font-weight:400;font-size:40px;line-height:1.02;margin:14px 0 4px;text-wrap:balance;letter-spacing:.005em}
 .en{font-size:12px;color:var(--muted);margin-bottom:6px}
 .lede{color:var(--ink-2);line-height:1.55;margin:8px 0 16px}
@@ -447,6 +448,9 @@ const NOW_Y = Math.max(2025, new Date().getFullYear());   // «сегодня» 
 // Язык интерфейса: сохранённый выбор, иначе по языку браузера. Смена языка перезагружает страницу.
 let LANG = 'ru';
 try { LANG = localStorage.getItem('atlas-lang') || (/^(ru|uk|be|kk|ky|uz|tg)/i.test(navigator.language || '') ? 'ru' : 'en'); } catch {}
+// ?lang=ru|en перекрывает сохранённый язык и запоминается
+const URLQ = new URLSearchParams(location.search), URL_LANG = /^(ru|en)$/.test(URLQ.get('lang')) ? URLQ.get('lang') : null;
+if (URL_LANG){ LANG = URL_LANG; try { localStorage.setItem('atlas-lang', LANG); } catch {} }
 const EN = LANG === 'en';
 const L = (ru, en) => EN ? en : ru;
 const SNAPS = [-1000,-700,-500,-400,-323,-300,-200,-100,-1,100,200,300,400,500,600,700,800,900,1000,1100,1200,1279,1300,1400,1492,1500,1530,1600,1650,1700,1715,1783,1800,1815,1880,1900,1914,1920,1930,1938,1945,1960,1994,2010];
@@ -1708,7 +1712,11 @@ const kc = k => `var(${KIND[k][1]})`;
 (function staticI18n(){
   const b = $('#lang');
   b.textContent = EN ? 'RU' : 'EN'; b.title = EN ? 'Русский' : 'English'; b.setAttribute('aria-label', EN ? 'Переключить на русский' : 'Switch to English');
-  b.onclick = () => { try { localStorage.setItem('atlas-lang', EN ? 'ru' : 'en'); } catch {} location.reload(); };
+  b.onclick = () => {
+    const nl = EN ? 'ru' : 'en'; try { localStorage.setItem('atlas-lang', nl); } catch {}
+    if (URL_LANG) history.replaceState(null, '', location.search.replace(/([?&]lang=)(ru|en)/, '$1' + nl) + location.hash);   // иначе ссылка вернёт старый язык
+    location.reload();
+  };
   document.documentElement.lang = LANG;
   if (!EN) return;
   document.title = 'Atlas of Peoples and Eras';
@@ -2825,6 +2833,7 @@ function setYearText(n, label){
   if (REC.on) recYear(n);
 }
 function renderYear(animate){
+  urlSync();
   const target = Math.floor(year);
   let label = '';
   if (cur){ const ev = cur.ev[idx]; if (Math.abs(ev.y - year) < 1e-6 && ev.yl) label = ev.yl; }
@@ -2934,7 +2943,7 @@ function renderPanel(){
     if (key === panelKey) { const h = P.querySelector('.title'); if (h) h.textContent = L(`Мир в ${fmtY(year)} году`, `The world in ${fmtY(year)}`); return; }
     panelKey = key;
     P.innerHTML = `<div class="enter">
-      <div class="ph"><span class="badge" style="--c:var(--accent)"><i></i>${L('Весь мир', 'Whole world')}</span><span class="span">${L('карта', 'map')} ${curSnap ? fmtY(curSnap.y) : '…'}${L(' г.', '')}</span></div>
+      <div class="ph"><span class="badge" style="--c:var(--accent)"><i></i>${L('Весь мир', 'Whole world')}</span><span class="span">${L('карта', 'map')} ${curSnap ? fmtY(curSnap.y) : '…'}${L(' г.', '')}</span>${LINK_BTN}</div>
       <h1 class="title">${L(`Мир в ${esc(fmtY(year))} году`, `The world in ${esc(fmtY(year))}`)}</h1>
       <p class="lede">${L('Двигайте шкалу времени или нажмите «Проигрывать», чтобы увидеть, как менялись границы. Нажмите на любую страну на карте или найдите народ, державу, личность или войну.', 'Drag the timeline or press Play to watch borders change. Click any country on the map, or search for a people, state, person or war.')}</p>
       ${stories.length ? `<div class="sec">${L('Подробные сюжеты этой эпохи', 'Detailed stories of this era')}</div>` + stories.map(e => { const k = lastIdxAt(e, year), ev = e.ev[Math.max(0, k)]; return `<button class="erow" data-id="${e.id}"><span class="sw" style="background:${e.color}"></span><span><b>${esc(e.name)}</b><small>${esc(evYear(ev))} · ${esc(ev.t)}</small></span></button>`; }).join('') : ''}
@@ -2942,6 +2951,7 @@ function renderPanel(){
       <p class="note">${L(`Границы — набор historical-basemaps (A. Ourednik, GPL-3.0), упрощены для веба; ${SNAPS.length} карт от ${fmtY(SNAPS[0])} до ${SNAPS[SNAPS.length-1]} г. Между картами показывается ближайшая предыдущая. Подробных сюжетов: ${E.length}.`, `Borders: historical-basemaps (A. Ourednik, GPL-3.0), simplified for the web; ${SNAPS.length} maps from ${fmtY(SNAPS[0])} to ${SNAPS[SNAPS.length-1]}. Between maps the nearest earlier one is shown. Detailed stories: ${E.length}.`)}</p></div>`;
     P.querySelectorAll('[data-id]').forEach(b => b.onclick = () => select(b.dataset.id));
     P.querySelectorAll('[data-p]').forEach(b => b.onclick = () => openPolity(b.dataset.p));
+    bindLink();
     return;
   }
   const e = cur, ev = e.ev[idx];
@@ -2960,7 +2970,7 @@ function renderPanel(){
   const st = statsFor(e);
   P.innerHTML = `
     <div class="${fresh ? 'enter' : ''}">
-      <div class="ph"><span class="badge" style="--c:${e.color}"><i></i>${TYPES[e.type]}</span><span class="span">${esc(spanText(e))}</span><button class="iconbtn" id="pclose" title="${L('Вернуться к карте мира', 'Back to the world map')}" aria-label="${L('Вернуться к карте мира', 'Back to the world map')}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div class="ph"><span class="badge" style="--c:${e.color}"><i></i>${TYPES[e.type]}</span><span class="span">${esc(spanText(e))}</span>${LINK_BTN}<button class="iconbtn" id="pclose" title="${L('Вернуться к карте мира', 'Back to the world map')}" aria-label="${L('Вернуться к карте мира', 'Back to the world map')}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
       <h1 class="title">${esc(e.name)}</h1>
       ${e.en && e.en !== e.name ? `<div class="en">${esc(e.en)}</div>` : ''}
       <p class="lede">${esc(e.sum)}</p>
@@ -2998,6 +3008,7 @@ function renderPanel(){
   if (tab === 'rul'){ const on = P.querySelector('.rlist li.on'); if (on && !fresh) on.scrollIntoView({block: 'nearest'}); }
   P.querySelectorAll('.erow').forEach(b => b.onclick = () => select(b.dataset.id));
   $('#pclose').onclick = ev2 => { ev2.stopPropagation(); showWorld(year); };
+  bindLink();
   if (fresh) P.scrollTop = 0;
   const on = P.querySelector('.evbtn.on'); if (on && !isMobile() && !fresh) on.scrollIntoView({block:'nearest'});
 }
@@ -3601,6 +3612,52 @@ function applyCore(tr){
     if (e.alias) e.alias.push(norm(e.name));
   }
 }
+/* ---------- адрес как состояние: ?e=<сюжет>&p=<держава>&y=<год>&lang=ru|en ---------- */
+const LINK_BTN = `<button class="iconbtn" id="plink" title="${L('Скопировать ссылку', 'Copy link')}" aria-label="${L('Скопировать ссылку', 'Copy link')}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></button>`;
+let urlOn = false, urlLast = 0, urlTimer = null;
+function curUrl(){
+  const q = [];
+  if (cur && cur.type === 'polity') q.push('p=' + encodeURIComponent(cur.en));
+  else if (cur) q.push('e=' + encodeURIComponent(cur.id));
+  q.push('y=' + Math.floor(year));
+  if (URL_LANG) q.push('lang=' + LANG);
+  if (URLQ.has('rec')) q.push('rec');
+  return location.pathname + '?' + q.join('&');
+}
+function urlNow(){
+  urlTimer = null; urlLast = Date.now();
+  const u = curUrl();
+  if (u !== location.pathname + location.search) try { history.replaceState(null, '', u); } catch {}
+}
+// дросселирование: ~4 раза в секунду, при проигрывании — раз в секунду, при экспорте видео не трогаем
+function urlSync(force){
+  if (!urlOn || EXP.on || VT.on) return;
+  if (force){ clearTimeout(urlTimer); urlNow(); return; }
+  if (urlTimer) return;
+  urlTimer = setTimeout(urlNow, Math.max(0, urlLast + (playing ? 1000 : 250) - Date.now()));
+}
+function bindLink(){
+  const b = $('#plink'); if (!b) return;
+  b.onclick = async ev => {
+    ev.stopPropagation(); urlSync(true);
+    const href = location.href;
+    let ok = false;
+    try { await navigator.clipboard.writeText(href); ok = true; } catch {}
+    if (!ok) {   // запасной путь для http и старых браузеров
+      const t = document.createElement('textarea'); t.value = href; t.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(t); t.select();
+      try { ok = document.execCommand('copy'); } catch {} t.remove();
+    }
+    toast(ok ? L('Ссылка скопирована', 'Link copied') : href);
+  };
+}
+// восстановление вида из адреса после первого показа мира
+async function urlRestore(){
+  const e = URLQ.get('e'), p = URLQ.get('p'), y = URLQ.get('y') != null && /^-?\d{1,5}$/.test(URLQ.get('y')) ? +URLQ.get('y') : null;
+  const pick = () => { if (!cur || y == null) return; let k = 0; cur.ev.forEach((v, i) => { if (Math.floor(v.y) <= y) k = i; }); if (k !== idx) goTo(k); };   // событие на этот год или раньше
+  if (e && byId[e]){ if (y != null) year = y; await select(e); pick(); return; }
+  if (p && IDX.has(p)){ if (y != null) year = y; if (OWN[p]) await select(OWN[p]); else openPolity(p); pick(); return; }
+  if (y != null && y !== Math.floor(year)){ await loadSnap(snapFor(y)).catch(() => {}); setYear(y); }
+}
 async function boot(){
   onResize();
   svg.call(zoom.transform, homeTransform());
@@ -3616,14 +3673,17 @@ async function boot(){
     buildCountries(lin); lin = null;
     buildSearch();
     // старт — мир в текущем году
-    await loadSnap(snapFor(NOW_Y));
-    showWorld(NOW_Y);
+    const uy = URLQ.get('y'), y0 = /^-?\d{1,5}$/.test(uy) && !URLQ.get('e') && !URLQ.get('p') ? +uy : NOW_Y;   // сразу нужный снимок, если открыт только год
+    await loadSnap(snapFor(y0));
+    showWorld(y0);
   } catch (err) {
     console.error(err);
     $('#lmsg').textContent = L('Не удалось загрузить карты. Обновите страницу.', 'Could not load the maps. Please reload the page.');
     return;
   }
   setTimeout(() => $('#loader').classList.add('done'), 250);
+  try { await urlRestore(); } catch (err) { console.warn('url', err); }
+  urlOn = true; urlSync(true);
   if (/[?&]rec\b/.test(location.search)) recEnter();
 }
 boot();
