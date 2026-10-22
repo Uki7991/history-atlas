@@ -53,7 +53,7 @@
      "am": [["#2a8a5a", [[44.58, 39.98], [44.6, 41.0], [44.79, 41.69], [43.5, 42.0], [42.7, 42.27]]]]},
     {"y": 888, "yl": "8th–10th centuries", "k": "rule", "x": 1,
      "t": "The Kingdom of Abkhazia and the Bagrationi",
-     "d": "In the west, around 778, the ruler Leon II proclaimed himself king of the Abkhazians; the kingdom, centred on Kutaisi, covered all of Western Georgia and spoke Georgian. In the southwest, in Tao-Klarjeti, the Bagrationi dynasty grew stronger; in 888 Adarnase IV took the title King of the Kartvelians. In the 10th century David III Kuropalates of Tao became the most powerful prince in the Caucasus and prepared the way for the unification of Georgia.",
+     "d": "In the west, around 778, the ruler Leon II proclaimed himself king of the Abkhazians; the kingdom, centred on Kutaisi, covered all of Western Georgia. Georgian historiography regards it as an early Georgian state in which Georgian was the language of the court and the church; Abkhaz historians stress the role of the Abkhaz in its creation. In the southwest, in Tao-Klarjeti, the Bagrationi dynasty grew stronger; in 888 Adarnase IV took the title King of the Kartvelians. In the 10th century David III Kuropalates of Tao became the most powerful prince in the Caucasus and prepared the way for the unification of Georgia.",
      "p": [42.07, 41.17], "pl": "Artanuji (Tao-Klarjeti)",
      "inv": [{"label": "Kingdom of Abkhazia", "ring": [[39.9, 43.4], [41.5, 43.4], [43.8, 42.6], [43.2, 41.9], [41.8, 41.7], [40.8, 42.6]]}]}
   ]
@@ -201,7 +201,7 @@
      "p": [44.8, 41.7], "pl": "Tbilisi, Rustaveli Avenue"},
     {"y": 1992.62, "yl": "1991–1993", "k": "battle",
      "t": "The wars in South Ossetia and Abkhazia",
-     "d": "In 1991–1992 fighting raged in South Ossetia between Georgian forces and Ossetian militias. In August 1992 Georgian troops entered Abkhazia; with the support of North Caucasian volunteers and the Russian military, the Abkhaz took Sukhumi in September 1993. Some 200,000–250,000 Georgians fled Abkhazia. Both territories slipped out of Tbilisi's control.",
+     "d": "In 1991–1992 fighting raged in South Ossetia between Georgian forces and Ossetian militias; in 1992 a joint peacekeeping force was deployed there. In August 1992 Georgian troops entered Abkhazia; with the support of North Caucasian volunteers and, according to Georgia and a number of researchers, of Russian military units (Russia officially denied this), the Abkhaz took Sukhumi in September 1993. Thousands were killed on both sides. Some 200,000–250,000 Georgians fled Abkhazia; at its Budapest (1994) and Lisbon (1996) summits the OSCE condemned the “ethnic cleansing” of the Georgian population. Both territories slipped out of Tbilisi's control.",
      "q": "The unresolved conflicts became the main problem of independent Georgia.",
      "p": [41.02, 43.0], "pl": "Sukhumi",
      "am": [["#5a5a5a", [[41.02, 43.0], [41.5, 42.75], [41.87, 42.51]]], ["#5a5a5a", [[40.6, 43.15], [41.0, 42.95]]]],
@@ -212,7 +212,7 @@
      "p": [44.8, 41.7], "pl": "Tbilisi"},
     {"y": 2008.6, "yl": "8–12 August 2008", "k": "battle", "x": 1,
      "t": "The Five-Day War",
-     "d": "On the night of 7–8 August Georgian troops began shelling and storming Tskhinvali. Russia sent its army through the Roki Tunnel, routed the Georgian forces within days, occupied Gori and Poti and opened a second front from Abkhazia. A ceasefire was agreed through the mediation of French President Sarkozy. On 26 August Russia recognised the independence of Abkhazia and South Ossetia, where its troops remained.",
+     "d": "After several days of exchanges of fire in the conflict zone, on the night of 7–8 August Georgian troops began shelling and storming Tskhinvali. Russia sent its army through the Roki Tunnel, routed the Georgian forces within days, occupied Gori and Poti and opened a second front from Abkhazia. A ceasefire was agreed through the mediation of French President Sarkozy. An independent EU fact-finding mission (the Tagliavini report, 2009) concluded that the open war began with the Georgian attack on Tskhinvali, but that Russia’s response went beyond the limits of reasonable self-defence; each side accuses the other of violations. About 850 people were killed. On 26 August Russia recognised the independence of Abkhazia and South Ossetia, where its troops remained. Their independence is recognised by Russia and a few other states; Georgia, the UN and most countries consider them part of Georgia (Georgia and the EU call them territories occupied by Russia).",
      "p": [43.96, 42.23], "pl": "Tskhinvali",
      "am": [["#b0303f", [[44.12, 42.69], [44.05, 42.45], [43.96, 42.23], [44.11, 41.98]]], ["#b0303f", [[41.02, 43.0], [41.6, 42.5], [41.67, 42.15]]]]},
     {"y": 2024.4, "yl": "2012–2026", "k": "rule",
