@@ -57,5 +57,6 @@
   {"y0": 2010, "y1": 2014, "n": "Лаура Чинчилья", "ne": "Laura Chinchilla", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"},
   {"y0": 2014, "y1": 2018, "n": "Луис Гильермо Солис", "ne": "Luis Guillermo Solís", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"},
   {"y0": 2018, "y1": 2022, "n": "Карлос Альварадо", "ne": "Carlos Alvarado", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"},
-  {"y0": 2022, "y1": null, "n": "Родриго Чавес", "ne": "Rodrigo Chaves", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"}
+  {"y0": 2022, "y1": 2026, "n": "Родриго Чавес", "ne": "Rodrigo Chaves", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"},
+  {"y0": 2026, "y1": null, "n": "Лаура Фернандес", "ne": "Laura Fernández", "t": "президент (с 8 мая 2026)", "te": "President (from 8 May 2026)", "s": "Коста-Рика", "se": "Costa Rica"}
 ]}

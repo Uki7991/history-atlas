@@ -45,5 +45,6 @@
 {"y0": 2009, "y1": 2010, "n": "Роберто Мичелетти", "ne": "Roberto Micheletti", "t": "фактический президент", "te": "De facto President", "s": "Республика Гондурас", "se": "Republic of Honduras"},
 {"y0": 2010, "y1": 2014, "n": "Порфирио Лобо", "ne": "Porfirio Lobo Sosa", "t": "президент", "te": "President", "s": "Республика Гондурас", "se": "Republic of Honduras"},
 {"y0": 2014, "y1": 2022, "n": "Хуан Орландо Эрнандес", "ne": "Juan Orlando Hernández", "t": "президент", "te": "President", "s": "Республика Гондурас", "se": "Republic of Honduras"},
-{"y0": 2022, "y1": null, "n": "Сиомара Кастро", "ne": "Xiomara Castro", "t": "президент", "te": "President", "s": "Республика Гондурас", "se": "Republic of Honduras"}
+{"y0": 2022, "y1": 2026, "n": "Сиомара Кастро", "ne": "Xiomara Castro", "t": "президент", "te": "President", "s": "Республика Гондурас", "se": "Republic of Honduras"},
+{"y0": 2026, "y1": null, "n": "Насри Асфура", "ne": "Nasry Asfura", "t": "президент (с 27 января 2026)", "te": "President (from 27 January 2026)", "s": "Республика Гондурас", "se": "Republic of Honduras"}
 ]}
