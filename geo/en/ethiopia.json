@@ -262,7 +262,7 @@
      "am": [["#2563eb", [[37.47, 12.61], [35.5, 13.8], [34.5, 14.5], [35.0, 25.0], [34.8, 32.0]]]]},
     {"y": 1991.4, "yl": "May 1991", "k": "turn", "x": 1,
      "t": "The fall of Mengistu",
-     "d": "Once Soviet aid collapsed, the Derg's army could not withstand the rebel onslaught. The Tigray People's Liberation Front and its allies, united in the EPRDF, advanced from the north. On 21 May 1991 Mengistu fled to Zimbabwe, and on 28 May the rebels entered Addis Ababa. The new government led by Meles Zenawi introduced ethnic federalism in 1995 and recognised the independence of Eritrea.",
+     "d": "Once Soviet aid collapsed, the Derg's army could not withstand the rebel onslaught. The Tigray People's Liberation Front and its allies, united in the EPRDF, advanced from the north. On 21 May 1991 Mengistu fled to Zimbabwe, and on 28 May the rebels entered Addis Ababa. The new government led by Meles Zenawi recognised the independence of Eritrea in 1993, after a referendum, and the 1995 constitution introduced ethnic federalism.",
      "p": [38.75, 9.03], "pl": "Addis Ababa",
      "am": [["#c2410c", [[39.47, 13.5], [39.6, 11.1], [39.5, 10.0], [38.75, 9.03]]]]},
     {"y": 1998.4, "yl": "1998–2000", "k": "battle",
@@ -282,6 +282,10 @@
      "d": "In November 2020, after Tigrayan forces attacked a federal army base, the government launched a military operation; Eritrean troops and Amhara militias fought on its side. The war was accompanied by mass killings, famine and a blockade; by various estimates, hundreds of thousands of people died. In November 2022 a ceasefire agreement was signed in Pretoria.",
      "q": "The Tigray War became one of the bloodiest conflicts of the 21st century.",
      "p": [39.47, 13.5], "pl": "Mekelle",
-     "am": [["#3c5aa8", [[38.75, 9.03], [39.6, 11.1], [39.54, 12.78], [39.47, 13.5]]], ["#9f1239", [[38.93, 15.33], [38.9, 14.6], [39.47, 13.5]]]]}
+     "am": [["#3c5aa8", [[38.75, 9.03], [39.6, 11.1], [39.54, 12.78], [39.47, 13.5]]], ["#9f1239", [[38.93, 15.33], [38.9, 14.6], [39.47, 13.5]]]]},
+    {"y": 2026.75, "yl": "2023–2026", "k": "battle",
+     "t": "New wars: Amhara and Tigray",
+     "d": "After the Pretoria agreement Tigray was run by an interim administration, and the TPLF split. Since 2023 Fano militias in Amhara have waged an armed uprising against the federal authorities. Abiy Ahmed insisted on Ethiopian access to the Red Sea, which strained relations with Eritrea. In the election of 1 June 2026, which was not held in Tigray, the Prosperity Party won an overwhelming majority of seats, and in October parliament reappointed Abiy as prime minister. On 23 September 2026 TPLF-led forces launched an offensive; Ethiopia accused Eritrea of backing the rebels (Eritrea denies this) and broke off diplomatic relations with it, and on 4 October federal troops entered Mekelle. Reports from the region are hard to verify because communications have been cut.",
+     "p": [39.47, 13.5], "pl": "Mekelle"}
   ]
 }}
