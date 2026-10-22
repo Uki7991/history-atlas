@@ -322,13 +322,17 @@
      "am": [["#3c5aa8", [[74.34, 31.55], [74.88, 31.62], [76.0, 30.5], [77.21, 28.61]]],
             ["#2a8a7a", [[77.21, 28.61], [76.0, 30.0], [74.88, 31.4], [74.34, 31.55]]],
             ["#3c5aa8", [[90.41, 23.81], [89.5, 23.0], [88.36, 22.57]]]]},
+    {"y": 1947.82, "yl": "from October 1947", "k": "battle",
+     "t": "The Kashmir conflict",
+     "d": "In October 1947 tribal forces from Pakistan entered the princely state of Jammu and Kashmir; Maharaja Hari Singh signed an instrument of accession to India, and Indian troops were sent into Kashmir. India regards the accession as final; Pakistan does not accept its validity and calls for the plebiscite envisaged by UN resolutions. The wars of 1947–1949 and 1965 and the Kargil conflict (1999) did not change the division: Kashmir is a disputed territory, parts of which are controlled by India, Pakistan and China (Aksai Chin), each contesting the others’ claims; the Indian and Pakistani parts are separated by the Line of Control. In 2019 India revoked the special status of the state of Jammu and Kashmir (Article 370 of the constitution) and split it into two union territories; Pakistan and China opposed the decision.",
+     "p": [74.8, 34.08], "pl": "Srinagar"},
     {"y": 1950.07, "yl": "26 January 1950", "k": "rule",
      "t": "India becomes a republic",
-     "d": "The Constitution came into force, drafted under the leadership of B. R. Ambedkar, a lawyer from the 'untouchable' caste. India became a secular democratic republic, and untouchability was outlawed. In 1951–1952 the first general elections were held, with 173 million voters. Earlier, in 1947–1949, more than 560 princely states, including Hyderabad and Kashmir, had joined India.",
+     "d": "The Constitution came into force, drafted under the leadership of B. R. Ambedkar, a lawyer from the 'untouchable' caste. India became a secular democratic republic, and untouchability was outlawed. In 1951–1952 the first general elections were held, with 173 million voters. Earlier, in 1947–1949, more than 560 princely states had joined India: Hyderabad after a military operation in 1948, and Jammu and Kashmir under an instrument of accession of 1947 whose validity Pakistan disputes.",
      "p": [77.21, 28.61], "pl": "New Delhi"},
     {"y": 1962.8, "yl": "October–November 1962", "k": "battle",
      "t": "War with China",
-     "d": "A border dispute in the Himalayas escalated into war. Chinese troops struck in Ladakh and in the northeast, took Tawang and reached the plains of Assam, then declared a ceasefire and withdrew. China kept the high-altitude Aksai Chin. The defeat was a heavy blow to Nehru and his policy of friendship with China.",
+     "d": "A border dispute in the Himalayas escalated into war. Chinese troops struck in Ladakh and in the northeast, took Tawang and reached the plains of Assam, then declared a ceasefire and withdrew. China kept the high-altitude Aksai Chin. The border is still disputed: India regards Aksai Chin as its territory, while China claims most of the state of Arunachal Pradesh. The defeat was a heavy blow to Nehru and his policy of friendship with China.",
      "p": [91.86, 27.59], "pl": "Tawang",
      "am": [["#d4462c", [[91.13, 29.65], [91.8, 28.4], [91.86, 27.59], [92.4, 27.0]]]],
      "inv": [{"label": "Aksai Chin, under Chinese control", "ring": [[78.0, 35.6], [79.6, 35.9], [80.3, 35.4], [80.0, 34.6], [79.0, 34.3], [78.2, 34.6]]}]},
@@ -350,6 +354,10 @@
     {"y": 2023.65, "yl": "23 August 2023", "k": "life",
      "t": "Chandrayaan-3 at the Moon's south pole",
      "d": "The Indian spacecraft Chandrayaan-3, launched from the Sriharikota spaceport, became the first in the world to make a soft landing near the Moon's south pole. In the same year India overtook China as the world's most populous country, with more than 1.4 billion people, and it ranks among the five largest economies on the planet.",
-     "p": [80.23, 13.72], "pl": "Sriharikota"}
+     "p": [80.23, 13.72], "pl": "Sriharikota"},
+    {"y": 2025.36, "yl": "April – May 2025", "k": "battle",
+     "t": "Pahalgam and the military conflict with Pakistan",
+     "d": "On 22 April 2025 militants killed 26 people, mostly tourists, near Pahalgam in Indian-administered Kashmir. India blamed groups based in Pakistan; Pakistan denied any involvement. On 7 May India carried out missile and air strikes on targets in Pakistan and Pakistani-administered Kashmir (Operation Sindoor), describing them as terrorist infrastructure; Pakistan said civilians had been killed and struck back. After four days of shelling and missile and drone strikes, a ceasefire was announced on 10 May. Both sides claimed success, and they assess the outcome of the conflict and the role of mediators, above all the United States, differently.",
+     "p": [75.32, 34.01], "pl": "Pahalgam"}
   ]
 }}
