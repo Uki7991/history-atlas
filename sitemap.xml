@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ВАЖНО: example.com — заглушка. Замените на свой домен (здесь, в robots.txt и в og-тегах index.html). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc></url>
+  <url><loc>https://example.com/?lang=en</loc></url>
+</urlset>
