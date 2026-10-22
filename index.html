@@ -2612,13 +2612,15 @@ async function addMedieval(e, slug){
   const m = {ev: [...(a?.ev || []), ...(md?.ev || [])]};
   if (!m.ev.length) return;
   const snaps = [...SNAPS].sort((a, b) => a - b);
-  const pre = m.ev.filter(v => v && typeof v.y === 'number' && v.y < e.span[0] && v.t && v.d).map(v => ({
+  // события из файла: всё, что раньше начала сюжета, и то, что попадает внутрь него, если в сюжете нет события того же года
+  const own = e.ev.map(v => v.y);
+  const pre = m.ev.filter(v => v && typeof v.y === 'number' && v.t && v.d && (v.y < e.span[0] || !own.some(y => Math.abs(y - v.y) < 1))).map(v => ({
     y: v.y, yl: v.yl, k: KIND[v.k] ? v.k : 'rule', x: v.x ? 1 : 0, t: v.t, d: v.d, q: v.q, p: v.p, pl: v.pl, am: v.am,
     b: [snaps.filter(s => s <= v.y + .5).pop() ?? snaps[0]],
     inv: (v.inv || []).filter(z => z.ring && z.ring.length >= 3).map(z => ({g: [z.ring], label: z.label || '', c: INV_C}))}));
   if (!pre.length) return;
-  e.ev = [...pre, ...e.ev]; e.ev.forEach((v, i) => v.i = i);
-  e.span = [Math.floor(pre[0].y), e.span[1]];
+  e.ev = [...pre, ...e.ev].sort((a, b) => a.y - b.y); e.ev.forEach((v, i) => v.i = i);
+  e.span = [Math.floor(Math.min(e.span[0], e.ev[0].y)), e.span[1]];
 }
 // Подробная история страны (написана вручную) лежит в geo/hist/<slug>.json и грузится при открытии.
 async function buildCountry(e){
