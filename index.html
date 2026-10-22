@@ -22,9 +22,9 @@
 <meta name="twitter:image" content="https://example.com/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preload" href="fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/forum-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* Layout: cinematic full-bleed map. Glass top strip (search + timeline), story panel on the right, transport bar at the bottom, odometer year bottom-left. */
 :root{
@@ -456,8 +456,8 @@ body.recexp #map{pointer-events:none}
   window.__rafTake = () => { const cbs = [...pend.values()]; pend.clear(); return cbs; };
 })();
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/topojson.min.js"></script>
 <script>
 /* ======================================================================
    ДАННЫЕ
@@ -3496,7 +3496,7 @@ function drawFrame(ctx, cw, ch, s){
 let muxerP = null;
 const loadMuxer = () => muxerP || (muxerP = new Promise((res, rej) => {
   if (window.Mp4Muxer) return res(window.Mp4Muxer);
-  const sc = document.createElement('script'); sc.src = 'https://cdn.jsdelivr.net/npm/mp4-muxer@5.2.1/build/mp4-muxer.min.js';
+  const sc = document.createElement('script'); sc.src = 'vendor/mp4-muxer.min.js';
   sc.onload = () => window.Mp4Muxer ? res(window.Mp4Muxer) : rej(new Error('mp4-muxer')); sc.onerror = () => { muxerP = null; rej(new Error('mp4-muxer')); };
   document.head.append(sc);
 }));
