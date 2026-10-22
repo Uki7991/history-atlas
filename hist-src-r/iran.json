@@ -58,7 +58,7 @@
 {"y0": 1524, "y1": 1576, "n": "Тахмасп I", "ne": "Tahmasp I", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1576, "y1": 1577, "n": "Исмаил II", "ne": "Ismail II", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1578, "y1": 1587, "n": "Мохаммед Худабенде", "ne": "Mohammad Khodabanda", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
-{"y0": 1587, "y1": 1629, "n": "Аббас I Великий", "ne": "Abbas I the Great", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
+{"y0": 1588, "y1": 1629, "n": "Аббас I Великий", "ne": "Abbas I the Great", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1629, "y1": 1642, "n": "Сефи I", "ne": "Safi", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1642, "y1": 1666, "n": "Аббас II", "ne": "Abbas II", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1666, "y1": 1694, "n": "Сулейман I", "ne": "Suleiman I", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
@@ -87,11 +87,12 @@
 {"y0": 1980, "y1": 1981, "n": "Абольхасан Банисадр", "ne": "Abolhassan Banisadr", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 1981, "y1": 1981, "n": "Мохаммад Али Раджаи", "ne": "Mohammad-Ali Rajai", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 1981, "y1": 1989, "n": "Али Хаменеи", "ne": "Ali Khamenei", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
-{"y0": 1989, "y1": null, "n": "Али Хаменеи", "ne": "Ali Khamenei", "t": "высший руководитель", "te": "Supreme Leader", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
+{"y0": 1989, "y1": 2026, "n": "Али Хаменеи", "ne": "Ali Khamenei", "t": "высший руководитель (погиб при ударе США и Израиля 28.02.2026)", "te": "Supreme Leader (killed in a US-Israeli strike, 28 Feb 2026)", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 1989, "y1": 1997, "n": "Акбар Хашеми Рафсанджани", "ne": "Akbar Hashemi Rafsanjani", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 1997, "y1": 2005, "n": "Мохаммад Хатами", "ne": "Mohammad Khatami", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 2005, "y1": 2013, "n": "Махмуд Ахмадинежад", "ne": "Mahmoud Ahmadinejad", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 2013, "y1": 2021, "n": "Хасан Рухани", "ne": "Hassan Rouhani", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 2021, "y1": 2024, "n": "Эбрахим Раиси", "ne": "Ebrahim Raisi", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
-{"y0": 2024, "y1": null, "n": "Масуд Пезешкиан", "ne": "Masoud Pezeshkian", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"}
+{"y0": 2024, "y1": null, "n": "Масуд Пезешкиан", "ne": "Masoud Pezeshkian", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
+{"y0": 2026, "y1": null, "n": "Моджтаба Хаменеи", "ne": "Mojtaba Khamenei", "t": "высший руководитель (избран Ассамблеей экспертов в марте 2026)", "te": "Supreme Leader (chosen by the Assembly of Experts, March 2026)", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"}
 ]}

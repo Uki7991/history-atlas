@@ -116,6 +116,8 @@
 {"y0": 2018, "y1": 2022, "n": "Бархам Салех", "ne": "Barham Salih", "t": "президент", "te": "President", "s": "Республика Ирак", "se": "Republic of Iraq"},
 {"y0": 2018, "y1": 2020, "n": "Адиль Абдул-Махди", "ne": "Adil Abdul-Mahdi", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"},
 {"y0": 2020, "y1": 2022, "n": "Мустафа аль-Казыми", "ne": "Mustafa al-Kadhimi", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"},
-{"y0": 2022, "y1": null, "n": "Абдул Латиф Рашид", "ne": "Abdul Latif Rashid", "t": "президент", "te": "President", "s": "Республика Ирак", "se": "Republic of Iraq"},
-{"y0": 2022, "y1": null, "n": "Мухаммед Шиа ас-Судани", "ne": "Mohammed Shia al-Sudani", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"}
+{"y0": 2022, "y1": 2026, "n": "Абдул Латиф Рашид", "ne": "Abdul Latif Rashid", "t": "президент", "te": "President", "s": "Республика Ирак", "se": "Republic of Iraq"},
+{"y0": 2022, "y1": 2026, "n": "Мухаммед Шиа ас-Судани", "ne": "Mohammed Shia al-Sudani", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"},
+{"y0": 2026, "y1": null, "n": "Низар Амеди", "ne": "Nizar Amedi", "t": "президент", "te": "President", "s": "Республика Ирак", "se": "Republic of Iraq"},
+{"y0": 2026, "y1": null, "n": "Али аз-Зайди", "ne": "Ali al-Zaidi", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"}
 ]}

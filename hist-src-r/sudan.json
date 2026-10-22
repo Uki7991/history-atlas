@@ -57,5 +57,8 @@
 {"y0": 1986, "y1": 1989, "n": "Садык аль-Махди", "ne": "Sadiq al-Mahdi", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Судан", "se": "Republic of the Sudan"},
 {"y0": 1989, "y1": 2019, "n": "Омар аль-Башир", "ne": "Omar al-Bashir", "t": "председатель СКРНС, с 1993 — президент", "te": "Chairman of the RCC-NS, President from 1993", "s": "Республика Судан", "se": "Republic of the Sudan"},
 {"y0": 2019, "y1": 2019, "n": "Ахмед Авад ибн Ауф", "ne": "Ahmed Awad Ibn Auf", "t": "председатель Переходного военного совета", "te": "Chairman of the Transitional Military Council", "s": "Республика Судан", "se": "Republic of the Sudan"},
-{"y0": 2019, "y1": null, "n": "Абдель Фаттах аль-Бурхан", "ne": "Abdel Fattah al-Burhan", "t": "председатель Суверенного совета", "te": "Chairman of the Sovereignty Council", "s": "Республика Судан", "se": "Republic of the Sudan"}
+{"y0": 2019, "y1": null, "n": "Абдель Фаттах аль-Бурхан", "ne": "Abdel Fattah al-Burhan", "t": "председатель Суверенного совета", "te": "Chairman of the Sovereignty Council", "s": "Республика Судан", "se": "Republic of the Sudan"},
+{"y0": 2019, "y1": 2022, "n": "Абдалла Хамдок", "ne": "Abdalla Hamdok", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Судан", "se": "Republic of the Sudan"},
+{"y0": 2025, "y1": null, "n": "Камиль Идрис", "ne": "Kamil Idris", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Судан", "se": "Republic of the Sudan"},
+{"y0": 2025, "y1": null, "n": "Мохаммед Хамдан Дагало (Хемедти)", "ne": "Mohamed Hamdan Dagalo (Hemedti)", "t": "глава Президентского совета параллельного правительства СБР (не признано ООН и АС)", "te": "Head of the Presidential Council of the RSF-led parallel government (not recognized by the UN or AU)", "s": "Правительство «Тасис» (СБР)", "se": "Tasis government (RSF)"}
 ]}

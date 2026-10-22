@@ -36,5 +36,6 @@
 {"y0": 2012, "y1": 2022, "n": "Абд Раббу Мансур Хади", "ne": "Abd Rabbuh Mansur Hadi", "t": "президент", "te": "President", "s": "Йеменская Республика", "se": "Republic of Yemen"},
 {"y0": 2016, "y1": 2018, "n": "Салех ас-Саммад", "ne": "Saleh al-Sammad", "t": "председатель Верховного политического совета (Сана, непризнанный)", "te": "President of the Supreme Political Council (Sanaa, unrecognized)", "s": "Власти хуситов (Сана)", "se": "Houthi authorities (Sanaa)"},
 {"y0": 2018, "y1": null, "n": "Махди аль-Машат", "ne": "Mahdi al-Mashat", "t": "председатель Верховного политического совета (Сана, непризнанный)", "te": "President of the Supreme Political Council (Sanaa, unrecognized)", "s": "Власти хуситов (Сана)", "se": "Houthi authorities (Sanaa)"},
-{"y0": 2022, "y1": null, "n": "Рашад аль-Алими", "ne": "Rashad al-Alimi", "t": "председатель Президентского руководящего совета", "te": "Chairman of the Presidential Leadership Council", "s": "Йеменская Республика", "se": "Republic of Yemen"}
+{"y0": 2022, "y1": null, "n": "Рашад аль-Алими", "ne": "Rashad al-Alimi", "t": "председатель Президентского руководящего совета", "te": "Chairman of the Presidential Leadership Council", "s": "Йеменская Республика", "se": "Republic of Yemen"},
+{"y0": 2026, "y1": null, "n": "Шайя аз-Зиндани", "ne": "Shaya al-Zindani", "t": "премьер-министр", "te": "Prime Minister", "s": "Йеменская Республика", "se": "Republic of Yemen"}
 ]}
