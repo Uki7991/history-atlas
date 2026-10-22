@@ -5,12 +5,13 @@
 {"y0": 1643, "y1": 1650, "n": "Доргонь", "ne": "Dorgon", "t": "принц-регент", "te": "Prince Regent", "s": "Империя Цин", "se": "Qing dynasty"},
 {"y0": 1661, "y1": 1722, "n": "Канси (Сюанье)", "ne": "Kangxi Emperor (Xuanye)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"},
 {"y0": 1722, "y1": 1735, "n": "Юнчжэн (Иньчжэнь)", "ne": "Yongzheng Emperor (Yinzhen)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"},
-{"y0": 1735, "y1": 1796, "n": "Цяньлун (Хунли)", "ne": "Qianlong Emperor (Hongli)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"},
+{"y0": 1735, "y1": 1796, "n": "Цяньлун (Хунли)", "ne": "Qianlong Emperor (Hongli)", "t": "император (в 1796 г. отрёкся в пользу сына, но фактически правил до смерти в 1799 г.)", "te": "Emperor (abdicated in favour of his son in 1796 but in practice ruled until his death in 1799)", "s": "Империя Цин", "se": "Qing dynasty"},
 {"y0": 1796, "y1": 1820, "n": "Цзяцин (Юнъянь)", "ne": "Jiaqing Emperor (Yongyan)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"},
 {"y0": 1820, "y1": 1850, "n": "Даогуан (Миньнин)", "ne": "Daoguang Emperor (Minning)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"},
 {"y0": 1850, "y1": 1861, "n": "Сяньфэн (Ичжу)", "ne": "Xianfeng Emperor (Yizhu)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"},
 {"y0": 1861, "y1": 1875, "n": "Тунчжи (Цзайчунь)", "ne": "Tongzhi Emperor (Zaichun)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"},
 {"y0": 1861, "y1": 1908, "n": "Цыси", "ne": "Empress Dowager Cixi", "t": "вдовствующая императрица, фактическая правительница", "te": "Empress Dowager, de facto ruler", "s": "Империя Цин", "se": "Qing dynasty"},
 {"y0": 1875, "y1": 1908, "n": "Гуансюй (Цзайтянь)", "ne": "Guangxu Emperor (Zaitian)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"},
-{"y0": 1908, "y1": 1912, "n": "Сюаньтун (Пу И)", "ne": "Xuantong Emperor (Puyi)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"}
+{"y0": 1908, "y1": 1912, "n": "Сюаньтун (Пу И)", "ne": "Xuantong Emperor (Puyi)", "t": "император", "te": "Emperor", "s": "Империя Цин", "se": "Qing dynasty"},
+{"y0": 1908, "y1": 1911, "n": "Цзайфэн, князь Чунь", "ne": "Zaifeng, Prince Chun", "t": "регент при малолетнем Пу И", "te": "Regent for the child emperor Puyi", "s": "Империя Цин", "se": "Qing dynasty"}
 ]}

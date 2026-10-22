@@ -63,7 +63,7 @@
 {"y0": 1800, "y1": 1834, "n": "Сунджо", "ne": "Sunjo", "t": "ван", "te": "King", "s": "Чосон", "se": "Joseon"},
 {"y0": 1834, "y1": 1849, "n": "Хонджон", "ne": "Heonjong", "t": "ван", "te": "King", "s": "Чосон", "se": "Joseon"},
 {"y0": 1849, "y1": 1863, "n": "Чхольджон", "ne": "Cheoljong", "t": "ван", "te": "King", "s": "Чосон", "se": "Joseon"},
-{"y0": 1863, "y1": 1907, "n": "Коджон", "ne": "Gojong", "t": "ван, с 1897 — император", "te": "King, Emperor from 1897", "s": "Чосон / Корейская империя", "se": "Joseon / Korean Empire"},
+{"y0": 1864, "y1": 1907, "n": "Коджон", "ne": "Gojong", "t": "ван, с 1897 — император", "te": "King, Emperor from 1897", "s": "Чосон / Корейская империя", "se": "Joseon / Korean Empire"},
 {"y0": 1863, "y1": 1873, "n": "Хынсон тэвонгун", "ne": "Heungseon Daewongun", "t": "регент", "te": "Regent", "s": "Чосон", "se": "Joseon"},
 {"y0": 1906, "y1": 1909, "n": "Ито Хиробуми", "ne": "Itō Hirobumi", "t": "японский генеральный резидент (протекторат)", "te": "Japanese Resident-General (protectorate)", "s": "Корейская империя (протекторат Японии)", "se": "Korean Empire (Japanese protectorate)"},
 {"y0": 1907, "y1": 1910, "n": "Сунджон", "ne": "Sunjong", "t": "император (последний)", "te": "Emperor (last)", "s": "Корейская империя", "se": "Korean Empire"},
