@@ -18,15 +18,17 @@
 {"y0": 1469, "y1": 1506, "n": "Хусейн Байкара", "ne": "Husayn Bayqara", "t": "султан (Герат)", "te": "Sultan (Herat)", "s": "Империя Тимуридов", "se": "Timurid Empire"},
 {"y0": 1504, "y1": 1530, "n": "Бабур", "ne": "Babur", "t": "правитель Кабула, с 1526 — падишах", "te": "Ruler of Kabul, Padishah from 1526", "s": "Тимуриды / Империя Великих Моголов", "se": "Timurids / Mughal Empire"},
 {"y0": 1709, "y1": 1715, "n": "Мирвайс Хотак", "ne": "Mirwais Hotak", "t": "правитель Кандагара", "te": "Ruler of Kandahar", "s": "Хотаки", "se": "Hotak dynasty"},
+{"y0": 1715, "y1": 1717, "n": "Абдул-Азиз Хотак", "ne": "Abdul Aziz Hotak", "t": "правитель Кандагара", "te": "Ruler of Kandahar", "s": "Хотаки", "se": "Hotak dynasty"},
 {"y0": 1717, "y1": 1725, "n": "Мир Махмуд Хотаки", "ne": "Mahmud Hotaki", "t": "эмир, с 1722 — шах", "te": "Emir, Shah from 1722", "s": "Хотаки", "se": "Hotak dynasty"},
 {"y0": 1725, "y1": 1738, "n": "Хусейн Хотаки", "ne": "Hussain Hotaki", "t": "правитель Кандагара", "te": "Ruler of Kandahar", "s": "Хотаки", "se": "Hotak dynasty"},
+{"y0": 1725, "y1": 1729, "n": "Ашраф Хотаки", "ne": "Ashraf Hotaki", "t": "шах Ирана (Исфахан)", "te": "Shah of Iran (Isfahan)", "s": "Хотаки", "se": "Hotak dynasty"},
 {"y0": 1747, "y1": 1772, "n": "Ахмад-шах Дуррани", "ne": "Ahmad Shah Durrani", "t": "шах", "te": "Shah", "s": "Дурранийская империя", "se": "Durrani Empire"},
 {"y0": 1772, "y1": 1793, "n": "Тимур-шах Дуррани", "ne": "Timur Shah Durrani", "t": "шах", "te": "Shah", "s": "Дурранийская империя", "se": "Durrani Empire"},
 {"y0": 1793, "y1": 1801, "n": "Заман-шах Дуррани", "ne": "Zaman Shah Durrani", "t": "шах", "te": "Shah", "s": "Дурранийская империя", "se": "Durrani Empire"},
 {"y0": 1801, "y1": 1803, "n": "Махмуд-шах Дуррани", "ne": "Mahmud Shah Durrani", "t": "шах (первое правление)", "te": "Shah (first reign)", "s": "Дурранийская империя", "se": "Durrani Empire"},
 {"y0": 1803, "y1": 1809, "n": "Шуджа-шах Дуррани", "ne": "Shah Shuja Durrani", "t": "шах (первое правление)", "te": "Shah (first reign)", "s": "Дурранийская империя", "se": "Durrani Empire"},
 {"y0": 1809, "y1": 1818, "n": "Махмуд-шах Дуррани", "ne": "Mahmud Shah Durrani", "t": "шах (второе правление)", "te": "Shah (second reign)", "s": "Дурранийская империя", "se": "Durrani Empire"},
-{"y0": 1826, "y1": 1839, "n": "Дост Мухаммед-хан", "ne": "Dost Mohammad Khan", "t": "эмир (первое правление)", "te": "Emir (first reign)", "s": "Кабульский эмират (Баракзаи)", "se": "Emirate of Kabul (Barakzai)"},
+{"y0": 1826, "y1": 1839, "n": "Дост Мухаммед-хан", "ne": "Dost Mohammad Khan", "t": "правитель Кабула (с 1826), эмир (с 1834); первое правление", "te": "Ruler of Kabul (from 1826), Emir (from 1834); first reign", "s": "Кабульский эмират (Баракзаи)", "se": "Emirate of Kabul (Barakzai)"},
 {"y0": 1839, "y1": 1842, "n": "Шуджа-шах Дуррани", "ne": "Shah Shuja Durrani", "t": "шах (второе правление, при британцах)", "te": "Shah (second reign, British-backed)", "s": "Дурранийская династия", "se": "Durrani dynasty"},
 {"y0": 1842, "y1": 1863, "n": "Дост Мухаммед-хан", "ne": "Dost Mohammad Khan", "t": "эмир (второе правление)", "te": "Emir (second reign)", "s": "Афганский эмират (Баракзаи)", "se": "Emirate of Afghanistan (Barakzai)"},
 {"y0": 1863, "y1": 1879, "n": "Шер Али-хан", "ne": "Sher Ali Khan", "t": "эмир (с перерывом 1866–1868)", "te": "Emir (interrupted 1866–1868)", "s": "Афганский эмират (Баракзаи)", "se": "Emirate of Afghanistan (Barakzai)"},
@@ -44,11 +46,11 @@
 {"y0": 1986, "y1": 1987, "n": "Хаджи Мохаммад Чамкани", "ne": "Haji Mohammad Chamkani", "t": "и. о. председателя Революционного совета", "te": "Acting Chairman of the Revolutionary Council", "s": "Демократическая Республика Афганистан", "se": "Democratic Republic of Afghanistan"},
 {"y0": 1987, "y1": 1992, "n": "Мохаммад Наджибулла", "ne": "Mohammad Najibullah", "t": "президент", "te": "President", "s": "Республика Афганистан", "se": "Republic of Afghanistan"},
 {"y0": 1992, "y1": 1992, "n": "Себгатулла Моджаддеди", "ne": "Sibghatullah Mojaddedi", "t": "президент", "te": "President", "s": "Исламское Государство Афганистан", "se": "Islamic State of Afghanistan"},
-{"y0": 1992, "y1": 2001, "n": "Бурхануддин Раббани", "ne": "Burhanuddin Rabbani", "t": "президент", "te": "President", "s": "Исламское Государство Афганистан", "se": "Islamic State of Afghanistan"},
-{"y0": 1996, "y1": 2001, "n": "Мулла Мохаммед Омар", "ne": "Mullah Mohammed Omar", "t": "амир аль-муминин", "te": "Commander of the Faithful", "s": "Исламский Эмират Афганистан (талибы)", "se": "Islamic Emirate of Afghanistan (Taliban)"},
+{"y0": 1992, "y1": 2001, "n": "Бурхануддин Раббани", "ne": "Burhanuddin Rabbani", "t": "президент (с 1996 Кабул контролировали талибы; правительство Раббани сохраняло место в ООН)", "te": "President (from 1996 Kabul was held by the Taliban; Rabbani's government kept the UN seat)", "s": "Исламское Государство Афганистан", "se": "Islamic State of Afghanistan"},
+{"y0": 1996, "y1": 2001, "n": "Мулла Мохаммед Омар", "ne": "Mullah Mohammed Omar", "t": "амир аль-муминин (лидер талибов до смерти в 2013, о которой объявили в 2015)", "te": "Commander of the Faithful (Taliban leader until his death in 2013, announced in 2015)", "s": "Исламский Эмират Афганистан (талибы)", "se": "Islamic Emirate of Afghanistan (Taliban)"},
 {"y0": 2001, "y1": 2014, "n": "Хамид Карзай", "ne": "Hamid Karzai", "t": "глава временной администрации, с 2004 — президент", "te": "Interim leader, President from 2004", "s": "Исламская Республика Афганистан", "se": "Islamic Republic of Afghanistan"},
 {"y0": 2014, "y1": 2021, "n": "Ашраф Гани", "ne": "Ashraf Ghani", "t": "президент", "te": "President", "s": "Исламская Республика Афганистан", "se": "Islamic Republic of Afghanistan"},
-{"y0": 2021, "y1": null, "n": "Хайбатулла Ахундзада", "ne": "Hibatullah Akhundzada", "t": "верховный лидер", "te": "Supreme Leader", "s": "Исламский Эмират Афганистан (талибы)", "se": "Islamic Emirate of Afghanistan (Taliban)"}
+{"y0": 2021, "y1": null, "n": "Хайбатулла Ахундзада", "ne": "Hibatullah Akhundzada", "t": "верховный лидер (лидер движения талибов с 2016)", "te": "Supreme Leader (leader of the Taliban movement since 2016)", "s": "Исламский Эмират Афганистан (талибы)", "se": "Islamic Emirate of Afghanistan (Taliban)"}
 ],
 "albania":[
 {"y0":-335,"y1":-302,"c":1,"n":"Главкий","ne":"Glaucias","t":"царь","te":"King","s":"Иллирийское царство тавлантиев","se":"Illyrian kingdom of the Taulantii"},
@@ -72,10 +74,12 @@
 {"y0":1924,"y1":1924,"n":"Фан Ноли","ne":"Fan Noli","t":"премьер-министр","te":"Prime Minister","s":"Княжество Албания (регентство)","se":"Principality of Albania (regency)"},
 {"y0":1925,"y1":1939,"n":"Зогу I","ne":"Zog I","t":"президент, с 1928 — король","te":"President, King from 1928","s":"Албанская республика / Королевство Албания","se":"Albanian Republic / Albanian Kingdom"},
 {"y0":1939,"y1":1943,"n":"Виктор Эммануил III","ne":"Victor Emmanuel III","t":"король Италии и Албании","te":"King of Italy and Albania","s":"Итальянский протекторат Албания","se":"Italian protectorate of Albania"},
-{"y0":1944,"y1":1985,"n":"Энвер Ходжа","ne":"Enver Hoxha","t":"глава правительства, первый секретарь ЦК АПТ","te":"Head of government, First Secretary of the Party of Labour","s":"Социалистическая Албания","se":"Socialist Albania"},
+{"y0":1944,"y1":1985,"n":"Энвер Ходжа","ne":"Enver Hoxha","t":"первый секретарь ЦК АПТ (в 1944–1954 — также глава правительства)","te":"First Secretary of the Party of Labour (also head of government 1944–1954)","s":"Социалистическая Албания","se":"Socialist Albania"},
 {"y0":1944,"y1":1953,"n":"Омер Нишани","ne":"Omer Nishani","t":"председатель Президиума Народного собрания (формальный глава государства)","te":"Chairman of the Presidium (formal head of state)","s":"Социалистическая Албания","se":"Socialist Albania"},
 {"y0":1953,"y1":1982,"n":"Хаджи Леши","ne":"Haxhi Lleshi","t":"председатель Президиума Народного собрания (формальный глава государства)","te":"Chairman of the Presidium (formal head of state)","s":"Социалистическая Албания","se":"Socialist Albania"},
+{"y0":1954,"y1":1981,"n":"Мехмет Шеху","ne":"Mehmet Shehu","t":"председатель Совета министров","te":"Chairman of the Council of Ministers","s":"Социалистическая Албания","se":"Socialist Albania"},
 {"y0":1982,"y1":1992,"n":"Рамиз Алия","ne":"Ramiz Alia","t":"глава государства, с 1985 — первый секретарь, с 1991 — президент","te":"Head of state, First Secretary from 1985, President from 1991","s":"Социалистическая Албания / Республика Албания","se":"Socialist Albania / Republic of Albania"},
+{"y0":1982,"y1":1991,"n":"Адиль Чарчани","ne":"Adil Çarçani","t":"председатель Совета министров","te":"Chairman of the Council of Ministers","s":"Социалистическая Албания","se":"Socialist Albania"},
 {"y0":1992,"y1":1997,"n":"Сали Бериша","ne":"Sali Berisha","t":"президент","te":"President","s":"Республика Албания","se":"Republic of Albania"},
 {"y0":1997,"y1":2002,"n":"Реджеп Мейдани","ne":"Rexhep Meidani","t":"президент","te":"President","s":"Республика Албания","se":"Republic of Albania"},
 {"y0":1997,"y1":1998,"n":"Фатос Нано","ne":"Fatos Nano","t":"премьер-министр","te":"Prime Minister","s":"Республика Албания","se":"Republic of Albania"},
@@ -222,7 +226,9 @@
 {"y0": 1983, "y1": 1989, "n": "Рауль Альфонсин", "ne": "Raúl Alfonsín", "t": "президент", "te": "President", "s": "Аргентинская Республика", "se": "Argentine Republic"},
 {"y0": 1989, "y1": 1999, "n": "Карлос Менем", "ne": "Carlos Menem", "t": "президент", "te": "President", "s": "Аргентинская Республика", "se": "Argentine Republic"},
 {"y0": 1999, "y1": 2001, "n": "Фернандо де ла Руа", "ne": "Fernando de la Rúa", "t": "президент", "te": "President", "s": "Аргентинская Республика", "se": "Argentine Republic"},
+{"y0": 2001, "y1": 2001, "n": "Рамон Пуэрта", "ne": "Ramón Puerta", "t": "временный глава исполнительной власти (как председатель Сената)", "te": "Acting head of the executive (as President of the Senate)", "s": "Аргентинская Республика", "se": "Argentine Republic"},
 {"y0": 2001, "y1": 2001, "n": "Адольфо Родригес Саа", "ne": "Adolfo Rodríguez Saá", "t": "временный президент", "te": "Interim President", "s": "Аргентинская Республика", "se": "Argentine Republic"},
+{"y0": 2001, "y1": 2002, "n": "Эдуардо Каманьо", "ne": "Eduardo Camaño", "t": "временный глава исполнительной власти (как председатель Палаты депутатов)", "te": "Acting head of the executive (as President of the Chamber of Deputies)", "s": "Аргентинская Республика", "se": "Argentine Republic"},
 {"y0": 2002, "y1": 2003, "n": "Эдуардо Дуальде", "ne": "Eduardo Duhalde", "t": "временный президент", "te": "Interim President", "s": "Аргентинская Республика", "se": "Argentine Republic"},
 {"y0": 2003, "y1": 2007, "n": "Нестор Киршнер", "ne": "Néstor Kirchner", "t": "президент", "te": "President", "s": "Аргентинская Республика", "se": "Argentine Republic"},
 {"y0": 2007, "y1": 2015, "n": "Кристина Фернандес де Киршнер", "ne": "Cristina Fernández de Kirchner", "t": "президент", "te": "President", "s": "Аргентинская Республика", "se": "Argentine Republic"},
@@ -232,14 +238,14 @@
 ],
 "armenia":[
 {"y0": -858, "y1": -844, "n": "Араме", "ne": "Arame", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
-{"y0": -834, "y1": -828, "n": "Сардури I", "ne": "Sarduri I", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
+{"y0": -844, "y1": -828, "n": "Сардури I", "ne": "Sarduri I", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
 {"y0": -828, "y1": -810, "n": "Ишпуини", "ne": "Ishpuini", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
 {"y0": -810, "y1": -786, "n": "Менуа", "ne": "Menua", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
 {"y0": -786, "y1": -764, "n": "Аргишти I", "ne": "Argishti I", "t": "царь (основал Эребуни)", "te": "King (founded Erebuni)", "s": "Урарту", "se": "Urartu", "c": 1},
 {"y0": -764, "y1": -735, "n": "Сардури II", "ne": "Sarduri II", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
 {"y0": -735, "y1": -714, "n": "Руса I", "ne": "Rusa I", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
-{"y0": -714, "y1": -680, "n": "Аргишти II", "ne": "Argishti II", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
-{"y0": -680, "y1": -639, "n": "Руса II", "ne": "Rusa II", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
+{"y0": -714, "y1": -685, "n": "Аргишти II", "ne": "Argishti II", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
+{"y0": -685, "y1": -645, "n": "Руса II", "ne": "Rusa II", "t": "царь", "te": "King", "s": "Урарту", "se": "Urartu", "c": 1},
 {"y0": -189, "y1": -160, "n": "Арташес I", "ne": "Artaxias I", "t": "царь", "te": "King", "s": "Великая Армения (Арташесиды)", "se": "Kingdom of Armenia (Artaxiad)", "c": 1},
 {"y0": -95, "y1": -55, "n": "Тигран II Великий", "ne": "Tigranes II the Great", "t": "царь царей", "te": "King of Kings", "s": "Великая Армения (Арташесиды)", "se": "Kingdom of Armenia (Artaxiad)"},
 {"y0": -55, "y1": -34, "n": "Артавазд II", "ne": "Artavasdes II", "t": "царь", "te": "King", "s": "Великая Армения (Арташесиды)", "se": "Kingdom of Armenia (Artaxiad)"},
@@ -411,7 +417,7 @@
 {"y0": 1186, "y1": 1191, "n": "Кызыл-Арслан", "ne": "Qizil Arslan", "t": "атабек", "te": "Atabeg", "s": "Государство Ильдегизидов", "se": "Eldiguzids (Atabegs of Azerbaijan)"},
 {"y0": 1210, "y1": 1225, "n": "Узбек", "ne": "Uzbek", "t": "атабек (последний)", "te": "Atabeg (last)", "s": "Государство Ильдегизидов", "se": "Eldiguzids (Atabegs of Azerbaijan)"},
 {"y0": 1382, "y1": 1417, "n": "Шейх Ибрагим I", "ne": "Ibrahim I", "t": "ширваншах", "te": "Shirvanshah", "s": "Ширван (Дербенди)", "se": "Shirvan (Darbandi)"},
-{"y0": 1417, "y1": 1465, "n": "Халилуллах I", "ne": "Khalilullah I", "t": "ширваншах", "te": "Shirvanshah", "s": "Ширван (Дербенди)", "se": "Shirvan (Darbandi)"},
+{"y0": 1417, "y1": 1462, "n": "Халилуллах I", "ne": "Khalilullah I", "t": "ширваншах", "te": "Shirvanshah", "s": "Ширван (Дербенди)", "se": "Shirvan (Darbandi)"},
 {"y0": 1465, "y1": 1500, "n": "Фаррух Ясар", "ne": "Farrukh Yassar", "t": "ширваншах", "te": "Shirvanshah", "s": "Ширван (Дербенди)", "se": "Shirvan (Darbandi)"},
 {"y0": 1501, "y1": 1524, "n": "Исмаил I", "ne": "Ismail I", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1743, "y1": 1755, "n": "Гаджи Челеби", "ne": "Haji Chalabi", "t": "хан", "te": "Khan", "s": "Шекинское ханство", "se": "Shaki Khanate"},
@@ -509,7 +515,8 @@
 {"y0": 2009, "y1": 2024, "n": "Шейх Хасина (повторно)", "ne": "Sheikh Hasina (2nd time)", "t": "премьер-министр", "te": "Prime Minister", "s": "Народная Республика Бангладеш", "se": "People's Republic of Bangladesh"},
 {"y0": 2013, "y1": 2023, "n": "Абдул Хамид", "ne": "Abdul Hamid", "t": "президент", "te": "President", "s": "Народная Республика Бангладеш", "se": "People's Republic of Bangladesh"},
 {"y0": 2023, "y1": null, "n": "Мохаммед Шахабуддин", "ne": "Mohammed Shahabuddin", "t": "президент", "te": "President", "s": "Народная Республика Бангладеш", "se": "People's Republic of Bangladesh"},
-{"y0": 2024, "y1": null, "n": "Мухаммад Юнус", "ne": "Muhammad Yunus", "t": "главный советник (временное правительство)", "te": "Chief Adviser (interim government)", "s": "Народная Республика Бангладеш", "se": "People's Republic of Bangladesh"}
+{"y0": 2024, "y1": 2026, "n": "Мухаммад Юнус", "ne": "Muhammad Yunus", "t": "главный советник (временное правительство)", "te": "Chief Adviser (interim government)", "s": "Народная Республика Бангладеш", "se": "People's Republic of Bangladesh"},
+{"y0": 2026, "y1": null, "n": "Тарик Рахман", "ne": "Tarique Rahman", "t": "премьер-министр", "te": "Prime Minister", "s": "Народная Республика Бангладеш", "se": "People's Republic of Bangladesh"}
 ],
 "belgium":[
 {"y0": -54, "y1": -53, "c": 1, "n": "Амбиорикс", "ne": "Ambiorix", "t": "вождь эбуронов, предводитель восстания против Цезаря", "te": "Chief of the Eburones, leader of the revolt against Caesar", "s": "Белгская Галлия (эбуроны)", "se": "Gallia Belgica (Eburones)"},
@@ -619,7 +626,8 @@
   {"y0": 1991, "y1": 1996, "n": "Никефор Согло", "ne": "Nicéphore Soglo", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"},
   {"y0": 1996, "y1": 2006, "n": "Матьё Кереку", "ne": "Mathieu Kérékou", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"},
   {"y0": 2006, "y1": 2016, "n": "Яйи Бони", "ne": "Yayi Boni", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"},
-  {"y0": 2016, "y1": null, "n": "Патрис Талон", "ne": "Patrice Talon", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"}
+  {"y0": 2016, "y1": 2026, "n": "Патрис Талон", "ne": "Patrice Talon", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"},
+  {"y0": 2026, "y1": null, "n": "Ромуальд Ваданьи", "ne": "Romuald Wadagni", "t": "президент (с 24 мая 2026)", "te": "President (from 24 May 2026)", "s": "Республика Бенин", "se": "Republic of Benin"}
 ],
 "bhutan":[
 {"y0": 1616, "y1": 1651, "n": "Шабдрунг Нгаванг Намгьял", "ne": "Zhabdrung Ngawang Namgyal", "t": "шабдрунг, объединитель Бутана", "te": "Zhabdrung, unifier of Bhutan", "s": "Бутан (теократия Друкпа)", "se": "Bhutan (Drukpa theocracy)"},
@@ -941,20 +949,25 @@
 {"y0":2013,"y1":2014,"n":"Пламен Орешарски","ne":"Plamen Oresharski","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
 {"y0":2014,"y1":2017,"n":"Бойко Борисов","ne":"Boyko Borisov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
 {"y0":2017,"y1":2021,"n":"Бойко Борисов","ne":"Boyko Borisov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
-{"y0":2017,"y1":null,"n":"Румен Радев","ne":"Rumen Radev","t":"президент","te":"President","s":"Республика Болгария","se":"Republic of Bulgaria"},
+{"y0":2017,"y1":2026,"n":"Румен Радев","ne":"Rumen Radev","t":"президент","te":"President","s":"Республика Болгария","se":"Republic of Bulgaria"},
 {"y0":2021,"y1":2022,"n":"Кирил Петков","ne":"Kiril Petkov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
 {"y0":2023,"y1":2024,"n":"Николай Денков","ne":"Nikolai Denkov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
-{"y0":2025,"y1":null,"n":"Росен Желязков","ne":"Rosen Zhelyazkov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"}
+{"y0":2025,"y1":2026,"n":"Росен Желязков","ne":"Rosen Zhelyazkov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
+{"y0":2026,"y1":null,"n":"Илияна Йотова","ne":"Iliana Iotova","t":"президент (вступила в должность после отставки Р. Радева)","te":"President (succeeded on Rumen Radev’s resignation)","s":"Республика Болгария","se":"Republic of Bulgaria"},
+{"y0":2026,"y1":2026,"n":"Андрей Гюров","ne":"Andrey Gyurov","t":"служебный (временный) премьер-министр","te":"Caretaker Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
+{"y0":2026,"y1":null,"n":"Румен Радев","ne":"Rumen Radev","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"}
 ],
 "burkina-faso":[
 {"y0": 1757, "y1": 1787, "n": "Нааба Канго", "ne": "Naaba Kango", "t": "нааба (король)", "te": "Naaba (King)", "s": "Королевство Ятенга (моси)", "se": "Kingdom of Yatenga (Mossi)", "c": 1},
 {"y0": 1889, "y1": 1897, "n": "Моро-Нааба Вобго (Букари Куту)", "ne": "Mogho Naaba Wobgo (Boukary Koutou)", "t": "моро-нааба", "te": "Mogho Naaba", "s": "Королевство Уагадугу (моси)", "se": "Kingdom of Ouagadougou (Mossi)"},
 {"y0": 1905, "y1": 1942, "n": "Моро-Нааба Ком II", "ne": "Mogho Naaba Kom II", "t": "моро-нааба", "te": "Mogho Naaba", "s": "Королевство Уагадугу (моси, под властью Франции)", "se": "Kingdom of Ouagadougou (Mossi, under French rule)"},
 {"y0": 1942, "y1": 1957, "n": "Моро-Нааба Сага II", "ne": "Mogho Naaba Saaga II", "t": "моро-нааба", "te": "Mogho Naaba", "s": "Королевство Уагадугу (моси, под властью Франции)", "se": "Kingdom of Ouagadougou (Mossi, under French rule)"},
+{"y0": 1957, "y1": 1982, "n": "Моро-Нааба Кугри", "ne": "Mogho Naaba Kougri", "t": "моро-нааба", "te": "Mogho Naaba", "s": "Королевство Уагадугу (моси)", "se": "Kingdom of Ouagadougou (Mossi)"},
 {"y0": 1960, "y1": 1966, "n": "Морис Ямеого", "ne": "Maurice Yaméogo", "t": "президент", "te": "President", "s": "Республика Верхняя Вольта", "se": "Republic of Upper Volta"},
 {"y0": 1966, "y1": 1980, "n": "Сангуле Ламизана", "ne": "Sangoulé Lamizana", "t": "президент", "te": "President", "s": "Республика Верхняя Вольта", "se": "Republic of Upper Volta"},
 {"y0": 1980, "y1": 1982, "n": "Сайе Зербо", "ne": "Saye Zerbo", "t": "председатель Военного комитета", "te": "Chairman of the Military Committee", "s": "Республика Верхняя Вольта", "se": "Republic of Upper Volta"},
 {"y0": 1982, "y1": 1983, "n": "Жан-Батист Уэдраого", "ne": "Jean-Baptiste Ouédraogo", "t": "председатель Совета спасения народа", "te": "Chairman of the People's Salvation Council", "s": "Республика Верхняя Вольта", "se": "Republic of Upper Volta"},
+{"y0": 1982, "y1": null, "n": "Моро-Нааба Баонго II", "ne": "Mogho Naaba Baongo II", "t": "моро-нааба (традиционный монарх)", "te": "Mogho Naaba (traditional monarch)", "s": "Королевство Уагадугу (моси, в составе Буркина-Фасо)", "se": "Kingdom of Ouagadougou (Mossi, within Burkina Faso)"},
 {"y0": 1983, "y1": 1987, "n": "Тома Санкара", "ne": "Thomas Sankara", "t": "председатель Национального совета революции", "te": "Chairman of the National Council of the Revolution", "s": "Верхняя Вольта / с 1984 — Буркина-Фасо", "se": "Upper Volta / Burkina Faso from 1984"},
 {"y0": 1987, "y1": 2014, "n": "Блез Компаоре", "ne": "Blaise Compaoré", "t": "президент", "te": "President", "s": "Буркина-Фасо", "se": "Burkina Faso"},
 {"y0": 2014, "y1": 2014, "n": "Якуба Исаак Зида", "ne": "Yacouba Isaac Zida", "t": "временный глава государства", "te": "Interim Head of State", "s": "Буркина-Фасо", "se": "Burkina Faso"},
@@ -1018,7 +1031,8 @@
 {"y0": 2016, "y1": 2021, "n": "Аун Сан Су Чжи", "ne": "Aung San Suu Kyi", "t": "государственный советник (фактический глава правительства)", "te": "State Counsellor (de facto head of government)", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"},
 {"y0": 2018, "y1": 2021, "n": "Вин Мьин", "ne": "Win Myint", "t": "президент", "te": "President", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"},
 {"y0": 2021, "y1": 2024, "n": "Мьин Шве", "ne": "Myint Swe", "t": "исполняющий обязанности президента", "te": "Acting President", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"},
-{"y0": 2021, "y1": null, "n": "Мин Аун Хлайн", "ne": "Min Aung Hlaing", "t": "глава военной хунты, с 2024 — и. о. президента", "te": "Junta leader, Acting President from 2024", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"}
+{"y0": 2021, "y1": 2026, "n": "Мин Аун Хлайн", "ne": "Min Aung Hlaing", "t": "глава военной хунты, с 2024 — и. о. президента", "te": "Junta leader, Acting President from 2024", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"},
+{"y0": 2026, "y1": null, "n": "Мин Аун Хлайн", "ne": "Min Aung Hlaing", "t": "президент (избран парламентом после выборов 2025–2026 гг.)", "te": "President (elected by parliament after the 2025–2026 elections)", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"}
 ],
 "burundi":[
   {"y0": 1796, "y1": 1850, "c": 1, "n": "Нтаре IV Рутаганзва Ругамба", "ne": "Ntare IV Rutaganzwa Rugamba", "t": "мвами", "te": "Mwami", "s": "Королевство Бурунди", "se": "Kingdom of Burundi"},
@@ -1070,13 +1084,17 @@
 {"y0":1764,"y1":1795,"n":"Станислав Август Понятовский","ne":"Stanisław August Poniatowski","t":"король и великий князь (последний)","te":"King and Grand Duke (last)","s":"Речь Посполитая","se":"Polish-Lithuanian Commonwealth"},
 {"y0":1918,"y1":1919,"c":1,"n":"Иван Середа","ne":"Jan Sierada","t":"председатель Рады БНР","te":"Chairman of the Rada of the BNR","s":"Белорусская Народная Республика","se":"Belarusian People\u0027s Republic"},
 {"y0":1938,"y1":1947,"n":"Пантелеймон Пономаренко","ne":"Panteleimon Ponomarenko","t":"первый секретарь ЦК КП(б)Б","te":"First Secretary of the CP(b)B","s":"Белорусская ССР (СССР)","se":"Byelorussian SSR (USSR)"},
+{"y0":1947,"y1":1950,"n":"Николай Гусаров","ne":"Nikolai Gusarov","t":"первый секретарь ЦК КП(б)Б","te":"First Secretary of the CP(b)B","s":"Белорусская ССР (СССР)","se":"Byelorussian SSR (USSR)"},
+{"y0":1950,"y1":1956,"n":"Николай Патоличев","ne":"Nikolai Patolichev","t":"первый секретарь ЦК КПБ","te":"First Secretary of the CPB","s":"Белорусская ССР (СССР)","se":"Byelorussian SSR (USSR)"},
 {"y0":1956,"y1":1965,"n":"Кирилл Мазуров","ne":"Kirill Mazurov","t":"первый секретарь ЦК КПБ","te":"First Secretary of the CPB","s":"Белорусская ССР (СССР)","se":"Byelorussian SSR (USSR)"},
 {"y0":1965,"y1":1980,"n":"Пётр Машеров","ne":"Pyotr Masherov","t":"первый секретарь ЦК КПБ","te":"First Secretary of the CPB","s":"Белорусская ССР (СССР)","se":"Byelorussian SSR (USSR)"},
+{"y0":1980,"y1":1983,"n":"Тихон Киселёв","ne":"Tikhon Kiselyov","t":"первый секретарь ЦК КПБ","te":"First Secretary of the CPB","s":"Белорусская ССР (СССР)","se":"Byelorussian SSR (USSR)"},
 {"y0":1983,"y1":1987,"n":"Николай Слюньков","ne":"Nikolai Slyunkov","t":"первый секретарь ЦК КПБ","te":"First Secretary of the CPB","s":"Белорусская ССР (СССР)","se":"Byelorussian SSR (USSR)"},
+{"y0":1987,"y1":1990,"n":"Ефрем Соколов","ne":"Yefrem Sokolov","t":"первый секретарь ЦК КПБ","te":"First Secretary of the CPB","s":"Белорусская ССР (СССР)","se":"Byelorussian SSR (USSR)"},
 {"y0":1990,"y1":1991,"n":"Николай Дементей","ne":"Mikalai Dzemyantsei","t":"председатель Верховного Совета","te":"Chairman of the Supreme Soviet","s":"Белорусская ССР / Республика Беларусь","se":"Byelorussian SSR / Republic of Belarus"},
 {"y0":1991,"y1":1994,"n":"Станислав Шушкевич","ne":"Stanislav Shushkevich","t":"председатель Верховного Совета","te":"Chairman of the Supreme Council","s":"Республика Беларусь","se":"Republic of Belarus"},
 {"y0":1994,"y1":1994,"n":"Мечислав Гриб","ne":"Mechyslau Hryb","t":"председатель Верховного Совета","te":"Chairman of the Supreme Council","s":"Республика Беларусь","se":"Republic of Belarus"},
-{"y0":1994,"y1":null,"n":"Александр Лукашенко","ne":"Alexander Lukashenko","t":"президент","te":"President","s":"Республика Беларусь","se":"Republic of Belarus"}
+{"y0":1994,"y1":null,"n":"Александр Лукашенко","ne":"Alexander Lukashenko","t":"президент (ЕС не признал итоги выборов 2020 и 2025 годов)","te":"President (the EU did not recognise the results of the 2020 and 2025 elections)","s":"Республика Беларусь","se":"Republic of Belarus"}
 ],
 "cambodia":[
 {"y0": 205, "y1": 225, "c": 1, "n": "Фань Шиман", "ne": "Fan Shiman", "t": "правитель", "te": "Ruler", "s": "Фунань", "se": "Funan"},
@@ -1148,6 +1166,7 @@
 {"y0": 1755, "y1": 1760, "n": "Пьер де Риго де Водрёй", "ne": "Pierre de Rigaud de Vaudreuil", "t": "последний генерал-губернатор", "te": "Last Governor General", "s": "Новая Франция", "se": "New France"},
 {"y0": 1768, "y1": 1778, "n": "Гай Карлтон", "ne": "Guy Carleton", "t": "губернатор (также 1786–1796 как лорд Дорчестер)", "te": "Governor (also 1786–1796 as Lord Dorchester)", "s": "Британская провинция Квебек", "se": "British Province of Quebec"},
 {"y0": 1867, "y1": 1873, "n": "Джон А. Макдональд", "ne": "John A. Macdonald", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
+{"y0": 1867, "y1": 1901, "n": "Виктория", "ne": "Victoria", "t": "королева", "te": "Queen", "s": "Доминион Канада / Канада", "se": "Dominion of Canada / Canada"},
 {"y0": 1873, "y1": 1878, "n": "Александр Маккензи", "ne": "Alexander Mackenzie", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
 {"y0": 1878, "y1": 1891, "n": "Джон А. Макдональд", "ne": "John A. Macdonald", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
 {"y0": 1891, "y1": 1892, "n": "Джон Эббот", "ne": "John Abbott", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
@@ -1155,6 +1174,8 @@
 {"y0": 1894, "y1": 1896, "n": "Маккензи Боуэлл", "ne": "Mackenzie Bowell", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
 {"y0": 1896, "y1": 1896, "n": "Чарлз Таппер", "ne": "Charles Tupper", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
 {"y0": 1896, "y1": 1911, "n": "Уилфрид Лорье", "ne": "Wilfrid Laurier", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
+{"y0": 1901, "y1": 1910, "n": "Эдуард VII", "ne": "Edward VII", "t": "король", "te": "King", "s": "Доминион Канада / Канада", "se": "Dominion of Canada / Canada"},
+{"y0": 1910, "y1": 1936, "n": "Георг V", "ne": "George V", "t": "король", "te": "King", "s": "Доминион Канада / Канада", "se": "Dominion of Canada / Canada"},
 {"y0": 1911, "y1": 1920, "n": "Роберт Борден", "ne": "Robert Borden", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
 {"y0": 1920, "y1": 1921, "n": "Артур Мейен", "ne": "Arthur Meighen", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
 {"y0": 1921, "y1": 1926, "n": "Уильям Лайон Маккензи Кинг", "ne": "William Lyon Mackenzie King", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
@@ -1162,7 +1183,10 @@
 {"y0": 1926, "y1": 1930, "n": "Уильям Лайон Маккензи Кинг", "ne": "William Lyon Mackenzie King", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
 {"y0": 1930, "y1": 1935, "n": "Ричард Беннетт", "ne": "R. B. Bennett", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
 {"y0": 1935, "y1": 1948, "n": "Уильям Лайон Маккензи Кинг", "ne": "William Lyon Mackenzie King", "t": "премьер-министр", "te": "Prime Minister", "s": "Доминион Канада", "se": "Dominion of Canada"},
+{"y0": 1936, "y1": 1936, "n": "Эдуард VIII", "ne": "Edward VIII", "t": "король", "te": "King", "s": "Доминион Канада / Канада", "se": "Dominion of Canada / Canada"},
+{"y0": 1936, "y1": 1952, "n": "Георг VI", "ne": "George VI", "t": "король", "te": "King", "s": "Доминион Канада / Канада", "se": "Dominion of Canada / Canada"},
 {"y0": 1948, "y1": 1957, "n": "Луи Сен-Лоран", "ne": "Louis St. Laurent", "t": "премьер-министр", "te": "Prime Minister", "s": "Канада", "se": "Canada"},
+{"y0": 1952, "y1": 2022, "n": "Елизавета II", "ne": "Elizabeth II", "t": "королева", "te": "Queen", "s": "Доминион Канада / Канада", "se": "Dominion of Canada / Canada"},
 {"y0": 1957, "y1": 1963, "n": "Джон Дифенбейкер", "ne": "John Diefenbaker", "t": "премьер-министр", "te": "Prime Minister", "s": "Канада", "se": "Canada"},
 {"y0": 1963, "y1": 1968, "n": "Лестер Пирсон", "ne": "Lester B. Pearson", "t": "премьер-министр", "te": "Prime Minister", "s": "Канада", "se": "Canada"},
 {"y0": 1968, "y1": 1979, "n": "Пьер Трюдо", "ne": "Pierre Trudeau", "t": "премьер-министр", "te": "Prime Minister", "s": "Канада", "se": "Canada"},
@@ -1175,6 +1199,7 @@
 {"y0": 2003, "y1": 2006, "n": "Пол Мартин", "ne": "Paul Martin", "t": "премьер-министр", "te": "Prime Minister", "s": "Канада", "se": "Canada"},
 {"y0": 2006, "y1": 2015, "n": "Стивен Харпер", "ne": "Stephen Harper", "t": "премьер-министр", "te": "Prime Minister", "s": "Канада", "se": "Canada"},
 {"y0": 2015, "y1": 2025, "n": "Джастин Трюдо", "ne": "Justin Trudeau", "t": "премьер-министр", "te": "Prime Minister", "s": "Канада", "se": "Canada"},
+{"y0": 2022, "y1": null, "n": "Карл III", "ne": "Charles III", "t": "король", "te": "King", "s": "Доминион Канада / Канада", "se": "Dominion of Canada / Canada"},
 {"y0": 2025, "y1": null, "n": "Марк Карни", "ne": "Mark Carney", "t": "премьер-министр", "te": "Prime Minister", "s": "Канада", "se": "Canada"}
 ],
 "central-african-republic":[
@@ -1262,7 +1287,8 @@
 {"y0": 2010, "y1": 2014, "n": "Себастьян Пиньера", "ne": "Sebastián Piñera", "t": "президент", "te": "President", "s": "Республика Чили", "se": "Republic of Chile"},
 {"y0": 2014, "y1": 2018, "n": "Мишель Бачелет", "ne": "Michelle Bachelet", "t": "президент", "te": "President", "s": "Республика Чили", "se": "Republic of Chile"},
 {"y0": 2018, "y1": 2022, "n": "Себастьян Пиньера", "ne": "Sebastián Piñera", "t": "президент", "te": "President", "s": "Республика Чили", "se": "Republic of Chile"},
-{"y0": 2022, "y1": null, "n": "Габриэль Борич", "ne": "Gabriel Boric", "t": "президент", "te": "President", "s": "Республика Чили", "se": "Republic of Chile"}
+{"y0": 2022, "y1": 2026, "n": "Габриэль Борич", "ne": "Gabriel Boric", "t": "президент", "te": "President", "s": "Республика Чили", "se": "Republic of Chile"},
+{"y0": 2026, "y1": null, "n": "Хосе Антонио Каст", "ne": "José Antonio Kast", "t": "президент (с 11 марта 2026)", "te": "President (from 11 March 2026)", "s": "Республика Чили", "se": "Republic of Chile"}
 ],
 "china":[
   {"y0": -221, "y1": -210, "n": "Цинь Шихуанди", "ne": "Qin Shi Huang", "t": "ван Цинь с 247 до н. э., первый император с 221 до н. э.", "te": "King of Qin from 247 BC, First Emperor from 221 BC", "s": "Цинь", "se": "Qin dynasty"},
@@ -1464,7 +1490,8 @@
 {"y0": 2002, "y1": 2010, "n": "Альваро Урибе", "ne": "Álvaro Uribe", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"},
 {"y0": 2010, "y1": 2018, "n": "Хуан Мануэль Сантос", "ne": "Juan Manuel Santos", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"},
 {"y0": 2018, "y1": 2022, "n": "Иван Дуке", "ne": "Iván Duque", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"},
-{"y0": 2022, "y1": null, "n": "Густаво Петро", "ne": "Gustavo Petro", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"}
+{"y0": 2022, "y1": 2026, "n": "Густаво Петро", "ne": "Gustavo Petro", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"},
+{"y0": 2026, "y1": null, "n": "Абелардо де ла Эсприэлья", "ne": "Abelardo de la Espriella", "t": "президент (с 7 августа 2026)", "te": "President (from 7 August 2026)", "s": "Республика Колумбия", "se": "Republic of Colombia"}
 ],
 "congo":[
   {"y0": 1880, "y1": 1892, "n": "Макоко Илоо I", "ne": "Makoko Iloo I", "t": "король (макоко), подписал договор с Бразза", "te": "King (Makoko), signed treaty with Brazza", "s": "Королевство Теке (Тио)", "se": "Teke (Tio) Kingdom", "c": 1},
@@ -1537,7 +1564,8 @@
   {"y0": 2010, "y1": 2014, "n": "Лаура Чинчилья", "ne": "Laura Chinchilla", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"},
   {"y0": 2014, "y1": 2018, "n": "Луис Гильермо Солис", "ne": "Luis Guillermo Solís", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"},
   {"y0": 2018, "y1": 2022, "n": "Карлос Альварадо", "ne": "Carlos Alvarado", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"},
-  {"y0": 2022, "y1": null, "n": "Родриго Чавес", "ne": "Rodrigo Chaves", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"}
+  {"y0": 2022, "y1": 2026, "n": "Родриго Чавес", "ne": "Rodrigo Chaves", "t": "президент", "te": "President", "s": "Коста-Рика", "se": "Costa Rica"},
+  {"y0": 2026, "y1": null, "n": "Лаура Фернандес", "ne": "Laura Fernández", "t": "президент (с 8 мая 2026)", "te": "President (from 8 May 2026)", "s": "Коста-Рика", "se": "Costa Rica"}
 ],
 "croatia":[
 {"y0": 800, "y1": 810, "n": "Вишеслав", "ne": "Višeslav", "t": "князь", "te": "Duke", "s": "Приморская Хорватия", "se": "Duchy of Croatia", "c": 1},
@@ -1552,7 +1580,7 @@
 {"y0": 1058, "y1": 1074, "n": "Пётр Крешимир IV", "ne": "Peter Krešimir IV", "t": "король", "te": "King", "s": "Хорватское королевство (Трпимировичи)", "se": "Kingdom of Croatia (Trpimirović)"},
 {"y0": 1075, "y1": 1089, "n": "Дмитар Звонимир", "ne": "Demetrius Zvonimir", "t": "король", "te": "King", "s": "Хорватское королевство", "se": "Kingdom of Croatia"},
 {"y0": 1089, "y1": 1091, "n": "Стефан II", "ne": "Stephen II", "t": "король", "te": "King", "s": "Хорватское королевство (Трпимировичи)", "se": "Kingdom of Croatia (Trpimirović)"},
-{"y0": 1093, "y1": 1097, "n": "Петар Снячич", "ne": "Petar Snačić", "t": "король", "te": "King", "s": "Хорватское королевство", "se": "Kingdom of Croatia", "c": 1},
+{"y0": 1093, "y1": 1097, "c": 1, "n": "Петар Свачич (Сначич)", "ne": "Petar Svačić (Snačić)", "t": "король", "te": "King", "s": "Хорватское королевство", "se": "Kingdom of Croatia"},
 {"y0": 1102, "y1": 1116, "n": "Кальман Книжник", "ne": "Coloman of Hungary", "t": "король Венгрии и Хорватии", "te": "King of Hungary and Croatia", "s": "Хорватия в унии с Венгрией (Арпады)", "se": "Croatia in union with Hungary (Árpáds)"},
 {"y0": 1235, "y1": 1270, "n": "Бела IV", "ne": "Béla IV", "t": "король Венгрии и Хорватии", "te": "King of Hungary and Croatia", "s": "Хорватия в унии с Венгрией (Арпады)", "se": "Croatia in union with Hungary (Árpáds)"},
 {"y0": 1342, "y1": 1382, "n": "Людовик I Великий", "ne": "Louis I the Great", "t": "король Венгрии и Хорватии", "te": "King of Hungary and Croatia", "s": "Хорватия в унии с Венгрией (Анжу)", "se": "Croatia in union with Hungary (Anjou)"},
@@ -1790,6 +1818,8 @@
 {"y0": 1906, "y1": 1912, "n": "Фредерик VIII", "ne": "Frederick VIII", "t": "король", "te": "King", "s": "Королевство Дания — Глюксбурги", "se": "Kingdom of Denmark — House of Glücksburg"},
 {"y0": 1912, "y1": 1947, "n": "Кристиан X", "ne": "Christian X", "t": "король", "te": "King", "s": "Королевство Дания — Глюксбурги", "se": "Kingdom of Denmark — House of Glücksburg"},
 {"y0": 1929, "y1": 1942, "n": "Торвальд Стаунинг", "ne": "Thorvald Stauning", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
+{"y0": 1942, "y1": 1942, "n": "Вильгельм Буль", "ne": "Vilhelm Buhl", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
+{"y0": 1942, "y1": 1945, "n": "Эрик Скавениус", "ne": "Erik Scavenius", "t": "премьер-министр (в период оккупации; правительство прекратило работу в августе 1943)", "te": "Prime Minister (under occupation; the government ceased to function in August 1943)", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
 {"y0": 1945, "y1": 1945, "n": "Вильгельм Буль", "ne": "Vilhelm Buhl", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
 {"y0": 1945, "y1": 1947, "n": "Кнуд Кристенсен", "ne": "Knud Kristensen", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
 {"y0": 1947, "y1": 1950, "n": "Ханс Хедтофт", "ne": "Hans Hedtoft", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
@@ -2212,9 +2242,10 @@
 {"y0": 2014, "y1": 2016, "n": "Таави Рыйвас", "ne": "Taavi Rõivas", "t": "премьер-министр", "te": "Prime Minister", "s": "Эстонская Республика", "se": "Republic of Estonia"},
 {"y0": 2016, "y1": 2021, "n": "Керсти Кальюлайд", "ne": "Kersti Kaljulaid", "t": "президент", "te": "President", "s": "Эстонская Республика", "se": "Republic of Estonia"},
 {"y0": 2016, "y1": 2021, "n": "Юри Ратас", "ne": "Jüri Ratas", "t": "премьер-министр", "te": "Prime Minister", "s": "Эстонская Республика", "se": "Republic of Estonia"},
-{"y0": 2021, "y1": null, "n": "Алар Карис", "ne": "Alar Karis", "t": "президент", "te": "President", "s": "Эстонская Республика", "se": "Republic of Estonia"},
+{"y0": 2021, "y1": 2026, "n": "Алар Карис", "ne": "Alar Karis", "t": "президент", "te": "President", "s": "Эстонская Республика", "se": "Republic of Estonia"},
 {"y0": 2021, "y1": 2024, "n": "Кая Каллас", "ne": "Kaja Kallas", "t": "премьер-министр", "te": "Prime Minister", "s": "Эстонская Республика", "se": "Republic of Estonia"},
-{"y0": 2024, "y1": null, "n": "Кристен Михал", "ne": "Kristen Michal", "t": "премьер-министр", "te": "Prime Minister", "s": "Эстонская Республика", "se": "Republic of Estonia"}
+{"y0": 2024, "y1": null, "n": "Кристен Михал", "ne": "Kristen Michal", "t": "премьер-министр", "te": "Prime Minister", "s": "Эстонская Республика", "se": "Republic of Estonia"},
+{"y0": 2026, "y1": null, "n": "Юлле Мадисе", "ne": "Ülle Madise", "t": "президент", "te": "President", "s": "Эстонская Республика", "se": "Republic of Estonia"}
 ],
 "ethiopia":[
   {"y0": 100, "y1": 100, "c": 1, "n": "Зоскал", "ne": "Zoskales", "t": "царь", "te": "King", "s": "Аксумское царство", "se": "Kingdom of Aksum"},
@@ -2527,6 +2558,11 @@
 {"y0": 1992, "y1": 2003, "n": "Эдуард Шеварднадзе", "ne": "Eduard Shevardnadze", "t": "глава государства, с 1995 — президент", "te": "Head of State, President from 1995", "s": "Грузия", "se": "Georgia"},
 {"y0": 2003, "y1": 2004, "n": "Нино Бурджанадзе", "ne": "Nino Burjanadze", "t": "и. о. президента", "te": "Acting President", "s": "Грузия", "se": "Georgia"},
 {"y0": 2004, "y1": 2013, "n": "Михаил Саакашвили", "ne": "Mikheil Saakashvili", "t": "президент", "te": "President", "s": "Грузия", "se": "Georgia"},
+{"y0": 2004, "y1": 2005, "n": "Зураб Жвания", "ne": "Zurab Zhvania", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
+{"y0": 2005, "y1": 2007, "n": "Зураб Ногаидели", "ne": "Zurab Noghaideli", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
+{"y0": 2007, "y1": 2008, "n": "Ладо Гургенидзе", "ne": "Lado Gurgenidze", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
+{"y0": 2008, "y1": 2009, "n": "Григол Мгалоблишвили", "ne": "Grigol Mgaloblishvili", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
+{"y0": 2009, "y1": 2012, "n": "Ника Гилаури", "ne": "Nikoloz Gilauri", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2012, "y1": 2013, "n": "Бидзина Иванишвили", "ne": "Bidzina Ivanishvili", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2013, "y1": 2015, "n": "Ираклий Гарибашвили", "ne": "Irakli Garibashvili", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2013, "y1": 2018, "n": "Георгий Маргвелашвили", "ne": "Giorgi Margvelashvili", "t": "президент", "te": "President", "s": "Грузия", "se": "Georgia"},
@@ -2536,7 +2572,7 @@
 {"y0": 2019, "y1": 2021, "n": "Георгий Гахария", "ne": "Giorgi Gakharia", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2021, "y1": 2024, "n": "Ираклий Гарибашвили", "ne": "Irakli Garibashvili", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2024, "y1": null, "n": "Ираклий Кобахидзе", "ne": "Irakli Kobakhidze", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
-{"y0": 2024, "y1": null, "n": "Михаил Кавелашвили", "ne": "Mikheil Kavelashvili", "t": "президент", "te": "President", "s": "Грузия", "se": "Georgia"}
+{"y0": 2024, "y1": null, "n": "Михаил Кавелашвили", "ne": "Mikheil Kavelashvili", "t": "президент (избран коллегией выборщиков в декабре 2024 года; оппозиция и Саломе Зурабишвили не признают его легитимность)", "te": "President (elected by the electoral college in December 2024; the opposition and Salome Zourabichvili do not recognise his legitimacy)", "s": "Грузия", "se": "Georgia"}
 ],
 "germany":[
 {"y0": 768, "y1": 814, "n": "Карл Великий", "ne": "Charlemagne", "t": "король франков, с 800 — император", "te": "King of the Franks, Emperor from 800", "s": "Франкское государство (Каролинги)", "se": "Frankish Empire (Carolingians)"},
@@ -2657,14 +2693,14 @@
 {"y0": 2025, "y1": null, "n": "Фридрих Мерц", "ne": "Friedrich Merz", "t": "федеральный канцлер", "te": "Federal Chancellor", "s": "ФРГ", "se": "Germany"}
 ],
 "ghana":[
-  {"y0": 1680, "y1": 1717, "n": "Осей Туту I", "ne": "Osei Tutu I", "t": "асантехене, основатель державы", "te": "Asantehene, founder of the state", "s": "Империя Ашанти", "se": "Ashanti Empire", "c": 1},
+  {"y0": 1695, "y1": 1717, "n": "Осей Туту I", "ne": "Osei Tutu I", "t": "асантехене, основатель державы", "te": "Asantehene, founder of the state", "s": "Империя Ашанти", "se": "Ashanti Empire", "c": 1},
   {"y0": 1720, "y1": 1750, "n": "Опоку Варе I", "ne": "Opoku Ware I", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire", "c": 1},
   {"y0": 1750, "y1": 1764, "n": "Кваси Ободум", "ne": "Kusi Obodum", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire", "c": 1},
   {"y0": 1764, "y1": 1777, "n": "Осей Квадво", "ne": "Osei Kwadwo", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire"},
   {"y0": 1777, "y1": 1803, "n": "Осей Кваме Пание", "ne": "Osei Kwame Panyin", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire", "c": 1},
   {"y0": 1803, "y1": 1804, "n": "Опоку Фофие", "ne": "Opoku Fofie", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire", "c": 1},
   {"y0": 1804, "y1": 1823, "n": "Осей Бонсу (Осей Туту Кваме)", "ne": "Osei Bonsu (Osei Tutu Kwame)", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire"},
-  {"y0": 1824, "y1": 1834, "n": "Осей Яу Акото", "ne": "Osei Yaw Akoto", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire"},
+  {"y0": 1823, "y1": 1834, "n": "Осей Яу Акото", "ne": "Osei Yaw Akoto", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire"},
   {"y0": 1834, "y1": 1867, "n": "Кваку Дуа I", "ne": "Kwaku Dua I", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire"},
   {"y0": 1867, "y1": 1874, "n": "Кофи Карикари", "ne": "Kofi Karikari", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire"},
   {"y0": 1874, "y1": 1883, "n": "Менса Бонсу", "ne": "Mensa Bonsu", "t": "асантехене", "te": "Asantehene", "s": "Империя Ашанти", "se": "Ashanti Empire"},
@@ -2753,6 +2789,7 @@
 {"y0":1935,"y1":1947,"n":"Георг II","ne":"George II","t":"король (повторно; в эмиграции 1941–1946)","te":"King (restored; in exile 1941–1946)","s":"Королевство Греция (Глюксбурги)","se":"Kingdom of Greece (Glücksburg)"},
 {"y0":1936,"y1":1941,"n":"Иоаннис Метаксас","ne":"Ioannis Metaxas","t":"премьер-министр, диктатор","te":"Prime Minister, dictator","s":"Королевство Греция (режим 4 августа)","se":"Kingdom of Greece (4th of August Regime)"},
 {"y0":1947,"y1":1964,"n":"Павел I","ne":"Paul","t":"король","te":"King","s":"Королевство Греция (Глюксбурги)","se":"Kingdom of Greece (Glücksburg)"},
+{"y0":1952,"y1":1955,"n":"Александрос Папагос","ne":"Alexandros Papagos","t":"премьер-министр","te":"Prime Minister","s":"Королевство Греция","se":"Kingdom of Greece"},
 {"y0":1955,"y1":1963,"n":"Константинос Караманлис","ne":"Konstantinos Karamanlis","t":"премьер-министр","te":"Prime Minister","s":"Королевство Греция","se":"Kingdom of Greece"},
 {"y0":1964,"y1":1965,"n":"Георгиос Папандреу","ne":"Georgios Papandreou","t":"премьер-министр","te":"Prime Minister","s":"Королевство Греция","se":"Kingdom of Greece"},
 {"y0":1964,"y1":1973,"n":"Константин II","ne":"Constantine II","t":"король (в эмиграции с 1967)","te":"King (in exile from 1967)","s":"Королевство Греция (Глюксбурги)","se":"Kingdom of Greece (Glücksburg)"},
@@ -2966,7 +3003,9 @@
   {"y0": 1941, "y1": 1946, "n": "Эли Леско", "ne": "Élie Lescot", "t": "президент", "te": "President", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1946, "y1": 1950, "n": "Дюмарсе Эстиме", "ne": "Dumarsais Estimé", "t": "президент", "te": "President", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1950, "y1": 1956, "n": "Поль Маглуар", "ne": "Paul Magloire", "t": "президент", "te": "President", "s": "Республика Гаити", "se": "Republic of Haiti"},
+  {"y0": 1956, "y1": 1957, "n": "Жозеф Немур Пьер-Луи, Франк Сильвен, Даниэль Финьоле", "ne": "Joseph Nemours Pierre-Louis, Franck Sylvain, Daniel Fignolé", "t": "временные президенты (декабрь 1956 – июнь 1957)", "te": "Provisional Presidents (December 1956 – June 1957)", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1957, "y1": 1971, "n": "Франсуа Дювалье", "ne": "François Duvalier", "t": "президент, с 1964 — пожизненный президент", "te": "President, President for Life from 1964", "s": "Республика Гаити", "se": "Republic of Haiti"},
+  {"y0": 1957, "y1": 1957, "n": "Антонио Кебро", "ne": "Antonio Kébreau", "t": "глава Военного совета", "te": "Head of the Military Council", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1971, "y1": 1986, "n": "Жан-Клод Дювалье", "ne": "Jean-Claude Duvalier", "t": "пожизненный президент", "te": "President for Life", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1986, "y1": 1988, "n": "Анри Намфи", "ne": "Henri Namphy", "t": "председатель Национального правительственного совета", "te": "President of the National Governing Council", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1988, "y1": 1988, "n": "Лесли Манига", "ne": "Leslie Manigat", "t": "президент", "te": "President", "s": "Республика Гаити", "se": "Republic of Haiti"},
@@ -2975,7 +3014,9 @@
   {"y0": 1990, "y1": 1991, "n": "Эрта Паскаль-Труйо", "ne": "Ertha Pascal-Trouillot", "t": "временный президент", "te": "Provisional President", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1991, "y1": 1991, "n": "Жан-Бертран Аристид", "ne": "Jean-Bertrand Aristide", "t": "президент", "te": "President", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1991, "y1": 1994, "n": "Рауль Седрас", "ne": "Raoul Cédras", "t": "главнокомандующий, фактический правитель", "te": "Commander-in-chief, de facto ruler", "s": "Республика Гаити", "se": "Republic of Haiti"},
+  {"y0": 1991, "y1": 1992, "n": "Жозеф Нерет", "ne": "Joseph Nérette", "t": "временный президент (при военном режиме)", "te": "Provisional President (under military rule)", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1994, "y1": 1996, "n": "Жан-Бертран Аристид", "ne": "Jean-Bertrand Aristide", "t": "президент", "te": "President", "s": "Республика Гаити", "se": "Republic of Haiti"},
+  {"y0": 1994, "y1": 1994, "n": "Эмиль Жонассен", "ne": "Émile Jonassaint", "t": "временный президент (при военном режиме)", "te": "Provisional President (under military rule)", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 1996, "y1": 2001, "n": "Рене Преваль", "ne": "René Préval", "t": "президент", "te": "President", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 2001, "y1": 2004, "n": "Жан-Бертран Аристид", "ne": "Jean-Bertrand Aristide", "t": "президент", "te": "President", "s": "Республика Гаити", "se": "Republic of Haiti"},
   {"y0": 2004, "y1": 2006, "n": "Бонифас Александр", "ne": "Boniface Alexandre", "t": "временный президент", "te": "Interim President", "s": "Республика Гаити", "se": "Republic of Haiti"},
@@ -3034,7 +3075,8 @@
 {"y0": 2009, "y1": 2010, "n": "Роберто Мичелетти", "ne": "Roberto Micheletti", "t": "фактический президент", "te": "De facto President", "s": "Республика Гондурас", "se": "Republic of Honduras"},
 {"y0": 2010, "y1": 2014, "n": "Порфирио Лобо", "ne": "Porfirio Lobo Sosa", "t": "президент", "te": "President", "s": "Республика Гондурас", "se": "Republic of Honduras"},
 {"y0": 2014, "y1": 2022, "n": "Хуан Орландо Эрнандес", "ne": "Juan Orlando Hernández", "t": "президент", "te": "President", "s": "Республика Гондурас", "se": "Republic of Honduras"},
-{"y0": 2022, "y1": null, "n": "Сиомара Кастро", "ne": "Xiomara Castro", "t": "президент", "te": "President", "s": "Республика Гондурас", "se": "Republic of Honduras"}
+{"y0": 2022, "y1": 2026, "n": "Сиомара Кастро", "ne": "Xiomara Castro", "t": "президент", "te": "President", "s": "Республика Гондурас", "se": "Republic of Honduras"},
+{"y0": 2026, "y1": null, "n": "Насри Асфура", "ne": "Nasry Asfura", "t": "президент (с 27 января 2026)", "te": "President (from 27 January 2026)", "s": "Республика Гондурас", "se": "Republic of Honduras"}
 ],
 "hong-kong":[
 {"y0": -221, "y1": -210, "n": "Цинь Шихуанди", "ne": "Qin Shi Huang", "t": "император (завоевание Линнани, 214 до н. э.)", "te": "Emperor (conquest of Lingnan, 214 BC)", "s": "Империя Цинь", "se": "Qin dynasty"},
@@ -3119,10 +3161,14 @@
 {"y0": 1944, "y1": 1945, "n": "Ференц Салаши", "ne": "Ferenc Szálasi", "t": "«вождь нации»", "te": "Leader of the Nation", "s": "Королевство Венгрия (режим Салаши)", "se": "Kingdom of Hungary (Szálasi regime)"},
 {"y0": 1946, "y1": 1948, "n": "Золтан Тилди", "ne": "Zoltán Tildy", "t": "президент", "te": "President", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 1948, "y1": 1956, "n": "Матьяш Ракоши", "ne": "Mátyás Rákosi", "t": "генеральный (первый) секретарь ВПТ", "te": "General (First) Secretary of the Hungarian Working People's Party", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
+{"y0": 1953, "y1": 1955, "n": "Имре Надь", "ne": "Imre Nagy", "t": "председатель Совета министров", "te": "Chairman of the Council of Ministers", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
 {"y0": 1956, "y1": 1956, "n": "Эрнё Герё", "ne": "Ernő Gerő", "t": "первый секретарь ВПТ", "te": "First Secretary of the Hungarian Working People's Party", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
 {"y0": 1956, "y1": 1956, "n": "Имре Надь", "ne": "Imre Nagy", "t": "премьер-министр (революция 1956 года)", "te": "Prime Minister (1956 Revolution)", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
 {"y0": 1956, "y1": 1988, "n": "Янош Кадар", "ne": "János Kádár", "t": "первый (генеральный) секретарь ВСРП", "te": "First (General) Secretary of the Hungarian Socialist Workers' Party", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
+{"y0": 1967, "y1": 1987, "n": "Пал Лошонци", "ne": "Pál Losonczi", "t": "председатель Президиального совета ВНР (формальный глава государства)", "te": "Chairman of the Presidential Council (formal head of state)", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
 {"y0": 1988, "y1": 1989, "n": "Карой Грос", "ne": "Károly Grósz", "t": "генеральный секретарь ВСРП", "te": "General Secretary of the Hungarian Socialist Workers' Party", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
+{"y0": 1988, "y1": 1990, "n": "Миклош Немет", "ne": "Miklós Németh", "t": "председатель Совета министров (премьер-министр)", "te": "Chairman of the Council of Ministers (Prime Minister)", "s": "ВНР / Венгерская Республика", "se": "Hungarian People's Republic / Republic of Hungary"},
+{"y0": 1989, "y1": 1990, "n": "Матьяш Сюрёш", "ne": "Mátyás Szűrös", "t": "временный президент", "te": "Provisional President", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 1990, "y1": 2000, "n": "Арпад Гёнц", "ne": "Árpád Göncz", "t": "президент", "te": "President", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 1990, "y1": 1993, "n": "Йожеф Анталл", "ne": "József Antall", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 1993, "y1": 1994, "n": "Петер Боросс", "ne": "Péter Boross", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгерская Республика", "se": "Republic of Hungary"},
@@ -3134,10 +3180,13 @@
 {"y0": 2005, "y1": 2010, "n": "Ласло Шойом", "ne": "László Sólyom", "t": "президент", "te": "President", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 2009, "y1": 2010, "n": "Гордон Байнаи", "ne": "Gordon Bajnai", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 2010, "y1": 2012, "n": "Пал Шмитт", "ne": "Pál Schmitt", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
-{"y0": 2010, "y1": null, "n": "Виктор Орбан", "ne": "Viktor Orbán", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2010, "y1": 2026, "n": "Виктор Орбан", "ne": "Viktor Orbán", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгрия", "se": "Hungary"},
 {"y0": 2012, "y1": 2022, "n": "Янош Адер", "ne": "János Áder", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
 {"y0": 2022, "y1": 2024, "n": "Каталин Новак", "ne": "Katalin Novák", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
-{"y0": 2024, "y1": null, "n": "Тамаш Шуйок", "ne": "Tamás Sulyok", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"}
+{"y0": 2024, "y1": 2026, "n": "Тамаш Шуйок", "ne": "Tamás Sulyok", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2026, "y1": 2026, "n": "Агнеш Форстхоффер", "ne": "Ágnes Forsthoffer", "t": "и. о. президента (председатель Государственного собрания)", "te": "Acting President (Speaker of the National Assembly)", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2026, "y1": null, "n": "Петер Мадьяр", "ne": "Péter Magyar", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2026, "y1": null, "n": "Андраш Бака", "ne": "András Baka", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"}
 ],
 "iceland":[
 {"y0": 930, "y1": 930, "c": 1, "n": "Ульвльот", "ne": "Úlfljótr", "t": "первый законоговоритель альтинга", "te": "First Lawspeaker of the Althing", "s": "Исландское народовластие", "se": "Icelandic Commonwealth"},
@@ -3276,7 +3325,7 @@
 {"y0": 1720, "y1": 1740, "n": "Баджи Рао I", "ne": "Baji Rao I", "t": "пешва", "te": "Peshwa", "s": "Маратхская империя", "se": "Maratha Empire"},
 {"y0": 1748, "y1": 1754, "n": "Ахмад-шах Бахадур", "ne": "Ahmad Shah Bahadur", "t": "падишах", "te": "Padishah", "s": "Империя Великих Моголов", "se": "Mughal Empire"},
 {"y0": 1754, "y1": 1759, "n": "Аламгир II", "ne": "Alamgir II", "t": "падишах", "te": "Padishah", "s": "Империя Великих Моголов", "se": "Mughal Empire"},
-{"y0": 1759, "y1": 1806, "n": "Шах Алам II", "ne": "Shah Alam II", "t": "падишах", "te": "Padishah", "s": "Империя Великих Моголов", "se": "Mughal Empire"},
+{"y0": 1760, "y1": 1806, "n": "Шах Алам II", "ne": "Shah Alam II", "t": "падишах", "te": "Padishah", "s": "Империя Великих Моголов", "se": "Mughal Empire"},
 {"y0": 1773, "y1": 1785, "n": "Уоррен Гастингс", "ne": "Warren Hastings", "t": "генерал-губернатор", "te": "Governor-General", "s": "Британская Ост-Индская компания", "se": "British East India Company"},
 {"y0": 1782, "y1": 1799, "n": "Типу Султан", "ne": "Tipu Sultan", "t": "султан", "te": "Sultan", "s": "Майсурское царство", "se": "Kingdom of Mysore"},
 {"y0": 1786, "y1": 1793, "n": "Чарльз Корнуоллис", "ne": "Charles Cornwallis", "t": "генерал-губернатор", "te": "Governor-General", "s": "Британская Ост-Индская компания", "se": "British East India Company"},
@@ -3427,7 +3476,7 @@
 {"y0": 1524, "y1": 1576, "n": "Тахмасп I", "ne": "Tahmasp I", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1576, "y1": 1577, "n": "Исмаил II", "ne": "Ismail II", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1578, "y1": 1587, "n": "Мохаммед Худабенде", "ne": "Mohammad Khodabanda", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
-{"y0": 1587, "y1": 1629, "n": "Аббас I Великий", "ne": "Abbas I the Great", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
+{"y0": 1588, "y1": 1629, "n": "Аббас I Великий", "ne": "Abbas I the Great", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1629, "y1": 1642, "n": "Сефи I", "ne": "Safi", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1642, "y1": 1666, "n": "Аббас II", "ne": "Abbas II", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
 {"y0": 1666, "y1": 1694, "n": "Сулейман I", "ne": "Suleiman I", "t": "шах", "te": "Shah", "s": "Государство Сефевидов", "se": "Safavid Empire"},
@@ -3456,13 +3505,14 @@
 {"y0": 1980, "y1": 1981, "n": "Абольхасан Банисадр", "ne": "Abolhassan Banisadr", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 1981, "y1": 1981, "n": "Мохаммад Али Раджаи", "ne": "Mohammad-Ali Rajai", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 1981, "y1": 1989, "n": "Али Хаменеи", "ne": "Ali Khamenei", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
-{"y0": 1989, "y1": null, "n": "Али Хаменеи", "ne": "Ali Khamenei", "t": "высший руководитель", "te": "Supreme Leader", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
+{"y0": 1989, "y1": 2026, "n": "Али Хаменеи", "ne": "Ali Khamenei", "t": "высший руководитель (погиб при ударе США и Израиля 28.02.2026)", "te": "Supreme Leader (killed in a US-Israeli strike, 28 Feb 2026)", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 1989, "y1": 1997, "n": "Акбар Хашеми Рафсанджани", "ne": "Akbar Hashemi Rafsanjani", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 1997, "y1": 2005, "n": "Мохаммад Хатами", "ne": "Mohammad Khatami", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 2005, "y1": 2013, "n": "Махмуд Ахмадинежад", "ne": "Mahmoud Ahmadinejad", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 2013, "y1": 2021, "n": "Хасан Рухани", "ne": "Hassan Rouhani", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
 {"y0": 2021, "y1": 2024, "n": "Эбрахим Раиси", "ne": "Ebrahim Raisi", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
-{"y0": 2024, "y1": null, "n": "Масуд Пезешкиан", "ne": "Masoud Pezeshkian", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"}
+{"y0": 2024, "y1": null, "n": "Масуд Пезешкиан", "ne": "Masoud Pezeshkian", "t": "президент", "te": "President", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"},
+{"y0": 2026, "y1": null, "n": "Моджтаба Хаменеи", "ne": "Mojtaba Khamenei", "t": "высший руководитель (избран Ассамблеей экспертов в марте 2026)", "te": "Supreme Leader (chosen by the Assembly of Experts, March 2026)", "s": "Исламская Республика Иран", "se": "Islamic Republic of Iran"}
 ],
 "iraq":[
 {"y0": -2600, "y1": -2570, "c": 1, "n": "Энмебарагеси", "ne": "Enmebaragesi", "t": "царь Киша", "te": "King of Kish", "s": "Киш (Шумер)", "se": "Kish (Sumer)"},
@@ -3582,8 +3632,10 @@
 {"y0": 2018, "y1": 2022, "n": "Бархам Салех", "ne": "Barham Salih", "t": "президент", "te": "President", "s": "Республика Ирак", "se": "Republic of Iraq"},
 {"y0": 2018, "y1": 2020, "n": "Адиль Абдул-Махди", "ne": "Adil Abdul-Mahdi", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"},
 {"y0": 2020, "y1": 2022, "n": "Мустафа аль-Казыми", "ne": "Mustafa al-Kadhimi", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"},
-{"y0": 2022, "y1": null, "n": "Абдул Латиф Рашид", "ne": "Abdul Latif Rashid", "t": "президент", "te": "President", "s": "Республика Ирак", "se": "Republic of Iraq"},
-{"y0": 2022, "y1": null, "n": "Мухаммед Шиа ас-Судани", "ne": "Mohammed Shia al-Sudani", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"}
+{"y0": 2022, "y1": 2026, "n": "Абдул Латиф Рашид", "ne": "Abdul Latif Rashid", "t": "президент", "te": "President", "s": "Республика Ирак", "se": "Republic of Iraq"},
+{"y0": 2022, "y1": 2026, "n": "Мухаммед Шиа ас-Судани", "ne": "Mohammed Shia al-Sudani", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"},
+{"y0": 2026, "y1": null, "n": "Низар Амеди", "ne": "Nizar Amedi", "t": "президент", "te": "President", "s": "Республика Ирак", "se": "Republic of Iraq"},
+{"y0": 2026, "y1": null, "n": "Али аз-Зайди", "ne": "Ali al-Zaidi", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Ирак", "se": "Republic of Iraq"}
 ],
 "ireland":[
 {"y0": 846, "y1": 862, "n": "Маэл Сехнайлл I", "ne": "Máel Sechnaill mac Máele Ruanaid", "t": "верховный король Ирландии", "te": "High King of Ireland", "s": "Ирландия (Южные Уи Нейллы)", "se": "Ireland (Southern Uí Néill)"},
@@ -4023,7 +4075,7 @@
 {"y0": 2020, "y1": 2021, "n": "Суга Ёсихидэ", "ne": "Suga Yoshihide", "t": "премьер-министр", "te": "Prime Minister", "s": "Япония", "se": "Japan"},
 {"y0": 2021, "y1": 2024, "n": "Кисида Фумио", "ne": "Kishida Fumio", "t": "премьер-министр", "te": "Prime Minister", "s": "Япония", "se": "Japan"},
 {"y0": 2024, "y1": 2025, "n": "Исиба Сигэру", "ne": "Ishiba Shigeru", "t": "премьер-министр", "te": "Prime Minister", "s": "Япония", "se": "Japan"},
-{"y0": 2025, "y1": null, "n": "Такаити Санаэ", "ne": "Takaichi Sanae", "t": "премьер-министр", "te": "Prime Minister", "s": "Япония", "se": "Japan"}
+{"y0": 2025, "y1": null, "n": "Такаити Санаэ", "ne": "Takaichi Sanae", "t": "премьер-министр (первая женщина на этом посту; переназначена после выборов 2026 г.)", "te": "Prime Minister (first woman in the post; reappointed after the 2026 election)", "s": "Япония", "se": "Japan"}
 ],
 "jordan":[
 {"y0": -850, "y1": -830, "c": 1, "n": "Меша", "ne": "Mesha", "t": "царь Моава", "te": "King of Moab", "s": "Моав", "se": "Moab"},
@@ -4055,21 +4107,34 @@
 {"y0": 1473, "y1": 1480, "n": "Жанибек-хан", "ne": "Janibek Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1480, "y1": 1511, "n": "Бурундук-хан", "ne": "Burunduk Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1511, "y1": 1521, "n": "Касым-хан", "ne": "Kasym Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
+{"y0": 1521, "y1": 1523, "n": "Мамаш-хан", "ne": "Mamash Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1523, "y1": 1533, "n": "Тахир-хан", "ne": "Tahir Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
+{"y0": 1533, "y1": 1534, "n": "Буйдаш-хан", "ne": "Buydash Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1538, "y1": 1580, "n": "Хакназар-хан", "ne": "Haqnazar Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1580, "y1": 1582, "n": "Шигай-хан", "ne": "Shigai Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1582, "y1": 1598, "n": "Тауекель-хан", "ne": "Tauekel Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1598, "y1": 1628, "n": "Есим-хан", "ne": "Esim Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1628, "y1": 1652, "n": "Жангир-хан", "ne": "Jahangir Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1680, "y1": 1715, "n": "Тауке-хан", "ne": "Tauke Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
+{"y0": 1715, "y1": 1718, "n": "Каип-хан", "ne": "Kaip Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate", "c": 1},
 {"y0": 1718, "y1": 1748, "n": "Абулхаир-хан", "ne": "Abulkhair Khan", "t": "хан Младшего жуза (с 1731 — под протекторатом России)", "te": "Khan of the Junior Zhuz (Russian protectorate from 1731)", "s": "Младший жуз", "se": "Junior Zhuz"},
 {"y0": 1739, "y1": 1771, "n": "Абулмамбет-хан", "ne": "Abulmambet Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство (Средний жуз)", "se": "Kazakh Khanate (Middle Zhuz)", "c": 1},
+{"y0": 1748, "y1": 1786, "n": "Нуралы-хан", "ne": "Nurali Khan", "t": "хан Младшего жуза (под протекторатом России)", "te": "Khan of the Junior Zhuz (under Russian protectorate)", "s": "Младший жуз", "se": "Junior Zhuz"},
 {"y0": 1771, "y1": 1781, "n": "Абылай-хан", "ne": "Ablai Khan", "t": "хан", "te": "Khan", "s": "Казахское ханство", "se": "Kazakh Khanate"},
+{"y0": 1781, "y1": 1821, "n": "Уали-хан", "ne": "Wali Khan", "t": "хан Среднего жуза (под протекторатом России)", "te": "Khan of the Middle Zhuz (under Russian protectorate)", "s": "Средний жуз", "se": "Middle Zhuz"},
 {"y0": 1823, "y1": 1845, "n": "Жангир-хан", "ne": "Jangir Khan", "t": "хан", "te": "Khan", "s": "Букеевская Орда (Российская империя)", "se": "Bukey Horde (Russian Empire)"},
 {"y0": 1841, "y1": 1847, "n": "Кенесары Касымов", "ne": "Kenesary Kasymov", "t": "хан (восстание)", "te": "Khan (uprising)", "s": "Казахское ханство (восстание Кенесары)", "se": "Kazakh Khanate (Kenesary's revolt)"},
 {"y0": 1917, "y1": 1920, "n": "Алихан Букейханов", "ne": "Alikhan Bukeikhanov", "t": "председатель Алаш-Орды", "te": "Chairman of Alash Orda", "s": "Алашская автономия", "se": "Alash Autonomy"},
+{"y0": 1925, "y1": 1933, "n": "Филипп Голощёкин", "ne": "Filipp Goloshchekin", "t": "первый секретарь Казкрайкома ВКП(б)", "te": "First Secretary of the Kazakh Regional Committee of the Communist Party", "s": "Казакская АССР", "se": "Kazak ASSR"},
+{"y0": 1933, "y1": 1938, "n": "Левон Мирзоян", "ne": "Levon Mirzoyan", "t": "первый секретарь Казкрайкома, с 1937 — ЦК КП Казахстана", "te": "First Secretary of the Regional Committee, from 1937 of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
+{"y0": 1938, "y1": 1945, "n": "Николай Скворцов", "ne": "Nikolai Skvortsov", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
+{"y0": 1946, "y1": 1954, "n": "Жумабай Шаяхметов", "ne": "Zhumabay Shayakhmetov", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
+{"y0": 1954, "y1": 1955, "n": "Пантелеймон Пономаренко", "ne": "Panteleimon Ponomarenko", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
 {"y0": 1955, "y1": 1956, "n": "Леонид Брежнев", "ne": "Leonid Brezhnev", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
+{"y0": 1956, "y1": 1957, "n": "Иван Яковлев", "ne": "Ivan Yakovlev", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
+{"y0": 1957, "y1": 1960, "n": "Николай Беляев", "ne": "Nikolai Belyaev", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
 {"y0": 1960, "y1": 1962, "n": "Динмухамед Кунаев", "ne": "Dinmukhamed Kunaev", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
+{"y0": 1962, "y1": 1964, "n": "Исмаил Юсупов", "ne": "Ismail Yusupov", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
 {"y0": 1964, "y1": 1986, "n": "Динмухамед Кунаев", "ne": "Dinmukhamed Kunaev", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
 {"y0": 1986, "y1": 1989, "n": "Геннадий Колбин", "ne": "Gennady Kolbin", "t": "первый секретарь ЦК КП Казахстана", "te": "First Secretary of the Communist Party of Kazakhstan", "s": "Казахская ССР", "se": "Kazakh SSR"},
 {"y0": 1989, "y1": 2019, "n": "Нурсултан Назарбаев", "ne": "Nursultan Nazarbayev", "t": "первый секретарь, с 1990 — президент", "te": "First Secretary, President from 1990", "s": "Казахская ССР / Республика Казахстан", "se": "Kazakh SSR / Republic of Kazakhstan"},
@@ -4106,7 +4171,7 @@
 {"y0": 1389, "y1": 1392, "n": "Конъян", "ne": "Gongyang", "t": "ван (последний)", "te": "King (last)", "s": "Корё", "se": "Goryeo"},
 {"y0": 1392, "y1": 1398, "n": "Тхэджо (Ли Сонге)", "ne": "Taejo (Yi Seong-gye)", "t": "ван, основатель", "te": "King, founder", "s": "Чосон", "se": "Joseon"},
 {"y0": 1418, "y1": 1450, "n": "Седжон Великий", "ne": "Sejong the Great", "t": "ван", "te": "King", "s": "Чосон", "se": "Joseon"},
-{"y0": 1863, "y1": 1907, "n": "Коджон", "ne": "Gojong", "t": "ван, с 1897 — император", "te": "King, Emperor from 1897", "s": "Чосон / Корейская империя", "se": "Joseon / Korean Empire"},
+{"y0": 1864, "y1": 1907, "n": "Коджон", "ne": "Gojong", "t": "ван, с 1897 — император", "te": "King, Emperor from 1897", "s": "Чосон / Корейская империя", "se": "Joseon / Korean Empire"},
 {"y0": 1907, "y1": 1910, "n": "Сунджон", "ne": "Sunjong", "t": "император (последний)", "te": "Emperor (last)", "s": "Корейская империя", "se": "Korean Empire"},
 {"y0": 1910, "y1": 1945, "n": "Японские генерал-губернаторы", "ne": "Japanese Governors-General", "t": "колониальная администрация", "te": "Colonial administration", "s": "Корея под властью Японии", "se": "Korea under Japanese rule"},
 {"y0": 1945, "y1": 1948, "n": "Терентий Штыков", "ne": "Terentii Shtykov", "t": "фактический руководитель Советской гражданской администрации", "te": "De facto head of the Soviet Civil Administration", "s": "Советская оккупация Северной Кореи", "se": "Soviet occupation of North Korea"},
@@ -4116,7 +4181,9 @@
 {"y0": 1957, "y1": 1972, "n": "Чхве Ён Гон", "ne": "Choe Yong-gon", "t": "председатель Президиума ВНС (формальный глава государства)", "te": "Chairman of the SPA Standing Committee (nominal head of state)", "s": "КНДР", "se": "DPRK"},
 {"y0": 1994, "y1": 2011, "n": "Ким Чен Ир", "ne": "Kim Jong Il", "t": "верховный руководитель, председатель ГКО", "te": "Supreme Leader, Chairman of the National Defence Commission", "s": "КНДР", "se": "DPRK"},
 {"y0": 1998, "y1": 2019, "n": "Ким Ён Нам", "ne": "Kim Yong-nam", "t": "председатель Президиума ВНС (формальный глава государства)", "te": "President of the SPA Presidium (nominal head of state)", "s": "КНДР", "se": "DPRK"},
-{"y0": 2011, "y1": null, "n": "Ким Чен Ын", "ne": "Kim Jong Un", "t": "верховный руководитель, председатель Госсовета", "te": "Supreme Leader, President of the State Affairs Commission", "s": "КНДР", "se": "DPRK"}
+{"y0": 2019, "y1": 2026, "n": "Чхве Рён Хэ", "ne": "Choe Ryong-hae", "t": "председатель Постоянного комитета ВНС", "te": "Chairman of the SPA Standing Committee", "s": "КНДР", "se": "DPRK"},
+{"y0": 2011, "y1": null, "n": "Ким Чен Ын", "ne": "Kim Jong Un", "t": "верховный руководитель, председатель Госсовета", "te": "Supreme Leader, President of the State Affairs Commission", "s": "КНДР", "se": "DPRK"},
+{"y0": 2026, "y1": null, "n": "Чо Ён Вон", "ne": "Jo Yong-won", "t": "председатель Постоянного комитета ВНС", "te": "Chairman of the SPA Standing Committee", "s": "КНДР", "se": "DPRK"}
 ],
 "korea-republic-of":[
 {"y0": -57, "y1": 4, "c": 1, "n": "Пак Хёккосе", "ne": "Hyeokgeose of Silla", "t": "основатель, правитель (косоган)", "te": "Founder, ruler (Geoseogan)", "s": "Силла", "se": "Silla"},
@@ -4183,7 +4250,7 @@
 {"y0": 1800, "y1": 1834, "n": "Сунджо", "ne": "Sunjo", "t": "ван", "te": "King", "s": "Чосон", "se": "Joseon"},
 {"y0": 1834, "y1": 1849, "n": "Хонджон", "ne": "Heonjong", "t": "ван", "te": "King", "s": "Чосон", "se": "Joseon"},
 {"y0": 1849, "y1": 1863, "n": "Чхольджон", "ne": "Cheoljong", "t": "ван", "te": "King", "s": "Чосон", "se": "Joseon"},
-{"y0": 1863, "y1": 1907, "n": "Коджон", "ne": "Gojong", "t": "ван, с 1897 — император", "te": "King, Emperor from 1897", "s": "Чосон / Корейская империя", "se": "Joseon / Korean Empire"},
+{"y0": 1864, "y1": 1907, "n": "Коджон", "ne": "Gojong", "t": "ван, с 1897 — император", "te": "King, Emperor from 1897", "s": "Чосон / Корейская империя", "se": "Joseon / Korean Empire"},
 {"y0": 1863, "y1": 1873, "n": "Хынсон тэвонгун", "ne": "Heungseon Daewongun", "t": "регент", "te": "Regent", "s": "Чосон", "se": "Joseon"},
 {"y0": 1906, "y1": 1909, "n": "Ито Хиробуми", "ne": "Itō Hirobumi", "t": "японский генеральный резидент (протекторат)", "te": "Japanese Resident-General (protectorate)", "s": "Корейская империя (протекторат Японии)", "se": "Korean Empire (Japanese protectorate)"},
 {"y0": 1907, "y1": 1910, "n": "Сунджон", "ne": "Sunjong", "t": "император (последний)", "te": "Emperor (last)", "s": "Корейская империя", "se": "Korean Empire"},
@@ -4234,13 +4301,16 @@
 "kyrgyzstan":[
 {"y0": 618, "y1": 630, "n": "Тон-ябгу-каган", "ne": "Tong Yabghu Qaghan", "t": "каган (ставка — Суяб)", "te": "Khagan (seat at Suyab)", "s": "Западно-Тюркский каганат", "se": "Western Turkic Khaganate", "c": 1},
 {"y0": 716, "y1": 738, "n": "Сулу", "ne": "Suluk", "t": "каган", "te": "Khagan", "s": "Тюргешский каганат", "se": "Turgesh Khaganate", "c": 1},
-{"y0": 1026, "y1": 1032, "n": "Юсуф Кадыр-хан", "ne": "Yusuf Qadir Khan", "t": "хан", "te": "Khan", "s": "Караханидское государство", "se": "Kara-Khanid Khanate", "c": 1},
-{"y0": 1124, "y1": 1143, "n": "Елюй Даши", "ne": "Yelü Dashi", "t": "гурхан (столица — Баласагун)", "te": "Gurkhan (capital Balasagun)", "s": "Каракитайское ханство", "se": "Qara Khitai", "c": 1},
+{"y0": 1024, "y1": 1032, "n": "Юсуф Кадыр-хан", "ne": "Yusuf Qadir Khan", "t": "хан", "te": "Khan", "s": "Караханидское государство", "se": "Kara-Khanid Khanate", "c": 1},
+{"y0": 1124, "y1": 1143, "n": "Елюй Даши", "ne": "Yelü Dashi", "t": "ван (с 1124), гурхан (с 1132); столица — Баласагун", "te": "Wang (from 1124), Gurkhan (from 1132); capital Balasagun", "s": "Каракитайское ханство", "se": "Qara Khitai", "c": 1},
 {"y0": 1226, "y1": 1242, "n": "Чагатай", "ne": "Chagatai Khan", "t": "хан", "te": "Khan", "s": "Чагатайский улус", "se": "Chagatai Khanate"},
 {"y0": 1347, "y1": 1363, "n": "Туглук-Тимур", "ne": "Tughlugh Timur", "t": "хан", "te": "Khan", "s": "Моголистан", "se": "Moghulistan"},
 {"y0": 1842, "y1": 1854, "n": "Ормон-хан", "ne": "Ormon Khan", "t": "хан северных кыргызов", "te": "Khan of the northern Kyrgyz", "s": "Сарыбагыши", "se": "Sarybagysh tribe", "c": 1},
 {"y0": 1845, "y1": 1875, "n": "Худояр-хан", "ne": "Khudayar Khan", "t": "хан (с перерывами)", "te": "Khan (with interruptions)", "s": "Кокандское ханство", "se": "Khanate of Kokand"},
 {"y0": 1862, "y1": 1876, "n": "Курманджан-датка", "ne": "Kurmanjan Datka", "t": "датха, правительница Алая", "te": "Datka, ruler of Alay", "s": "Алайские кыргызы (Кокандское ханство)", "se": "Alay Kyrgyz (Khanate of Kokand)", "c": 1},
+{"y0": 1937, "y1": 1937, "n": "Максим Аммосов", "ne": "Maksim Ammosov", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
+{"y0": 1938, "y1": 1945, "n": "Алексей Вагов", "ne": "Aleksei Vagov", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
+{"y0": 1945, "y1": 1950, "n": "Николай Боголюбов", "ne": "Nikolai Bogolyubov", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
 {"y0": 1950, "y1": 1961, "n": "Исхак Раззаков", "ne": "Iskhak Razzakov", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
 {"y0": 1961, "y1": 1985, "n": "Турдакун Усубалиев", "ne": "Turdakun Usubaliyev", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
 {"y0": 1985, "y1": 1990, "n": "Абсамат Масалиев", "ne": "Absamat Masaliyev", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
@@ -4249,8 +4319,8 @@
 {"y0": 2010, "y1": 2011, "n": "Роза Отунбаева", "ne": "Roza Otunbayeva", "t": "президент переходного периода", "te": "Interim President", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
 {"y0": 2011, "y1": 2017, "n": "Алмазбек Атамбаев", "ne": "Almazbek Atambayev", "t": "президент", "te": "President", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
 {"y0": 2017, "y1": 2020, "n": "Сооронбай Жээнбеков", "ne": "Sooronbay Jeenbekov", "t": "президент", "te": "President", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
-{"y0": 2020, "y1": 2021, "n": "Талант Мамытов", "ne": "Talant Mamytov", "t": "и. о. президента", "te": "Acting President", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
-{"y0": 2021, "y1": null, "n": "Садыр Жапаров", "ne": "Sadyr Japarov", "t": "президент (и. о. в октябре–ноябре 2020)", "te": "President (acting October–November 2020)", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"}
+{"y0": 2020, "y1": 2021, "n": "Талант Мамытов", "ne": "Talant Mamytov", "t": "и. о. президента (14 ноября 2020 — 28 января 2021)", "te": "Acting President (14 November 2020 – 28 January 2021)", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
+{"y0": 2021, "y1": null, "n": "Садыр Жапаров", "ne": "Sadyr Japarov", "t": "президент (и. о. 15 октября — 14 ноября 2020)", "te": "President (acting 15 October – 14 November 2020)", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"}
 ],
 "laos":[
 {"y0": 1353, "y1": 1373, "n": "Фа Нгум", "ne": "Fa Ngum", "t": "король, основатель Лан Санга", "te": "King, founder of Lan Xang", "s": "Лан Санг", "se": "Lan Xang"},
@@ -4326,7 +4396,8 @@
 {"y0": 2019, "y1": 2023, "n": "Эгилс Левитс", "ne": "Egils Levits", "t": "президент", "te": "President", "s": "Латвийская Республика", "se": "Republic of Latvia"},
 {"y0": 2019, "y1": 2023, "n": "Кришьянис Кариньш", "ne": "Krišjānis Kariņš", "t": "премьер-министр", "te": "Prime Minister", "s": "Латвийская Республика", "se": "Republic of Latvia"},
 {"y0": 2023, "y1": null, "n": "Эдгарс Ринкевичс", "ne": "Edgars Rinkēvičs", "t": "президент", "te": "President", "s": "Латвийская Республика", "se": "Republic of Latvia"},
-{"y0": 2023, "y1": null, "n": "Эвика Силиня", "ne": "Evika Siliņa", "t": "премьер-министр", "te": "Prime Minister", "s": "Латвийская Республика", "se": "Republic of Latvia"}
+{"y0": 2023, "y1": 2026, "n": "Эвика Силиня", "ne": "Evika Siliņa", "t": "премьер-министр", "te": "Prime Minister", "s": "Латвийская Республика", "se": "Republic of Latvia"},
+{"y0": 2026, "y1": null, "n": "Андрис Кулбергс", "ne": "Andris Kulbergs", "t": "премьер-министр", "te": "Prime Minister", "s": "Латвийская Республика", "se": "Republic of Latvia"}
 ],
 "lebanon":[
 {"y0": -1000, "y1": -990, "c": 1, "n": "Ахирам", "ne": "Ahiram", "t": "царь Библа", "te": "King of Byblos", "s": "Библ (Финикия)", "se": "Byblos (Phoenicia)"},
@@ -4358,6 +4429,7 @@
 {"y0": 1964, "y1": 1970, "n": "Шарль Хелу", "ne": "Charles Helou", "t": "президент", "te": "President", "s": "Ливанская Республика", "se": "Lebanese Republic"},
 {"y0": 1970, "y1": 1976, "n": "Сулейман Франжье", "ne": "Suleiman Frangieh", "t": "президент", "te": "President", "s": "Ливанская Республика", "se": "Lebanese Republic"},
 {"y0": 1976, "y1": 1982, "n": "Ильяс Саркис", "ne": "Elias Sarkis", "t": "президент", "te": "President", "s": "Ливанская Республика", "se": "Lebanese Republic"},
+{"y0": 1982, "y1": 1982, "n": "Башир Жмайель", "ne": "Bachir Gemayel", "t": "избранный президент (убит до вступления в должность)", "te": "President-elect (assassinated before taking office)", "s": "Ливанская Республика", "se": "Lebanese Republic"},
 {"y0": 1982, "y1": 1988, "n": "Амин Жмайель", "ne": "Amine Gemayel", "t": "президент", "te": "President", "s": "Ливанская Республика", "se": "Lebanese Republic"},
 {"y0": 1988, "y1": 1990, "n": "Мишель Аун", "ne": "Michel Aoun", "t": "глава военного правительства (оспариваемый)", "te": "Head of military government (disputed)", "s": "Ливанская Республика", "se": "Lebanese Republic"},
 {"y0": 1988, "y1": 1989, "n": "Салим аль-Хосс", "ne": "Selim al-Hoss", "t": "премьер-министр, и. о. главы государства (оспариваемый)", "te": "Prime Minister, acting head of state (disputed)", "s": "Ливанская Республика", "se": "Lebanese Republic"},
@@ -4464,7 +4536,8 @@
 {"y0": 2015, "y1": null, "n": "Халифа Хафтар", "ne": "Khalifa Haftar", "t": "главнокомандующий ЛНА", "te": "Commander of the LNA", "s": "Ливийская национальная армия (восток)", "se": "Libyan National Army (east)"},
 {"y0": 2016, "y1": 2021, "n": "Фаиз Сарадж", "ne": "Fayez al-Sarraj", "t": "председатель Президентского совета, премьер-министр", "te": "Chairman of the Presidential Council, Prime Minister", "s": "Правительство национального согласия (Триполи)", "se": "Government of National Accord (Tripoli)"},
 {"y0": 2021, "y1": null, "n": "Мохаммед аль-Манфи", "ne": "Mohamed al-Menfi", "t": "председатель Президентского совета", "te": "Chairman of the Presidential Council", "s": "Ливия (Триполи)", "se": "Libya (Tripoli)"},
-{"y0": 2021, "y1": null, "n": "Абдель Хамид Дбейба", "ne": "Abdul Hamid Dbeibeh", "t": "премьер-министр", "te": "Prime Minister", "s": "Правительство национального единства (Триполи)", "se": "Government of National Unity (Tripoli)"}
+{"y0": 2021, "y1": null, "n": "Абдель Хамид Дбейба", "ne": "Abdul Hamid Dbeibeh", "t": "премьер-министр", "te": "Prime Minister", "s": "Правительство национального единства (Триполи)", "se": "Government of National Unity (Tripoli)"},
+{"y0": 2023, "y1": null, "n": "Усама Хаммад", "ne": "Osama Hammad", "t": "премьер-министр (назначен Палатой представителей, не признан ООН)", "te": "Prime Minister (appointed by the House of Representatives, not recognized by the UN)", "s": "Правительство национальной стабильности (восток)", "se": "Government of National Stability (east)"}
 ],
 "lithuania":[
 {"y0": 1236, "y1": 1263, "n": "Миндовг (Миндаугас)", "ne": "Mindaugas", "t": "великий князь, с 1253 — король", "te": "Grand Duke, King from 1253", "s": "Великое княжество Литовское", "se": "Grand Duchy of Lithuania", "c": 1},
@@ -4486,10 +4559,12 @@
 {"y0": 1492, "y1": 1506, "n": "Александр Ягеллончик", "ne": "Alexander Jagiellon", "t": "великий князь, с 1501 — король Польши", "te": "Grand Duke, King of Poland from 1501", "s": "Великое княжество Литовское (Ягеллоны)", "se": "Grand Duchy of Lithuania (Jagiellons)"},
 {"y0": 1506, "y1": 1548, "n": "Сигизмунд I Старый", "ne": "Sigismund I the Old", "t": "великий князь, король Польши", "te": "Grand Duke, King of Poland", "s": "Великое княжество Литовское (Ягеллоны)", "se": "Grand Duchy of Lithuania (Jagiellons)"},
 {"y0": 1548, "y1": 1572, "n": "Сигизмунд II Август", "ne": "Sigismund II Augustus", "t": "великий князь, король Польши", "te": "Grand Duke, King of Poland", "s": "Великое княжество Литовское / Речь Посполитая (с 1569)", "se": "Grand Duchy of Lithuania / Polish–Lithuanian Commonwealth (from 1569)"},
+{"y0": 1573, "y1": 1574, "n": "Генрих Валуа", "ne": "Henry of Valois", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая", "se": "Polish–Lithuanian Commonwealth"},
 {"y0": 1576, "y1": 1586, "n": "Стефан Баторий", "ne": "Stephen Báthory", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая", "se": "Polish–Lithuanian Commonwealth"},
 {"y0": 1587, "y1": 1632, "n": "Сигизмунд III Ваза", "ne": "Sigismund III Vasa", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая (Вазы)", "se": "Polish–Lithuanian Commonwealth (Vasa)"},
 {"y0": 1632, "y1": 1648, "n": "Владислав IV Ваза", "ne": "Władysław IV Vasa", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая (Вазы)", "se": "Polish–Lithuanian Commonwealth (Vasa)"},
 {"y0": 1648, "y1": 1668, "n": "Ян II Казимир Ваза", "ne": "John II Casimir Vasa", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая (Вазы)", "se": "Polish–Lithuanian Commonwealth (Vasa)"},
+{"y0": 1669, "y1": 1673, "n": "Михаил Корибут Вишневецкий", "ne": "Michał Korybut Wiśniowiecki", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая", "se": "Polish–Lithuanian Commonwealth"},
 {"y0": 1674, "y1": 1696, "n": "Ян III Собеский", "ne": "John III Sobieski", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая", "se": "Polish–Lithuanian Commonwealth"},
 {"y0": 1697, "y1": 1733, "n": "Август II Сильный", "ne": "Augustus II the Strong", "t": "король, великий князь (с перерывом 1706–1709)", "te": "King, Grand Duke (with a break 1706–1709)", "s": "Речь Посполитая (Веттины)", "se": "Polish–Lithuanian Commonwealth (Wettins)"},
 {"y0": 1733, "y1": 1763, "n": "Август III", "ne": "Augustus III", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая (Веттины)", "se": "Polish–Lithuanian Commonwealth (Wettins)"},
@@ -4525,7 +4600,8 @@
 {"y0": 2019, "y1": null, "n": "Гитанас Науседа", "ne": "Gitanas Nausėda", "t": "президент", "te": "President", "s": "Литовская Республика", "se": "Republic of Lithuania"},
 {"y0": 2020, "y1": 2024, "n": "Ингрида Шимоните", "ne": "Ingrida Šimonytė", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"},
 {"y0": 2024, "y1": 2025, "n": "Гинтаутас Палуцкас", "ne": "Gintautas Paluckas", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"},
-{"y0": 2025, "y1": null, "n": "Инга Ругинене", "ne": "Inga Ruginienė", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"}
+{"y0": 2025, "y1": 2026, "n": "Инга Ругинене", "ne": "Inga Ruginienė", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"},
+{"y0": 2026, "y1": null, "n": "Миндаугас Синкявичюс", "ne": "Mindaugas Sinkevičius", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"}
 ],
 "luxembourg":[
 {"y0": 963, "y1": 998, "n": "Зигфрид", "ne": "Siegfried", "t": "граф, основатель Люксембурга", "te": "Count, founder of Luxembourg", "s": "Графство Люксембург", "se": "County of Luxembourg"},
@@ -4748,7 +4824,7 @@
 {"y0": 2012, "y1": 2013, "n": "Дионкунда Траоре", "ne": "Dioncounda Traoré", "t": "временный президент", "te": "Interim President", "s": "Республика Мали", "se": "Republic of Mali"},
 {"y0": 2013, "y1": 2020, "n": "Ибрагим Бубакар Кейта", "ne": "Ibrahim Boubacar Keïta", "t": "президент", "te": "President", "s": "Республика Мали", "se": "Republic of Mali"},
 {"y0": 2020, "y1": 2021, "n": "Ба Ндау", "ne": "Bah Ndaw", "t": "переходный президент", "te": "Transitional President", "s": "Республика Мали", "se": "Republic of Mali"},
-{"y0": 2021, "y1": null, "n": "Ассими Гоита", "ne": "Assimi Goïta", "t": "переходный президент (глава хунты с августа 2020)", "te": "Transitional President (junta leader since August 2020)", "s": "Республика Мали", "se": "Republic of Mali"}
+{"y0": 2021, "y1": null, "n": "Ассими Гоита", "ne": "Assimi Goïta", "t": "глава государства: переходный президент, глава хунты с августа 2020; в 2025 г. получил пятилетний мандат, возобновляемый без выборов", "te": "Head of state: Transitional President, junta leader since August 2020; in 2025 granted a five-year mandate renewable without elections", "s": "Республика Мали", "se": "Republic of Mali"}
 ],
 "martinique":[
   {"y0": 1635, "y1": 1636, "n": "Пьер Белен д'Эснамбюк", "ne": "Pierre Belain d'Esnambuc", "t": "основатель колонии", "te": "Founder of the colony", "s": "Французская колония Мартиника", "se": "French colony of Martinique"},
@@ -4897,7 +4973,7 @@
 {"y0":1950,"y1":1952,"n":"Леонид Брежнев","ne":"Leonid Brezhnev","t":"первый секретарь ЦК КП Молдавии","te":"First Secretary of the Communist Party of Moldavia","s":"Молдавская ССР (СССР)","se":"Moldavian SSR (USSR)"},
 {"y0":1961,"y1":1980,"n":"Иван Бодюл","ne":"Ivan Bodiul","t":"первый секретарь ЦК КП Молдавии","te":"First Secretary of the Communist Party of Moldavia","s":"Молдавская ССР (СССР)","se":"Moldavian SSR (USSR)"},
 {"y0":1990,"y1":1997,"n":"Мирча Снегур","ne":"Mircea Snegur","t":"председатель Верховного Совета, с 1990 — президент","te":"Chairman of the Supreme Soviet, President from 1990","s":"Республика Молдова","se":"Republic of Moldova"},
-{"y0":1990,"y1":2011,"n":"Игорь Смирнов","ne":"Igor Smirnov","t":"президент","te":"President","s":"Приднестровье (непризнанное)","se":"Transnistria (unrecognized)"},
+{"y0":1991,"y1":2011,"n":"Игорь Смирнов","ne":"Igor Smirnov","t":"президент (в 1990–1991 — глава Верховного совета ПМР)","te":"President (head of the PMR Supreme Soviet 1990–1991)","s":"Приднестровье (непризнанное)","se":"Transnistria (unrecognized)"},
 {"y0":1997,"y1":2001,"n":"Пётр Лучинский","ne":"Petru Lucinschi","t":"президент","te":"President","s":"Республика Молдова","se":"Republic of Moldova"},
 {"y0":2001,"y1":2009,"n":"Владимир Воронин","ne":"Vladimir Voronin","t":"президент","te":"President","s":"Республика Молдова","se":"Republic of Moldova"},
 {"y0":2009,"y1":2010,"n":"Михай Гимпу","ne":"Mihai Ghimpu","t":"и. о. президента","te":"Acting President","s":"Республика Молдова","se":"Republic of Moldova"},
@@ -4933,6 +5009,12 @@
 {"y0": 1260, "y1": 1264, "n": "Ариг-Буга", "ne": "Ariq Böke", "t": "великий хан (в Каракоруме, соперник Хубилая)", "te": "Great Khan (in Karakorum, rival of Kublai)", "s": "Монгольская империя", "se": "Mongol Empire"},
 {"y0": 1260, "y1": 1294, "n": "Хубилай", "ne": "Kublai Khan", "t": "великий хан, император Юань", "te": "Great Khan, Yuan Emperor", "s": "Монгольская империя / Юань", "se": "Mongol Empire / Yuan dynasty"},
 {"y0": 1294, "y1": 1307, "n": "Тэмур-хан", "ne": "Temür Khan", "t": "великий хан, император Юань", "te": "Great Khan, Yuan Emperor", "s": "Юань", "se": "Yuan dynasty"},
+{"y0": 1307, "y1": 1311, "n": "Хайсан (Кулюг-хан)", "ne": "Külüg Khan (Khayishan)", "t": "великий хан, император Юань", "te": "Great Khan, Yuan Emperor", "s": "Юань", "se": "Yuan dynasty"},
+{"y0": 1311, "y1": 1320, "n": "Аюрбарибада (Буянту-хан)", "ne": "Buyantu Khan (Ayurbarwada)", "t": "великий хан, император Юань", "te": "Great Khan, Yuan Emperor", "s": "Юань", "se": "Yuan dynasty"},
+{"y0": 1320, "y1": 1323, "n": "Шидэбала (Гэгэн-хан)", "ne": "Gegeen Khan (Shidebala)", "t": "великий хан, император Юань", "te": "Great Khan, Yuan Emperor", "s": "Юань", "se": "Yuan dynasty"},
+{"y0": 1323, "y1": 1328, "n": "Есун-Тэмур", "ne": "Yesün Temür", "t": "великий хан, император Юань", "te": "Great Khan, Yuan Emperor", "s": "Юань", "se": "Yuan dynasty"},
+{"y0": 1328, "y1": 1332, "n": "Туг-Тэмур (Джаягату-хан)", "ne": "Jayaatu Khan (Tugh Temür)", "t": "великий хан, император Юань", "te": "Great Khan, Yuan Emperor", "s": "Юань", "se": "Yuan dynasty"},
+{"y0": 1332, "y1": 1332, "n": "Ринчинбал", "ne": "Rinchinbal Khan", "t": "великий хан, император Юань", "te": "Great Khan, Yuan Emperor", "s": "Юань", "se": "Yuan dynasty"},
 {"y0": 1333, "y1": 1370, "n": "Тогон-Тэмур", "ne": "Toghon Temür", "t": "великий хан, император Юань", "te": "Great Khan, Yuan Emperor", "s": "Юань / Северная Юань (с 1368)", "se": "Yuan / Northern Yuan (from 1368)"},
 {"y0": 1370, "y1": 1378, "n": "Аюшридара (Билигту-хан)", "ne": "Biligtü Khan Ayushiridara", "t": "хан", "te": "Khan", "s": "Северная Юань", "se": "Northern Yuan"},
 {"y0": 1453, "y1": 1454, "n": "Эсэн-тайши", "ne": "Esen Taishi", "t": "хан", "te": "Khan", "s": "Ойраты / Северная Юань", "se": "Oirats / Northern Yuan"},
@@ -4942,6 +5024,7 @@
 {"y0": 1639, "y1": 1723, "n": "Дзанабадзар", "ne": "Zanabazar", "t": "Богдо-гэгэн I, духовный глава Халхи", "te": "1st Jebtsundamba Khutuktu, spiritual head of Khalkha", "s": "Халха (с 1691 — под властью Цин)", "se": "Khalkha (under Qing from 1691)"},
 {"y0": 1911, "y1": 1924, "n": "Богдо-хан (Богдо-гэгэн VIII)", "ne": "Bogd Khan (8th Jebtsundamba Khutuktu)", "t": "хаган", "te": "Khagan", "s": "Богдо-ханская Монголия", "se": "Bogd Khanate of Mongolia"},
 {"y0": 1921, "y1": 1922, "n": "Догсомын Бодоо", "ne": "Dogsomyn Bodoo", "t": "премьер-министр", "te": "Prime Minister", "s": "Богдо-ханская Монголия (народное правительство)", "se": "Bogd Khanate (People's Government)"},
+{"y0": 1921, "y1": 1923, "n": "Дамдины Сухэ-Батор", "ne": "Damdin Sükhbaatar", "t": "главнокомандующий и военный министр народного правительства", "te": "Commander-in-chief and Minister of War of the People's Government", "s": "Богдо-ханская Монголия (народное правительство)", "se": "Bogd Khanate (People's Government)"},
 {"y0": 1924, "y1": 1927, "n": "Пэлжидийн Гэндэн", "ne": "Peljidiin Genden", "t": "председатель Президиума Малого хурала", "te": "Chairman of the Presidium of the State Little Khural", "s": "Монгольская Народная Республика", "se": "Mongolian People's Republic"},
 {"y0": 1932, "y1": 1936, "n": "Пэлжидийн Гэндэн", "ne": "Peljidiin Genden", "t": "премьер-министр", "te": "Prime Minister", "s": "Монгольская Народная Республика", "se": "Mongolian People's Republic"},
 {"y0": 1936, "y1": 1939, "n": "Анандын Амар", "ne": "Anandyn Amar", "t": "премьер-министр", "te": "Prime Minister", "s": "Монгольская Народная Республика", "se": "Mongolian People's Republic"},
@@ -4952,11 +5035,29 @@
 {"y0": 1974, "y1": 1984, "n": "Юмжагийн Цэдэнбал", "ne": "Yumjaagiin Tsedenbal", "t": "председатель Президиума Великого хурала, генсек МНРП", "te": "Chairman of the Presidium, General Secretary of the MPRP", "s": "Монгольская Народная Республика", "se": "Mongolian People's Republic"},
 {"y0": 1984, "y1": 1990, "n": "Жамбын Батмунх", "ne": "Jambyn Batmönkh", "t": "председатель Президиума Великого хурала, генсек МНРП", "te": "Chairman of the Presidium, General Secretary of the MPRP", "s": "Монгольская Народная Республика", "se": "Mongolian People's Republic"},
 {"y0": 1990, "y1": 1997, "n": "Пунсалмаагийн Очирбат", "ne": "Punsalmaagiin Ochirbat", "t": "председатель Президиума, с 1990 — президент", "te": "Chairman of the Presidium, President from 1990", "s": "Монголия", "se": "Mongolia"},
+{"y0": 1990, "y1": 1992, "n": "Дашийн Бямбасурэн", "ne": "Dashiin Byambasüren", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 1992, "y1": 1996, "n": "Пунцагийн Жасрай", "ne": "Puntsagiin Jasrai", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 1996, "y1": 1998, "n": "Мэндсайханы Энхсайхан", "ne": "Mendsaikhany Enkhsaikhan", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
 {"y0": 1997, "y1": 2005, "n": "Нацагийн Багабанди", "ne": "Natsagiin Bagabandi", "t": "президент", "te": "President", "s": "Монголия", "se": "Mongolia"},
+{"y0": 1998, "y1": 1998, "n": "Цахиагийн Элбэгдорж", "ne": "Tsakhiagiin Elbegdorj", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 1998, "y1": 1999, "n": "Жанлавын Наранцацралт", "ne": "Janlavyn Narantsatsralt", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 1999, "y1": 2000, "n": "Ринчиннямын Амаржаргал", "ne": "Rinchinnyamyn Amarjargal", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2000, "y1": 2004, "n": "Намбарын Энхбаяр", "ne": "Nambaryn Enkhbayar", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2004, "y1": 2006, "n": "Цахиагийн Элбэгдорж", "ne": "Tsakhiagiin Elbegdorj", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
 {"y0": 2005, "y1": 2009, "n": "Намбарын Энхбаяр", "ne": "Nambaryn Enkhbayar", "t": "президент", "te": "President", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2006, "y1": 2007, "n": "Миеэгомбын Энхболд", "ne": "Miyeegombyn Enkhbold", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2007, "y1": 2009, "n": "Санжийн Баяр", "ne": "Sanjaagiin Bayar", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
 {"y0": 2009, "y1": 2017, "n": "Цахиагийн Элбэгдорж", "ne": "Tsakhiagiin Elbegdorj", "t": "президент", "te": "President", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2009, "y1": 2012, "n": "Сухбаатарын Батболд", "ne": "Sükhbaataryn Batbold", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2012, "y1": 2014, "n": "Норовын Алтанхуяг", "ne": "Norovyn Altankhuyag", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2014, "y1": 2016, "n": "Чимэдийн Сайханбилэг", "ne": "Chimediin Saikhanbileg", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2016, "y1": 2017, "n": "Жаргалтулгын Эрдэнэбат", "ne": "Jargaltulgyn Erdenebat", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
 {"y0": 2017, "y1": 2021, "n": "Халтмаагийн Баттулга", "ne": "Khaltmaagiin Battulga", "t": "президент", "te": "President", "s": "Монголия", "se": "Mongolia"},
-{"y0": 2021, "y1": null, "n": "Ухнаагийн Хурэлсух", "ne": "Ukhnaagiin Khürelsükh", "t": "президент", "te": "President", "s": "Монголия", "se": "Mongolia"}
+{"y0": 2017, "y1": 2021, "n": "Ухнаагийн Хурэлсух", "ne": "Ukhnaagiin Khürelsükh", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2021, "y1": null, "n": "Ухнаагийн Хурэлсух", "ne": "Ukhnaagiin Khürelsükh", "t": "президент", "te": "President", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2021, "y1": 2025, "n": "Лувсаннамсрайн Оюун-Эрдэнэ", "ne": "Luvsannamsrain Oyun-Erdene", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2025, "y1": 2026, "n": "Гомбожавын Занданшатар", "ne": "Gombojavyn Zandanshatar", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"},
+{"y0": 2026, "y1": null, "n": "Ням-Осорын Учрал", "ne": "Nyam-Osoryn Uchral", "t": "премьер-министр", "te": "Prime Minister", "s": "Монголия", "se": "Mongolia"}
 ],
 "montenegro":[
 {"y0":1000,"y1":1016,"c":1,"n":"Иоанн Владимир","ne":"Jovan Vladimir","t":"князь","te":"Prince","s":"Дукля","se":"Duklja"},
@@ -4987,10 +5088,16 @@
 {"y0":1998,"y1":2002,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"президент","te":"President","s":"Черногория (в составе СРЮ)","se":"Montenegro (within FRY)"},
 {"y0":2003,"y1":2018,"n":"Филип Вуянович","ne":"Filip Vujanović","t":"президент","te":"President","s":"Черногория (до 2006 — в союзе с Сербией)","se":"Montenegro (in union with Serbia until 2006)"},
 {"y0":2003,"y1":2006,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"премьер-министр","te":"Prime Minister","s":"Черногория (в союзе с Сербией; независимость с 2006)","se":"Montenegro (in union with Serbia; independent from 2006)"},
+{"y0":2006,"y1":2008,"n":"Желько Штуранович","ne":"Željko Šturanović","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
 {"y0":2008,"y1":2010,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
+{"y0":2010,"y1":2012,"n":"Игорь Лукшич","ne":"Igor Lukšić","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
 {"y0":2012,"y1":2016,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
+{"y0":2016,"y1":2020,"n":"Душко Маркович","ne":"Duško Marković","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
 {"y0":2018,"y1":2023,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"президент","te":"President","s":"Черногория","se":"Montenegro"},
-{"y0":2023,"y1":null,"n":"Яков Милатович","ne":"Jakov Milatović","t":"президент","te":"President","s":"Черногория","se":"Montenegro"}
+{"y0":2020,"y1":2022,"n":"Здравко Кривокапич","ne":"Zdravko Krivokapić","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
+{"y0":2022,"y1":2023,"n":"Дритан Абазович","ne":"Dritan Abazović","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
+{"y0":2023,"y1":null,"n":"Яков Милатович","ne":"Jakov Milatović","t":"президент","te":"President","s":"Черногория","se":"Montenegro"},
+{"y0":2023,"y1":null,"n":"Милойко Спаич","ne":"Milojko Spajić","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"}
 ],
 "morocco":[
 {"y0": -110, "y1": -80, "n": "Бокх I", "ne": "Bocchus I", "t": "царь", "te": "King", "s": "Мавретания", "se": "Mauretania", "c": 1},
@@ -5152,7 +5259,8 @@
 {"y0": 2022, "y1": 2024, "n": "Пушпа Камал Дахал (третий раз)", "ne": "Pushpa Kamal Dahal (3rd time)", "t": "премьер-министр", "te": "Prime Minister", "s": "Федеративная Демократическая Республика Непал", "se": "Federal Democratic Republic of Nepal"},
 {"y0": 2023, "y1": null, "n": "Рам Чандра Паудел", "ne": "Ram Chandra Poudel", "t": "президент", "te": "President", "s": "Федеративная Демократическая Республика Непал", "se": "Federal Democratic Republic of Nepal"},
 {"y0": 2024, "y1": 2025, "n": "Кхадга Прасад Шарма Оли (третий раз)", "ne": "K. P. Sharma Oli (3rd time)", "t": "премьер-министр", "te": "Prime Minister", "s": "Федеративная Демократическая Республика Непал", "se": "Federal Democratic Republic of Nepal"},
-{"y0": 2025, "y1": null, "n": "Сушила Карки", "ne": "Sushila Karki", "t": "премьер-министр (временный)", "te": "Interim Prime Minister", "s": "Федеративная Демократическая Республика Непал", "se": "Federal Democratic Republic of Nepal"}
+{"y0": 2025, "y1": 2026, "n": "Сушила Карки", "ne": "Sushila Karki", "t": "премьер-министр (временный)", "te": "Interim Prime Minister", "s": "Федеративная Демократическая Республика Непал", "se": "Federal Democratic Republic of Nepal"},
+{"y0": 2026, "y1": null, "n": "Балендра (Бален) Шах", "ne": "Balendra (Balen) Shah", "t": "премьер-министр", "te": "Prime Minister", "s": "Федеративная Демократическая Республика Непал", "se": "Federal Democratic Republic of Nepal"}
 ],
 "netherlands-antilles":[
   {"y0": 1634, "y1": 1638, "n": "Йоханнес ван Валбек", "ne": "Johannes van Walbeeck", "t": "первый директор Кюрасао", "te": "First Director of Curaçao", "s": "Голландская Вест-Индская компания", "se": "Dutch West India Company"},
@@ -5215,7 +5323,8 @@
 {"y0": 2002, "y1": 2010, "n": "Ян Петер Балкененде", "ne": "Jan Peter Balkenende", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"},
 {"y0": 2010, "y1": 2024, "n": "Марк Рютте", "ne": "Mark Rutte", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"},
 {"y0": 2013, "y1": null, "n": "Виллем-Александр", "ne": "Willem-Alexander", "t": "король", "te": "King", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"},
-{"y0": 2024, "y1": null, "n": "Дик Схоф", "ne": "Dick Schoof", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"}
+{"y0": 2024, "y1": 2026, "n": "Дик Схоф", "ne": "Dick Schoof", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"},
+{"y0": 2026, "y1": null, "n": "Роб Йеттен", "ne": "Rob Jetten", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"}
 ],
 "new-zealand":[
 {"y0": 1840, "y1": 1842, "n": "Уильям Хобсон", "ne": "William Hobson", "t": "первый губернатор; Договор Вайтанги", "te": "First Governor; Treaty of Waitangi", "s": "Колония Новая Зеландия", "se": "Colony of New Zealand"},
@@ -5774,7 +5883,9 @@
 {"y0": 2020, "y1": 2021, "n": "Франсиско Сагасти", "ne": "Francisco Sagasti", "t": "временный президент", "te": "Interim President", "s": "Республика Перу", "se": "Republic of Peru"},
 {"y0": 2021, "y1": 2022, "n": "Педро Кастильо", "ne": "Pedro Castillo", "t": "президент", "te": "President", "s": "Республика Перу", "se": "Republic of Peru"},
 {"y0": 2022, "y1": 2025, "n": "Дина Болуарте", "ne": "Dina Boluarte", "t": "президент", "te": "President", "s": "Республика Перу", "se": "Republic of Peru"},
-{"y0": 2025, "y1": null, "n": "Хосе Хери", "ne": "José Jerí", "t": "временный президент", "te": "Interim President", "s": "Республика Перу", "se": "Republic of Peru"}
+{"y0": 2025, "y1": 2026, "n": "Хосе Хери", "ne": "José Jerí", "t": "временный президент (отстранён Конгрессом в феврале 2026)", "te": "Interim President (removed by Congress in February 2026)", "s": "Республика Перу", "se": "Republic of Peru"},
+{"y0": 2026, "y1": 2026, "n": "Хосе Мария Бальказар", "ne": "José María Balcázar", "t": "временный президент", "te": "Interim President", "s": "Республика Перу", "se": "Republic of Peru"},
+{"y0": 2026, "y1": null, "n": "Кейко Фухимори", "ne": "Keiko Fujimori", "t": "президент (с 28 июля 2026)", "te": "President (from 28 July 2026)", "s": "Республика Перу", "se": "Republic of Peru"}
 ],
 "philippines":[
 {"y0": 1450, "y1": 1480, "c": 1, "n": "Шариф уль-Хашим", "ne": "Sharif ul-Hashim", "t": "султан, основатель султаната Сулу", "te": "Sultan, founder of the Sulu Sultanate", "s": "Султанат Сулу", "se": "Sultanate of Sulu"},
@@ -5855,6 +5966,8 @@
 {"y0": 1926, "y1": 1939, "n": "Игнаций Мосцицкий", "ne": "Ignacy Mościcki", "t": "президент", "te": "President", "s": "Вторая Речь Посполитая", "se": "Second Polish Republic"},
 {"y0": 1939, "y1": 1947, "n": "Владислав Рачкевич", "ne": "Władysław Raczkiewicz", "t": "президент в эмиграции", "te": "President in exile", "s": "Польское правительство в изгнании", "se": "Polish government-in-exile"},
 {"y0": 1944, "y1": 1956, "n": "Болеслав Берут", "ne": "Bolesław Bierut", "t": "председатель КРН, президент, первый секретарь ЦК ПОРП", "te": "Chairman of KRN, President, First Secretary of PZPR", "s": "Польская Народная Республика", "se": "Polish People's Republic"},
+{"y0": 1947, "y1": 1952, "n": "Юзеф Циранкевич", "ne": "Józef Cyrankiewicz", "t": "председатель Совета министров", "te": "Chairman of the Council of Ministers", "s": "Польская Народная Республика", "se": "Polish People's Republic"},
+{"y0": 1954, "y1": 1970, "n": "Юзеф Циранкевич", "ne": "Józef Cyrankiewicz", "t": "председатель Совета министров (с 1970 — председатель Госсовета до 1972)", "te": "Chairman of the Council of Ministers (Chairman of the Council of State 1970–1972)", "s": "Польская Народная Республика", "se": "Polish People's Republic"},
 {"y0": 1956, "y1": 1956, "n": "Эдвард Охаб", "ne": "Edward Ochab", "t": "первый секретарь ЦК ПОРП", "te": "First Secretary of PZPR", "s": "Польская Народная Республика", "se": "Polish People's Republic"},
 {"y0": 1956, "y1": 1970, "n": "Владислав Гомулка", "ne": "Władysław Gomułka", "t": "первый секретарь ЦК ПОРП", "te": "First Secretary of PZPR", "s": "Польская Народная Республика", "se": "Polish People's Republic"},
 {"y0": 1970, "y1": 1980, "n": "Эдвард Герек", "ne": "Edward Gierek", "t": "первый секретарь ЦК ПОРП", "te": "First Secretary of PZPR", "s": "Польская Народная Республика", "se": "Polish People's Republic"},
@@ -5958,8 +6071,9 @@
 {"y0": 2006, "y1": 2016, "n": "Анибал Каваку Силва", "ne": "Aníbal Cavaco Silva", "t": "президент", "te": "President", "s": "Португальская республика", "se": "Portuguese Republic"},
 {"y0": 2011, "y1": 2015, "n": "Педру Пасуш Коэлью", "ne": "Pedro Passos Coelho", "t": "премьер-министр", "te": "Prime Minister", "s": "Португальская республика", "se": "Portuguese Republic"},
 {"y0": 2015, "y1": 2024, "n": "Антониу Кошта", "ne": "António Costa", "t": "премьер-министр", "te": "Prime Minister", "s": "Португальская республика", "se": "Portuguese Republic"},
-{"y0": 2016, "y1": null, "n": "Марселу Ребелу де Соуза", "ne": "Marcelo Rebelo de Sousa", "t": "президент", "te": "President", "s": "Португальская республика", "se": "Portuguese Republic"},
-{"y0": 2024, "y1": null, "n": "Луиш Монтенегру", "ne": "Luís Montenegro", "t": "премьер-министр", "te": "Prime Minister", "s": "Португальская республика", "se": "Portuguese Republic"}
+{"y0": 2016, "y1": 2026, "n": "Марселу Ребелу де Соуза", "ne": "Marcelo Rebelo de Sousa", "t": "президент", "te": "President", "s": "Португальская республика", "se": "Portuguese Republic"},
+{"y0": 2024, "y1": null, "n": "Луиш Монтенегру", "ne": "Luís Montenegro", "t": "премьер-министр", "te": "Prime Minister", "s": "Португальская республика", "se": "Portuguese Republic"},
+{"y0": 2026, "y1": null, "n": "Антониу Жозе Сегуру", "ne": "António José Seguro", "t": "президент", "te": "President", "s": "Португальская республика", "se": "Portuguese Republic"}
 ],
 "puerto-rico":[
   {"y0": 1509, "y1": 1511, "n": "Хуан Понсе де Леон", "ne": "Juan Ponce de León", "t": "первый губернатор", "te": "First Governor", "s": "Испанская империя", "se": "Spanish Empire"},
@@ -6047,12 +6161,33 @@
 {"y0":1965,"y1":1967,"n":"Киву Стойка","ne":"Chivu Stoica","t":"председатель Госсовета","te":"President of the State Council","s":"Социалистическая Республика Румыния","se":"Socialist Republic of Romania"},
 {"y0":1965,"y1":1989,"n":"Николае Чаушеску","ne":"Nicolae Ceaușescu","t":"генеральный секретарь РКП, с 1967 — глава государства, с 1974 — президент","te":"General Secretary, head of state from 1967, President from 1974","s":"Социалистическая Республика Румыния","se":"Socialist Republic of Romania"},
 {"y0":1989,"y1":1996,"n":"Ион Илиеску","ne":"Ion Iliescu","t":"председатель Совета ФНС, с 1990 — президент","te":"Head of the NSF Council, President from 1990","s":"Румыния","se":"Romania"},
+{"y0":1989,"y1":1991,"n":"Петре Роман","ne":"Petre Roman","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":1991,"y1":1992,"n":"Теодор Столожан","ne":"Theodor Stolojan","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":1992,"y1":1996,"n":"Николае Вэкэрою","ne":"Nicolae Văcăroiu","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
 {"y0":1996,"y1":2000,"n":"Эмиль Константинеску","ne":"Emil Constantinescu","t":"президент","te":"President","s":"Румыния","se":"Romania"},
+{"y0":1996,"y1":1998,"n":"Виктор Чорбя","ne":"Victor Ciorbea","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":1998,"y1":1999,"n":"Раду Василе","ne":"Radu Vasile","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":1999,"y1":2000,"n":"Мугур Исэреску","ne":"Mugur Isărescu","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
 {"y0":2000,"y1":2004,"n":"Ион Илиеску","ne":"Ion Iliescu","t":"президент","te":"President","s":"Румыния","se":"Romania"},
+{"y0":2000,"y1":2004,"n":"Адриан Нэстасе","ne":"Adrian Năstase","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
 {"y0":2004,"y1":2014,"n":"Траян Бэсеску","ne":"Traian Băsescu","t":"президент","te":"President","s":"Румыния","se":"Romania"},
+{"y0":2004,"y1":2008,"n":"Кэлин Попеску-Тэричану","ne":"Călin Popescu-Tăriceanu","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2008,"y1":2012,"n":"Эмиль Бок","ne":"Emil Boc","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2012,"y1":2012,"n":"Михай Рэзван Унгуряну","ne":"Mihai Răzvan Ungureanu","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2012,"y1":2015,"n":"Виктор Понта","ne":"Victor Ponta","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
 {"y0":2014,"y1":2025,"n":"Клаус Йоханнис","ne":"Klaus Iohannis","t":"президент","te":"President","s":"Румыния","se":"Romania"},
+{"y0":2015,"y1":2017,"n":"Дачиан Чолош","ne":"Dacian Cioloș","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2017,"y1":2017,"n":"Сорин Гриндяну","ne":"Sorin Grindeanu","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2017,"y1":2018,"n":"Михай Тудосе","ne":"Mihai Tudose","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2018,"y1":2019,"n":"Виорика Дэнчилэ","ne":"Viorica Dăncilă","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2019,"y1":2020,"n":"Людовик Орбан","ne":"Ludovic Orban","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2020,"y1":2021,"n":"Флорин Кыцу","ne":"Florin Cîțu","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2021,"y1":2023,"n":"Николае Чукэ","ne":"Nicolae Ciucă","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
+{"y0":2023,"y1":2025,"n":"Марчел Чолаку","ne":"Marcel Ciolacu","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"},
 {"y0":2025,"y1":2025,"n":"Илие Болоджан","ne":"Ilie Bolojan","t":"и. о. президента","te":"Acting President","s":"Румыния","se":"Romania"},
-{"y0":2025,"y1":null,"n":"Никушор Дан","ne":"Nicușor Dan","t":"президент","te":"President","s":"Румыния","se":"Romania"}
+{"y0":2025,"y1":null,"n":"Никушор Дан","ne":"Nicușor Dan","t":"президент","te":"President","s":"Румыния","se":"Romania"},
+{"y0":2025,"y1":2026,"n":"Илие Болоджан","ne":"Ilie Bolojan","t":"премьер-министр (с мая 2026 г. — исполняющий обязанности)","te":"Prime Minister (caretaker from May 2026)","s":"Румыния","se":"Romania"},
+{"y0":2026,"y1":null,"n":"Лука Никулеску","ne":"Luca Niculescu","t":"премьер-министр","te":"Prime Minister","s":"Румыния","se":"Romania"}
 ],
 "russia":[
   {"y0": 862, "y1": 879, "c": 1, "n": "Рюрик", "ne": "Rurik", "t": "князь новгородский", "te": "Prince of Novgorod", "s": "Русь (Новгород)", "se": "Rus' (Novgorod)"},
@@ -6282,7 +6417,8 @@
 {"y0":2003,"y1":2006,"n":"Светозар Марович","ne":"Svetozar Marović","t":"президент Сербии и Черногории","te":"President of Serbia and Montenegro","s":"Государственный союз Сербии и Черногории","se":"State Union of Serbia and Montenegro"},
 {"y0":2004,"y1":2012,"n":"Борис Тадич","ne":"Boris Tadić","t":"президент","te":"President","s":"Сербия","se":"Serbia"},
 {"y0":2012,"y1":2017,"n":"Томислав Николич","ne":"Tomislav Nikolić","t":"президент","te":"President","s":"Сербия","se":"Serbia"},
-{"y0":2017,"y1":null,"n":"Александр Вучич","ne":"Aleksandar Vučić","t":"президент","te":"President","s":"Сербия","se":"Serbia"}
+{"y0":2017,"y1":2026,"n":"Александр Вучич","ne":"Aleksandar Vučić","t":"президент","te":"President","s":"Сербия","se":"Serbia"},
+{"y0":2026,"y1":null,"n":"Ана Брнабич","ne":"Ana Brnabić","t":"и. о. президента (председатель Народной скупщины)","te":"Acting President (Speaker of the National Assembly)","s":"Сербия","se":"Serbia"}
 ],
 "sierra-leone":[
   {"y0": 1775, "y1": 1793, "n": "Наимбана", "ne": "Naimbana", "t": "король", "te": "King", "s": "Королевство Коя (темне)", "se": "Koya Temne Kingdom", "c": 1},
@@ -6384,8 +6520,9 @@
 {"y0": 2014, "y1": 2018, "n": "Миро Церар", "ne": "Miro Cerar", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
 {"y0": 2018, "y1": 2020, "n": "Марьян Шарец", "ne": "Marjan Šarec", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
 {"y0": 2020, "y1": 2022, "n": "Янез Янша", "ne": "Janez Janša", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
-{"y0": 2022, "y1": null, "n": "Роберт Голоб", "ne": "Robert Golob", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
-{"y0": 2022, "y1": null, "n": "Наташа Пирц Мусар", "ne": "Nataša Pirc Musar", "t": "президент", "te": "President", "s": "Республика Словения", "se": "Republic of Slovenia"}
+{"y0": 2022, "y1": 2026, "n": "Роберт Голоб", "ne": "Robert Golob", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
+{"y0": 2022, "y1": null, "n": "Наташа Пирц Мусар", "ne": "Nataša Pirc Musar", "t": "президент", "te": "President", "s": "Республика Словения", "se": "Republic of Slovenia"},
+{"y0": 2026, "y1": null, "n": "Янез Янша", "ne": "Janez Janša", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"}
 ],
 "somalia":[
   {"y0": 1386, "y1": 1403, "c": 1, "n": "Саад ад-Дин II", "ne": "Sa'ad ad-Din II", "t": "султан (центр — Зейла)", "te": "Sultan (centre at Zeila)", "s": "Султанат Ифат", "se": "Ifat Sultanate"},
@@ -6402,20 +6539,20 @@
   {"y0": 1969, "y1": 1969, "n": "Мухтар Мохамед Хусейн", "ne": "Mukhtar Mohamed Hussein", "t": "и. о. президента", "te": "Acting President", "s": "Сомалийская Республика", "se": "Somali Republic"},
   {"y0": 1969, "y1": 1991, "n": "Мохамед Сиад Барре", "ne": "Siad Barre", "t": "председатель Верховного революционного совета, президент", "te": "Chairman of the Supreme Revolutionary Council, President", "s": "Сомалийская Демократическая Республика", "se": "Somali Democratic Republic"},
   {"y0": 1991, "y1": 1997, "n": "Али Махди Мохаммед", "ne": "Ali Mahdi Muhammad", "t": "временный президент (власть оспаривалась)", "te": "Interim President (disputed)", "s": "Сомали (гражданская война)", "se": "Somalia (civil war)"},
-  {"y0": 1991, "y1": 1993, "n": "Абдирахман Ахмед Али Тур", "ne": "Abdirahman Ahmed Ali Tuur", "t": "президент", "te": "President", "s": "Сомалиленд (непризнанное государство)", "se": "Somaliland (unrecognised state)"},
-  {"y0": 1993, "y1": 2002, "n": "Мохаммед Ибрагим Эгаль", "ne": "Muhammad Haji Ibrahim Egal", "t": "президент", "te": "President", "s": "Сомалиленд (непризнанное государство)", "se": "Somaliland (unrecognised state)"},
+  {"y0": 1991, "y1": 1993, "n": "Абдирахман Ахмед Али Тур", "ne": "Abdirahman Ahmed Ali Tuur", "t": "президент", "te": "President", "s": "Сомалиленд (самопровозглашённое государство; с 2025 года признан Израилем)", "se": "Somaliland (self-declared state; recognised by Israel since 2025)"},
+  {"y0": 1993, "y1": 2002, "n": "Мохаммед Ибрагим Эгаль", "ne": "Muhammad Haji Ibrahim Egal", "t": "президент", "te": "President", "s": "Сомалиленд (самопровозглашённое государство; с 2025 года признан Израилем)", "se": "Somaliland (self-declared state; recognised by Israel since 2025)"},
   {"y0": 1995, "y1": 1996, "n": "Мохаммед Фарах Айдид", "ne": "Mohamed Farrah Aidid", "t": "самопровозглашённый президент", "te": "Self-declared President", "s": "Сомали (гражданская война)", "se": "Somalia (civil war)"},
   {"y0": 2000, "y1": 2004, "n": "Абдикасим Салад Хасан", "ne": "Abdiqasim Salad Hassan", "t": "президент Переходного национального правительства", "te": "President of the Transitional National Government", "s": "Сомали", "se": "Somalia"},
-  {"y0": 2002, "y1": 2010, "n": "Дахир Рияле Кахин", "ne": "Dahir Riyale Kahin", "t": "президент", "te": "President", "s": "Сомалиленд (непризнанное государство)", "se": "Somaliland (unrecognised state)"},
+  {"y0": 2002, "y1": 2010, "n": "Дахир Рияле Кахин", "ne": "Dahir Riyale Kahin", "t": "президент", "te": "President", "s": "Сомалиленд (самопровозглашённое государство; с 2025 года признан Израилем)", "se": "Somaliland (self-declared state; recognised by Israel since 2025)"},
   {"y0": 2004, "y1": 2008, "n": "Абдуллахи Юсуф Ахмед", "ne": "Abdullahi Yusuf Ahmed", "t": "президент Переходного федерального правительства", "te": "President of the Transitional Federal Government", "s": "Сомали", "se": "Somalia"},
   {"y0": 2008, "y1": 2009, "n": "Адан Мохамед Нур Мадобе", "ne": "Adan Mohamed Nuur Madobe", "t": "и. о. президента", "te": "Acting President", "s": "Сомали", "se": "Somalia"},
   {"y0": 2009, "y1": 2012, "n": "Шариф Шейх Ахмед", "ne": "Sharif Sheikh Ahmed", "t": "президент Переходного федерального правительства", "te": "President of the Transitional Federal Government", "s": "Сомали", "se": "Somalia"},
-  {"y0": 2010, "y1": 2017, "n": "Ахмед Мохамед Силаньо", "ne": "Ahmed Mohamed Mohamoud Silanyo", "t": "президент", "te": "President", "s": "Сомалиленд (непризнанное государство)", "se": "Somaliland (unrecognised state)"},
+  {"y0": 2010, "y1": 2017, "n": "Ахмед Мохамед Силаньо", "ne": "Ahmed Mohamed Mohamoud Silanyo", "t": "президент", "te": "President", "s": "Сомалиленд (самопровозглашённое государство; с 2025 года признан Израилем)", "se": "Somaliland (self-declared state; recognised by Israel since 2025)"},
   {"y0": 2012, "y1": 2017, "n": "Хасан Шейх Махмуд", "ne": "Hassan Sheikh Mohamud", "t": "президент", "te": "President", "s": "Федеративная Республика Сомали", "se": "Federal Republic of Somalia"},
   {"y0": 2017, "y1": 2022, "n": "Мохамед Абдуллахи Фармаджо", "ne": "Mohamed Abdullahi Farmaajo", "t": "президент", "te": "President", "s": "Федеративная Республика Сомали", "se": "Federal Republic of Somalia"},
-  {"y0": 2017, "y1": 2024, "n": "Мусе Бихи Абди", "ne": "Muse Bihi Abdi", "t": "президент", "te": "President", "s": "Сомалиленд (непризнанное государство)", "se": "Somaliland (unrecognised state)"},
-  {"y0": 2022, "y1": null, "n": "Хасан Шейх Махмуд", "ne": "Hassan Sheikh Mohamud", "t": "президент", "te": "President", "s": "Федеративная Республика Сомали", "se": "Federal Republic of Somalia"},
-  {"y0": 2024, "y1": null, "n": "Абдирахман Мохамед Абдуллахи (Ирро)", "ne": "Abdirahman Mohamed Abdullahi (Irro)", "t": "президент", "te": "President", "s": "Сомалиленд (непризнанное государство)", "se": "Somaliland (unrecognised state)"}
+  {"y0": 2017, "y1": 2024, "n": "Мусе Бихи Абди", "ne": "Muse Bihi Abdi", "t": "президент", "te": "President", "s": "Сомалиленд (самопровозглашённое государство; с 2025 года признан Израилем)", "se": "Somaliland (self-declared state; recognised by Israel since 2025)"},
+  {"y0": 2022, "y1": null, "n": "Хасан Шейх Махмуд", "ne": "Hassan Sheikh Mohamud", "t": "президент (в 2026 г. парламент продлил срок до мая 2027; оппозиция это оспаривает)", "te": "President (in 2026 parliament extended his term to May 2027; disputed by the opposition)", "s": "Федеративная Республика Сомали", "se": "Federal Republic of Somalia"},
+  {"y0": 2024, "y1": null, "n": "Абдирахман Мохамед Абдуллахи (Ирро)", "ne": "Abdirahman Mohamed Abdullahi (Irro)", "t": "президент", "te": "President", "s": "Сомалиленд (самопровозглашённое государство; с 2025 года признан Израилем)", "se": "Somaliland (self-declared state; recognised by Israel since 2025)"}
 ],
 "south-africa":[
 {"y0": 1652, "y1": 1662, "n": "Ян ван Рибек", "ne": "Jan van Riebeeck", "t": "комендант, основатель Кейптауна", "te": "Commander, founder of Cape Town", "s": "Капская колония (Голландская Ост-Индская компания)", "se": "Dutch Cape Colony (VOC)"},
@@ -6548,6 +6685,10 @@
 {"y0": 1931, "y1": 1936, "n": "Нисето Алькала-Самора", "ne": "Niceto Alcalá-Zamora", "t": "президент", "te": "President", "s": "Вторая Испанская республика", "se": "Second Spanish Republic"},
 {"y0": 1936, "y1": 1939, "n": "Мануэль Асанья", "ne": "Manuel Azaña", "t": "президент", "te": "President", "s": "Вторая Испанская республика", "se": "Second Spanish Republic"},
 {"y0": 1936, "y1": 1975, "n": "Франсиско Франко", "ne": "Francisco Franco", "t": "каудильо, глава государства", "te": "Caudillo, Head of State", "s": "Франкистская Испания", "se": "Francoist Spain"},
+{"y0": 1936, "y1": 1937, "n": "Франсиско Ларго Кабальеро", "ne": "Francisco Largo Caballero", "t": "председатель правительства", "te": "Prime Minister", "s": "Вторая Испанская республика", "se": "Second Spanish Republic"},
+{"y0": 1937, "y1": 1939, "n": "Хуан Негрин", "ne": "Juan Negrín", "t": "председатель правительства", "te": "Prime Minister", "s": "Вторая Испанская республика", "se": "Second Spanish Republic"},
+{"y0": 1973, "y1": 1973, "n": "Луис Карреро Бланко", "ne": "Luis Carrero Blanco", "t": "председатель правительства (убит ЭТА)", "te": "Prime Minister (assassinated by ETA)", "s": "Франкистская Испания", "se": "Francoist Spain"},
+{"y0": 1974, "y1": 1976, "n": "Карлос Ариас Наварро", "ne": "Carlos Arias Navarro", "t": "председатель правительства", "te": "Prime Minister", "s": "Франкистская Испания / Королевство Испания", "se": "Francoist Spain / Kingdom of Spain"},
 {"y0": 1975, "y1": 2014, "n": "Хуан Карлос I", "ne": "Juan Carlos I", "t": "король (отрёкся)", "te": "King (abdicated)", "s": "Королевство Испания — Бурбоны", "se": "Kingdom of Spain — Bourbons"},
 {"y0": 1976, "y1": 1981, "n": "Адольфо Суарес", "ne": "Adolfo Suárez", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Испания", "se": "Kingdom of Spain"},
 {"y0": 1981, "y1": 1982, "n": "Леопольдо Кальво-Сотело", "ne": "Leopoldo Calvo-Sotelo", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Испания", "se": "Kingdom of Spain"},
@@ -6665,7 +6806,10 @@
 {"y0": 1986, "y1": 1989, "n": "Садык аль-Махди", "ne": "Sadiq al-Mahdi", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Судан", "se": "Republic of the Sudan"},
 {"y0": 1989, "y1": 2019, "n": "Омар аль-Башир", "ne": "Omar al-Bashir", "t": "председатель СКРНС, с 1993 — президент", "te": "Chairman of the RCC-NS, President from 1993", "s": "Республика Судан", "se": "Republic of the Sudan"},
 {"y0": 2019, "y1": 2019, "n": "Ахмед Авад ибн Ауф", "ne": "Ahmed Awad Ibn Auf", "t": "председатель Переходного военного совета", "te": "Chairman of the Transitional Military Council", "s": "Республика Судан", "se": "Republic of the Sudan"},
-{"y0": 2019, "y1": null, "n": "Абдель Фаттах аль-Бурхан", "ne": "Abdel Fattah al-Burhan", "t": "председатель Суверенного совета", "te": "Chairman of the Sovereignty Council", "s": "Республика Судан", "se": "Republic of the Sudan"}
+{"y0": 2019, "y1": null, "n": "Абдель Фаттах аль-Бурхан", "ne": "Abdel Fattah al-Burhan", "t": "председатель Суверенного совета", "te": "Chairman of the Sovereignty Council", "s": "Республика Судан", "se": "Republic of the Sudan"},
+{"y0": 2019, "y1": 2022, "n": "Абдалла Хамдок", "ne": "Abdalla Hamdok", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Судан", "se": "Republic of the Sudan"},
+{"y0": 2025, "y1": null, "n": "Камиль Идрис", "ne": "Kamil Idris", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Судан", "se": "Republic of the Sudan"},
+{"y0": 2025, "y1": null, "n": "Мохаммед Хамдан Дагало (Хемедти)", "ne": "Mohamed Hamdan Dagalo (Hemedti)", "t": "глава Президентского совета параллельного правительства СБР (не признано ООН и АС)", "te": "Head of the Presidential Council of the RSF-led parallel government (not recognized by the UN or AU)", "s": "Правительство «Тасис» (СБР)", "se": "Tasis government (RSF)"}
 ],
 "suriname":[
 {"y0": 1650, "y1": 1667, "n": "Фрэнсис Уиллоуби", "ne": "Francis Willoughby", "t": "основатель и владелец английской колонии", "te": "Founder and proprietor of the English colony", "s": "Английская колония Суринам", "se": "English colony of Surinam"},
@@ -6771,7 +6915,7 @@
 {"y0": 2006, "y1": 2014, "n": "Фредрик Райнфельдт", "ne": "Fredrik Reinfeldt", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Швеция", "se": "Kingdom of Sweden"},
 {"y0": 2014, "y1": 2021, "n": "Стефан Лёвен", "ne": "Stefan Löfven", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Швеция", "se": "Kingdom of Sweden"},
 {"y0": 2021, "y1": 2022, "n": "Магдалена Андерссон", "ne": "Magdalena Andersson", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Швеция", "se": "Kingdom of Sweden"},
-{"y0": 2022, "y1": null, "n": "Ульф Кристерссон", "ne": "Ulf Kristersson", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Швеция", "se": "Kingdom of Sweden"}
+{"y0": 2022, "y1": null, "n": "Ульф Кристерссон", "ne": "Ulf Kristersson", "t": "премьер-министр (с сентября 2026 г. — в отставке, исполняет обязанности)", "te": "Prime Minister (resigned September 2026; caretaker)", "s": "Королевство Швеция", "se": "Kingdom of Sweden"}
 ],
 "syria":[
 {"y0": -1780, "y1": -1764, "c": 1, "n": "Ярим-Лим I", "ne": "Yarim-Lim I", "t": "царь Ямхада (Халеб)", "te": "King of Yamhad (Aleppo)", "s": "Ямхад", "se": "Yamhad"},
@@ -6857,6 +7001,7 @@
 {"y0": 1919, "y1": 1923, "n": "Дэн Кэндзиро", "ne": "Den Kenjirō", "t": "генерал-губернатор (первый гражданский)", "te": "Governor-General (first civilian)", "s": "Тайвань под властью Японии", "se": "Taiwan under Japanese rule"},
 {"y0": 1944, "y1": 1945, "n": "Андо Рикити", "ne": "Andō Rikichi", "t": "генерал-губернатор (последний)", "te": "Governor-General (last)", "s": "Тайвань под властью Японии", "se": "Taiwan under Japanese rule"},
 {"y0": 1945, "y1": 1947, "n": "Чэнь И", "ne": "Chen Yi", "t": "глава администрации провинции Тайвань", "te": "Chief Executive of Taiwan Province", "s": "Китайская Республика", "se": "Republic of China"},
+{"y0": 1949, "y1": 1950, "n": "Ли Цзунжэнь", "ne": "Li Zongren", "t": "исполняющий обязанности президента (с конца 1949 г. — в США)", "te": "Acting President (in the United States from late 1949)", "s": "Китайская Республика", "se": "Republic of China"},
 {"y0": 1950, "y1": 1975, "n": "Чан Кайши", "ne": "Chiang Kai-shek", "t": "президент", "te": "President", "s": "Китайская Республика (Тайвань)", "se": "Republic of China (Taiwan)"},
 {"y0": 1975, "y1": 1978, "n": "Янь Цзяган", "ne": "Yen Chia-kan", "t": "президент", "te": "President", "s": "Китайская Республика (Тайвань)", "se": "Republic of China (Taiwan)"},
 {"y0": 1978, "y1": 1988, "n": "Цзян Цзинго", "ne": "Chiang Ching-kuo", "t": "президент", "te": "President", "s": "Китайская Республика (Тайвань)", "se": "Republic of China (Taiwan)"},
@@ -6872,7 +7017,7 @@
 {"y0": 30, "y1": 80, "n": "Куджула Кадфиз", "ne": "Kujula Kadphises", "t": "царь", "te": "King", "s": "Кушанское царство", "se": "Kushan Empire", "c": 1},
 {"y0": 127, "y1": 150, "n": "Канишка I", "ne": "Kanishka I", "t": "царь", "te": "King", "s": "Кушанское царство", "se": "Kushan Empire", "c": 1},
 {"y0": 706, "y1": 722, "n": "Деваштич", "ne": "Dewashtich", "t": "правитель Пенджикента, царь Согда", "te": "Ruler of Panjikent, King of Sogdia", "s": "Согд", "se": "Sogdia", "c": 1},
-{"y0": 875, "y1": 892, "n": "Наср I", "ne": "Nasr I", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanid Empire"},
+{"y0": 864, "y1": 892, "n": "Наср I", "ne": "Nasr I", "t": "эмир (с 864 — в Самарканде, с 875 — правитель Мавераннахра)", "te": "Emir (in Samarkand from 864, ruler of Transoxiana from 875)", "s": "Саманиды", "se": "Samanid Empire"},
 {"y0": 892, "y1": 907, "n": "Исмаил Самани", "ne": "Ismail Samani", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanid Empire"},
 {"y0": 914, "y1": 943, "n": "Наср II", "ne": "Nasr II", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanid Empire"},
 {"y0": 976, "y1": 997, "n": "Нух II", "ne": "Nuh II", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanid Empire"},
@@ -6881,6 +7026,7 @@
 {"y0": 1860, "y1": 1885, "n": "Музаффар", "ne": "Muzaffar bin Nasrullah", "t": "эмир", "te": "Emir", "s": "Бухарский эмират", "se": "Emirate of Bukhara"},
 {"y0": 1910, "y1": 1920, "n": "Сеид Алим-хан", "ne": "Mohammed Alim Khan", "t": "эмир (последний)", "te": "Emir (last)", "s": "Бухарский эмират", "se": "Emirate of Bukhara"},
 {"y0": 1946, "y1": 1956, "n": "Бободжан Гафуров", "ne": "Bobojon Ghafurov", "t": "первый секретарь ЦК КП Таджикистана", "te": "First Secretary of the Communist Party of Tajikistan", "s": "Таджикская ССР", "se": "Tajik SSR"},
+{"y0": 1956, "y1": 1961, "n": "Турсун Ульджабаев", "ne": "Tursun Uljabayev", "t": "первый секретарь ЦК КП Таджикистана", "te": "First Secretary of the Communist Party of Tajikistan", "s": "Таджикская ССР", "se": "Tajik SSR"},
 {"y0": 1961, "y1": 1982, "n": "Джабар Расулов", "ne": "Jabbor Rasulov", "t": "первый секретарь ЦК КП Таджикистана", "te": "First Secretary of the Communist Party of Tajikistan", "s": "Таджикская ССР", "se": "Tajik SSR"},
 {"y0": 1982, "y1": 1985, "n": "Рахмон Набиев", "ne": "Rahmon Nabiyev", "t": "первый секретарь ЦК КП Таджикистана", "te": "First Secretary of the Communist Party of Tajikistan", "s": "Таджикская ССР", "se": "Tajik SSR"},
 {"y0": 1985, "y1": 1991, "n": "Кахар Махкамов", "ne": "Qahhor Mahkamov", "t": "первый секретарь, с 1990 — президент", "te": "First Secretary, President from 1990", "s": "Таджикская ССР", "se": "Tajik SSR"},
@@ -6994,7 +7140,7 @@
 {"y0": 2016, "y1": null, "n": "Маха Вачиралонгкорн (Рама X)", "ne": "Maha Vajiralongkorn (Rama X)", "t": "король", "te": "King", "s": "Таиланд (династия Чакри)", "se": "Thailand (Chakri dynasty)"},
 {"y0": 2023, "y1": 2024, "n": "Сретта Тхависин", "ne": "Srettha Thavisin", "t": "премьер-министр", "te": "Prime Minister", "s": "Таиланд", "se": "Thailand"},
 {"y0": 2024, "y1": 2025, "n": "Пхетхонгтхан Чинават", "ne": "Paetongtarn Shinawatra", "t": "премьер-министр", "te": "Prime Minister", "s": "Таиланд", "se": "Thailand"},
-{"y0": 2025, "y1": null, "n": "Анутин Чанвиракун", "ne": "Anutin Charnvirakul", "t": "премьер-министр", "te": "Prime Minister", "s": "Таиланд", "se": "Thailand"}
+{"y0": 2025, "y1": null, "n": "Анутин Чанвиракун", "ne": "Anutin Charnvirakul", "t": "премьер-министр (переизбран после выборов 2026 г.)", "te": "Prime Minister (re-elected after the 2026 election)", "s": "Таиланд", "se": "Thailand"}
 ],
 "togo":[
   {"y0": 1884, "y1": 1884, "n": "Густав Нахтигаль", "ne": "Gustav Nachtigal", "t": "имперский комиссар, провозгласил протекторат", "te": "Imperial Commissioner, proclaimed the protectorate", "s": "Германский Того", "se": "German Togoland"},
@@ -7171,7 +7317,7 @@
 {"y0": 1449, "y1": 1453, "n": "Константин XI Палеолог", "ne": "Constantine XI Palaiologos", "t": "император", "te": "Emperor", "s": "Византийская империя", "se": "Byzantine Empire"},
 {"y0": 1451, "y1": 1481, "n": "Мехмед II Завоеватель", "ne": "Mehmed II the Conqueror", "t": "султан", "te": "Sultan", "s": "Османская империя", "se": "Ottoman Empire"},
 {"y0": 1481, "y1": 1512, "n": "Баязид II", "ne": "Bayezid II", "t": "султан", "te": "Sultan", "s": "Османская империя", "se": "Ottoman Empire"},
-{"y0": 1512, "y1": 1520, "n": "Селим I Явуз", "ne": "Selim I the Grim", "t": "султан, халиф", "te": "Sultan, Caliph", "s": "Османская империя", "se": "Ottoman Empire"},
+{"y0": 1512, "y1": 1520, "n": "Селим I Явуз", "ne": "Selim I the Grim", "t": "султан (по традиции — халиф с 1517)", "te": "Sultan (by tradition, Caliph from 1517)", "s": "Османская империя", "se": "Ottoman Empire"},
 {"y0": 1520, "y1": 1566, "n": "Сулейман I Великолепный", "ne": "Suleiman I the Magnificent", "t": "султан", "te": "Sultan", "s": "Османская империя", "se": "Ottoman Empire"},
 {"y0": 1566, "y1": 1574, "n": "Селим II", "ne": "Selim II", "t": "султан", "te": "Sultan", "s": "Османская империя", "se": "Ottoman Empire"},
 {"y0": 1574, "y1": 1595, "n": "Мурад III", "ne": "Murad III", "t": "султан", "te": "Sultan", "s": "Османская империя", "se": "Ottoman Empire"},
@@ -7206,20 +7352,29 @@
 {"y0": 1950, "y1": 1960, "n": "Джеляль Баяр", "ne": "Celal Bayar", "t": "президент", "te": "President", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 1950, "y1": 1960, "n": "Аднан Мендерес", "ne": "Adnan Menderes", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 1960, "y1": 1966, "n": "Джемаль Гюрсель", "ne": "Cemal Gürsel", "t": "глава государства, с 1961 — президент", "te": "Head of State, President from 1961", "s": "Турецкая Республика", "se": "Republic of Turkey"},
+{"y0": 1965, "y1": 1971, "n": "Сулейман Демирель", "ne": "Süleyman Demirel", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 1966, "y1": 1973, "n": "Джевдет Сунай", "ne": "Cevdet Sunay", "t": "президент", "te": "President", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 1973, "y1": 1980, "n": "Фахри Корутюрк", "ne": "Fahri Korutürk", "t": "президент", "te": "President", "s": "Турецкая Республика", "se": "Republic of Turkey"},
+{"y0": 1974, "y1": 1974, "n": "Бюлент Эджевит", "ne": "Bülent Ecevit", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 1980, "y1": 1989, "n": "Кенан Эврен", "ne": "Kenan Evren", "t": "глава государства, с 1982 — президент", "te": "Head of State, President from 1982", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 1983, "y1": 1989, "n": "Тургут Озал", "ne": "Turgut Özal", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 1989, "y1": 1993, "n": "Тургут Озал", "ne": "Turgut Özal", "t": "президент", "te": "President", "s": "Турецкая Республика", "se": "Republic of Turkey"},
+{"y0": 1993, "y1": 1996, "n": "Тансу Чиллер", "ne": "Tansu Çiller", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
+{"y0": 1996, "y1": 1997, "n": "Неджметтин Эрбакан", "ne": "Necmettin Erbakan", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
+{"y0": 1999, "y1": 2002, "n": "Бюлент Эджевит", "ne": "Bülent Ecevit", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 1993, "y1": 2000, "n": "Сулейман Демирель", "ne": "Süleyman Demirel", "t": "президент", "te": "President", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 2000, "y1": 2007, "n": "Ахмет Неджет Сезер", "ne": "Ahmet Necdet Sezer", "t": "президент", "te": "President", "s": "Турецкая Республика", "se": "Republic of Turkey"},
+{"y0": 2002, "y1": 2003, "n": "Абдуллах Гюль", "ne": "Abdullah Gül", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 2003, "y1": 2014, "n": "Реджеп Тайип Эрдоган", "ne": "Recep Tayyip Erdoğan", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 2007, "y1": 2014, "n": "Абдуллах Гюль", "ne": "Abdullah Gül", "t": "президент", "te": "President", "s": "Турецкая Республика", "se": "Republic of Turkey"},
+{"y0": 2014, "y1": 2016, "n": "Ахмет Давутоглу", "ne": "Ahmet Davutoğlu", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
+{"y0": 2016, "y1": 2018, "n": "Бинали Йылдырым", "ne": "Binali Yıldırım", "t": "премьер-министр", "te": "Prime Minister", "s": "Турецкая Республика", "se": "Republic of Turkey"},
 {"y0": 2014, "y1": null, "n": "Реджеп Тайип Эрдоган", "ne": "Recep Tayyip Erdoğan", "t": "президент", "te": "President", "s": "Турецкая Республика", "se": "Republic of Turkey"}
 ],
 "turkmenistan":[
 {"y0": -247, "y1": -217, "n": "Аршак I", "ne": "Arsaces I", "t": "царь", "te": "King", "s": "Парфянское царство (Аршакиды, Ниса)", "se": "Parthian Empire (Arsacid, Nisa)", "c": 1},
 {"y0": -171, "y1": -132, "n": "Митридат I", "ne": "Mithridates I", "t": "царь царей", "te": "King of Kings", "s": "Парфянское царство (Аршакиды)", "se": "Parthian Empire (Arsacid)"},
+{"y0": 1037, "y1": 1063, "n": "Тогрул-бек", "ne": "Tughril Beg", "t": "султан, основатель державы Сельджуков", "te": "Sultan, founder of the Seljuk state", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
 {"y0": 1040, "y1": 1060, "n": "Чагры-бек", "ne": "Chaghri Beg", "t": "правитель Хорасана (Мерв)", "te": "Ruler of Khorasan (Merv)", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
 {"y0": 1063, "y1": 1072, "n": "Алп-Арслан", "ne": "Alp Arslan", "t": "султан", "te": "Sultan", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
 {"y0": 1072, "y1": 1092, "n": "Малик-шах I", "ne": "Malik-Shah I", "t": "султан", "te": "Sultan", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
@@ -7231,6 +7386,10 @@
 {"y0": 1370, "y1": 1405, "n": "Тимур (Тамерлан)", "ne": "Timur (Tamerlane)", "t": "эмир", "te": "Emir", "s": "Империя Тимуридов", "se": "Timurid Empire"},
 {"y0": 1736, "y1": 1747, "n": "Надир-шах", "ne": "Nader Shah", "t": "шах", "te": "Shah", "s": "Государство Афшаридов", "se": "Afsharid dynasty"},
 {"y0": 1924, "y1": 1937, "n": "Кайгысыз Атабаев", "ne": "Kaygysyz Atabayev", "t": "председатель Совнаркома", "te": "Chairman of the Council of People's Commissars", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1947, "y1": 1951, "n": "Шаджа Батыров", "ne": "Shaja Batyrov", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1951, "y1": 1958, "n": "Сухан Бабаев", "ne": "Sukhan Babayev", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1958, "y1": 1960, "n": "Джумадурды Караев", "ne": "Jumadurdy Karayev", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1960, "y1": 1969, "n": "Балыш Овезов", "ne": "Balysh Ovezov", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
 {"y0": 1969, "y1": 1985, "n": "Мухамметназар Гапуров", "ne": "Mukhamednazar Gapurov", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
 {"y0": 1985, "y1": 2006, "n": "Сапармурат Ниязов", "ne": "Saparmurat Niyazov", "t": "первый секретарь, с 1990 — президент", "te": "First Secretary, President from 1990", "s": "Туркменская ССР / Туркменистан", "se": "Turkmen SSR / Turkmenistan"},
 {"y0": 2006, "y1": 2022, "n": "Гурбангулы Бердымухамедов", "ne": "Gurbanguly Berdimuhamedow", "t": "президент (и. о. с 2006)", "te": "President (acting from 2006)", "s": "Туркменистан", "se": "Turkmenistan"},
@@ -7327,15 +7486,19 @@
 {"y0":1928,"y1":1938,"n":"Станислав Косиор","ne":"Stanislav Kosior","t":"первый (генеральный) секретарь ЦК КП(б)У","te":"First (General) Secretary of the CP(b)U","s":"Украинская ССР (СССР)","se":"Ukrainian SSR (USSR)"},
 {"y0":1938,"y1":1949,"n":"Никита Хрущёв","ne":"Nikita Khrushchev","t":"первый секретарь ЦК КП(б)У","te":"First Secretary of the CP(b)U","s":"Украинская ССР (СССР)","se":"Ukrainian SSR (USSR)"},
 {"y0":1938,"y1":1939,"n":"Августин Волошин","ne":"Avgustyn Voloshyn","t":"премьер-министр, в 1939 — президент","te":"Prime Minister, President in 1939","s":"Карпатская Украина","se":"Carpatho-Ukraine"},
+{"y0":1949,"y1":1953,"n":"Леонид Мельников","ne":"Leonid Melnikov","t":"первый секретарь ЦК КП(б)У","te":"First Secretary of the CP(b)U","s":"Украинская ССР (СССР)","se":"Ukrainian SSR (USSR)"},
+{"y0":1953,"y1":1957,"n":"Алексей Кириченко","ne":"Oleksiy Kyrychenko","t":"первый секретарь ЦК КПУ","te":"First Secretary of the CPU","s":"Украинская ССР (СССР)","se":"Ukrainian SSR (USSR)"},
+{"y0":1957,"y1":1963,"n":"Николай Подгорный","ne":"Mykola Pidhorny","t":"первый секретарь ЦК КПУ","te":"First Secretary of the CPU","s":"Украинская ССР (СССР)","se":"Ukrainian SSR (USSR)"},
 {"y0":1963,"y1":1972,"n":"Пётр Шелест","ne":"Petro Shelest","t":"первый секретарь ЦК КПУ","te":"First Secretary of the CPU","s":"Украинская ССР (СССР)","se":"Ukrainian SSR (USSR)"},
 {"y0":1972,"y1":1989,"n":"Владимир Щербицкий","ne":"Volodymyr Shcherbytsky","t":"первый секретарь ЦК КПУ","te":"First Secretary of the CPU","s":"Украинская ССР (СССР)","se":"Ukrainian SSR (USSR)"},
+{"y0":1989,"y1":1990,"n":"Владимир Ивашко","ne":"Volodymyr Ivashko","t":"первый секретарь ЦК КПУ, в 1990 — председатель Верховной рады","te":"First Secretary of the CPU, Chairman of the Verkhovna Rada in 1990","s":"Украинская ССР (СССР)","se":"Ukrainian SSR (USSR)"},
 {"y0":1990,"y1":1994,"n":"Леонид Кравчук","ne":"Leonid Kravchuk","t":"председатель Верховной рады, с 1991 — президент","te":"Chairman of the Verkhovna Rada, President from 1991","s":"Украина","se":"Ukraine"},
 {"y0":1994,"y1":2005,"n":"Леонид Кучма","ne":"Leonid Kuchma","t":"президент","te":"President","s":"Украина","se":"Ukraine"},
 {"y0":2005,"y1":2010,"n":"Виктор Ющенко","ne":"Viktor Yushchenko","t":"президент","te":"President","s":"Украина","se":"Ukraine"},
 {"y0":2010,"y1":2014,"n":"Виктор Янукович","ne":"Viktor Yanukovych","t":"президент","te":"President","s":"Украина","se":"Ukraine"},
 {"y0":2014,"y1":2014,"n":"Александр Турчинов","ne":"Oleksandr Turchynov","t":"и. о. президента","te":"Acting President","s":"Украина","se":"Ukraine"},
 {"y0":2014,"y1":2019,"n":"Пётр Порошенко","ne":"Petro Poroshenko","t":"президент","te":"President","s":"Украина","se":"Ukraine"},
-{"y0":2019,"y1":null,"n":"Владимир Зеленский","ne":"Volodymyr Zelenskyy","t":"президент","te":"President","s":"Украина","se":"Ukraine"}
+{"y0":2019,"y1":null,"n":"Владимир Зеленский","ne":"Volodymyr Zelenskyy","t":"президент (с 2024 г. — до избрания преемника: выборы не проводятся в условиях военного положения)","te":"President (since 2024 until a successor is elected: elections are not held under martial law)","s":"Украина","se":"Ukraine"}
 ],
 "united-arab-emirates":[
 {"y0": 632, "y1": 634, "n": "Абу Бакр", "ne": "Abu Bakr", "t": "халиф (битва при Дибе в ходе войн ридды)", "te": "Caliph (Battle of Dibba during the Ridda wars)", "s": "Праведный халифат", "se": "Rashidun Caliphate"},
@@ -7538,7 +7701,8 @@
 {"y0": 2022, "y1": 2022, "n": "Лиз Трасс", "ne": "Liz Truss", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (консерваторы)", "se": "United Kingdom (Conservative)"},
 {"y0": 2022, "y1": null, "n": "Карл III", "ne": "Charles III", "t": "король", "te": "King", "s": "Соединённое Королевство — Виндзорская династия", "se": "United Kingdom — House of Windsor"},
 {"y0": 2022, "y1": 2024, "n": "Риши Сунак", "ne": "Rishi Sunak", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (консерваторы)", "se": "United Kingdom (Conservative)"},
-{"y0": 2024, "y1": null, "n": "Кир Стармер", "ne": "Keir Starmer", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (лейбористы)", "se": "United Kingdom (Labour)"}
+{"y0": 2024, "y1": 2026, "n": "Кир Стармер", "ne": "Keir Starmer", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (лейбористы)", "se": "United Kingdom (Labour)"},
+{"y0": 2026, "y1": null, "n": "Энди Бёрнем", "ne": "Andy Burnham", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (лейбористы)", "se": "United Kingdom (Labour)"}
 ],
 "united-states":[
   {"y0": 1789, "y1": 1797, "n": "Джордж Вашингтон", "ne": "George Washington", "t": "президент", "te": "President", "s": "США", "se": "United States"},
@@ -7673,7 +7837,9 @@
 {"y0": 1643, "y1": 1663, "n": "Абу-л-Гази-хан", "ne": "Abu al-Ghazi Bahadur", "t": "хан", "te": "Khan", "s": "Хивинское ханство", "se": "Khanate of Khiva"},
 {"y0": 1680, "y1": 1702, "n": "Субханкули-хан", "ne": "Subhan Quli Khan", "t": "хан", "te": "Khan", "s": "Аштарханиды (Бухарское ханство)", "se": "Janids (Khanate of Bukhara)"},
 {"y0": 1711, "y1": 1747, "n": "Абулфейз-хан", "ne": "Abu'l-Fayz Khan", "t": "хан", "te": "Khan", "s": "Аштарханиды (Бухарское ханство)", "se": "Janids (Khanate of Bukhara)"},
+{"y0": 1751, "y1": 1762, "n": "Ирдана-бий", "ne": "Irdana Biy", "t": "бий", "te": "Biy", "s": "Кокандское ханство", "se": "Khanate of Kokand", "c": 1},
 {"y0": 1756, "y1": 1758, "n": "Мухаммад Рахим", "ne": "Muhammad Rahim", "t": "хан (аталык с 1747)", "te": "Khan (ataliq from 1747)", "s": "Мангыты (Бухара)", "se": "Manghit dynasty (Bukhara)"},
+{"y0": 1770, "y1": 1798, "n": "Нарбута-бий", "ne": "Narbuta Biy", "t": "бий", "te": "Biy", "s": "Кокандское ханство", "se": "Khanate of Kokand", "c": 1},
 {"y0": 1785, "y1": 1800, "n": "Шахмурад", "ne": "Shah Murad", "t": "эмир", "te": "Emir", "s": "Бухарский эмират", "se": "Emirate of Bukhara"},
 {"y0": 1798, "y1": 1810, "n": "Алим-хан", "ne": "Alim Khan of Kokand", "t": "хан", "te": "Khan", "s": "Кокандское ханство", "se": "Khanate of Kokand"},
 {"y0": 1800, "y1": 1826, "n": "Хайдар", "ne": "Haydar bin Shah Murad", "t": "эмир", "te": "Emir", "s": "Бухарский эмират", "se": "Emirate of Bukhara"},
@@ -7749,7 +7915,8 @@
 {"y0": 1993, "y1": 1994, "n": "Рамон Хосе Веласкес", "ne": "Ramón José Velásquez", "t": "временный президент", "te": "Interim President", "s": "Республика Венесуэла", "se": "Republic of Venezuela"},
 {"y0": 1994, "y1": 1999, "n": "Рафаэль Кальдера", "ne": "Rafael Caldera", "t": "президент", "te": "President", "s": "Республика Венесуэла", "se": "Republic of Venezuela"},
 {"y0": 1999, "y1": 2013, "n": "Уго Чавес", "ne": "Hugo Chávez", "t": "президент", "te": "President", "s": "Боливарианская Республика Венесуэла", "se": "Bolivarian Republic of Venezuela"},
-{"y0": 2013, "y1": null, "n": "Николас Мадуро", "ne": "Nicolás Maduro", "t": "президент", "te": "President", "s": "Боливарианская Республика Венесуэла", "se": "Bolivarian Republic of Venezuela"}
+{"y0": 2013, "y1": 2026, "n": "Николас Мадуро", "ne": "Nicolás Maduro", "t": "президент (3 января 2026 г. захвачен силами США и вывезен в США; Верховный суд Венесуэлы считает его отсутствие временным)", "te": "President (captured by US forces and taken to the US on 3 January 2026; Venezuela's Supreme Court treats his absence as temporary)", "s": "Боливарианская Республика Венесуэла", "se": "Bolivarian Republic of Venezuela"},
+{"y0": 2026, "y1": null, "n": "Делси Родригес", "ne": "Delcy Rodríguez", "t": "исполняющая обязанности президента (по решению Верховного суда, с января 2026)", "te": "Acting President (appointed by the Supreme Court, from January 2026)", "s": "Боливарианская Республика Венесуэла", "se": "Bolivarian Republic of Venezuela"}
 ],
 "vietnam":[
 {"y0": -257, "y1": -179, "c": 1, "n": "Ан Зыонг-выонг", "ne": "An Dương Vương", "t": "царь (полулегендарный)", "te": "King (semi-legendary)", "s": "Аулак", "se": "Âu Lạc"},
@@ -7822,8 +7989,8 @@
 {"y0": 2016, "y1": 2018, "n": "Чан Дай Куанг", "ne": "Trần Đại Quang", "t": "президент", "te": "President", "s": "СРВ", "se": "Socialist Republic of Vietnam"},
 {"y0": 2021, "y1": 2023, "n": "Нгуен Суан Фук", "ne": "Nguyễn Xuân Phúc", "t": "президент", "te": "President", "s": "СРВ", "se": "Socialist Republic of Vietnam"},
 {"y0": 2023, "y1": 2024, "n": "Во Ван Тхыонг", "ne": "Võ Văn Thưởng", "t": "президент", "te": "President", "s": "СРВ", "se": "Socialist Republic of Vietnam"},
-{"y0": 2024, "y1": null, "n": "То Лам", "ne": "Tô Lâm", "t": "генсек КПВ (май–октябрь 2024 — также президент)", "te": "CPV General Secretary (also President May–Oct 2024)", "s": "СРВ", "se": "Socialist Republic of Vietnam"},
-{"y0": 2024, "y1": null, "n": "Лыонг Кыонг", "ne": "Lương Cường", "t": "президент", "te": "President", "s": "СРВ", "se": "Socialist Republic of Vietnam"}
+{"y0": 2024, "y1": null, "n": "То Лам", "ne": "Tô Lâm", "t": "генсек КПВ (май–октябрь 2024 и с апреля 2026 — также президент)", "te": "CPV General Secretary (also President May–Oct 2024 and from April 2026)", "s": "СРВ", "se": "Socialist Republic of Vietnam"},
+{"y0": 2024, "y1": 2026, "n": "Лыонг Кыонг", "ne": "Lương Cường", "t": "президент", "te": "President", "s": "СРВ", "se": "Socialist Republic of Vietnam"}
 ],
 "western-sahara":[
 {"y0": 1035, "y1": 1048, "n": "Яхья ибн Ибрахим", "ne": "Yahya ibn Ibrahim", "t": "вождь санхаджа (гудала)", "te": "Sanhaja (Godala) chief", "s": "Санхаджа, зарождение Альморавидов", "se": "Sanhaja, rise of the Almoravids", "c": 1},
@@ -7879,7 +8046,8 @@
 {"y0": 2012, "y1": 2022, "n": "Абд Раббу Мансур Хади", "ne": "Abd Rabbuh Mansur Hadi", "t": "президент", "te": "President", "s": "Йеменская Республика", "se": "Republic of Yemen"},
 {"y0": 2016, "y1": 2018, "n": "Салех ас-Саммад", "ne": "Saleh al-Sammad", "t": "председатель Верховного политического совета (Сана, непризнанный)", "te": "President of the Supreme Political Council (Sanaa, unrecognized)", "s": "Власти хуситов (Сана)", "se": "Houthi authorities (Sanaa)"},
 {"y0": 2018, "y1": null, "n": "Махди аль-Машат", "ne": "Mahdi al-Mashat", "t": "председатель Верховного политического совета (Сана, непризнанный)", "te": "President of the Supreme Political Council (Sanaa, unrecognized)", "s": "Власти хуситов (Сана)", "se": "Houthi authorities (Sanaa)"},
-{"y0": 2022, "y1": null, "n": "Рашад аль-Алими", "ne": "Rashad al-Alimi", "t": "председатель Президентского руководящего совета", "te": "Chairman of the Presidential Leadership Council", "s": "Йеменская Республика", "se": "Republic of Yemen"}
+{"y0": 2022, "y1": null, "n": "Рашад аль-Алими", "ne": "Rashad al-Alimi", "t": "председатель Президентского руководящего совета", "te": "Chairman of the Presidential Leadership Council", "s": "Йеменская Республика", "se": "Republic of Yemen"},
+{"y0": 2026, "y1": null, "n": "Шайя аз-Зиндани", "ne": "Shaya al-Zindani", "t": "премьер-министр", "te": "Prime Minister", "s": "Йеменская Республика", "se": "Republic of Yemen"}
 ],
 "zaire":[
   {"y0": 1390, "y1": 1420, "n": "Лукени лва Ними", "ne": "Lukeni lua Nimi", "t": "маниконго, основатель королевства", "te": "Manikongo, founder of the kingdom", "s": "Королевство Конго", "se": "Kingdom of Kongo", "c": 1},
@@ -7902,7 +8070,7 @@
   {"y0": 1631, "y1": 1636, "n": "Алвару IV", "ne": "Álvaro IV", "t": "маниконго", "te": "Manikongo", "s": "Королевство Конго", "se": "Kingdom of Kongo"},
   {"y0": 1636, "y1": 1636, "n": "Алвару V", "ne": "Álvaro V", "t": "маниконго", "te": "Manikongo", "s": "Королевство Конго", "se": "Kingdom of Kongo"},
   {"y0": 1636, "y1": 1641, "n": "Алвару VI", "ne": "Álvaro VI", "t": "маниконго", "te": "Manikongo", "s": "Королевство Конго", "se": "Kingdom of Kongo"},
-  {"y0": 1641, "y1": 1660, "n": "Гарсия II", "ne": "Garcia II", "t": "маниконго", "te": "Manikongo", "s": "Королевство Конго", "se": "Kingdom of Kongo"},
+  {"y0": 1641, "y1": 1661, "n": "Гарсия II", "ne": "Garcia II", "t": "маниконго", "te": "Manikongo", "s": "Королевство Конго", "se": "Kingdom of Kongo"},
   {"y0": 1661, "y1": 1665, "n": "Антониу I", "ne": "António I", "t": "маниконго (погиб в битве при Мбвиле)", "te": "Manikongo (killed at the Battle of Mbwila)", "s": "Королевство Конго", "se": "Kingdom of Kongo"},
   {"y0": 1695, "y1": 1718, "n": "Педру IV", "ne": "Pedro IV", "t": "маниконго, восстановил единство (1709)", "te": "Manikongo, restored unity (1709)", "s": "Королевство Конго", "se": "Kingdom of Kongo"},
   {"y0": 1718, "y1": 1743, "n": "Мануэл II", "ne": "Manuel II", "t": "маниконго", "te": "Manikongo", "s": "Королевство Конго", "se": "Kingdom of Kongo"},
@@ -7961,6 +8129,7 @@
 {"y0": 1976, "y1": 1978, "n": "Джон Рэтхолл", "ne": "John Wrathall", "t": "президент", "te": "President", "s": "Родезия", "se": "Rhodesia"},
 {"y0": 1979, "y1": 1979, "n": "Абель Музорева", "ne": "Abel Muzorewa", "t": "премьер-министр", "te": "Prime Minister", "s": "Зимбабве-Родезия", "se": "Zimbabwe Rhodesia"},
 {"y0": 1979, "y1": 1979, "n": "Джозайя Гумеде", "ne": "Josiah Zion Gumede", "t": "президент", "te": "President", "s": "Зимбабве-Родезия", "se": "Zimbabwe Rhodesia"},
+{"y0": 1979, "y1": 1980, "n": "Кристофер Соумс", "ne": "Christopher Soames", "t": "британский губернатор на переходный период", "te": "British Governor for the transition", "s": "Южная Родезия (британское управление)", "se": "Southern Rhodesia (British administration)"},
 {"y0": 1980, "y1": 1987, "n": "Канаан Банана", "ne": "Canaan Banana", "t": "президент (церемониальный)", "te": "President (ceremonial)", "s": "Республика Зимбабве", "se": "Republic of Zimbabwe"},
 {"y0": 1980, "y1": 1987, "n": "Роберт Мугабе", "ne": "Robert Mugabe", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Зимбабве", "se": "Republic of Zimbabwe"},
 {"y0": 1987, "y1": 2017, "n": "Роберт Мугабе", "ne": "Robert Mugabe", "t": "президент", "te": "President", "s": "Республика Зимбабве", "se": "Republic of Zimbabwe"},
