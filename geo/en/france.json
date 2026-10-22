@@ -252,7 +252,7 @@
      "am": [["#6b7280", [[5.55, 49.45], [5.45, 49.30], [5.40, 49.20]]]]},
     {"y": 1940.45, "yl": "May–June 1940", "k": "battle", "x": 1,
      "t": "Defeat and the Vichy regime",
-     "d": "On 10 May 1940 German panzer corps broke through the Ardennes at Sedan and in ten days reached the Channel, cutting off the Allied armies in Belgium. On 14 June the Germans entered Paris. Marshal Pétain signed an armistice at Compiègne; the north and the Atlantic coast were occupied, while in the south a collaborationist regime ruled from Vichy. On 18 June General de Gaulle, from London, called on the French to continue the fight.",
+     "d": "On 10 May 1940 German panzer corps broke through the Ardennes at Sedan and in ten days reached the Channel, cutting off the Allied armies in Belgium. On 14 June the Germans entered Paris. Marshal Pétain signed an armistice at Compiègne; the north and the Atlantic coast were occupied, while in the south a collaborationist regime ruled from Vichy. It passed anti-Jewish laws and took part in the deportations: about 76,000 Jews were sent from France to the death camps, including after the Vel d’Hiv roundup in Paris in July 1942. On 18 June General de Gaulle, from London, called on the French to continue the fight.",
      "p": [3.43, 46.13], "pl": "Vichy",
      "am": [["#6b7280", [[6.5, 50.2], [5.2, 49.85], [4.94, 49.70], [3.0, 49.9], [1.7, 50.15]]]],
      "inv": [{"label": "Occupied zone (1940–1942)", "ring": [[-1.6, 43.35], [-0.5, 44.0], [0.15, 45.65], [0.7, 47.1], [3.3, 46.6], [6.1, 46.2], [7.6, 47.6], [8.2, 49.0], [2.5, 51.1], [-1.8, 49.7], [-4.8, 48.4], [-1.3, 45.9]]}]},
