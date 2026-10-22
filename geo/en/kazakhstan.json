@@ -107,7 +107,7 @@
   ]
 },"h":{
   "n": "Kazakhstan",
-  "sum": "Kazakhstan is a vast steppe country, the ninth largest in the world, where Kazakh clans roamed for centuries, united in the 15th century into the Kazakh Khanate. Wars with the Dzungars brought the Kazakhs under Russian rule, and the 20th century brought a terrible famine, the deportation of entire peoples, a nuclear test site, the Virgin Lands and Baikonur. Since 1991 independent Kazakhstan has been building a multinational state on revenues from oil and uranium.",
+  "sum": "Kazakhstan is a vast steppe country, the ninth largest in the world, where Kazakh clans roamed for centuries and were united in the 15th century in the Kazakh Khanate. Wars with the Dzungars brought the Kazakhs under Russian rule, and the 20th century brought the mass famine of 1930–1933 (Asharshylyk), the deportation of entire peoples, a nuclear test site, the Virgin Lands and Baikonur. Since 1991 independent Kazakhstan has been building a multinational state on revenues from oil and uranium.",
   "ev": [
     {"y": 1511, "yl": "15th – early 16th century", "k": "rule", "x": 1,
      "t": "The Kazakh Khanate",
@@ -163,8 +163,8 @@
      "p": [80.23, 50.41], "pl": "Semipalatinsk"},
     {"y": 1932, "yl": "1930–1933", "k": "turn", "x": 1,
      "t": "The famine: Asharshylyk",
-     "d": "The forced sedentarisation of nomads and confiscation of livestock under Filipp Goloshchekin destroyed the basis of Kazakh life: herds shrank almost tenfold. The terrible famine killed, by various estimates, between 1.5 and 2.3 million people, about 40% of all Kazakhs. More than a million fled to China, Uzbekistan, Turkmenia and Siberia, and many never returned.",
-     "q": "The Kazakhs became a minority in their own land until the 1990s.",
+     "d": "The forced sedentarisation of nomads, collectivisation and confiscation of livestock under First Secretary Filipp Goloshchekin destroyed the traditional nomadic economy: herds shrank almost tenfold. In the famine of 1930–1933, by historians' estimates, between 1.5 and 2.3 million people died, about 40% of all Kazakhs; people of other nationalities died as well. More than a million fled to China, Uzbekistan, Turkmenia and Siberia, and many never returned.",
+     "q": "In Kazakhstan the famine is officially commemorated as a national tragedy (31 May is the day of remembrance of the victims of political repression and famine); some researchers and public figures describe it as genocide, while other historians see it as a consequence of the all-Union collectivisation policy; the question remains a matter of scholarly and political debate. The Kazakhs were a minority in the republic until the 1990s.",
      "p": [73.1, 49.8], "pl": "Central Kazakhstan",
      "am": [["#5a5a5a", [[78.0, 46.0], [80.5, 45.0], [82.0, 44.5], [85.0, 44.0]]], ["#5a5a5a", [[66.0, 44.5], [66.5, 42.5], [67.5, 40.5]]]]},
     {"y": 1941.7, "yl": "1937–1944", "k": "move",
@@ -201,7 +201,7 @@
      "p": [71.45, 51.17], "pl": "Astana",
      "am": [["#3c5aa8", [[76.95, 43.25], [74.0, 46.8], [73.1, 49.8], [71.45, 51.17]]]]},
     {"y": 2022.02, "yl": "January 2022", "k": "turn",
-     "t": "Bloody January",
+     "t": "The January events (Qantar)",
      "d": "A protest against a sharp rise in the price of liquefied gas, which began on 2 January in the oil town of Zhanaozen, spread across the country and in Almaty grew into rioting and the seizure of buildings. President Kassym-Jomart Tokayev called in CSTO troops and gave the order to shoot without warning; according to official figures, 238 people were killed. After the events the influence of Nazarbayev and his family weakened markedly, his special status of 'Elbasy' (Leader of the Nation) was removed from the constitution, and the constitutional reform of 2022 limited the presidency to a single seven-year term.",
      "p": [76.95, 43.25], "pl": "Almaty",
      "am": [["#5a5a5a", [[52.9, 43.34], [51.17, 43.65]]]]},
