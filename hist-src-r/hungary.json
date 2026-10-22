@@ -61,10 +61,14 @@
 {"y0": 1944, "y1": 1945, "n": "Ференц Салаши", "ne": "Ferenc Szálasi", "t": "«вождь нации»", "te": "Leader of the Nation", "s": "Королевство Венгрия (режим Салаши)", "se": "Kingdom of Hungary (Szálasi regime)"},
 {"y0": 1946, "y1": 1948, "n": "Золтан Тилди", "ne": "Zoltán Tildy", "t": "президент", "te": "President", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 1948, "y1": 1956, "n": "Матьяш Ракоши", "ne": "Mátyás Rákosi", "t": "генеральный (первый) секретарь ВПТ", "te": "General (First) Secretary of the Hungarian Working People's Party", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
+{"y0": 1953, "y1": 1955, "n": "Имре Надь", "ne": "Imre Nagy", "t": "председатель Совета министров", "te": "Chairman of the Council of Ministers", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
 {"y0": 1956, "y1": 1956, "n": "Эрнё Герё", "ne": "Ernő Gerő", "t": "первый секретарь ВПТ", "te": "First Secretary of the Hungarian Working People's Party", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
 {"y0": 1956, "y1": 1956, "n": "Имре Надь", "ne": "Imre Nagy", "t": "премьер-министр (революция 1956 года)", "te": "Prime Minister (1956 Revolution)", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
 {"y0": 1956, "y1": 1988, "n": "Янош Кадар", "ne": "János Kádár", "t": "первый (генеральный) секретарь ВСРП", "te": "First (General) Secretary of the Hungarian Socialist Workers' Party", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
+{"y0": 1967, "y1": 1987, "n": "Пал Лошонци", "ne": "Pál Losonczi", "t": "председатель Президиального совета ВНР (формальный глава государства)", "te": "Chairman of the Presidential Council (formal head of state)", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
 {"y0": 1988, "y1": 1989, "n": "Карой Грос", "ne": "Károly Grósz", "t": "генеральный секретарь ВСРП", "te": "General Secretary of the Hungarian Socialist Workers' Party", "s": "Венгерская Народная Республика", "se": "Hungarian People's Republic"},
+{"y0": 1988, "y1": 1990, "n": "Миклош Немет", "ne": "Miklós Németh", "t": "председатель Совета министров (премьер-министр)", "te": "Chairman of the Council of Ministers (Prime Minister)", "s": "ВНР / Венгерская Республика", "se": "Hungarian People's Republic / Republic of Hungary"},
+{"y0": 1989, "y1": 1990, "n": "Матьяш Сюрёш", "ne": "Mátyás Szűrös", "t": "временный президент", "te": "Provisional President", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 1990, "y1": 2000, "n": "Арпад Гёнц", "ne": "Árpád Göncz", "t": "президент", "te": "President", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 1990, "y1": 1993, "n": "Йожеф Анталл", "ne": "József Antall", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 1993, "y1": 1994, "n": "Петер Боросс", "ne": "Péter Boross", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгерская Республика", "se": "Republic of Hungary"},
@@ -76,8 +80,11 @@
 {"y0": 2005, "y1": 2010, "n": "Ласло Шойом", "ne": "László Sólyom", "t": "президент", "te": "President", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 2009, "y1": 2010, "n": "Гордон Байнаи", "ne": "Gordon Bajnai", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 2010, "y1": 2012, "n": "Пал Шмитт", "ne": "Pál Schmitt", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
-{"y0": 2010, "y1": null, "n": "Виктор Орбан", "ne": "Viktor Orbán", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2010, "y1": 2026, "n": "Виктор Орбан", "ne": "Viktor Orbán", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгрия", "se": "Hungary"},
 {"y0": 2012, "y1": 2022, "n": "Янош Адер", "ne": "János Áder", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
 {"y0": 2022, "y1": 2024, "n": "Каталин Новак", "ne": "Katalin Novák", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
-{"y0": 2024, "y1": null, "n": "Тамаш Шуйок", "ne": "Tamás Sulyok", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"}
+{"y0": 2024, "y1": 2026, "n": "Тамаш Шуйок", "ne": "Tamás Sulyok", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2026, "y1": 2026, "n": "Агнеш Форстхоффер", "ne": "Ágnes Forsthoffer", "t": "и. о. президента (председатель Государственного собрания)", "te": "Acting President (Speaker of the National Assembly)", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2026, "y1": null, "n": "Петер Мадьяр", "ne": "Péter Magyar", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2026, "y1": null, "n": "Андраш Бака", "ne": "András Baka", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"}
 ]}

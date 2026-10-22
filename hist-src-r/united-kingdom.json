@@ -180,5 +180,6 @@
 {"y0": 2022, "y1": 2022, "n": "Лиз Трасс", "ne": "Liz Truss", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (консерваторы)", "se": "United Kingdom (Conservative)"},
 {"y0": 2022, "y1": null, "n": "Карл III", "ne": "Charles III", "t": "король", "te": "King", "s": "Соединённое Королевство — Виндзорская династия", "se": "United Kingdom — House of Windsor"},
 {"y0": 2022, "y1": 2024, "n": "Риши Сунак", "ne": "Rishi Sunak", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (консерваторы)", "se": "United Kingdom (Conservative)"},
-{"y0": 2024, "y1": null, "n": "Кир Стармер", "ne": "Keir Starmer", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (лейбористы)", "se": "United Kingdom (Labour)"}
+{"y0": 2024, "y1": 2026, "n": "Кир Стармер", "ne": "Keir Starmer", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (лейбористы)", "se": "United Kingdom (Labour)"},
+{"y0": 2026, "y1": null, "n": "Энди Бёрнем", "ne": "Andy Burnham", "t": "премьер-министр", "te": "Prime Minister", "s": "Соединённое Королевство (лейбористы)", "se": "United Kingdom (Labour)"}
 ]}

@@ -33,6 +33,7 @@
 {"y0": 2014, "y1": 2018, "n": "Миро Церар", "ne": "Miro Cerar", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
 {"y0": 2018, "y1": 2020, "n": "Марьян Шарец", "ne": "Marjan Šarec", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
 {"y0": 2020, "y1": 2022, "n": "Янез Янша", "ne": "Janez Janša", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
-{"y0": 2022, "y1": null, "n": "Роберт Голоб", "ne": "Robert Golob", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
-{"y0": 2022, "y1": null, "n": "Наташа Пирц Мусар", "ne": "Nataša Pirc Musar", "t": "президент", "te": "President", "s": "Республика Словения", "se": "Republic of Slovenia"}
+{"y0": 2022, "y1": 2026, "n": "Роберт Голоб", "ne": "Robert Golob", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"},
+{"y0": 2022, "y1": null, "n": "Наташа Пирц Мусар", "ne": "Nataša Pirc Musar", "t": "президент", "te": "President", "s": "Республика Словения", "se": "Republic of Slovenia"},
+{"y0": 2026, "y1": null, "n": "Янез Янша", "ne": "Janez Janša", "t": "премьер-министр", "te": "Prime Minister", "s": "Республика Словения", "se": "Republic of Slovenia"}
 ]}

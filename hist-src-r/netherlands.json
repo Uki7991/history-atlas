@@ -42,5 +42,6 @@
 {"y0": 2002, "y1": 2010, "n": "Ян Петер Балкененде", "ne": "Jan Peter Balkenende", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"},
 {"y0": 2010, "y1": 2024, "n": "Марк Рютте", "ne": "Mark Rutte", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"},
 {"y0": 2013, "y1": null, "n": "Виллем-Александр", "ne": "Willem-Alexander", "t": "король", "te": "King", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"},
-{"y0": 2024, "y1": null, "n": "Дик Схоф", "ne": "Dick Schoof", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"}
+{"y0": 2024, "y1": 2026, "n": "Дик Схоф", "ne": "Dick Schoof", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"},
+{"y0": 2026, "y1": null, "n": "Роб Йеттен", "ne": "Rob Jetten", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Нидерландов", "se": "Kingdom of the Netherlands"}
 ]}

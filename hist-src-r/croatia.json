@@ -11,7 +11,7 @@
 {"y0": 1058, "y1": 1074, "n": "Пётр Крешимир IV", "ne": "Peter Krešimir IV", "t": "король", "te": "King", "s": "Хорватское королевство (Трпимировичи)", "se": "Kingdom of Croatia (Trpimirović)"},
 {"y0": 1075, "y1": 1089, "n": "Дмитар Звонимир", "ne": "Demetrius Zvonimir", "t": "король", "te": "King", "s": "Хорватское королевство", "se": "Kingdom of Croatia"},
 {"y0": 1089, "y1": 1091, "n": "Стефан II", "ne": "Stephen II", "t": "король", "te": "King", "s": "Хорватское королевство (Трпимировичи)", "se": "Kingdom of Croatia (Trpimirović)"},
-{"y0": 1093, "y1": 1097, "n": "Петар Снячич", "ne": "Petar Snačić", "t": "король", "te": "King", "s": "Хорватское королевство", "se": "Kingdom of Croatia", "c": 1},
+{"y0": 1093, "y1": 1097, "c": 1, "n": "Петар Свачич (Сначич)", "ne": "Petar Svačić (Snačić)", "t": "король", "te": "King", "s": "Хорватское королевство", "se": "Kingdom of Croatia"},
 {"y0": 1102, "y1": 1116, "n": "Кальман Книжник", "ne": "Coloman of Hungary", "t": "король Венгрии и Хорватии", "te": "King of Hungary and Croatia", "s": "Хорватия в унии с Венгрией (Арпады)", "se": "Croatia in union with Hungary (Árpáds)"},
 {"y0": 1235, "y1": 1270, "n": "Бела IV", "ne": "Béla IV", "t": "король Венгрии и Хорватии", "te": "King of Hungary and Croatia", "s": "Хорватия в унии с Венгрией (Арпады)", "se": "Croatia in union with Hungary (Árpáds)"},
 {"y0": 1342, "y1": 1382, "n": "Людовик I Великий", "ne": "Louis I the Great", "t": "король Венгрии и Хорватии", "te": "King of Hungary and Croatia", "s": "Хорватия в унии с Венгрией (Анжу)", "se": "Croatia in union with Hungary (Anjou)"},

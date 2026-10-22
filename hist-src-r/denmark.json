@@ -51,6 +51,8 @@
 {"y0": 1906, "y1": 1912, "n": "Фредерик VIII", "ne": "Frederick VIII", "t": "король", "te": "King", "s": "Королевство Дания — Глюксбурги", "se": "Kingdom of Denmark — House of Glücksburg"},
 {"y0": 1912, "y1": 1947, "n": "Кристиан X", "ne": "Christian X", "t": "король", "te": "King", "s": "Королевство Дания — Глюксбурги", "se": "Kingdom of Denmark — House of Glücksburg"},
 {"y0": 1929, "y1": 1942, "n": "Торвальд Стаунинг", "ne": "Thorvald Stauning", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
+{"y0": 1942, "y1": 1942, "n": "Вильгельм Буль", "ne": "Vilhelm Buhl", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
+{"y0": 1942, "y1": 1945, "n": "Эрик Скавениус", "ne": "Erik Scavenius", "t": "премьер-министр (в период оккупации; правительство прекратило работу в августе 1943)", "te": "Prime Minister (under occupation; the government ceased to function in August 1943)", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
 {"y0": 1945, "y1": 1945, "n": "Вильгельм Буль", "ne": "Vilhelm Buhl", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
 {"y0": 1945, "y1": 1947, "n": "Кнуд Кристенсен", "ne": "Knud Kristensen", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},
 {"y0": 1947, "y1": 1950, "n": "Ханс Хедтофт", "ne": "Hans Hedtoft", "t": "премьер-министр", "te": "Prime Minister", "s": "Королевство Дания", "se": "Kingdom of Denmark"},

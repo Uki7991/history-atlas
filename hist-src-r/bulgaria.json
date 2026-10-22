@@ -81,8 +81,11 @@
 {"y0":2013,"y1":2014,"n":"Пламен Орешарски","ne":"Plamen Oresharski","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
 {"y0":2014,"y1":2017,"n":"Бойко Борисов","ne":"Boyko Borisov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
 {"y0":2017,"y1":2021,"n":"Бойко Борисов","ne":"Boyko Borisov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
-{"y0":2017,"y1":null,"n":"Румен Радев","ne":"Rumen Radev","t":"президент","te":"President","s":"Республика Болгария","se":"Republic of Bulgaria"},
+{"y0":2017,"y1":2026,"n":"Румен Радев","ne":"Rumen Radev","t":"президент","te":"President","s":"Республика Болгария","se":"Republic of Bulgaria"},
 {"y0":2021,"y1":2022,"n":"Кирил Петков","ne":"Kiril Petkov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
 {"y0":2023,"y1":2024,"n":"Николай Денков","ne":"Nikolai Denkov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
-{"y0":2025,"y1":null,"n":"Росен Желязков","ne":"Rosen Zhelyazkov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"}
+{"y0":2025,"y1":2026,"n":"Росен Желязков","ne":"Rosen Zhelyazkov","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
+{"y0":2026,"y1":null,"n":"Илияна Йотова","ne":"Iliana Iotova","t":"президент (вступила в должность после отставки Р. Радева)","te":"President (succeeded on Rumen Radev’s resignation)","s":"Республика Болгария","se":"Republic of Bulgaria"},
+{"y0":2026,"y1":2026,"n":"Андрей Гюров","ne":"Andrey Gyurov","t":"служебный (временный) премьер-министр","te":"Caretaker Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"},
+{"y0":2026,"y1":null,"n":"Румен Радев","ne":"Rumen Radev","t":"премьер-министр","te":"Prime Minister","s":"Республика Болгария","se":"Republic of Bulgaria"}
 ]}
