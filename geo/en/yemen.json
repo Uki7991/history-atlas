@@ -117,7 +117,7 @@
      "am": [["#2a8a7a", [[32.55, 29.97], [38.0, 23.0], [42.5, 15.0], [43.3, 12.6], [45.03, 12.78]]], ["#2a8a7a", [[42.95, 14.80], [43.6, 15.0], [44.21, 15.35]]]]},
     {"y": 1635, "yl": "1597–1635", "k": "rule",
      "t": "The imams expel the Ottomans",
-     "d": "In 1597 Imam al-Qasim ibn Muhammad raised a revolt against the Ottomans, and in 1635 his son Imam al-Mu'ayyad Muhammad forced the last Ottoman garrisons to leave Yemen. An independent state of the Zaydi imams of the Qasimid dynasty arose, which for a time brought almost all of Yemen, as far as Hadramawt, under its rule.",
+     "d": "In 1597 Imam al-Qasim ibn Muhammad raised a revolt against the Ottomans, and in 1635–1636 his son Imam al-Mu'ayyad Muhammad forced the last Ottoman garrisons to leave Yemen. An independent state of the Zaydi imams of the Qasimid dynasty arose, which for a time brought almost all of Yemen, as far as Hadramawt, under its rule.",
      "p": [44.21, 15.35], "pl": "Sanaa"},
     {"y": 1660, "yl": "17th–18th centuries", "k": "life", "x": 1,
      "t": "Coffee from Mocha",
@@ -191,6 +191,10 @@
      "t": "The Red Sea crisis",
      "d": "After the war in Gaza began, the Houthis declared solidarity with the Palestinians, launched missiles and drones at Israel, and began attacking merchant ships in the Red Sea and the Bab el-Mandeb Strait; in November 2023 they seized the ship Galaxy Leader. Many shipping companies rerouted their vessels around Africa. From January 2024 the United States and Britain, as well as Israel, struck Houthi targets.",
      "p": [43.40, 12.60], "pl": "Bab el-Mandeb",
-     "am": [["#555555", [[43.4, 12.6], [50.0, 11.5], [52.0, 0.0], [40.0, -20.0], [20.0, -35.5], [4.0, -2.0]]]]}
+     "am": [["#555555", [[43.4, 12.6], [50.0, 11.5], [52.0, 0.0], [40.0, -20.0], [20.0, -35.5], [4.0, -2.0]]]]},
+    {"y": 2026.02, "yl": "December 2025 – January 2026", "k": "turn",
+     "t": "A split in the anti-Houthi camp",
+     "d": "In December 2025 forces of the Southern Transitional Council (STC), which seeks independence for the South and relies on support from the UAE, seized the provinces of Hadramawt and al-Mahra. The Saudi-led coalition struck the STC, and government forces regained control of the provinces. In January 2026 the Presidential Leadership Council expelled STC leader Aidarous al-Zubaidi, accusing him of high treason; STC members in Riyadh announced the dissolution of the council, but its leadership in the South rejected this. Shaya al-Zindani became prime minister.",
+     "p": [49.12, 14.54], "pl": "Hadramawt"}
   ]
 }}

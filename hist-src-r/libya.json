@@ -31,5 +31,6 @@
 {"y0": 2015, "y1": null, "n": "Халифа Хафтар", "ne": "Khalifa Haftar", "t": "главнокомандующий ЛНА", "te": "Commander of the LNA", "s": "Ливийская национальная армия (восток)", "se": "Libyan National Army (east)"},
 {"y0": 2016, "y1": 2021, "n": "Фаиз Сарадж", "ne": "Fayez al-Sarraj", "t": "председатель Президентского совета, премьер-министр", "te": "Chairman of the Presidential Council, Prime Minister", "s": "Правительство национального согласия (Триполи)", "se": "Government of National Accord (Tripoli)"},
 {"y0": 2021, "y1": null, "n": "Мохаммед аль-Манфи", "ne": "Mohamed al-Menfi", "t": "председатель Президентского совета", "te": "Chairman of the Presidential Council", "s": "Ливия (Триполи)", "se": "Libya (Tripoli)"},
-{"y0": 2021, "y1": null, "n": "Абдель Хамид Дбейба", "ne": "Abdul Hamid Dbeibeh", "t": "премьер-министр", "te": "Prime Minister", "s": "Правительство национального единства (Триполи)", "se": "Government of National Unity (Tripoli)"}
+{"y0": 2021, "y1": null, "n": "Абдель Хамид Дбейба", "ne": "Abdul Hamid Dbeibeh", "t": "премьер-министр", "te": "Prime Minister", "s": "Правительство национального единства (Триполи)", "se": "Government of National Unity (Tripoli)"},
+{"y0": 2023, "y1": null, "n": "Усама Хаммад", "ne": "Osama Hammad", "t": "премьер-министр (назначен Палатой представителей, не признан ООН)", "te": "Prime Minister (appointed by the House of Representatives, not recognized by the UN)", "s": "Правительство национальной стабильности (восток)", "se": "Government of National Stability (east)"}
 ]}

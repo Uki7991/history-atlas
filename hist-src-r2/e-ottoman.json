@@ -11,7 +11,7 @@
 {"y0": 1446, "y1": 1451, "n": "Мурад II", "ne": "Murad II", "t": "султан (2-е правление)", "te": "Sultan (2nd reign)", "s": "Османская империя", "se": "Ottoman Empire"},
 {"y0": 1451, "y1": 1481, "n": "Мехмед II Завоеватель", "ne": "Mehmed II the Conqueror", "t": "султан (2-е правление)", "te": "Sultan (2nd reign)", "s": "Османская империя", "se": "Ottoman Empire"},
 {"y0": 1481, "y1": 1512, "n": "Баязид II", "ne": "Bayezid II", "t": "султан", "te": "Sultan", "s": "Османская империя", "se": "Ottoman Empire"},
-{"y0": 1512, "y1": 1520, "n": "Селим I Явуз", "ne": "Selim I the Grim", "t": "султан, с 1517 — халиф", "te": "Sultan, Caliph from 1517", "s": "Османская империя", "se": "Ottoman Empire"},
+{"y0": 1512, "y1": 1520, "n": "Селим I Явуз", "ne": "Selim I the Grim", "t": "султан (по традиции — халиф с 1517)", "te": "Sultan (by tradition, Caliph from 1517)", "s": "Османская империя", "se": "Ottoman Empire"},
 {"y0": 1520, "y1": 1566, "n": "Сулейман I Великолепный", "ne": "Suleiman I the Magnificent", "t": "султан", "te": "Sultan", "s": "Османская империя", "se": "Ottoman Empire"},
 {"y0": 1566, "y1": 1574, "n": "Селим II", "ne": "Selim II", "t": "султан", "te": "Sultan", "s": "Османская империя", "se": "Ottoman Empire"},
 {"y0": 1574, "y1": 1595, "n": "Мурад III", "ne": "Murad III", "t": "султан", "te": "Sultan", "s": "Османская империя", "se": "Ottoman Empire"},

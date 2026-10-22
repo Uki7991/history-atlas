@@ -141,7 +141,7 @@
   ]
 },"h":{
   "n": "Morocco",
-  "sum": "Morocco is an ancient sultanate in northwest Africa and the only Arab country never conquered by the Ottomans. Over 500 years it fought off the Portuguese and the Spanish, experienced golden ages and crises under the Saadi and Alaouite dynasties, became a protectorate of France and Spain in 1912, and in 1956 regained its independence, becoming a constitutional monarchy engaged in a dispute over Western Sahara.",
+  "sum": "Morocco is an ancient sultanate in northwest Africa and one of the few Arab countries never to become part of the Ottoman Empire. Over 500 years it fought off the Portuguese and the Spanish, experienced golden ages and crises under the Saadi and Alaouite dynasties, became a protectorate of France and Spain in 1912, and in 1956 regained its independence, becoming a constitutional monarchy engaged in a dispute over Western Sahara.",
   "ev": [
     {"y": 1505, "yl": "1415–1514", "k": "move",
      "t": "Portuguese Fortresses on the Coast",
@@ -225,7 +225,7 @@
      "p": [-6.84, 34.02], "pl": "Rabat"},
     {"y": 1956.17, "yl": "2 March 1956", "k": "rule", "x": 1,
      "t": "Independence",
-     "d": "On 2 March 1956 France recognised Morocco's independence; in April Spain gave up the northern zone, and in October Tangier's international status was abolished. In 1957 Mohammed V took the title of king. Spain returned the Tarfaya strip in 1958 and Ifni in 1969, but kept Ceuta and Melilla, which remain Spanish to this day.",
+     "d": "On 2 March 1956 France recognised Morocco's independence; in April Spain gave up the northern zone, and in October Tangier's international status was abolished. In 1957 Mohammed V took the title of king. Spain returned the Tarfaya strip in 1958 and Ifni in 1969, but kept Ceuta and Melilla, which remain Spanish to this day (Morocco claims them).",
      "q": "The revived kingdom regarded the unification of its \"historic lands\" as unfinished.",
      "p": [-6.84, 34.02], "pl": "Rabat"},
     {"y": 1960.15, "yl": "29 February 1960", "k": "turn",

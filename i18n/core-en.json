@@ -1496,7 +1496,7 @@
     "ev.10.d": "Almost all the colonies of French West and Equatorial Africa, together with Madagascar, become independent states, while keeping close economic and military ties with Paris.",
     "ev.10.pl": "Dakar",
     "ev.11.t": "Algerian Independence",
-    "ev.11.d": "The War of Independence (1954–1962) claimed hundreds of thousands of lives and brought down the Fourth Republic. Under the Évian Accords Algeria becomes independent; about a million European settlers leave the country.",
+    "ev.11.d": "The War of Independence (1954–1962) claimed hundreds of thousands of lives and brought down the Fourth Republic. Under the Évian Accords Algeria becomes independent; by various estimates, between 800,000 and a million European settlers leave the country.",
     "ev.11.pl": "Algiers"
   },
   "spanish_empire": {
@@ -1534,7 +1534,7 @@
     "ev.9.d": "Crushed by the United States, Spain loses Cuba, Puerto Rico, the Philippines and Guam. In Spain this is called the \"Disaster of '98.\"",
     "ev.9.pl": "Havana",
     "ev.10.t": "Withdrawal from the Sahara",
-    "ev.10.d": "Spain leaves Western Sahara, its last large colony. Its territory is divided between Morocco and Mauritania; the conflict over the status of Western Sahara remains unresolved to this day.",
+    "ev.10.d": "Spain leaves Western Sahara, its last large colony. Under the Madrid Accords Spain handed over administration of the territory to Morocco and Mauritania (the Polisario Front and Algeria did not recognise the accords); the status of Western Sahara remains disputed: Morocco controls most of it and considers it its own, the Polisario Front proclaimed the SADR, and the UN classifies it as a non-self-governing territory.",
     "ev.10.pl": "Laayoune"
   },
   "portuguese_empire": {
@@ -1736,7 +1736,7 @@
     "ev.3.sides.1.label": "Central Powers",
     "ev.3.pl": "Gallipoli",
     "ev.4.t": "The Armenian Genocide",
-    "ev.4.d": "The authorities of the Ottoman Empire organize the deportation and mass murder of the Armenian population. By various estimates, between 600,000 and 1.5 million people died; Assyrians and Greeks were also persecuted.",
+    "ev.4.d": "The authorities of the Ottoman Empire organize the deportation and mass murder of the Armenian population. By various estimates, between 600,000 and 1.5 million people died; Assyrians and Greeks were also persecuted. Most historians and many states (including Germany, the United States and France) recognise these events as genocide; Turkey rejects this characterisation, while not disputing that people died during the war.",
     "ev.4.sides.0.label": "Entente and allies",
     "ev.4.sides.1.label": "Central Powers",
     "ev.4.pl": "Eastern Anatolia",
@@ -2063,7 +2063,7 @@
     "ev.4.q": "The attack opened the era of the \"War on Terror.\"",
     "ev.4.pl": "New York",
     "ev.5.t": "The Iraq War",
-    "ev.5.d": "The United States and Britain invade Iraq on the pretext that it possesses weapons of mass destruction, which were never found. Saddam Hussein's regime is overthrown, but the country is plunged into years of civil war.",
+    "ev.5.d": "The United States and Britain invade Iraq, accusing the regime of possessing weapons of mass destruction (none were ever found). Saddam Hussein's regime is overthrown, but the country is plunged into years of civil war.",
     "ev.5.pl": "Baghdad",
     "ev.6.t": "The Global Financial Crisis",
     "ev.6.d": "The collapse of the US mortgage market and the bankruptcy of Lehman Brothers trigger the worst economic downturn since the Great Depression. In the same year Russia and Georgia fight a five-day war.",

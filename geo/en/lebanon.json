@@ -155,7 +155,7 @@
      "inv": [{"label": "Beqaa, annexed in 1920", "ring": [[35.85, 34.55], [36.40, 34.45], [36.20, 33.95], [35.85, 33.55], [35.65, 33.60], [35.70, 34.10]]}, {"label": "South Lebanon, annexed in 1920", "ring": [[35.10, 33.10], [35.55, 33.05], [35.65, 33.30], [35.45, 33.55], [35.20, 33.45]]}]},
     {"y": 1943.89, "yl": "22 November 1943", "k": "rule", "x": 1,
      "t": "Independence and the National Pact",
-     "d": "In November 1943 the French authorities arrested President Bechara El Khoury, Prime Minister Riad Al Solh and the ministers who had abolished the mandate articles of the constitution. Mass protests and British pressure forced the French to release them on 22 November, which became Independence Day. An unwritten National Pact established that the president would be a Maronite, the prime minister a Sunni and the speaker a Shiite.",
+     "d": "In November 1943 the French authorities arrested President Bechara El Khoury, Prime Minister Riad Al Solh and the ministers who had abolished the mandate articles of the constitution. Mass protests and British pressure forced the French to release them on 22 November, which became Independence Day. The unwritten National Pact and the practice that followed established that the president would be a Maronite, the prime minister a Sunni and the speaker a Shiite.",
      "q": "This confessional division of power persists in Lebanon to this day.",
      "p": [35.50, 33.90], "pl": "Beirut"},
     {"y": 1948.6, "yl": "1948–1949", "k": "move",
@@ -205,6 +205,10 @@
     {"y": 2024.73, "yl": "2023–2025", "k": "battle",
      "t": "A new war and change",
      "d": "From October 2023 Hezbollah fired on Israel in support of Hamas, and Israel responded with strikes. In September 2024 came the explosions of pagers carried by Hezbollah members, the killing of its leader Hassan Nasrallah and, from 1 October, a ground operation; more than 4,000 people were killed in Lebanon. A ceasefire was concluded on 27 November. In January 2025 the army commander Joseph Aoun became president.",
-     "p": [35.50, 33.85], "pl": "Beirut"}
+     "p": [35.50, 33.85], "pl": "Beirut"},
+    {"y": 2026.17, "yl": "from March 2026", "k": "battle",
+     "t": "The 2026 war and talks with Israel",
+     "d": "In early March 2026, after the killing of Ali Khamenei, Hezbollah opened fire on Israel; Israel responded with massive strikes and a ground operation in the south of the country. Parliament postponed the elections set for May and extended its own mandate to 2028. On 17 April a ceasefire reached in direct Lebanese–Israeli talks in Washington took effect, though strikes continued during it. According to Lebanon's health ministry, more than 3,000 people had been killed by mid-May. Israel demands the disarmament of Hezbollah, which opposes the talks.",
+     "p": [35.4, 33.27], "pl": "South Lebanon"}
   ]
 }}

@@ -131,7 +131,7 @@
      "p": [44.38, 33.34], "pl": "Baghdad"},
     {"y": 1258.1, "yl": "February 1258", "k": "battle", "x": 1,
      "t": "The Mongols take Baghdad",
-     "d": "Hulagu, a grandson of Genghis Khan, marched from Iran on Baghdad. The caliph al-Musta'sim refused to submit, his army was defeated, and after a two-week siege the city fell on 10 February 1258. For several days the Mongols plundered and killed the inhabitants; tens of thousands died, by chroniclers' estimates hundreds of thousands, and libraries burned. The caliph was executed. The Abbasid caliphate in Baghdad, which had existed since 750, came to an end.",
+     "d": "Hulagu, a grandson of Genghis Khan, marched from Iran on Baghdad. The caliph al-Musta'sim refused to submit, his army was defeated, and after a two-week siege the city fell on 10 February 1258. For several days the Mongols plundered and killed the inhabitants; estimates of the dead range from tens to hundreds of thousands (medieval chroniclers gave even higher figures), and libraries burned. The caliph was executed. The Abbasid caliphate in Baghdad, which had existed since 750, came to an end.",
      "q": "The fall of Baghdad became a symbol of the end of Islam's \"golden age\".",
      "p": [44.39, 33.34], "pl": "Baghdad",
      "am": [["#8a5a2a", [[48.5, 34.8], [47.1, 34.3], [45.6, 34.2], [44.9, 33.7], [44.4, 33.35]]]]},
@@ -286,6 +286,10 @@
     {"y": 2019.79, "yl": "2019–2022", "k": "turn",
      "t": "The Tishreen protests",
      "d": "From October 2019 young people in Baghdad and the south took to the streets against corruption, unemployment, poor electricity supply and Iranian influence. Security forces and armed groups killed about 600 demonstrators, but the government of Adil Abdul-Mahdi resigned. The political crisis after the 2021 elections ended only in October 2022 with the formation of Mohammed Shia al-Sudani's cabinet.",
-     "p": [44.39, 33.33], "pl": "Tahrir Square, Baghdad"}
+     "p": [44.39, 33.33], "pl": "Tahrir Square, Baghdad"},
+    {"y": 2025.86, "yl": "November 2025 – May 2026", "k": "rule",
+     "t": "The 2025 elections and a new government",
+     "d": "In the parliamentary elections of 11 November 2025 Prime Minister al-Sudani's list won the most seats (46 of 329), but no one had a majority. After lengthy bargaining within the Shiite Coordination Framework, on 11 April 2026 parliament elected the Kurd Nizar Amedi as president, and on 14 May it approved Ali al-Zaidi's government; some ministerial posts, including the security portfolios, remained vacant.",
+     "p": [44.39, 33.31], "pl": "Baghdad"}
   ]
 }}

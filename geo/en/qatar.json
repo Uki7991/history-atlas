@@ -132,6 +132,10 @@
     {"y": 2025.5, "yl": "2020–2025", "k": "rule",
      "t": "A mediator between enemies",
      "d": "Hamas's political bureau operated in Doha, and talks between the United States and the Taliban were held there, ending in an agreement on 29 February 2020. Together with Egypt and the United States, Qatar mediated hostage exchanges and ceasefires in the Gaza war. This role also made the country a target: in June 2025 Iran fired missiles at Al Udeid Air Base, and in September 2025 Israel struck Hamas leaders in Doha.",
-     "p": [51.31, 25.12], "pl": "Al Udeid Air Base"}
+     "p": [51.31, 25.12], "pl": "Al Udeid Air Base"},
+    {"y": 2026.17, "yl": "March 2026", "k": "battle",
+     "t": "Strikes on Ras Laffan",
+     "d": "After the United States and Israel went to war with Iran on 28 February 2026, Iran fired missiles and drones at the Gulf states that host American bases. On 2 March, after a drone attack, QatarEnergy halted liquefied natural gas production at Ras Laffan, one of the largest LNG hubs in the world, and on 17 March a ballistic missile struck the site. The disruption of Qatari gas deepened the global energy crisis.",
+     "p": [51.53, 25.9], "pl": "Ras Laffan"}
   ]
 }}

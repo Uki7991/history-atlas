@@ -165,7 +165,7 @@
   ]
 },"h":{
   "n": "Israel",
-  "sum": "Israel is a state on the land of historic Palestine (Eretz Israel), sacred to Jews, Christians and Muslims. For four centuries the territory was Ottoman, then a British mandate; the Zionist movement and Jewish immigration led to the proclamation of Israel in 1948, while for the Palestinian Arabs that war became the \"Nakba\", the loss of their homeland. Since then the country's history has been one of mass immigration, wars with its neighbors, peace treaties with Egypt and Jordan, and the unresolved Israeli–Palestinian conflict.",
+  "sum": "Israel is a state on the land of historic Palestine (Eretz Israel), sacred to Jews, Christians and Muslims. For four centuries the territory was Ottoman, then a British mandate; the Zionist movement and Jewish immigration led to the proclamation of Israel in 1948, while for the Palestinian Arabs that war became the \"Nakba\", the loss of their homeland. Since then the country's history has been one of mass immigration, wars with its neighbors, peace treaties with Egypt and Jordan, and the unresolved Israeli–Palestinian conflict. The State of Palestine, proclaimed in 1988, is recognised by about 157 UN member states (joined in 2025 by the United Kingdom, France, Canada, Australia and others); Israel and the United States do not recognise it.",
   "ev": [
     {"y": 1516.95, "yl": "1516–1517", "k": "rule",
      "t": "The Ottoman conquest",
@@ -232,7 +232,7 @@
      "p": [35.22, 31.78], "pl": "Jerusalem"},
     {"y": 1948.37, "yl": "1948–1949", "k": "battle", "x": 1,
      "t": "Israeli independence and the Nakba",
-     "d": "On 14 May 1948 David Ben-Gurion proclaimed the State of Israel. The next day the armies of Egypt, Transjordan, Syria, Iraq and Lebanon entered Palestine. Israel held and expanded its territory; about 700,000 Palestinian Arabs fled or were expelled, which Palestinians call the \"Nakba\" (catastrophe). Under the 1949 armistices the West Bank went to Transjordan and the Gaza Strip to Egypt, and Jerusalem was divided.",
+     "d": "On 14 May 1948 David Ben-Gurion proclaimed the State of Israel. The next day the armies of Egypt, Transjordan, Syria, Iraq and Lebanon entered Palestine. Israel held and expanded its territory; about 700,000 Palestinian Arabs fled or were expelled, which Palestinians call the \"Nakba\" (catastrophe). Under the 1949 armistices the West Bank remained under Transjordanian control (annexed by it in 1950) and the Gaza Strip to Egypt, and Jerusalem was divided.",
      "q": "The war created Israel and the Palestinian refugee problem.",
      "p": [34.77, 32.07], "pl": "Tel Aviv",
      "am": [["#6d6d6d", [[34.90, 32.40], [35.10, 32.20], [35.40, 32.10], [35.93, 31.95]]], ["#6d6d6d", [[34.75, 32.05], [34.60, 31.70], [34.45, 31.50]]], ["#6d6d6d", [[35.00, 32.80], [35.20, 33.10], [35.38, 33.56]]]],
@@ -253,7 +253,7 @@
      "p": [35.21, 31.78], "pl": "Jerusalem"},
     {"y": 1967.43, "yl": "5–10 June 1967", "k": "battle", "x": 1,
      "t": "The Six-Day War",
-     "d": "Egypt moved troops into Sinai, secured the withdrawal of UN forces and closed the Straits of Tiran; Jordan and Syria allied themselves with it. On 5 June Israel launched a preemptive strike and in six days occupied Sinai, the Gaza Strip, the West Bank including East Jerusalem, and the Golan Heights. More than a million Palestinians came under Israeli rule, and hundreds of thousands more became refugees. UN Security Council Resolution 242 set out the principle of \"land for peace\".",
+     "d": "Egypt moved troops into Sinai, secured the withdrawal of UN forces and closed the Straits of Tiran; Jordan and Syria allied themselves with it. On 5 June Israel opened hostilities with strikes on Egyptian airfields (Israel calls them preemptive, Arab countries an act of aggression) and in six days occupied Sinai, the Gaza Strip, the West Bank including East Jerusalem, and the Golan Heights. More than a million Palestinians came under Israeli rule, and hundreds of thousands more became refugees. UN Security Council Resolution 242 set out the principle of \"land for peace\". The UN and most states regard the West Bank, East Jerusalem and Gaza as occupied territories; Israel disputes this, and most states do not recognise its extension of Israeli law to East Jerusalem (1980) and the Golan Heights (1981).",
      "p": [35.23, 31.78], "pl": "East Jerusalem",
      "am": [["#3c5aa8", [[34.45, 31.30], [33.80, 31.10], [32.40, 31.00]]], ["#3c5aa8", [[35.00, 32.00], [35.30, 31.85], [35.50, 31.85]]], ["#3c5aa8", [[35.60, 33.00], [35.80, 33.00]]]],
      "inv": [{"label": "Golan Heights, occupied in 1967", "ring": [[35.62, 33.30], [35.85, 33.32], [35.95, 33.10], [35.90, 32.75], [35.65, 32.68], [35.60, 33.00]]}, {"label": "Sinai, occupied in 1967, returned to Egypt by 1982", "ring": [[32.35, 31.10], [34.25, 31.30], [34.90, 29.50], [34.30, 27.75], [33.30, 28.50], [32.55, 29.95]]}]},
@@ -288,11 +288,15 @@
      "p": [34.45, 31.40], "pl": "Gaza Strip"},
     {"y": 2020.7, "yl": "2020", "k": "rule",
      "t": "The Abraham Accords",
-     "d": "On 15 September 2020, with US mediation, Israel signed agreements normalizing relations with the United Arab Emirates and Bahrain; Morocco and Sudan later joined them. These were the first peace agreements with Arab countries since the treaty with Jordan in 1994. Palestinian leaders condemned the accords as an abandonment of Arab solidarity.",
+     "d": "On 15 September 2020, with US mediation, Israel signed agreements normalizing relations with the United Arab Emirates and Bahrain; Morocco agreed to normalization in December 2020, and Sudan also announced it would join, though its agreement with Israel never came into force. These were the first peace agreements with Arab countries since the treaty with Jordan in 1994. Palestinian leaders condemned the accords as an abandonment of Arab solidarity.",
      "p": [35.22, 31.78], "pl": "Jerusalem"},
     {"y": 2023.77, "yl": "from 7 October 2023", "k": "battle", "x": 1,
      "t": "The 7 October attack and the Gaza war",
-     "d": "On 7 October 2023 fighters of Hamas and other groups broke through from Gaza into Israel, killed about 1,200 people and took about 250 hostages into Gaza. Israel launched a war in the Gaza Strip; according to the local health ministry, by autumn 2025 more than 65,000 Palestinians had been killed, most of the Strip had been destroyed, and an acute humanitarian crisis had developed. The war was accompanied by strikes on Hezbollah and clashes with Iran. In October 2025 a ceasefire took effect, and the surviving hostages returned to Israel.",
-     "p": [34.45, 31.42], "pl": "Gaza Strip and surroundings"}
+     "d": "On 7 October 2023 fighters of Hamas and other groups broke through from Gaza into Israel, killed about 1,200 people and took about 250 hostages into Gaza. Israel launched a war in the Gaza Strip; according to the Gaza health ministry, by September 2026 more than 73,000 Palestinians had been killed, most of the Strip had been destroyed, and an acute humanitarian crisis had developed. The war was accompanied by strikes on Hezbollah and two wars with Iran. On 10 October 2025 a ceasefire under a US plan took effect, and the surviving hostages returned to Israel. South Africa brought a case before the International Court of Justice accusing Israel of genocide, and in 2025 an independent UN commission of inquiry reached the same conclusion. Israel rejects the accusations and invokes its right to self-defence. In 2026 the move to the second phase (Hamas disarmament, Israeli troop withdrawal, new governance of the Strip) stalled, and Israeli strikes continued.",
+     "p": [34.45, 31.42], "pl": "Gaza Strip and surroundings"},
+    {"y": 2025.45, "yl": "2025–2026", "k": "battle",
+     "t": "The wars with Iran",
+     "d": "On 13 June 2025 Israel struck Iranian nuclear and military sites; Iran responded with missile fire on Israeli cities, the United States joined the strikes on nuclear facilities, and after 12 days a ceasefire was announced. On 28 February 2026 the United States and Israel began a new war against Iran, on the first day of which Ali Khamenei was killed; Iran again fired on Israel, and Hezbollah opened a second front from Lebanon. Knesset elections were scheduled for 27 October 2026.",
+     "p": [34.78, 32.08], "pl": "Tel Aviv"}
   ]
 }}

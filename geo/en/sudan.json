@@ -207,7 +207,7 @@
      "am": [["#6b4c2a", [[29.4, 10.0], [31.5, 13.0], [32.53, 15.59], [35.0, 18.0], [37.22, 19.62]]]]},
     {"y": 2003.2, "yl": "2003–2009", "k": "battle", "x": 1,
      "t": "The Tragedy of Darfur",
-     "d": "In 2003 rebels from the Fur, Masalit and Zaghawa peoples rose against Khartoum. The government responded with bombing and raids by Arab Janjaweed militias, which burned villages. According to UN estimates, about 300,000 people died and more than 2 million fled, including about 200,000 to neighbouring Chad. In 2009 the International Criminal Court issued an arrest warrant for Bashir.",
+     "d": "In 2003 rebels from the Fur, Masalit and Zaghawa peoples rose against Khartoum. The government responded with bombing and raids by Arab Janjaweed militias, which burned villages. According to UN estimates, about 300,000 people died and more than 2 million fled, including about 200,000 to neighbouring Chad. As early as 2004 the United States described these events as genocide. In 2009 the International Criminal Court issued an arrest warrant for Bashir for war crimes and crimes against humanity, and in 2010 added a charge of genocide; the Sudanese authorities rejected the accusations.",
      "p": [22.45, 13.45], "pl": "El Geneina",
      "am": [["#8a5a2b", [[22.45, 13.45], [21.5, 13.6], [20.83, 13.83]]], ["#8a5a2b", [[24.3, 13.9], [23.0, 14.4], [21.9, 14.6]]]]},
     {"y": 2005.03, "yl": "9 January 2005", "k": "rule",
@@ -225,8 +225,12 @@
      "p": [33.98, 17.7], "pl": "Atbara"},
     {"y": 2023.29, "yl": "since 15 April 2023", "k": "battle",
      "t": "The War Between the Army and the RSF",
-     "d": "On 15 April 2023 fighting broke out in Khartoum between the army of General Abdel Fattah al-Burhan and the Rapid Support Forces of Mohamed Hamdan Dagalo (\"Hemedti\"), which had grown out of the Janjaweed militias. The capital was devastated; in Darfur the RSF carried out mass killings of the Masalit, and in 2024–2025 El Fasher was besieged. More than 12 million people fled their homes, the largest displacement crisis in the world.",
+     "d": "On 15 April 2023 fighting broke out in Khartoum between the army of General Abdel Fattah al-Burhan and the Rapid Support Forces of Mohamed Hamdan Dagalo (\"Hemedti\"), which had grown out of the Janjaweed militias. The capital was devastated; in Darfur, according to the UN and human rights organisations, RSF fighters and allied militias killed members of the Masalit people (in January 2025 the United States determined that the RSF had committed genocide; the RSF rejects the accusations). In March 2025 the army retook Khartoum. More than 12 million people fled their homes, the largest displacement crisis in the world.",
      "p": [32.53, 15.59], "pl": "Khartoum",
-     "am": [["#8a5a2b", [[32.53, 15.59], [32.0, 19.0], [31.4, 22.0], [32.9, 24.09]]], ["#8a5a2b", [[22.45, 13.45], [21.5, 13.6], [20.83, 13.83]]]]}
+     "am": [["#8a5a2b", [[32.53, 15.59], [32.0, 19.0], [31.4, 22.0], [32.9, 24.09]]], ["#8a5a2b", [[22.45, 13.45], [21.5, 13.6], [20.83, 13.83]]]]},
+    {"y": 2025.82, "yl": "October 2025", "k": "battle",
+     "t": "The fall of El Fasher and two governments",
+     "d": "On 26 October 2025, after an eighteen-month siege, the RSF took El Fasher, the army's last stronghold in Darfur; the UN and eyewitnesses reported mass killings of civilians. The country was in effect divided: in the east and centre the army's government operates (with Kamil Idris as prime minister since May 2025), recognised by the UN and the Arab League; in the west the RSF and its allies set up a parallel 'Tasis' government, which the African Union refused to recognise. Mediated truce plans have not so far ended the fighting.",
+     "p": [25.35, 13.63], "pl": "El Fasher"}
   ]
 }}
