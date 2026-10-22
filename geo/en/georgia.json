@@ -4,7 +4,7 @@
   "ev": [
     {"y": -1800000, "yl": "c. 1.8 million years ago", "k": "move", "x": 1,
      "t": "The people of Dmanisi",
-     "d": "Near the village of Dmanisi in southern Georgia, archaeologists found the skulls and bones of five early humans about 1.8 million years old, together with stone tools and the bones of sabre-toothed cats. These are the oldest traces of humans outside Africa. The Dmanisi people were short and small-brained; they are classed as an early form of Homo erectus.",
+     "d": "Near the village of Dmanisi in southern Georgia, archaeologists found the skulls and bones of five early humans about 1.8 million years old, together with stone tools and the bones of sabre-toothed cats. These are the oldest securely dated human remains outside Africa. The Dmanisi people were short and small-brained; they are classed as an early form of Homo erectus.",
      "q": "The Dmanisi finds showed that humans left Africa much earlier than had been thought.",
      "p": [44.34, 41.33], "pl": "Dmanisi"},
     {"y": -6000, "yl": "c. 6000–5000 BC", "k": "life",
@@ -53,7 +53,7 @@
      "am": [["#2a8a5a", [[44.58, 39.98], [44.6, 41.0], [44.79, 41.69], [43.5, 42.0], [42.7, 42.27]]]]},
     {"y": 888, "yl": "8th–10th centuries", "k": "rule", "x": 1,
      "t": "The Kingdom of Abkhazia and the Bagrationi",
-     "d": "In the west, around 778, the ruler Leon II proclaimed himself king of the Abkhazians; the kingdom, centred on Kutaisi, covered all of Western Georgia and spoke Georgian. In the southwest, in Tao-Klarjeti, the Bagrationi dynasty grew stronger; in 888 Adarnase IV took the title King of the Kartvelians. In the 10th century David III Kuropalates of Tao became the most powerful prince in the Caucasus and prepared the way for the unification of Georgia.",
+     "d": "In the west, around 778, the ruler Leon II proclaimed himself king of the Abkhazians; the kingdom, centred on Kutaisi, covered all of Western Georgia. Georgian historiography regards it as an early Georgian state in which Georgian was the language of the court and the church; Abkhaz historians stress the role of the Abkhaz in its creation. In the southwest, in Tao-Klarjeti, the Bagrationi dynasty grew stronger; in 888 Adarnase IV took the title King of the Kartvelians. In the 10th century David III Kuropalates of Tao became the most powerful prince in the Caucasus and prepared the way for the unification of Georgia.",
      "p": [42.07, 41.17], "pl": "Artanuji (Tao-Klarjeti)",
      "inv": [{"label": "Kingdom of Abkhazia", "ring": [[39.9, 43.4], [41.5, 43.4], [43.8, 42.6], [43.2, 41.9], [41.8, 41.7], [40.8, 42.6]]}]}
   ]
@@ -85,7 +85,7 @@
      "p": [44.79, 41.72], "pl": "Tbilisi"},
     {"y": 1184, "yl": "1184–1213", "k": "rule", "x": 1,
      "t": "Queen Tamar",
-     "d": "Tamar, the great-granddaughter of David the Builder, ruled as 'king of kings'. Her armies won victories at Shamkor (1195) and Basiani (1203), Shirvan and the Armenian lands with Ani came under her protection, and in 1204, with her support, her relatives founded the Empire of Trebizond on the Black Sea coast. Georgia reached the greatest extent in its history.",
+     "d": "Tamar, the great-granddaughter of David the Builder, ruled as 'king of kings'. Her armies won victories at Shamkor (1195) and Basiani (1203 or 1204), Shirvan and the Armenian lands with Ani came under her protection, and in 1204, with her support, her relatives founded the Empire of Trebizond on the Black Sea coast. Georgia reached the greatest extent in its history.",
      "p": [44.79, 41.72], "pl": "Tbilisi",
      "inv": [{"label": "Lands under Georgian rule c. 1210", "ring": [[39.5, 41.6], [41.5, 43.5], [44.5, 43.3], [47.5, 42.0], [48.6, 40.6], [46.5, 39.5], [43.5, 39.8], [41.5, 40.8]]}]},
     {"y": 1190, "yl": "c. 1185–1210", "k": "life",
@@ -160,7 +160,7 @@
      "am": [["#5b8a3a", [[49.87, 40.4], [47.5, 40.9], [46.36, 40.68], [45.1, 41.3], [44.81, 41.66]]]]},
     {"y": 1801.7, "yl": "1801–1810", "k": "rule", "x": 1,
      "t": "Annexation by Russia",
-     "d": "After the death of King George XII, Emperor Paul I announced the annexation of Kartli-Kakheti in January 1801, and in September Alexander I finally abolished the kingdom. The Bagrationi dynasty was exiled to Russia, and in 1811 the autocephaly of the Georgian Church was abolished. Imereti was annexed in 1810, followed by Guria, Mingrelia, Svaneti and, in 1864, Abkhazia.",
+     "d": "After the death of King George XII, Emperor Paul I announced the annexation of Kartli-Kakheti in January 1801, and in September Alexander I finally abolished the kingdom. The Bagrationi dynasty was exiled to Russia, and in 1811 the autocephaly of the Georgian Church was abolished. Imereti was annexed in 1810, followed by Guria, Mingrelia and Svaneti; the Principality of Abkhazia came under Russian rule in 1810 and was abolished in 1864.",
      "p": [44.79, 41.69], "pl": "Tbilisi",
      "am": [["#b0303f", [[44.68, 43.02], [44.64, 42.65], [44.72, 42.2], [44.79, 41.69]]]]},
     {"y": 1878.5, "yl": "1878", "k": "rule",
@@ -201,7 +201,7 @@
      "p": [44.8, 41.7], "pl": "Tbilisi, Rustaveli Avenue"},
     {"y": 1992.62, "yl": "1991–1993", "k": "battle",
      "t": "The wars in South Ossetia and Abkhazia",
-     "d": "In 1991–1992 fighting raged in South Ossetia between Georgian forces and Ossetian militias. In August 1992 Georgian troops entered Abkhazia; with the support of North Caucasian volunteers and the Russian military, the Abkhaz took Sukhumi in September 1993. Some 200,000–250,000 Georgians fled Abkhazia. Both territories slipped out of Tbilisi's control.",
+     "d": "In 1991–1992 fighting raged in South Ossetia between Georgian forces and Ossetian militias; in 1992 a joint peacekeeping force was deployed there. In August 1992 Georgian troops entered Abkhazia; with the support of North Caucasian volunteers and, according to Georgia and a number of researchers, of Russian military units (Russia officially denied this), the Abkhaz took Sukhumi in September 1993. Thousands were killed on both sides. Some 200,000–250,000 Georgians fled Abkhazia; at its Budapest (1994) and Lisbon (1996) summits the OSCE condemned the “ethnic cleansing” of the Georgian population. Both territories slipped out of Tbilisi's control.",
      "q": "The unresolved conflicts became the main problem of independent Georgia.",
      "p": [41.02, 43.0], "pl": "Sukhumi",
      "am": [["#5a5a5a", [[41.02, 43.0], [41.5, 42.75], [41.87, 42.51]]], ["#5a5a5a", [[40.6, 43.15], [41.0, 42.95]]]],
@@ -212,12 +212,12 @@
      "p": [44.8, 41.7], "pl": "Tbilisi"},
     {"y": 2008.6, "yl": "8–12 August 2008", "k": "battle", "x": 1,
      "t": "The Five-Day War",
-     "d": "On the night of 7–8 August Georgian troops began shelling and storming Tskhinvali. Russia sent its army through the Roki Tunnel, routed the Georgian forces within days, occupied Gori and Poti and opened a second front from Abkhazia. A ceasefire was agreed through the mediation of French President Sarkozy. On 26 August Russia recognised the independence of Abkhazia and South Ossetia, where its troops remained.",
+     "d": "After several days of exchanges of fire in the conflict zone, on the night of 7–8 August Georgian troops began shelling and storming Tskhinvali. Russia sent its army through the Roki Tunnel, routed the Georgian forces within days, occupied Gori and Poti and opened a second front from Abkhazia. A ceasefire was agreed through the mediation of French President Sarkozy. An independent EU fact-finding mission (the Tagliavini report, 2009) concluded that the open war began with the Georgian attack on Tskhinvali, but that Russia’s response went beyond the limits of reasonable self-defence; each side accuses the other of violations. About 850 people were killed. On 26 August Russia recognised the independence of Abkhazia and South Ossetia, where its troops remained. Their independence is recognised by Russia and a few other states; Georgia, the UN and most countries consider them part of Georgia (Georgia and the EU call them territories occupied by Russia).",
      "p": [43.96, 42.23], "pl": "Tskhinvali",
      "am": [["#b0303f", [[44.12, 42.69], [44.05, 42.45], [43.96, 42.23], [44.11, 41.98]]], ["#b0303f", [[41.02, 43.0], [41.6, 42.5], [41.67, 42.15]]]]},
-    {"y": 2024.4, "yl": "2012–2024", "k": "rule",
+    {"y": 2024.4, "yl": "2012–2026", "k": "rule",
      "t": "Between Europe and Russia",
-     "d": "In 2012 power passed peacefully to the Georgian Dream party of the billionaire Bidzina Ivanishvili. Georgia signed an Association Agreement with the EU (2014), obtained visa-free travel and in December 2023 gained candidate status. The adoption in 2024 of a 'foreign influence' law and disputed elections in October sparked protests, and after the government announced the suspension of EU accession talks at the end of 2024, demonstrators filled the streets of Tbilisi for months.",
+     "d": "In 2012 power passed peacefully to the Georgian Dream party of the billionaire Bidzina Ivanishvili. Georgia signed an Association Agreement with the EU (2014), obtained visa-free travel and in December 2023 gained candidate status. The adoption in 2024 of a 'foreign influence' law and disputed elections in October sparked protests, and after the government announced the suspension of EU accession talks at the end of 2024, demonstrators filled the streets of Tbilisi for months. The protests continued in 2025–2026, though in smaller numbers. The government said it would not return to the question of EU accession talks until the end of 2028, and Georgian Dream asked the Constitutional Court to ban the main opposition parties; European partners criticised these steps.",
      "p": [44.8, 41.7], "pl": "Tbilisi"}
   ]
 }}

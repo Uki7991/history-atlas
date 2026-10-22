@@ -87,7 +87,7 @@
   "ev": [
     {"y": 1500, "yl": "1457–1504", "k": "rule",
      "t": "Stephen’s Principality of Moldavia",
-     "d": "Around 1500 the lands of present-day Moldova were part of the Principality of Moldavia, with its capital at Suceava, ruled by Stephen III the Great. He strengthened the Dniester line with the fortresses of Khotyn, Soroca and Bilhorod (Cetatea Albă). However, in 1484 the Ottomans took Moldavia’s Black Sea ports of Kiliya and Bilhorod, and after Stephen’s death in 1504 the principality acknowledged itself a tributary of the sultan.",
+     "d": "Around 1500 the lands of present-day Moldova were part of the Principality of Moldavia, with its capital at Suceava, ruled by Stephen III the Great. He strengthened the Dniester line with the fortresses of Khotyn, Soroca and Bilhorod (Cetatea Albă). However, in 1484 the Ottomans took Moldavia’s Black Sea ports of Kiliya and Bilhorod, and Moldavia resumed paying tribute to the sultan while Stephen was still alive; under his son Bogdan III (1512) dependence on the Porte became established.",
      "p": [28.30, 48.16], "pl": "Soroca"},
     {"y": 1538.7, "yl": "1538", "k": "rule", "x": 1,
      "t": "Suleiman’s Campaign and Bender",
@@ -134,11 +134,11 @@
      "p": [28.83, 47.03], "pl": "Chișinău"},
     {"y": 1918.24, "yl": "1917–1918", "k": "rule", "x": 1,
      "t": "Union with Romania",
-     "d": "After the revolution of 1917 a regional council, the Sfatul Țării, was convened in Chișinău and in December proclaimed the Moldavian Democratic Republic. In January 1918, amid chaos and clashes with the Bolsheviks, Romanian troops entered Bessarabia at the council’s invitation. On 27 March 1918 the Sfatul Țării voted for union with Romania. Soviet Russia never recognized this act.",
+     "d": "After the revolution of 1917 a regional council, the Sfatul Țării, was convened in Chișinău and in December proclaimed the Moldavian Democratic Republic. In January 1918, amid chaos and clashes with the Bolsheviks, Romanian troops entered Bessarabia (according to the Romanian account, at the council’s request, to protect it from the Bolsheviks; Soviet Russia regarded this as an occupation). On 27 March 1918 the Sfatul Țării voted for union with Romania. Soviet Russia never recognized this act.",
      "p": [28.86, 47.01], "pl": "Chișinău"},
     {"y": 1924.78, "yl": "12 October 1924", "k": "rule",
      "t": "The Moldavian ASSR",
-     "d": "In September 1924 the Soviet-backed Tatarbunary Uprising broke out in southern Bessarabia and was crushed by Romanian troops. Soon afterwards, on 12 October 1924, the Moldavian ASSR was created on the left bank of the Dniester within the Ukrainian SSR, with its capital at Balta and from 1929 at Tiraspol. Moscow saw it as a springboard for recovering Bessarabia and created a “Moldovan language” written in Cyrillic here.",
+     "d": "In September 1924 the Soviet-backed Tatarbunary Uprising broke out in southern Bessarabia and was crushed by Romanian troops. Soon afterwards, on 12 October 1924, the Moldavian ASSR was created on the left bank of the Dniester within the Ukrainian SSR, with its capital at Balta and from 1929 at Tiraspol. Moscow saw it as a springboard for recovering Bessarabia; a distinct “Moldovan” written standard in Cyrillic (in Latin script in 1932–1938) was introduced here, which Soviet policy set against Romanian.",
      "p": [29.62, 47.94], "pl": "Balta",
      "inv": [{"label": "Moldavian ASSR", "ring": [[28.40, 48.20], [29.20, 48.40], [30.20, 48.20], [30.10, 47.30], [29.90, 46.60], [29.60, 46.40], [29.20, 47.00], [28.80, 47.60]]}]},
     {"y": 1940.49, "yl": "28 June 1940", "k": "turn", "x": 1,
@@ -158,7 +158,7 @@
      "am": [["#b0303f", [[28.86, 47.01], [35.00, 50.50], [50.00, 53.50], [73.40, 55.00]]]]},
     {"y": 1989.66, "yl": "31 August 1989", "k": "life", "x": 1,
      "t": "The Language Law",
-     "d": "During perestroika the Popular Front of Moldova emerged, demanding recognition of the language and history. After rallies of many thousands in Chișinău, on 31 August 1989 the Supreme Soviet of the Moldavian SSR declared Moldovan the state language and restored the Latin alphabet. Russian kept its status as the language of interethnic communication. The law provoked protests and strikes in Transnistria and Gagauzia.",
+     "d": "During perestroika the Popular Front of Moldova emerged, demanding recognition of the language and history. After rallies of many thousands in Chișinău, on 31 August 1989 the Supreme Soviet of the Moldavian SSR declared Moldovan the state language and restored the Latin alphabet. Russian kept its status as the language of interethnic communication. The law provoked protests and strikes in Transnistria and Gagauzia. In 2023 the Moldovan parliament enshrined the name of the state language in law as Romanian (as early as 2013 the Constitutional Court had given precedence to the wording of the Declaration of Independence).",
      "q": "31 August is celebrated in Moldova as “Our Language” Day.",
      "p": [28.83, 47.03], "pl": "Chișinău"},
     {"y": 1991.65, "yl": "27 August 1991", "k": "rule", "x": 1,
@@ -187,6 +187,10 @@
     {"y": 2024.8, "yl": "October–November 2024", "k": "rule",
      "t": "The EU Referendum",
      "d": "On 20 October 2024, together with the first round of the presidential election, a referendum was held on enshrining the goal of EU membership in the constitution. The amendment was supported by 50.35% of participants; the votes of the diaspora proved decisive. The authorities and observers reported a large-scale vote-buying scheme. On 3 November President Maia Sandu was re-elected in the second round. In June 2024 EU accession negotiations had begun.",
+     "p": [28.86, 47.01], "pl": "Chișinău"},
+    {"y": 2026.55, "yl": "2025–2026", "k": "rule",
+     "t": "The 2025 Election and a Change of Government",
+     "d": "In the parliamentary election of 28 September 2025 President Maia Sandu’s Party of Action and Solidarity (PAS) won about 50% of the vote and 55 of the 101 seats, keeping its majority; the Moldovan authorities and Western observers accused Russia of interfering in the election, which Moscow denies. Alexandru Munteanu became head of government, but on 3 July 2026 he unexpectedly resigned. On 21 July 2026 parliament approved the non-party economist Vasile Tofan as prime minister; his government aims for EU membership by 2030.",
      "p": [28.86, 47.01], "pl": "Chișinău"}
   ]
 }}

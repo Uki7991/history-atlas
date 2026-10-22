@@ -18,10 +18,12 @@
 {"y0": 1492, "y1": 1506, "n": "Александр Ягеллончик", "ne": "Alexander Jagiellon", "t": "великий князь, с 1501 — король Польши", "te": "Grand Duke, King of Poland from 1501", "s": "Великое княжество Литовское (Ягеллоны)", "se": "Grand Duchy of Lithuania (Jagiellons)"},
 {"y0": 1506, "y1": 1548, "n": "Сигизмунд I Старый", "ne": "Sigismund I the Old", "t": "великий князь, король Польши", "te": "Grand Duke, King of Poland", "s": "Великое княжество Литовское (Ягеллоны)", "se": "Grand Duchy of Lithuania (Jagiellons)"},
 {"y0": 1548, "y1": 1572, "n": "Сигизмунд II Август", "ne": "Sigismund II Augustus", "t": "великий князь, король Польши", "te": "Grand Duke, King of Poland", "s": "Великое княжество Литовское / Речь Посполитая (с 1569)", "se": "Grand Duchy of Lithuania / Polish–Lithuanian Commonwealth (from 1569)"},
+{"y0": 1573, "y1": 1574, "n": "Генрих Валуа", "ne": "Henry of Valois", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая", "se": "Polish–Lithuanian Commonwealth"},
 {"y0": 1576, "y1": 1586, "n": "Стефан Баторий", "ne": "Stephen Báthory", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая", "se": "Polish–Lithuanian Commonwealth"},
 {"y0": 1587, "y1": 1632, "n": "Сигизмунд III Ваза", "ne": "Sigismund III Vasa", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая (Вазы)", "se": "Polish–Lithuanian Commonwealth (Vasa)"},
 {"y0": 1632, "y1": 1648, "n": "Владислав IV Ваза", "ne": "Władysław IV Vasa", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая (Вазы)", "se": "Polish–Lithuanian Commonwealth (Vasa)"},
 {"y0": 1648, "y1": 1668, "n": "Ян II Казимир Ваза", "ne": "John II Casimir Vasa", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая (Вазы)", "se": "Polish–Lithuanian Commonwealth (Vasa)"},
+{"y0": 1669, "y1": 1673, "n": "Михаил Корибут Вишневецкий", "ne": "Michał Korybut Wiśniowiecki", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая", "se": "Polish–Lithuanian Commonwealth"},
 {"y0": 1674, "y1": 1696, "n": "Ян III Собеский", "ne": "John III Sobieski", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая", "se": "Polish–Lithuanian Commonwealth"},
 {"y0": 1697, "y1": 1733, "n": "Август II Сильный", "ne": "Augustus II the Strong", "t": "король, великий князь (с перерывом 1706–1709)", "te": "King, Grand Duke (with a break 1706–1709)", "s": "Речь Посполитая (Веттины)", "se": "Polish–Lithuanian Commonwealth (Wettins)"},
 {"y0": 1733, "y1": 1763, "n": "Август III", "ne": "Augustus III", "t": "король, великий князь", "te": "King, Grand Duke", "s": "Речь Посполитая (Веттины)", "se": "Polish–Lithuanian Commonwealth (Wettins)"},
@@ -57,5 +59,6 @@
 {"y0": 2019, "y1": null, "n": "Гитанас Науседа", "ne": "Gitanas Nausėda", "t": "президент", "te": "President", "s": "Литовская Республика", "se": "Republic of Lithuania"},
 {"y0": 2020, "y1": 2024, "n": "Ингрида Шимоните", "ne": "Ingrida Šimonytė", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"},
 {"y0": 2024, "y1": 2025, "n": "Гинтаутас Палуцкас", "ne": "Gintautas Paluckas", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"},
-{"y0": 2025, "y1": null, "n": "Инга Ругинене", "ne": "Inga Ruginienė", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"}
+{"y0": 2025, "y1": 2026, "n": "Инга Ругинене", "ne": "Inga Ruginienė", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"},
+{"y0": 2026, "y1": null, "n": "Миндаугас Синкявичюс", "ne": "Mindaugas Sinkevičius", "t": "премьер-министр", "te": "Prime Minister", "s": "Литовская Республика", "se": "Republic of Lithuania"}
 ]}

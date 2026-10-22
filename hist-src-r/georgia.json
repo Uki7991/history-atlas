@@ -44,6 +44,11 @@
 {"y0": 1992, "y1": 2003, "n": "Эдуард Шеварднадзе", "ne": "Eduard Shevardnadze", "t": "глава государства, с 1995 — президент", "te": "Head of State, President from 1995", "s": "Грузия", "se": "Georgia"},
 {"y0": 2003, "y1": 2004, "n": "Нино Бурджанадзе", "ne": "Nino Burjanadze", "t": "и. о. президента", "te": "Acting President", "s": "Грузия", "se": "Georgia"},
 {"y0": 2004, "y1": 2013, "n": "Михаил Саакашвили", "ne": "Mikheil Saakashvili", "t": "президент", "te": "President", "s": "Грузия", "se": "Georgia"},
+{"y0": 2004, "y1": 2005, "n": "Зураб Жвания", "ne": "Zurab Zhvania", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
+{"y0": 2005, "y1": 2007, "n": "Зураб Ногаидели", "ne": "Zurab Noghaideli", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
+{"y0": 2007, "y1": 2008, "n": "Ладо Гургенидзе", "ne": "Lado Gurgenidze", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
+{"y0": 2008, "y1": 2009, "n": "Григол Мгалоблишвили", "ne": "Grigol Mgaloblishvili", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
+{"y0": 2009, "y1": 2012, "n": "Ника Гилаури", "ne": "Nikoloz Gilauri", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2012, "y1": 2013, "n": "Бидзина Иванишвили", "ne": "Bidzina Ivanishvili", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2013, "y1": 2015, "n": "Ираклий Гарибашвили", "ne": "Irakli Garibashvili", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2013, "y1": 2018, "n": "Георгий Маргвелашвили", "ne": "Giorgi Margvelashvili", "t": "президент", "te": "President", "s": "Грузия", "se": "Georgia"},
@@ -53,5 +58,5 @@
 {"y0": 2019, "y1": 2021, "n": "Георгий Гахария", "ne": "Giorgi Gakharia", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2021, "y1": 2024, "n": "Ираклий Гарибашвили", "ne": "Irakli Garibashvili", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
 {"y0": 2024, "y1": null, "n": "Ираклий Кобахидзе", "ne": "Irakli Kobakhidze", "t": "премьер-министр", "te": "Prime Minister", "s": "Грузия", "se": "Georgia"},
-{"y0": 2024, "y1": null, "n": "Михаил Кавелашвили", "ne": "Mikheil Kavelashvili", "t": "президент", "te": "President", "s": "Грузия", "se": "Georgia"}
+{"y0": 2024, "y1": null, "n": "Михаил Кавелашвили", "ne": "Mikheil Kavelashvili", "t": "президент (избран коллегией выборщиков в декабре 2024 года; оппозиция и Саломе Зурабишвили не признают его легитимность)", "te": "President (elected by the electoral college in December 2024; the opposition and Salome Zourabichvili do not recognise his legitimacy)", "s": "Грузия", "se": "Georgia"}
 ]}
