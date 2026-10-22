@@ -115,7 +115,7 @@
   ]
 },"h":{
   "n": "Cyprus",
-  "sum": "Cyprus is the third-largest island in the Mediterranean, lying off the coasts of Anatolia and the Levant. Over 500 years it was ruled by Venice, the Ottoman Empire and Britain; in 1960 it became independent, but the conflict between Greek Cypriots and Turkish Cypriots and the Turkish invasion of 1974 divided the island, which remains divided to this day.",
+  "sum": "Cyprus is the third-largest island in the Mediterranean, lying off the coasts of Anatolia and the Levant. Over 500 years it was ruled by Venice, the Ottoman Empire and Britain; in 1960 it became independent, but the conflict between Greek Cypriots and Turkish Cypriots and the Turkish invasion of 1974 (in Turkey, the \"peace operation\") divided the island, which remains divided to this day.",
   "ev": [
     {"y": 1489.15, "yl": "1489", "k": "rule",
      "t": "Venetian Cyprus",
@@ -169,11 +169,11 @@
      "inv": [{"label": "Akrotiri Base (United Kingdom)", "ring": [[32.78, 34.66], [33.02, 34.70], [33.05, 34.60], [32.95, 34.56], [32.80, 34.58]]}, {"label": "Dhekelia Base (United Kingdom)", "ring": [[33.62, 35.00], [33.80, 35.08], [33.92, 35.05], [33.82, 34.95], [33.65, 34.95]]}]},
     {"y": 1963.97, "yl": "December 1963 – 1964", "k": "turn",
      "t": "Intercommunal Clashes",
-     "d": "In 1963 Makarios proposed 13 amendments to the constitution that curtailed the rights of the Turkish Cypriots. In December 1963 clashes broke out, and in Nicosia British troops drew a dividing “Green Line”. The Turkish Cypriots left the state institutions and moved into enclaves. In March 1964 UN peacekeepers (UNFICYP) arrived on the island, where they remain to this day.",
+     "d": "In 1963 Makarios proposed 13 amendments to the constitution: he considered them necessary to make the state workable, while the Turkish Cypriots saw them as curtailing their rights. In December 1963 clashes broke out, and in Nicosia British troops drew a dividing “Green Line”. The Turkish Cypriots left the state institutions and moved into enclaves. In March 1964 UN peacekeepers (UNFICYP) arrived on the island, where they remain to this day.",
      "p": [33.36, 35.18], "pl": "Nicosia"},
     {"y": 1974.55, "yl": "July–August 1974", "k": "battle", "x": 1,
      "t": "The Coup and the Turkish Invasion",
-     "d": "On 15 July 1974 the Cypriot National Guard, on the orders of the Athens junta, overthrew Makarios in pursuit of enosis. On 20 July Turkey landed troops near Kyrenia, and in August, in a second offensive, occupied about 37% of the island. About 160,000–200,000 Greek Cypriots fled or were expelled to the south, and about 40,000–50,000 Turkish Cypriots moved to the north. The island was divided by a ceasefire line.",
+     "d": "On 15 July 1974 the Cypriot National Guard, on the orders of the Athens junta, overthrew Makarios in pursuit of enosis. On 20 July Turkey landed troops near Kyrenia (Turkey calls this a \"peace operation\"), and in August, in a second offensive, occupied about 37% of the island. About 160,000–200,000 Greek Cypriots fled or were expelled to the south, and about 40,000–50,000 Turkish Cypriots moved to the north. The island was divided by a ceasefire line; in 1983 the Turkish Republic of Northern Cyprus, recognised only by Turkey, was proclaimed in the north.",
      "q": "Since 1974 Cyprus has remained divided.",
      "p": [33.32, 35.34], "pl": "Kyrenia",
      "am": [["#2a8a7a", [[34.64, 36.80], [33.80, 36.00], [33.32, 35.36]]], ["#2a8a7a", [[33.32, 35.34], [33.36, 35.20], [33.94, 35.12]]]],
