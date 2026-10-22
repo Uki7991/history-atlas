@@ -1,7 +1,7 @@
 {"key": "p:Samanid Empire", "r": [
   {"y0": 819, "y1": 842, "c": 1, "n": "Нух ибн Асад", "ne": "Nuh ibn Asad", "t": "правитель Самарканда", "te": "Ruler of Samarkand", "s": "Саманиды", "se": "Samanids"},
   {"y0": 819, "y1": 864, "c": 1, "n": "Ахмад ибн Асад", "ne": "Ahmad ibn Asad", "t": "правитель Ферганы, затем Самарканда", "te": "Ruler of Fergana, later Samarkand", "s": "Саманиды", "se": "Samanids"},
-  {"y0": 864, "y1": 892, "n": "Наср I", "ne": "Nasr I", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
+  {"y0": 864, "y1": 892, "n": "Наср I", "ne": "Nasr I", "t": "эмир (с 864 — в Самарканде, с 875 — правитель Мавераннахра)", "te": "Emir (in Samarkand from 864, ruler of Transoxiana from 875)", "s": "Саманиды", "se": "Samanids"},
   {"y0": 892, "y1": 907, "n": "Исмаил I Самани", "ne": "Ismail I Samani", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
   {"y0": 907, "y1": 914, "n": "Ахмад II", "ne": "Ahmad II", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
   {"y0": 914, "y1": 943, "n": "Наср II", "ne": "Nasr II", "t": "эмир", "te": "Emir", "s": "Саманиды", "se": "Samanids"},
