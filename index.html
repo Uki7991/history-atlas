@@ -207,6 +207,8 @@ button{font:inherit;color:inherit}
 .signif span{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:4px}
 .signif p{color:var(--ink);font-size:13.5px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:12px;color:var(--muted)}
+.meta .rep{margin-left:auto;padding:0;border:0;background:none;font-size:12px;color:var(--muted);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.meta .rep:hover{color:var(--accent)}
 .meta .pl::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:1px}
 .sides{display:flex;gap:12px;margin-top:10px;font-size:12px;color:var(--ink-2)}
 .sides i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
@@ -462,6 +464,8 @@ body.recexp #map{pointer-events:none}
    Координаты — [долгота, широта]. r — нарисованный контур (обрезается по суше),
    b — [год карты, ...названия] — реальные границы из исторических карт.
    ====================================================================== */
+// Адрес для кнопки «Сообщить об ошибке»: 'mailto:адрес@домен' или ссылка на форму/трекер. Пусто — кнопка скрыта.
+const REPORT_URL = '';
 const NOW_Y = Math.max(2025, new Date().getFullYear());   // «сегодня» для лент и сюжетов
 // Язык интерфейса: сохранённый выбор, иначе по языку браузера. Смена языка перезагружает страницу.
 let LANG = 'ru';
@@ -3003,7 +3007,7 @@ function renderPanel(){
       ${(() => { const rs = rulersAt(e, ev.y); return rs.length ? `<div class="ruler" data-rul="1"><b>${L('Правит', 'Ruler')}:</b>${rs.slice(0, 3).map(r => `<span>${esc(rulName(r))} · ${esc(rulY(r))}</span>`).join('')}</div>` : ''; })()}
       ${ev.op ? '' : invChips()}
       ${ev.from && byId[ev.from] ? `<div class="invs"><button class="ichip" data-goto="${ev.from}"><i style="background:${byId[ev.from].color}"></i>${L(`Из сюжета «${esc(byId[ev.from].name)}» →`, `From the story “${esc(byId[ev.from].name)}” →`)}</button></div>` : ''}
-      <div class="meta">${ev.pl ? `<span class="pl">${esc(ev.pl)}</span>` : ''}${ev.op ? `<span>${L('Схема операции упрощена', 'Simplified operational map')}${(ev.lay || e.lay) ? L('; границы и зоны оккупации — обобщённо', '; borders and occupation zones are generalised') : ''}</span>` : srcY != null ? `<span>${L('Границы: карта', 'Borders: map of')} ${fmtY(srcY)}${L(' г.', '')}${srcDrawn ? L(' + зоны оккупации (схема)', ' + occupation zones (schematic)') : ''}</span>` : srcDrawn ? `<span>${L('Контур приблизительный', 'Approximate outline')}</span>` : ''}${ev.ctx ? `<span>${L('Штриховка — ', 'Hatching: ')}${esc(Array.isArray(ev.ctx) ? ev.ctx[2] : ev.ctx.label)}</span>` : ''}</div>
+      <div class="meta">${ev.pl ? `<span class="pl">${esc(ev.pl)}</span>` : ''}${ev.op ? `<span>${L('Схема операции упрощена', 'Simplified operational map')}${(ev.lay || e.lay) ? L('; границы и зоны оккупации — обобщённо', '; borders and occupation zones are generalised') : ''}</span>` : srcY != null ? `<span>${L('Границы: карта', 'Borders: map of')} ${fmtY(srcY)}${L(' г.', '')}${srcDrawn ? L(' + зоны оккупации (схема)', ' + occupation zones (schematic)') : ''}</span>` : srcDrawn ? `<span>${L('Контур приблизительный', 'Approximate outline')}</span>` : ''}${ev.ctx ? `<span>${L('Штриховка — ', 'Hatching: ')}${esc(Array.isArray(ev.ctx) ? ev.ctx[2] : ev.ctx.label)}</span>` : ''}${REPORT_URL ? `<button class="rep" id="report">${L('Сообщить об ошибке', 'Report an error')}</button>` : ''}</div>
     </article>
     <div class="tabs" role="tablist">
       <button role="tab" data-tab="chron" aria-selected="${tab === 'chron'}">${L('Хронология', 'Timeline')} · ${e.ev.length}</button>
@@ -3027,6 +3031,7 @@ function renderPanel(){
   P.querySelectorAll('.erow').forEach(b => b.onclick = () => select(b.dataset.id));
   $('#pclose').onclick = ev2 => { ev2.stopPropagation(); showWorld(year); };
   bindLink();
+  const rp = $('#report'); if (rp) rp.onclick = reportIssue;
   if (fresh) P.scrollTop = 0;
   const on = P.querySelector('.evbtn.on'); if (on && !isMobile() && !fresh) on.scrollIntoView({block:'nearest'});
 }
@@ -3653,6 +3658,21 @@ function urlSync(force){
   if (force){ clearTimeout(urlTimer); urlNow(); return; }
   if (urlTimer) return;
   urlTimer = setTimeout(urlNow, Math.max(0, urlLast + (playing ? 1000 : 250) - Date.now()));
+}
+// «Сообщить об ошибке»: mailto с темой и текстом либо новая вкладка с параметрами story, event, year, url
+function reportIssue(){
+  if (!REPORT_URL || !cur) return;
+  urlSync(true);
+  const ev = cur.ev[idx], f = {story: cur.name, event: ev.t, year: evYear(ev), url: location.href};
+  if (/^mailto:/i.test(REPORT_URL)){
+    const subj = L('Ошибка в атласе: ', 'Error in the atlas: ') + f.story + ' · ' + f.event;
+    const body = `${L('Сюжет', 'Story')}: ${f.story}\n${L('Событие', 'Event')}: ${f.event}\n${L('Год', 'Year')}: ${f.year}\n${L('Страница', 'Page')}: ${f.url}\n\n${L('Что не так:', 'What is wrong:')}\n`;
+    location.href = `${REPORT_URL.split('?')[0]}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+  } else {
+    const u = new URL(REPORT_URL, location.href);
+    for (const k in f) u.searchParams.set(k, f[k]);
+    window.open(u.href, '_blank', 'noopener');
+  }
 }
 function bindLink(){
   const b = $('#plink'); if (!b) return;
