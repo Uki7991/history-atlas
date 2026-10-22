@@ -146,6 +146,10 @@
     {"y": 2023.9, "yl": "2021–2023", "k": "life",
      "t": "Expo and COP28",
      "d": "From October 2021 to March 2022 Dubai hosted the World Expo 2020, the first in the Middle East; it recorded about 24 million visits. In November–December 2023 Dubai hosted the UN climate conference COP28, whose final document for the first time called for \"transitioning away from fossil fuels\" in energy systems.",
-     "p": [55.15, 24.96], "pl": "Expo City, Dubai"}
+     "p": [55.15, 24.96], "pl": "Expo City, Dubai"},
+    {"y": 2026.17, "yl": "March 2026", "k": "battle",
+     "t": "Under Iranian fire",
+     "d": "In response to the US and Israeli strikes that began on 28 February 2026, Iran fired hundreds of missiles and drones at the UAE: by Bloomberg's count, 165 missiles and 541 drones between 28 February and 1 March alone. Most were intercepted, but strikes hit energy facilities and the area of Al Minhad Air Base near Dubai.",
+     "p": [55.37, 25.03], "pl": "Dubai"}
   ]
 }}

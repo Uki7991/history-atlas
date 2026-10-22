@@ -289,11 +289,15 @@
      "p": [51.34, 35.7], "pl": "Tehran"},
     {"y": 2015.53, "yl": "2002–2025", "k": "rule",
      "t": "The nuclear programme",
-     "d": "The revelation in 2002 of a uranium enrichment plant at Natanz led to UN and Western sanctions. On 14 July 2015 in Vienna, Iran and six powers concluded the nuclear deal: limits on enrichment in exchange for the lifting of sanctions. In 2018 the United States withdrew from the agreement, and Iran stepped up enrichment. In June 2025 Israel, and then the United States, struck nuclear facilities at Natanz, Fordow and Isfahan.",
+     "d": "The revelation in 2002 of a uranium enrichment plant at Natanz led to UN and Western sanctions. On 14 July 2015 in Vienna, Iran and six powers concluded the nuclear deal: limits on enrichment in exchange for the lifting of sanctions. In 2018 the United States withdrew from the agreement, and Iran stepped up enrichment. During the Twelve-Day War of 13–24 June 2025 Israel, and then the United States, struck nuclear facilities at Natanz, Fordow and Isfahan; Iran responded with missile strikes on Israel.",
      "p": [51.92, 33.51], "pl": "Natanz"},
     {"y": 2022.71, "yl": "September 2022", "k": "turn",
      "t": "'Woman, Life, Freedom'",
      "d": "On 16 September 2022 in Tehran, Mahsa Amini, a 22-year-old Kurdish woman, died after being detained by the 'morality police' for wearing her hijab improperly. Her death sparked the largest protests in decades, in which women and young people played the leading role. The authorities crushed the protests; hundreds of people were killed and several participants were executed. In 2023 the imprisoned human rights activist Narges Mohammadi received the Nobel Peace Prize.",
-     "p": [46.27, 36.22], "pl": "Saqqez"}
+     "p": [46.27, 36.22], "pl": "Saqqez"},
+    {"y": 2026.16, "yl": "from 28 February 2026", "k": "battle", "x": 1,
+     "t": "The 2026 war and the death of Khamenei",
+     "d": "On 28 February 2026 the United States and Israel launched massive strikes on Iran; Supreme Leader Ali Khamenei was killed in Tehran. Iran retaliated with missiles and drones against Israel, US bases and the Gulf states, and closed the Strait of Hormuz, causing a severe energy crisis. In March the Assembly of Experts chose his son Mojtaba Khamenei as the new supreme leader. In April a ceasefire was announced through Pakistani mediation, but a memorandum agreed in the summer collapsed in July; by autumn 2026 talks were proceeding fitfully and the threat of new strikes remained.",
+     "p": [51.39, 35.69], "pl": "Tehran"}
   ]
 }}

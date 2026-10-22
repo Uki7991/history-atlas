@@ -292,7 +292,11 @@
      "p": [35.22, 31.78], "pl": "Jerusalem"},
     {"y": 2023.77, "yl": "from 7 October 2023", "k": "battle", "x": 1,
      "t": "The 7 October attack and the Gaza war",
-     "d": "On 7 October 2023 fighters of Hamas and other groups broke through from Gaza into Israel, killed about 1,200 people and took about 250 hostages into Gaza. Israel launched a war in the Gaza Strip; according to the local health ministry, by autumn 2025 more than 65,000 Palestinians had been killed, most of the Strip had been destroyed, and an acute humanitarian crisis had developed. The war was accompanied by strikes on Hezbollah and clashes with Iran. In October 2025 a ceasefire took effect, and the surviving hostages returned to Israel.",
-     "p": [34.45, 31.42], "pl": "Gaza Strip and surroundings"}
+     "d": "On 7 October 2023 fighters of Hamas and other groups broke through from Gaza into Israel, killed about 1,200 people and took about 250 hostages into Gaza. Israel launched a war in the Gaza Strip; according to the Gaza health ministry, by September 2026 more than 73,000 Palestinians had been killed, most of the Strip had been destroyed, and an acute humanitarian crisis had developed. The war was accompanied by strikes on Hezbollah and two wars with Iran. On 10 October 2025 a ceasefire under a US plan took effect, and the surviving hostages returned to Israel. In 2026 the move to the second phase (Hamas disarmament, Israeli troop withdrawal, new governance of the Strip) stalled, and Israeli strikes continued.",
+     "p": [34.45, 31.42], "pl": "Gaza Strip and surroundings"},
+    {"y": 2025.45, "yl": "2025–2026", "k": "battle",
+     "t": "The wars with Iran",
+     "d": "On 13 June 2025 Israel struck Iranian nuclear and military sites; Iran responded with missile fire on Israeli cities, the United States joined the strikes on nuclear facilities, and after 12 days a ceasefire was announced. On 28 February 2026 the United States and Israel began a new war against Iran, on the first day of which Ali Khamenei was killed; Iran again fired on Israel, and Hezbollah opened a second front from Lebanon. Knesset elections were scheduled for 27 October 2026.",
+     "p": [34.78, 32.08], "pl": "Tel Aviv"}
   ]
 }}
