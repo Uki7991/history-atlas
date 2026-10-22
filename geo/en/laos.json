@@ -87,7 +87,7 @@
     },
     {"y": 1713, "yl": "1707–1713", "k": "turn", "x": 1,
      "t": "The break-up of Lan Xang",
-     "d": "Sourigna Vongsa died without an heir, and a struggle for the throne began. By 1707 the country had split into the kingdoms of Luang Prabang and Vientiane, and in 1713 the kingdom of Champasak broke away in the south. The three weak states feuded with one another and sought the protection of their neighbours — Burma, Siam and Vietnam.",
+     "d": "In 1694 King Sourigna Vongsa died without a son to succeed him, and a struggle for the throne began. By 1707 the country had split into the kingdoms of Luang Prabang and Vientiane, and in 1713 the kingdom of Champasak broke away in the south. The three weak states feuded with one another and sought the protection of their neighbours — Burma, Siam and Vietnam.",
      "q": "The split made the Lao lands easy prey for their neighbours.",
      "p": [105.87, 14.88], "pl": "Champasak",
      "inv": [{"label": "Kingdom of Luang Prabang", "ring": [[100.3,22.0],[102.5,22.4],[104.0,20.5],[103.0,19.0],[101.0,18.6]]}, {"label": "Kingdom of Champasak", "ring": [[104.7,16.2],[106.4,16.0],[107.6,14.6],[106.0,13.8],[104.8,14.4]]}]
@@ -146,7 +146,7 @@
     },
     {"y": 1975.92, "yl": "2 December 1975", "k": "rule", "x": 1,
      "t": "The Lao People's Democratic Republic",
-     "d": "After the fall of Saigon the Pathet Lao took power without a fight. King Savang Vatthana abdicated, the monarchy was abolished, Souphanouvong became president, and the real leader was Kaysone Phomvihane, general secretary of the Lao People's Revolutionary Party. The royal family perished in a \"re-education\" camp. About 300,000 people, many of them Hmong, fled across the Mekong to Thailand.",
+     "d": "After the fall of Saigon the Pathet Lao took power without a fight. King Savang Vatthana abdicated, the monarchy was abolished, Souphanouvong became president, and the real leader was Kaysone Phomvihane, general secretary of the Lao People's Revolutionary Party. The former king, the queen and the crown prince were sent to a camp in the northeast of the country, where according to unofficial reports they died in the late 1970s; the Lao authorities have given no details. About 300,000 people, many of them Hmong, fled across the Mekong to Thailand.",
      "p": [102.6, 17.97], "pl": "Vientiane",
      "am": [["#7a6a55", [[102.6, 17.97], [102.2, 17.9], [101.86, 17.6]]], ["#7a6a55", [[103.15, 19.43], [102.0, 18.6], [101.5, 18.0]]]]
     },

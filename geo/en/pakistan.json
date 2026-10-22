@@ -181,7 +181,7 @@
      "p": [90.41, 23.81], "pl": "Dhaka"},
     {"y": 1930.99, "yl": "1930–1933", "k": "life",
      "t": "The idea of Pakistan",
-     "d": "In a speech to the Muslim League session at Allahabad, the poet and philosopher Muhammad Iqbal proposed creating a single Muslim state in northwestern India. In 1933 the Cambridge student Choudhry Rahmat Ali coined the word 'Pakistan', 'land of the pure', forming it from the initial letters of Punjab, Afghania (the Frontier Province), Kashmir and Sindh.",
+     "d": "In a speech to the Muslim League session at Allahabad, the poet and philosopher Muhammad Iqbal proposed amalgamating the Muslim provinces of northwestern India — the Punjab, the North-West Frontier Province, Sindh and Balochistan — into a single self-governing state 'within the British Empire, or without'; a fully independent Pakistan was not yet on the agenda. In 1933 the Cambridge student Choudhry Rahmat Ali coined the word 'Pakistan', 'land of the pure', forming it from the initial letters of Punjab, Afghania (the Frontier Province), Kashmir and Sindh.",
      "p": [81.85, 25.44], "pl": "Allahabad"},
     {"y": 1940.23, "x": 1, "yl": "23 March 1940", "k": "rule",
      "t": "The Lahore Resolution",
@@ -226,7 +226,7 @@
             ["#b0303f", [[65.71, 31.61], [66.45, 30.9], [67.0, 30.18]]]]},
     {"y": 1998.4, "x": 1, "yl": "28 May 1998", "k": "turn",
      "t": "Nuclear tests",
-     "d": "In response to Indian tests, Pakistan detonated nuclear devices in the Ras Koh hills of Balochistan province and became the first Muslim nuclear power. The programme was led by the physicist Abdul Qadeer Khan. In 1999 a conflict with India in the Kargil area nearly escalated into war, and in October General Pervez Musharraf overthrew the government of Nawaz Sharif.",
+     "d": "In response to Indian tests, Pakistan detonated nuclear devices in the Ras Koh hills of Balochistan province and became the first Muslim nuclear power. Key roles in the programme were played by Munir Ahmad Khan, head of the Atomic Energy Commission, and Abdul Qadeer Khan, who led uranium enrichment; the tests were carried out by a team under Samar Mubarakmand. In 1999 a conflict with India in the Kargil area nearly escalated into war, and in October General Pervez Musharraf overthrew the government of Nawaz Sharif.",
      "p": [64.95, 28.8], "pl": "Chagai",
      "inv": [{"label": "Test site in the Ras Koh hills", "ring": [[64.6, 28.6], [65.4, 28.6], [65.4, 29.0], [64.6, 29.0]]}]},
     {"y": 2007.99, "yl": "27 December 2007", "k": "turn",
@@ -240,7 +240,7 @@
      "am": [["#d4462c", [[75.99, 39.47], [75.4, 36.8], [74.3, 35.9], [73.05, 33.69], [67.0, 30.18], [62.33, 25.12]]]]},
     {"y": 2022.7, "yl": "June–September 2022", "k": "turn",
      "t": "The great flood",
-     "d": "Unprecedented monsoon rains and melting glaciers flooded about a third of the country, above all Sindh and Balochistan. About 1,700 people died, millions were left homeless and the damage exceeded 30 billion dollars. The disaster coincided with a political crisis after the ousting of Prime Minister Imran Khan and with a severe debt crisis.",
+     "d": "Unprecedented monsoon rains and melting glaciers flooded about a third of the country, above all Sindh and Balochistan. About 1,700 people died, millions were left homeless and the damage exceeded 30 billion dollars. The disaster coincided with a political crisis after Prime Minister Imran Khan was removed by a vote of no confidence in April 2022 and with a severe debt crisis.",
      "p": [67.78, 26.73], "pl": "Dadu",
      "inv": [{"label": "Flood zone", "ring": [[66.8, 25.2], [68.6, 25.2], [69.3, 26.5], [69.0, 28.3], [68.0, 28.8], [67.2, 28.0], [67.3, 26.5]]}]}
   ]

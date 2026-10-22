@@ -192,8 +192,12 @@
      "p": [90.26, 23.85], "pl": "Savar"},
     {"y": 2024.6, "yl": "July–August 2024", "k": "turn",
      "t": "The July Revolution",
-     "d": "Student protests against quotas in civil service recruitment grew into a nationwide uprising against the government of Sheikh Hasina, who had ruled since 2009. Hundreds of people were killed in the crackdown. On 5 August 2024 Hasina fled by helicopter to India, and the Nobel laureate Muhammad Yunus took charge of an interim government.",
+     "d": "Student protests against quotas in civil service recruitment grew into a nationwide uprising against the government of Sheikh Hasina, who had ruled since 2009. According to the UN human rights office, up to 1,400 people were killed in the crackdown. On 5 August 2024 Hasina fled by helicopter to India, and the Nobel laureate Muhammad Yunus took charge of an interim government.",
      "p": [90.4, 23.73], "pl": "Dhaka",
-     "am": [["#3c5aa8", [[90.4, 23.73], [89.0, 24.5], [88.0, 26.0], [77.21, 28.61]]]]}
+     "am": [["#3c5aa8", [[90.4, 23.73], [89.0, 24.5], [88.0, 26.0], [77.21, 28.61]]]]},
+    {"y": 2026.13, "yl": "2025–2026", "k": "rule",
+     "t": "Hasina's sentence and the 2026 election",
+     "d": "In May 2025 the interim government banned the activities of Hasina's party, the Awami League, which therefore took no part in the election. On 17 November 2025 the International Crimes Tribunal in Dhaka sentenced Hasina, who is in India, to death in absentia for crimes against humanity during the suppression of the protests; Hasina rejected the verdict and called the tribunal rigged, and India has not extradited her. The Bangladesh Nationalist Party (BNP) won the parliamentary election of 12 February 2026, and on 17 February its leader Tarique Rahman, son of the former prime minister Khaleda Zia, became prime minister.",
+     "p": [90.4, 23.73], "pl": "Dhaka"}
   ]
 }}

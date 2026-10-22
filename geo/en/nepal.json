@@ -138,7 +138,7 @@
      "am": [["#c4302b", [[83.98, 28.21], [72.83, 18.94], [45.0, 12.5], [32.55, 29.97], [20.0, 35.0], [5.37, 43.3]]]]},
     {"y": 1923.97, "yl": "21 December 1923", "k": "rule",
      "t": "Treaty with Britain",
-     "d": "Britain and Nepal signed a treaty of perpetual friendship in Kathmandu, in which London officially recognized Nepal's full independence and sovereignty. In the same year Prime Minister Chandra Shumsher Rana announced the abolition of slavery in the country, and about 60,000 slaves were freed. However, Rana rule remained autocratic, and the people remained poor and illiterate.",
+     "d": "Britain and Nepal signed a treaty of perpetual friendship in Kathmandu, in which London officially recognized Nepal's full independence and sovereignty. In 1924 Prime Minister Chandra Shumsher Rana announced the abolition of slavery in the country, and about 60,000 slaves were freed. However, Rana rule remained autocratic, and the people remained poor and illiterate.",
      "p": [85.31, 27.7], "pl": "Kathmandu"},
     {"y": 1951.13, "yl": "February 1951", "k": "turn", "x": 1,
      "t": "The end of the Rana regime",
@@ -147,7 +147,7 @@
      "am": [["#3c5aa8", [[77.21, 28.61], [80.95, 26.85], [84.9, 27.0], [85.31, 27.7]]]]},
     {"y": 1953.41, "yl": "29 May 1953", "k": "life",
      "t": "The conquest of Everest",
-     "d": "The New Zealander Edmund Hillary and the Nepali Sherpa Tenzing Norgay, members of John Hunt's British expedition, became the first to reach the summit of Everest (Chomolungma, or Sagarmatha in Nepali), 8,848 metres high. The ascent made Nepal and the Sherpas famous. Mountaineering and trekking later became one of the country's main industries.",
+     "d": "The New Zealander Edmund Hillary and the Sherpa Tenzing Norgay, members of John Hunt's British expedition, became the first to reach the summit of Everest (Chomolungma, or Sagarmatha in Nepali), 8,848 metres high. The ascent made Nepal and the Sherpas famous. Mountaineering and trekking later became one of the country's main industries.",
      "p": [86.93, 27.99], "pl": "Everest"},
     {"y": 1960.96, "yl": "15 December 1960", "k": "rule",
      "t": "King Mahendra's coup",
@@ -172,6 +172,10 @@
     {"y": 2015.32, "yl": "25 April 2015", "k": "turn",
      "t": "The Gorkha earthquake",
      "d": "An earthquake of magnitude 7.8 centred in Gorkha district killed about 9,000 people and destroyed hundreds of thousands of homes and many ancient temples of the Kathmandu valley. In September of the same year a new constitution was adopted, dividing the country into seven provinces. Millions of Nepalis go abroad to work in the Persian Gulf countries, Malaysia and India.",
-     "p": [84.73, 28.23], "pl": "Gorkha"}
+     "p": [84.73, 28.23], "pl": "Gorkha"},
+    {"y": 2025.69, "yl": "September 2025 – March 2026", "k": "turn",
+     "t": "The 'Gen Z' protests and the 2026 election",
+     "d": "On 8 September 2025 a government ban on a number of social media platforms set off mass youth protests against corruption in Kathmandu; the police opened fire. The next day protesters set fire to the parliament building and other government buildings, and Prime Minister K. P. Sharma Oli resigned. According to the authorities, 76–77 people were killed in all. On 12 September the former Chief Justice Sushila Karki became head of an interim government, Nepal's first woman prime minister. In the election of 5 March 2026 the Rastriya Swatantra Party won almost two thirds of the seats, and on 27 March the former mayor of Kathmandu, Balendra (Balen) Shah, became prime minister.",
+     "p": [85.32, 27.7], "pl": "Kathmandu"}
   ]
 }}

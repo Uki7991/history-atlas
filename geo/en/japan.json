@@ -306,6 +306,10 @@
     {"y": 2011.19, "yl": "11 March 2011", "k": "turn",
      "t": "The earthquake and Fukushima",
      "d": "The magnitude 9.0 Tohoku earthquake, the strongest in the country's history, triggered a tsunami up to 40 metres high that struck the northeastern coast. About 18,000 people died or went missing. At the Fukushima Daiichi nuclear plant, reactors melted down and radiation was released; more than 150,000 residents were evacuated.",
-     "p": [141.03, 37.42], "pl": "Fukushima"}
+     "p": [141.03, 37.42], "pl": "Fukushima"},
+    {"y": 2025.8, "yl": "October 2025 – February 2026", "k": "rule",
+     "t": "The first woman prime minister",
+     "d": "On 21 October 2025 parliament elected Sanae Takaichi, the new leader of the Liberal Democratic Party, as prime minister, the first woman to hold the post in Japan's history. In January 2026 she dissolved the lower house, and in the snap election of 8 February the LDP won 316 of the 465 seats, the first time in the post-war era that a single party had won more than two thirds of the chamber. On 18 February 2026 Takaichi was reappointed prime minister.",
+     "p": [139.74, 35.68], "pl": "Tokyo"}
   ]
 }}
