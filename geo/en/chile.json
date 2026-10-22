@@ -164,7 +164,7 @@
      "am": [["#3c5aa8", [[-72.35, -37.47], [-72.7, -37.8], [-72.6, -38.74], [-72.23, -39.28]]]]},
     {"y": 1888.7, "yl": "9 September 1888", "k": "rule",
      "t": "The Annexation of Easter Island",
-     "d": "Easter Island (Rapa Nui), famous for its moai stone statues, lies 3,700 km off the coast. In the 19th century its population almost disappeared because of raids by Peruvian slave traders and epidemics — by 1877 only about 110 people remained. On 9 September 1888 Captain Policarpo Toro signed a treaty with the chiefs annexing the island to Chile. For a long time it was leased to a sheep-farming company.",
+     "d": "Easter Island (Rapa Nui), famous for its moai stone statues, lies 3,700 km off the coast. In the 19th century its population almost disappeared because of raids by Peruvian slave traders and epidemics — by 1877 only about 110 people remained. On 9 September 1888 Captain Policarpo Toro signed a treaty with the Rapa Nui chiefs annexing the island to Chile; its meaning is disputed — in the Rapa Nui view, the chiefs agreed to a protectorate, not to giving up their land. For a long time it was leased to a sheep-farming company.",
      "p": [-109.35, -27.15], "pl": "Easter Island",
      "am": [["#3c5aa8", [[-71.62, -33.05], [-90.0, -30.5], [-109.35, -27.15]]]]},
     {"y": 1891.6, "yl": "1891–1907", "k": "turn",
@@ -185,16 +185,16 @@
      "p": [-70.65, -33.45], "pl": "Santiago"},
     {"y": 1973.7, "yl": "11 September 1973", "k": "turn", "x": 1,
      "t": "Pinochet's Coup",
-     "d": "On 11 September 1973 the army led by General Augusto Pinochet seized power; the air force bombed the presidential palace of La Moneda, where Allende died. The dictatorship lasted 17 years: more than 3,000 people were killed or disappeared, some 38,000 were tortured, and hundreds of thousands emigrated. The economists known as the \"Chicago Boys\" carried out radical free-market reforms; the Constitution of 1980 entrenched military power.",
+     "d": "On 11 September 1973 the army led by General Augusto Pinochet seized power; the air force bombed the presidential palace of La Moneda, where Allende died (investigations, including one in 2011, concluded that he shot himself). The dictatorship lasted 17 years: more than 3,000 people were killed or disappeared, some 38,000 were tortured, and hundreds of thousands emigrated. The economists known as the \"Chicago Boys\" carried out radical free-market reforms; the Constitution of 1980 entrenched military power.",
      "p": [-70.65, -33.44], "pl": "La Moneda"},
     {"y": 1988.75, "yl": "5 October 1988", "k": "rule", "x": 1,
      "t": "The \"No\" Plebiscite",
      "d": "Under the Constitution of 1980, a plebiscite was held in 1988 on extending Pinochet's rule for another eight years. On 5 October 56% of voters said \"No\". Free elections were held in 1989, and on 11 March 1990 the Christian Democrat Patricio Aylwin became president. Pinochet remained commander-in-chief, and in 1998 he was arrested in London at the request of a Spanish court.",
      "q": "A rare example of a dictatorship leaving power after losing a vote.",
      "p": [-70.65, -33.45], "pl": "Santiago"},
-    {"y": 2019.8, "yl": "2010–2023", "k": "turn",
+    {"y": 2019.8, "yl": "2010–2026", "k": "turn",
      "t": "Social Explosion and a New Constitution",
-     "d": "In 2010 Chile suffered a magnitude 8.8 earthquake, and the world watched the rescue of 33 miners who had spent 69 days underground in the San José mine. In October 2019 a rise in metro fares sparked mass protests against inequality. In a 2020 referendum 78% backed drafting a new constitution, but both drafts — a left-wing one (2022) and a right-wing one (2023) — were rejected. In 2022 the 36-year-old Gabriel Boric became president.",
+     "d": "In 2010 Chile suffered a magnitude 8.8 earthquake, and the world watched the rescue of 33 miners who had spent 69 days underground in the San José mine. In October 2019 a rise in metro fares sparked mass protests against inequality. In a 2020 referendum 78% backed drafting a new constitution, but both drafts — a left-wing one (2022) and a right-wing one (2023) — were rejected. In 2022 the 36-year-old Gabriel Boric became president, and in December 2025 the right-wing candidate José Antonio Kast won the runoff (about 58%), taking office on 11 March 2026.",
      "p": [-70.63, -33.44], "pl": "Santiago"}
   ]
 }}

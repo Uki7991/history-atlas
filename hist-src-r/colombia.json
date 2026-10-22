@@ -75,5 +75,6 @@
 {"y0": 2002, "y1": 2010, "n": "Альваро Урибе", "ne": "Álvaro Uribe", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"},
 {"y0": 2010, "y1": 2018, "n": "Хуан Мануэль Сантос", "ne": "Juan Manuel Santos", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"},
 {"y0": 2018, "y1": 2022, "n": "Иван Дуке", "ne": "Iván Duque", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"},
-{"y0": 2022, "y1": null, "n": "Густаво Петро", "ne": "Gustavo Petro", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"}
+{"y0": 2022, "y1": 2026, "n": "Густаво Петро", "ne": "Gustavo Petro", "t": "президент", "te": "President", "s": "Республика Колумбия", "se": "Republic of Colombia"},
+{"y0": 2026, "y1": null, "n": "Абелардо де ла Эсприэлья", "ne": "Abelardo de la Espriella", "t": "президент (с 7 августа 2026)", "te": "President (from 7 August 2026)", "s": "Республика Колумбия", "se": "Republic of Colombia"}
 ]}

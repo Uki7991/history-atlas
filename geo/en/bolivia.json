@@ -143,8 +143,8 @@
      "p": [-68.15, -16.5], "pl": "La Paz"},
     {"y": 1879.22, "yl": "1879–1884", "k": "battle", "x": 1,
      "t": "The Loss of the Sea Coast",
-     "d": "Bolivia imposed a new tax on a Chilean company mining nitrate in Bolivian Antofagasta. On 14 February 1879 Chilean troops occupied the city; on 23 March Eduardo Abaroa, who refused to surrender, was killed at Calama. The War of the Pacific began, in which Bolivia and Peru were defeated. Under the truce of 1884 and the treaty of 1904 Bolivia lost its entire coastline and became a landlocked country.",
-     "q": "Regaining access to the sea is still Bolivia's chief foreign-policy goal.",
+     "d": "Bolivia imposed a new tax on a Chilean company mining nitrate in Bolivian Antofagasta; Chile regarded this as a breach of the 1874 treaty, Bolivia as within its rights (the two sides still interpret the events differently). On 14 February 1879 Chilean troops occupied the city; on 23 March Eduardo Abaroa, who refused to surrender, was killed at Calama. The War of the Pacific began, in which Bolivia and Peru were defeated. Under the truce of 1884 and the treaty of 1904 Bolivia lost its entire coastline and became a landlocked country.",
+     "q": "Regaining access to the sea has long been Bolivia's chief foreign-policy goal; in 2018 the International Court of Justice ruled that Chile is not obliged to negotiate sovereign access to the sea for Bolivia.",
      "p": [-68.93, -22.46], "pl": "Calama",
      "am": [["#e2483c", [[-71.62, -33.05], [-71.0, -27.0], [-70.4, -23.65], [-68.93, -22.46]]]],
      "inv": [{"label": "The Litoral — Bolivia's coast", "ring": [[-70.6, -21.5], [-68.2, -21.5], [-67.0, -23.0], [-67.6, -25.4], [-70.7, -25.4], [-70.5, -23.5]]}]},
@@ -183,9 +183,9 @@
      "t": "The Water and Gas Wars",
      "d": "In 2000 the people of Cochabamba rose against the privatisation of the water supply and a sharp rise in charges, and forced out the foreign company. In September–October 2003 the people of El Alto and the whole Altiplano protested against plans to export gas via Chile; the army fired on demonstrators, and some 60 people were killed. On 17 October 2003 President Gonzalo Sánchez de Lozada resigned and fled to the United States.",
      "p": [-68.19, -16.5], "pl": "El Alto"},
-    {"y": 2006.06, "yl": "2006–2020", "k": "rule", "x": 1,
+    {"y": 2006.06, "yl": "2006–2025", "k": "rule", "x": 1,
      "t": "Evo Morales and the Plurinational State",
-     "d": "On 22 January 2006 Evo Morales, an Aymara and former leader of the coca growers' union, became the first indigenous president. He nationalised gas production, and the Constitution of 2009 renamed the country the Plurinational State of Bolivia and recognised 36 indigenous languages. Poverty fell markedly. Morales's bid for a fourth term triggered the crisis of 2019 and his resignation; in 2020 his ally Luis Arce was elected president.",
+     "d": "On 22 January 2006 Evo Morales, an Aymara and former leader of the coca growers' union, became the first indigenous president. He nationalised gas production, and the Constitution of 2009 renamed the country the Plurinational State of Bolivia and recognised 36 indigenous languages. Poverty fell markedly. Morales ran for a fourth term despite losing a 2016 referendum on the question. After the disputed results of the 2019 election (an OAS audit reported irregularities, while some independent researchers challenged its findings), protests and a demand from the army command, he resigned: Morales and his supporters call this a coup, his opponents the consequence of electoral fraud. In 2020 his ally Luis Arce was elected president, and in 2025, amid an economic crisis and a split in the MAS, the centrist Rodrigo Paz.",
      "p": [-68.15, -16.5], "pl": "La Paz"}
   ]
 }}

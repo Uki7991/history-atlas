@@ -85,5 +85,7 @@
 {"y0": 2020, "y1": 2021, "n": "Франсиско Сагасти", "ne": "Francisco Sagasti", "t": "временный президент", "te": "Interim President", "s": "Республика Перу", "se": "Republic of Peru"},
 {"y0": 2021, "y1": 2022, "n": "Педро Кастильо", "ne": "Pedro Castillo", "t": "президент", "te": "President", "s": "Республика Перу", "se": "Republic of Peru"},
 {"y0": 2022, "y1": 2025, "n": "Дина Болуарте", "ne": "Dina Boluarte", "t": "президент", "te": "President", "s": "Республика Перу", "se": "Republic of Peru"},
-{"y0": 2025, "y1": null, "n": "Хосе Хери", "ne": "José Jerí", "t": "временный президент", "te": "Interim President", "s": "Республика Перу", "se": "Republic of Peru"}
+{"y0": 2025, "y1": 2026, "n": "Хосе Хери", "ne": "José Jerí", "t": "временный президент (отстранён Конгрессом в феврале 2026)", "te": "Interim President (removed by Congress in February 2026)", "s": "Республика Перу", "se": "Republic of Peru"},
+{"y0": 2026, "y1": 2026, "n": "Хосе Мария Бальказар", "ne": "José María Balcázar", "t": "временный президент", "te": "Interim President", "s": "Республика Перу", "se": "Republic of Peru"},
+{"y0": 2026, "y1": null, "n": "Кейко Фухимори", "ne": "Keiko Fujimori", "t": "президент (с 28 июля 2026)", "te": "President (from 28 July 2026)", "s": "Республика Перу", "se": "Republic of Peru"}
 ]}

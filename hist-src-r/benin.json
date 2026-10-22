@@ -28,5 +28,6 @@
   {"y0": 1991, "y1": 1996, "n": "Никефор Согло", "ne": "Nicéphore Soglo", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"},
   {"y0": 1996, "y1": 2006, "n": "Матьё Кереку", "ne": "Mathieu Kérékou", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"},
   {"y0": 2006, "y1": 2016, "n": "Яйи Бони", "ne": "Yayi Boni", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"},
-  {"y0": 2016, "y1": null, "n": "Патрис Талон", "ne": "Patrice Talon", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"}
+  {"y0": 2016, "y1": 2026, "n": "Патрис Талон", "ne": "Patrice Talon", "t": "президент", "te": "President", "s": "Республика Бенин", "se": "Republic of Benin"},
+  {"y0": 2026, "y1": null, "n": "Ромуальд Ваданьи", "ne": "Romuald Wadagni", "t": "президент (с 24 мая 2026)", "te": "President (from 24 May 2026)", "s": "Республика Бенин", "se": "Republic of Benin"}
 ]}

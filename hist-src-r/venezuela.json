@@ -54,5 +54,6 @@
 {"y0": 1993, "y1": 1994, "n": "Рамон Хосе Веласкес", "ne": "Ramón José Velásquez", "t": "временный президент", "te": "Interim President", "s": "Республика Венесуэла", "se": "Republic of Venezuela"},
 {"y0": 1994, "y1": 1999, "n": "Рафаэль Кальдера", "ne": "Rafael Caldera", "t": "президент", "te": "President", "s": "Республика Венесуэла", "se": "Republic of Venezuela"},
 {"y0": 1999, "y1": 2013, "n": "Уго Чавес", "ne": "Hugo Chávez", "t": "президент", "te": "President", "s": "Боливарианская Республика Венесуэла", "se": "Bolivarian Republic of Venezuela"},
-{"y0": 2013, "y1": null, "n": "Николас Мадуро", "ne": "Nicolás Maduro", "t": "президент", "te": "President", "s": "Боливарианская Республика Венесуэла", "se": "Bolivarian Republic of Venezuela"}
+{"y0": 2013, "y1": 2026, "n": "Николас Мадуро", "ne": "Nicolás Maduro", "t": "президент (3 января 2026 г. захвачен силами США и вывезен в США; Верховный суд Венесуэлы считает его отсутствие временным)", "te": "President (captured by US forces and taken to the US on 3 January 2026; Venezuela's Supreme Court treats his absence as temporary)", "s": "Боливарианская Республика Венесуэла", "se": "Bolivarian Republic of Venezuela"},
+{"y0": 2026, "y1": null, "n": "Делси Родригес", "ne": "Delcy Rodríguez", "t": "исполняющая обязанности президента (по решению Верховного суда, с января 2026)", "te": "Acting President (appointed by the Supreme Court, from January 2026)", "s": "Боливарианская Республика Венесуэла", "se": "Bolivarian Republic of Venezuela"}
 ]}

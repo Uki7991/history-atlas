@@ -130,19 +130,19 @@
     },
     {"y": 1895.15, "yl": "1895–1898", "k": "battle", "x": 1,
      "t": "The War of Independence and José Martí",
-     "d": "The poet and journalist José Martí, who had founded the Cuban Revolutionary Party in exile, launched a new war on 24 February 1895. He himself was killed in his very first battle, at Dos Ríos on 19 May. Maceo and Gómez marched from the east to the west of the island, burning plantations. In response the Spanish general Valeriano Weyler herded peasants into \"reconcentration\" camps, where tens of thousands died.",
+     "d": "The poet and journalist José Martí, who had founded the Cuban Revolutionary Party in exile, launched a new war on 24 February 1895. He himself was killed in his very first battle, at Dos Ríos on 19 May. Maceo and Gómez marched from the east to the west of the island, burning plantations. In response the Spanish general Valeriano Weyler herded peasants into \"reconcentration\" camps, where, by various estimates, between 100,000 and 400,000 people died.",
      "p": [-76.11, 20.28], "pl": "Dos Ríos",
      "am": [["#3c5aa8", [[-76.0, 20.3], [-78.0, 21.5], [-80.0, 22.2], [-82.3, 22.8], [-84.29, 22.29]]]]
     },
     {"y": 1898.5, "yl": "1898", "k": "battle",
      "t": "The Spanish–American War",
-     "d": "On 15 February 1898 the American battleship Maine exploded in Havana harbour, and the United States declared war on Spain. American troops landed near Santiago, took San Juan Hill on 1 July, and on 3 July the Spanish squadron was destroyed as it tried to break out of the bay. Spain capitulated; under the Treaty of Paris it gave up Cuba, which passed under temporary US administration.",
+     "d": "On 15 February 1898 the American battleship Maine exploded in Havana harbour. The American press blamed Spain, although the cause of the explosion has never been established (later studies mostly point to a fire in a coal bunker), and in April the United States declared war on Spain. American troops landed near Santiago, took San Juan Hill on 1 July, and on 3 July the Spanish squadron was destroyed as it tried to break out of the bay. Spain capitulated; under the Treaty of Paris it gave up Cuba, which passed under temporary US administration.",
      "p": [-75.82, 20.02], "pl": "Santiago de Cuba",
      "am": [["#6a3fb0", [[-82.5, 27.6], [-80.5, 24.5], [-77.0, 23.0], [-74.3, 20.3], [-75.63, 19.9]]]]
     },
     {"y": 1902.38, "yl": "20 May 1902", "k": "rule",
      "t": "A republic under US tutelage",
-     "d": "On 20 May 1902 the Republic of Cuba was proclaimed, but its constitution included the Platt Amendment, which gave the United States the right to intervene in Cuba's internal affairs and to lease naval bases. In 1903 the United States obtained Guantánamo Bay, which it holds to this day. American capital bought up the sugar mills, and US Marines landed on the island in 1906–1909, 1912 and 1917.",
+     "d": "On 20 May 1902 the Republic of Cuba was proclaimed, but its constitution included the Platt Amendment, which gave the United States the right to intervene in Cuba's internal affairs and to lease naval bases. In 1903 the United States obtained a perpetual lease on Guantánamo Bay, where its naval base remains today; Cuba considers the lease illegitimate and demands the return of the territory. American capital bought up the sugar mills, and US Marines landed on the island in 1906–1909, 1912 and 1917.",
      "p": [-75.13, 19.91], "pl": "Guantánamo",
      "inv": [{"label": "US base at Guantánamo", "ring": [[-75.25, 19.97], [-75.08, 19.97], [-75.08, 19.88], [-75.25, 19.88]]}]
     },
@@ -171,7 +171,7 @@
     },
     {"y": 1961.29, "yl": "17–19 April 1961", "k": "battle",
      "t": "The Bay of Pigs",
-     "d": "On 17 April 1961 about 1,400 Cuban exiles trained by the CIA, having sailed from Puerto Cabezas in Nicaragua, landed in the Bay of Pigs (Bahía de Cochinos) at Playa Girón. President Kennedy refused to give them air cover, and within three days the landing force was crushed. The victory strengthened the power of Castro, who soon declared the revolution socialist.",
+     "d": "On 17 April 1961 about 1,400 Cuban exiles trained by the CIA, having sailed from Puerto Cabezas in Nicaragua, landed in the Bay of Pigs (Bahía de Cochinos) at Playa Girón. President Kennedy refused to give them air cover, and within three days the landing force was crushed. The victory strengthened the power of Castro, who on 16 April, on the eve of the landing, had for the first time declared the revolution socialist.",
      "p": [-81.03, 22.07], "pl": "Playa Girón",
      "am": [["#6a3fb0", [[-83.38, 14.03], [-82.8, 17.0], [-81.4, 20.5], [-81.03, 22.0]]]]
     },
@@ -194,9 +194,9 @@
      "p": [-82.37, 23.13], "pl": "Havana",
      "am": [["#3c5aa8", [[-82.36, 23.2], [-81.9, 24.0], [-81.4, 25.0]]]]
     },
-    {"y": 2014.96, "yl": "2014–2024", "k": "rule",
+    {"y": 2014.96, "yl": "2014–2026", "k": "rule",
      "t": "A thaw and a new crisis",
-     "d": "In 2008 Fidel Castro handed power to his brother Raúl. On 17 December 2014 Cuba and the United States announced the restoration of relations; embassies reopened in 2015, and in 2016 Barack Obama visited Havana; Fidel died that same year. In 2018 Miguel Díaz-Canel became president. The pandemic, new sanctions and an energy crisis led to mass protests on 11 July 2021 and the largest emigration in the country's history.",
+     "d": "In 2008 Fidel Castro handed power to his brother Raúl. On 17 December 2014 Cuba and the United States announced the restoration of relations; embassies reopened in 2015, and in 2016 Barack Obama visited Havana; Fidel died that same year. In 2018 Miguel Díaz-Canel became president. The pandemic, new sanctions and an energy crisis led to mass protests on 11 July 2021 and the largest emigration in the country's history. After the capture of Maduro in January 2026, Venezuelan oil deliveries stopped, and the United States threatened tariffs on countries supplying oil to Cuba. Cuba calls this an energy blockade, while Washington blames the crisis on mismanagement by the Cuban authorities; in 2026 the island's power grid collapsed completely several times.",
      "p": [-82.36, 23.14], "pl": "Havana"
     }
   ]
