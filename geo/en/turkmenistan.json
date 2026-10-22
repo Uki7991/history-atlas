@@ -134,8 +134,8 @@
      "am": [["#b0303f", [[47.5, 42.98], [49.84, 40.37], [51.5, 40.2], [52.97, 40.02]]]]},
     {"y": 1881.03, "yl": "12 January 1881", "k": "battle", "x": 1,
      "t": "Geok Tepe",
-     "d": "After a failed assault in 1879, General Mikhail Skobelev besieged the Teke fortress of Geok Tepe, where its defenders and thousands of women and children had taken refuge. Sappers dug a mine under the wall, and on 12 January 1881, after the explosion, the fortress was taken by storm. Some 14,000 Turkmens died in the fortress and during the pursuit, while the Russians lost about a thousand men. Akhal became part of Russia, and the fort of Askhabad was founded nearby.",
-     "q": "In Turkmenistan the day the fortress fell is observed as a day of remembrance.",
+     "d": "After a failed assault in 1879, General Mikhail Skobelev besieged the Teke fortress of Geok Tepe, where its defenders and thousands of women and children had taken refuge. Sappers dug a mine under the wall, and on 12 January 1881, after the explosion, the fortress was taken by storm. According to Russian figures, some 14,000 Turkmens died in the fortress and during the pursuit (estimates vary), while the Russians lost about a thousand men. Akhal became part of Russia, and the fort of Askhabad was founded nearby.",
+     "q": "In Turkmenistan the fallen defenders of the fortress are honoured as national heroes.",
      "p": [57.97, 38.15], "pl": "Geok Tepe",
      "am": [["#b0303f", [[52.97, 40.02], [54.0, 39.4], [56.27, 38.97], [57.97, 38.15]]]]},
     {"y": 1885.2, "yl": "1884–1885", "k": "rule",
@@ -160,7 +160,7 @@
      "am": [["#5a5a5a", [[62.0, 37.0], [63.0, 36.3], [64.0, 35.8]]], ["#5a5a5a", [[56.0, 38.0], [56.0, 37.4], [55.5, 37.0]]]]},
     {"y": 1948.76, "yl": "6 October 1948", "k": "turn", "x": 1,
      "t": "The Ashgabat earthquake",
-     "d": "At night an earthquake of magnitude 7.3 almost completely destroyed Ashgabat and the surrounding villages. By various estimates, between 36,000 and 110,000 people died, up to two-thirds of the city's population. The authorities classified the scale of the disaster, and the city was closed to outsiders. Among the dead were the mother and brothers of eight-year-old Saparmurat Niyazov, the country's future president.",
+     "d": "At night an earthquake of magnitude 7.3 almost completely destroyed Ashgabat and the surrounding villages. The exact death toll is unknown: the Soviet authorities classified the scale of the disaster and closed the city to outsiders; estimates range from 10,000 to 110,000 people, and higher figures are given in independent Turkmenistan. Among the dead were the mother and brothers of eight-year-old Saparmurat Niyazov, the country's future president.",
      "p": [58.38, 37.95], "pl": "Ashgabat"},
     {"y": 1962, "yl": "1954–1988", "k": "life",
      "t": "The Karakum Canal",
@@ -178,11 +178,11 @@
      "p": [58.38, 37.95], "pl": "Ashgabat"},
     {"y": 2001, "yl": "1999–2006", "k": "turn",
      "t": "The cult of Turkmenbashi",
-     "d": "Niyazov took the title Turkmenbashi, 'Head of the Turkmens', and in 1999 became president for life. His book, the 'Ruhnama', became compulsory study in schools and for examinations, the months of the year were renamed in honour of the president and his mother, and atop the Neutrality Arch his golden statue rotated to follow the sun. Hospitals outside the capital and rural libraries were closed, and the opposition was destroyed.",
+     "d": "Niyazov took the title Turkmenbashi, 'Head of the Turkmens', and in 1999 became president for life. His book, the 'Ruhnama', became compulsory study in schools and for examinations, the months of the year were renamed in honour of the president and his mother, and atop the Neutrality Arch his golden statue rotated to follow the sun. Hospitals outside the capital and rural libraries were closed, and the opposition was suppressed, with many of its figures imprisoned or driven into exile.",
      "p": [58.37, 37.93], "pl": "Ashgabat, Neutrality Arch"},
     {"y": 2007.12, "yl": "2007–2022", "k": "rule",
      "t": "The Berdimuhamedov dynasty",
-     "d": "After Niyazov's death in December 2006 the deputy prime minister, the former dentist Gurbanguly Berdimuhamedov, became president. He abolished some of his predecessor's eccentricities, restoring the old names of the months, but created his own cult as 'Arkadag', the 'Protector'. Ashgabat was rebuilt in white marble. In 2022 his son Serdar was elected president, while the father remained 'national leader'.",
+     "d": "After Niyazov's death in December 2006 the deputy prime minister, the former dentist Gurbanguly Berdimuhamedov, became president. He abolished some of his predecessor's eccentricities, restoring the old names of the months, but created his own cult as 'Arkadag', the 'Protector'. Ashgabat was rebuilt in white marble. In 2022 his son Serdar was elected president, while the father kept the status of 'national leader' and since 2023 has chaired the Halk Maslahaty, the country's highest representative body.",
      "p": [58.38, 37.95], "pl": "Ashgabat"}
   ]
 }}

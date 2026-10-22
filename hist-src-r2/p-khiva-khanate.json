@@ -22,7 +22,7 @@
   {"y0": 1855, "y1": 1856, "n": "Кутлуг-Мурад-хан", "ne": "Qutlugh Murad Khan", "t": "хан", "te": "Khan", "s": "Хивинское ханство (Кунграты)", "se": "Khanate of Khiva (Qongrats)"},
   {"y0": 1856, "y1": 1864, "n": "Саид Мухаммад-хан", "ne": "Said Muhammad Khan", "t": "хан", "te": "Khan", "s": "Хивинское ханство (Кунграты)", "se": "Khanate of Khiva (Qongrats)"},
   {"y0": 1864, "y1": 1910, "n": "Мухаммад Рахим-хан II", "ne": "Muhammad Rahim Khan II", "t": "хан (с 1873 под протекторатом России)", "te": "Khan (Russian protectorate from 1873)", "s": "Хивинское ханство (Кунграты)", "se": "Khanate of Khiva (Qongrats)"},
-  {"y0": 1910, "y1": 1918, "n": "Исфандияр-хан", "ne": "Isfandiyar Khan", "t": "хан (с 1873 под протекторатом России)", "te": "Khan (Russian protectorate from 1873)", "s": "Хивинское ханство (Кунграты)", "se": "Khanate of Khiva (Qongrats)"},
+  {"y0": 1910, "y1": 1918, "n": "Исфандияр-хан", "ne": "Isfandiyar Khan", "t": "хан (под протекторатом России)", "te": "Khan (under Russian protectorate)", "s": "Хивинское ханство (Кунграты)", "se": "Khanate of Khiva (Qongrats)"},
   {"y0": 1918, "y1": 1920, "n": "Саид Абдулла-хан", "ne": "Said Abdullah Khan", "t": "хан", "te": "Khan", "s": "Хивинское ханство (Кунграты)", "se": "Khanate of Khiva (Qongrats)"},
   {"y0": 1918, "y1": 1920, "n": "Джунаид-хан", "ne": "Junaid Khan", "t": "фактический правитель", "te": "De facto ruler", "s": "Хивинское ханство (Кунграты)", "se": "Khanate of Khiva (Qongrats)"}
 ]}

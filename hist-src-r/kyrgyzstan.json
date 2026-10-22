@@ -1,13 +1,16 @@
 {"r": [
 {"y0": 618, "y1": 630, "n": "Тон-ябгу-каган", "ne": "Tong Yabghu Qaghan", "t": "каган (ставка — Суяб)", "te": "Khagan (seat at Suyab)", "s": "Западно-Тюркский каганат", "se": "Western Turkic Khaganate", "c": 1},
 {"y0": 716, "y1": 738, "n": "Сулу", "ne": "Suluk", "t": "каган", "te": "Khagan", "s": "Тюргешский каганат", "se": "Turgesh Khaganate", "c": 1},
-{"y0": 1026, "y1": 1032, "n": "Юсуф Кадыр-хан", "ne": "Yusuf Qadir Khan", "t": "хан", "te": "Khan", "s": "Караханидское государство", "se": "Kara-Khanid Khanate", "c": 1},
-{"y0": 1124, "y1": 1143, "n": "Елюй Даши", "ne": "Yelü Dashi", "t": "гурхан (столица — Баласагун)", "te": "Gurkhan (capital Balasagun)", "s": "Каракитайское ханство", "se": "Qara Khitai", "c": 1},
+{"y0": 1024, "y1": 1032, "n": "Юсуф Кадыр-хан", "ne": "Yusuf Qadir Khan", "t": "хан", "te": "Khan", "s": "Караханидское государство", "se": "Kara-Khanid Khanate", "c": 1},
+{"y0": 1124, "y1": 1143, "n": "Елюй Даши", "ne": "Yelü Dashi", "t": "ван (с 1124), гурхан (с 1132); столица — Баласагун", "te": "Wang (from 1124), Gurkhan (from 1132); capital Balasagun", "s": "Каракитайское ханство", "se": "Qara Khitai", "c": 1},
 {"y0": 1226, "y1": 1242, "n": "Чагатай", "ne": "Chagatai Khan", "t": "хан", "te": "Khan", "s": "Чагатайский улус", "se": "Chagatai Khanate"},
 {"y0": 1347, "y1": 1363, "n": "Туглук-Тимур", "ne": "Tughlugh Timur", "t": "хан", "te": "Khan", "s": "Моголистан", "se": "Moghulistan"},
 {"y0": 1842, "y1": 1854, "n": "Ормон-хан", "ne": "Ormon Khan", "t": "хан северных кыргызов", "te": "Khan of the northern Kyrgyz", "s": "Сарыбагыши", "se": "Sarybagysh tribe", "c": 1},
 {"y0": 1845, "y1": 1875, "n": "Худояр-хан", "ne": "Khudayar Khan", "t": "хан (с перерывами)", "te": "Khan (with interruptions)", "s": "Кокандское ханство", "se": "Khanate of Kokand"},
 {"y0": 1862, "y1": 1876, "n": "Курманджан-датка", "ne": "Kurmanjan Datka", "t": "датха, правительница Алая", "te": "Datka, ruler of Alay", "s": "Алайские кыргызы (Кокандское ханство)", "se": "Alay Kyrgyz (Khanate of Kokand)", "c": 1},
+{"y0": 1937, "y1": 1937, "n": "Максим Аммосов", "ne": "Maksim Ammosov", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
+{"y0": 1938, "y1": 1945, "n": "Алексей Вагов", "ne": "Aleksei Vagov", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
+{"y0": 1945, "y1": 1950, "n": "Николай Боголюбов", "ne": "Nikolai Bogolyubov", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
 {"y0": 1950, "y1": 1961, "n": "Исхак Раззаков", "ne": "Iskhak Razzakov", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
 {"y0": 1961, "y1": 1985, "n": "Турдакун Усубалиев", "ne": "Turdakun Usubaliyev", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
 {"y0": 1985, "y1": 1990, "n": "Абсамат Масалиев", "ne": "Absamat Masaliyev", "t": "первый секретарь ЦК КП Киргизии", "te": "First Secretary of the Communist Party of Kirghizia", "s": "Киргизская ССР", "se": "Kirghiz SSR"},
@@ -16,6 +19,6 @@
 {"y0": 2010, "y1": 2011, "n": "Роза Отунбаева", "ne": "Roza Otunbayeva", "t": "президент переходного периода", "te": "Interim President", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
 {"y0": 2011, "y1": 2017, "n": "Алмазбек Атамбаев", "ne": "Almazbek Atambayev", "t": "президент", "te": "President", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
 {"y0": 2017, "y1": 2020, "n": "Сооронбай Жээнбеков", "ne": "Sooronbay Jeenbekov", "t": "президент", "te": "President", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
-{"y0": 2020, "y1": 2021, "n": "Талант Мамытов", "ne": "Talant Mamytov", "t": "и. о. президента", "te": "Acting President", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
-{"y0": 2021, "y1": null, "n": "Садыр Жапаров", "ne": "Sadyr Japarov", "t": "президент (и. о. в октябре–ноябре 2020)", "te": "President (acting October–November 2020)", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"}
+{"y0": 2020, "y1": 2021, "n": "Талант Мамытов", "ne": "Talant Mamytov", "t": "и. о. президента (14 ноября 2020 — 28 января 2021)", "te": "Acting President (14 November 2020 – 28 January 2021)", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"},
+{"y0": 2021, "y1": null, "n": "Садыр Жапаров", "ne": "Sadyr Japarov", "t": "президент (и. о. 15 октября — 14 ноября 2020)", "te": "President (acting 15 October – 14 November 2020)", "s": "Кыргызская Республика", "se": "Kyrgyz Republic"}
 ]}

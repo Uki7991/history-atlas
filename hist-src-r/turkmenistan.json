@@ -1,6 +1,7 @@
 {"r": [
 {"y0": -247, "y1": -217, "n": "Аршак I", "ne": "Arsaces I", "t": "царь", "te": "King", "s": "Парфянское царство (Аршакиды, Ниса)", "se": "Parthian Empire (Arsacid, Nisa)", "c": 1},
 {"y0": -171, "y1": -132, "n": "Митридат I", "ne": "Mithridates I", "t": "царь царей", "te": "King of Kings", "s": "Парфянское царство (Аршакиды)", "se": "Parthian Empire (Arsacid)"},
+{"y0": 1037, "y1": 1063, "n": "Тогрул-бек", "ne": "Tughril Beg", "t": "султан, основатель державы Сельджуков", "te": "Sultan, founder of the Seljuk state", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
 {"y0": 1040, "y1": 1060, "n": "Чагры-бек", "ne": "Chaghri Beg", "t": "правитель Хорасана (Мерв)", "te": "Ruler of Khorasan (Merv)", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
 {"y0": 1063, "y1": 1072, "n": "Алп-Арслан", "ne": "Alp Arslan", "t": "султан", "te": "Sultan", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
 {"y0": 1072, "y1": 1092, "n": "Малик-шах I", "ne": "Malik-Shah I", "t": "султан", "te": "Sultan", "s": "Великие Сельджуки", "se": "Great Seljuk Empire"},
@@ -12,6 +13,10 @@
 {"y0": 1370, "y1": 1405, "n": "Тимур (Тамерлан)", "ne": "Timur (Tamerlane)", "t": "эмир", "te": "Emir", "s": "Империя Тимуридов", "se": "Timurid Empire"},
 {"y0": 1736, "y1": 1747, "n": "Надир-шах", "ne": "Nader Shah", "t": "шах", "te": "Shah", "s": "Государство Афшаридов", "se": "Afsharid dynasty"},
 {"y0": 1924, "y1": 1937, "n": "Кайгысыз Атабаев", "ne": "Kaygysyz Atabayev", "t": "председатель Совнаркома", "te": "Chairman of the Council of People's Commissars", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1947, "y1": 1951, "n": "Шаджа Батыров", "ne": "Shaja Batyrov", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1951, "y1": 1958, "n": "Сухан Бабаев", "ne": "Sukhan Babayev", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1958, "y1": 1960, "n": "Джумадурды Караев", "ne": "Jumadurdy Karayev", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
+{"y0": 1960, "y1": 1969, "n": "Балыш Овезов", "ne": "Balysh Ovezov", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
 {"y0": 1969, "y1": 1985, "n": "Мухамметназар Гапуров", "ne": "Mukhamednazar Gapurov", "t": "первый секретарь ЦК КП Туркменистана", "te": "First Secretary of the Communist Party of Turkmenistan", "s": "Туркменская ССР", "se": "Turkmen SSR"},
 {"y0": 1985, "y1": 2006, "n": "Сапармурат Ниязов", "ne": "Saparmurat Niyazov", "t": "первый секретарь, с 1990 — президент", "te": "First Secretary, President from 1990", "s": "Туркменская ССР / Туркменистан", "se": "Turkmen SSR / Turkmenistan"},
 {"y0": 2006, "y1": 2022, "n": "Гурбангулы Бердымухамедов", "ne": "Gurbanguly Berdimuhamedow", "t": "президент (и. о. с 2006)", "te": "President (acting from 2006)", "s": "Туркменистан", "se": "Turkmenistan"},
