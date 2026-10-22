@@ -27,8 +27,14 @@
 {"y0":1998,"y1":2002,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"президент","te":"President","s":"Черногория (в составе СРЮ)","se":"Montenegro (within FRY)"},
 {"y0":2003,"y1":2018,"n":"Филип Вуянович","ne":"Filip Vujanović","t":"президент","te":"President","s":"Черногория (до 2006 — в союзе с Сербией)","se":"Montenegro (in union with Serbia until 2006)"},
 {"y0":2003,"y1":2006,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"премьер-министр","te":"Prime Minister","s":"Черногория (в союзе с Сербией; независимость с 2006)","se":"Montenegro (in union with Serbia; independent from 2006)"},
+{"y0":2006,"y1":2008,"n":"Желько Штуранович","ne":"Željko Šturanović","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
 {"y0":2008,"y1":2010,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
+{"y0":2010,"y1":2012,"n":"Игорь Лукшич","ne":"Igor Lukšić","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
 {"y0":2012,"y1":2016,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
+{"y0":2016,"y1":2020,"n":"Душко Маркович","ne":"Duško Marković","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
 {"y0":2018,"y1":2023,"n":"Мило Джуканович","ne":"Milo Đukanović","t":"президент","te":"President","s":"Черногория","se":"Montenegro"},
-{"y0":2023,"y1":null,"n":"Яков Милатович","ne":"Jakov Milatović","t":"президент","te":"President","s":"Черногория","se":"Montenegro"}
+{"y0":2020,"y1":2022,"n":"Здравко Кривокапич","ne":"Zdravko Krivokapić","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
+{"y0":2022,"y1":2023,"n":"Дритан Абазович","ne":"Dritan Abazović","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"},
+{"y0":2023,"y1":null,"n":"Яков Милатович","ne":"Jakov Milatović","t":"президент","te":"President","s":"Черногория","se":"Montenegro"},
+{"y0":2023,"y1":null,"n":"Милойко Спаич","ne":"Milojko Spajić","t":"премьер-министр","te":"Prime Minister","s":"Черногория","se":"Montenegro"}
 ]}

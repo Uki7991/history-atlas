@@ -76,8 +76,11 @@
 {"y0": 2005, "y1": 2010, "n": "Ласло Шойом", "ne": "László Sólyom", "t": "президент", "te": "President", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 2009, "y1": 2010, "n": "Гордон Байнаи", "ne": "Gordon Bajnai", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгерская Республика", "se": "Republic of Hungary"},
 {"y0": 2010, "y1": 2012, "n": "Пал Шмитт", "ne": "Pál Schmitt", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
-{"y0": 2010, "y1": null, "n": "Виктор Орбан", "ne": "Viktor Orbán", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2010, "y1": 2026, "n": "Виктор Орбан", "ne": "Viktor Orbán", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгрия", "se": "Hungary"},
 {"y0": 2012, "y1": 2022, "n": "Янош Адер", "ne": "János Áder", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
 {"y0": 2022, "y1": 2024, "n": "Каталин Новак", "ne": "Katalin Novák", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
-{"y0": 2024, "y1": null, "n": "Тамаш Шуйок", "ne": "Tamás Sulyok", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"}
+{"y0": 2024, "y1": 2026, "n": "Тамаш Шуйок", "ne": "Tamás Sulyok", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2026, "y1": 2026, "n": "Агнеш Форстхоффер", "ne": "Ágnes Forsthoffer", "t": "и. о. президента (председатель Государственного собрания)", "te": "Acting President (Speaker of the National Assembly)", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2026, "y1": null, "n": "Петер Мадьяр", "ne": "Péter Magyar", "t": "премьер-министр", "te": "Prime Minister", "s": "Венгрия", "se": "Hungary"},
+{"y0": 2026, "y1": null, "n": "Андраш Бака", "ne": "András Baka", "t": "президент", "te": "President", "s": "Венгрия", "se": "Hungary"}
 ]}
