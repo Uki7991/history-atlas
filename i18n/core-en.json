@@ -1356,7 +1356,7 @@
     "ev.13.q": "The collapse of the colonial system was one of the defining processes of the second half of the 20th century.",
     "ev.13.pl": "Delhi",
     "ev.14.t": "The Year of Africa",
-    "ev.14.d": "Seventeen African states gain independence. The remaining colonies are mainly Portuguese possessions, Spanish Sahara and Suriname; in southern Africa white minorities hold on to power.",
+    "ev.14.d": "Seventeen African states gain independence. But Algeria, British East and Southern Africa, Belgian Rwanda and Burundi, the Portuguese and Spanish possessions and many islands of the Caribbean and Oceania remain colonies; in southern Africa white minorities hold on to power.",
     "ev.14.pl": "Léopoldville",
     "ev.15.t": "The End of Empires",
     "ev.15.d": "After the revolution in Lisbon, Angola, Mozambique and Guinea-Bissau become independent. In 1997 Britain returns Hong Kong to China, and in 1999 Portugal returns Macau. All that remains of the colonial empires are a few small overseas territories.",
@@ -1580,7 +1580,7 @@
     "ev.2.pl": "Berlin",
     "ev.3.t": "The Battle of Adwa",
     "ev.3.d": "The army of the Ethiopian Emperor Menelik II defeats the Italian expeditionary force. Ethiopia defends its independence.",
-    "ev.3.q": "The first major victory of an African state over a European army.",
+    "ev.3.q": "One of the greatest victories of an African state over a European army.",
     "ev.3.pl": "Adwa",
     "ev.4.t": "The Fashoda Crisis",
     "ev.4.d": "Marchand's French expedition from the Congo and Kitchener's British army, which had crushed the Sudanese Mahdists at Omdurman, confront each other on the White Nile. France backs down, and Britain gains Sudan.",
@@ -1599,7 +1599,7 @@
     "ev.8.d": "The Italian colonies pass under British and French administration. The national movement grows across Africa; in 1945 the Pan-African Congress meets in Manchester.",
     "ev.8.pl": "Africa",
     "ev.9.t": "The Year of Africa",
-    "ev.9.d": "Seventeen countries gain independence — Nigeria, the Congo, Senegal, Madagascar and others. Colonial Africa shrinks to the Portuguese possessions and Spanish Sahara.",
+    "ev.9.d": "Seventeen countries gain independence — Nigeria, the Congo, Senegal, Madagascar and others. But colonial rule still persists in Algeria, in British East and Southern Africa, in Belgian Rwanda and Burundi, and in the Portuguese and Spanish possessions; decolonization will drag on into the 1970s.",
     "ev.9.pl": "Africa"
   },
   "slave_trade": {
