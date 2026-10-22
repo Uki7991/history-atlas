@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Атлас народов и эпох</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,6 +33,7 @@
   --k-battle:#e66c60; --k-move:#6fa7ea; --k-rule:#63c28b; --k-turn:#e6b748; --k-life:#9ca6b2;
   --shadow:0 10px 40px rgba(0,0,0,.45),0 1px 2px rgba(0,0,0,.3); color-scheme:dark }
 
+body{margin:0}[hidden]{display:none!important}
 html,body{height:100%}
 body{background:var(--ocean);color:var(--ink);font-family:var(--f-ui);font-size:14px;overflow:hidden;-webkit-font-smoothing:antialiased}
 button{font:inherit;color:inherit}
@@ -358,6 +364,8 @@ body.recexp #map{pointer-events:none}
 #recprog small{color:var(--muted)}
 #reccard kbd{font:inherit;font-size:11px;padding:1px 5px;border:1px solid var(--line);border-radius:4px}
 </style>
+</head>
+<body>
 
 <svg id="map" aria-label="Историческая карта">
   <defs>
@@ -3620,3 +3628,5 @@ async function boot(){
 }
 boot();
 </script>
+</body>
+</html>
