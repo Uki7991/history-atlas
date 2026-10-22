@@ -3705,6 +3705,10 @@ async function urlRestore(){
 async function boot(){
   onResize();
   svg.call(zoom.transform, homeTransform());
+  // параллельно с картой суши сразу просим нужный снимок границ (и перевод), иначе их запросы ждут конца обработки береговой линии
+  const uy = URLQ.get('y'), y0 = /^-?\d{1,5}$/.test(uy) && !URLQ.get('e') && !URLQ.get('p') ? +uy : NOW_Y;   // открыт только год — берём его снимок
+  loadSnap(snapFor(y0)).catch(() => {});
+  const coreP = EN ? getJSON('i18n/core-en.json') : null;
   try {
     let [land, land110, index, lin] = await Promise.all(['geo/land.json', 'geo/land110.json', 'geo/index.json', 'geo/lineage.json'].map(u => fetch(u).then(r => r.json())));
     // Береговая линия 1:50 млн с прореживанием мелких изгибов: строка пути в ~3,5 раза короче.
@@ -3713,11 +3717,10 @@ async function boot(){
     d3.select('#landclipPath').attr('d', path0(topojson.feature(land110, land110.objects.land)));
     land = land110 = null;   // исходная топология больше не нужна
     INDEX = index.map(([n, y, a]) => ({n, y, a})); INDEX.forEach(ix => IDX.set(ix.n, ix));
-    if (EN) applyCore(await getJSON('i18n/core-en.json'));
+    if (EN) applyCore(await coreP);
     buildCountries(lin); lin = null;
     buildSearch();
     // старт — мир в текущем году
-    const uy = URLQ.get('y'), y0 = /^-?\d{1,5}$/.test(uy) && !URLQ.get('e') && !URLQ.get('p') ? +uy : NOW_Y;   // сразу нужный снимок, если открыт только год
     await loadSnap(snapFor(y0));
     showWorld(y0);
   } catch (err) {
