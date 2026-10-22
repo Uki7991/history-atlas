@@ -46,5 +46,6 @@
 {"y0": 2019, "y1": 2023, "n": "Эгилс Левитс", "ne": "Egils Levits", "t": "президент", "te": "President", "s": "Латвийская Республика", "se": "Republic of Latvia"},
 {"y0": 2019, "y1": 2023, "n": "Кришьянис Кариньш", "ne": "Krišjānis Kariņš", "t": "премьер-министр", "te": "Prime Minister", "s": "Латвийская Республика", "se": "Republic of Latvia"},
 {"y0": 2023, "y1": null, "n": "Эдгарс Ринкевичс", "ne": "Edgars Rinkēvičs", "t": "президент", "te": "President", "s": "Латвийская Республика", "se": "Republic of Latvia"},
-{"y0": 2023, "y1": null, "n": "Эвика Силиня", "ne": "Evika Siliņa", "t": "премьер-министр", "te": "Prime Minister", "s": "Латвийская Республика", "se": "Republic of Latvia"}
+{"y0": 2023, "y1": 2026, "n": "Эвика Силиня", "ne": "Evika Siliņa", "t": "премьер-министр", "te": "Prime Minister", "s": "Латвийская Республика", "se": "Republic of Latvia"},
+{"y0": 2026, "y1": null, "n": "Андрис Кулбергс", "ne": "Andris Kulbergs", "t": "премьер-министр", "te": "Prime Minister", "s": "Латвийская Республика", "se": "Republic of Latvia"}
 ]}

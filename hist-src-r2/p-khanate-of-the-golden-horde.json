@@ -25,7 +25,7 @@
 {"y0": 1370, "y1": 1379, "n": "Мухаммед-Булак", "ne": "Muhammad Bolak", "t": "хан (ставленник Мамая)", "te": "Khan (Mamai's puppet)", "s": "Орда Мамая", "se": "Mamai's Horde"},
 {"y0": 1372, "y1": 1375, "c": 1, "n": "Урус-хан", "ne": "Urus Khan", "t": "хан Ак-Орды, владел Сараем", "te": "Khan of the White Horde, held Sarai", "s": "Ак-Орда", "se": "White Horde"},
 {"y0": 1378, "y1": 1395, "n": "Тохтамыш", "ne": "Tokhtamysh", "t": "хан", "te": "Khan", "s": "Золотая Орда", "se": "Golden Horde"},
-{"y0": 1395, "y1": 1411, "n": "Едигей", "ne": "Edigu", "t": "беклярбек, фактический правитель", "te": "Beylerbey, de facto ruler", "s": "Золотая Орда", "se": "Golden Horde"},
+{"y0": 1395, "y1": 1411, "n": "Едигей", "ne": "Edigu", "t": "беклярбек, фактический правитель (изгнан из Сарая в 1411, убит в 1419)", "te": "Beylerbey, de facto ruler (driven from Sarai in 1411, killed in 1419)", "s": "Золотая Орда", "se": "Golden Horde"},
 {"y0": 1395, "y1": 1399, "n": "Тимур-Кутлуг", "ne": "Temür Qutlugh", "t": "хан", "te": "Khan", "s": "Золотая Орда", "se": "Golden Horde"},
 {"y0": 1399, "y1": 1407, "n": "Шадибек", "ne": "Shadi Beg", "t": "хан", "te": "Khan", "s": "Золотая Орда", "se": "Golden Horde"},
 {"y0": 1407, "y1": 1410, "n": "Пулад", "ne": "Pulad", "t": "хан", "te": "Khan", "s": "Золотая Орда", "se": "Golden Horde"},

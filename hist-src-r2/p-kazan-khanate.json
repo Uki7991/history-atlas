@@ -13,7 +13,7 @@
 {"y0": 1521, "y1": 1524, "n": "Сахиб Герай", "ne": "Sahib Giray", "t": "хан", "te": "Khan", "s": "Казанское ханство (Гераи)", "se": "Kazan Khanate (Giray)"},
 {"y0": 1524, "y1": 1531, "n": "Сафа Герай", "ne": "Safa Giray", "t": "хан", "te": "Khan", "s": "Казанское ханство (Гераи)", "se": "Kazan Khanate (Giray)"},
 {"y0": 1532, "y1": 1535, "n": "Джан-Али", "ne": "Jan Ali", "t": "хан (ставленник Москвы)", "te": "Khan (Moscow's appointee)", "s": "Казанское ханство (Касимовские Чингизиды)", "se": "Kazan Khanate (Qasim Chinggisids)"},
-{"y0": 1535, "y1": 1549, "n": "Сафа Герай", "ne": "Safa Giray", "t": "хан (2-е правление; кратко свергнут в 1546)", "te": "Khan (2nd reign; briefly deposed 1546)", "s": "Казанское ханство (Гераи)", "se": "Kazan Khanate (Giray)"},
+{"y0": 1536, "y1": 1549, "n": "Сафа Герай", "ne": "Safa Giray", "t": "хан (2-е правление 1536–1546, 3-е — 1546–1549)", "te": "Khan (2nd reign 1536–1546, 3rd 1546–1549)", "s": "Казанское ханство (Гераи)", "se": "Kazan Khanate (Giray)"},
 {"y0": 1546, "y1": 1546, "n": "Шах-Али", "ne": "Shah Ali", "t": "хан (2-е правление)", "te": "Khan (2nd reign)", "s": "Казанское ханство (Касимовские Чингизиды)", "se": "Kazan Khanate (Qasim Chinggisids)"},
 {"y0": 1549, "y1": 1551, "n": "Утямыш Герай (регент — Сююмбике)", "ne": "Utyamysh Giray (regent Söyembikä)", "t": "хан", "te": "Khan", "s": "Казанское ханство (Гераи)", "se": "Kazan Khanate (Giray)"},
 {"y0": 1551, "y1": 1552, "n": "Шах-Али", "ne": "Shah Ali", "t": "хан (3-е правление)", "te": "Khan (3rd reign)", "s": "Казанское ханство (Касимовские Чингизиды)", "se": "Kazan Khanate (Qasim Chinggisids)"},
