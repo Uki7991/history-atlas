@@ -247,9 +247,9 @@
  },
  "russia": {
   "name": "Russia",
-  "sum": "A state of the Eastern Slavs that went from Novgorod and Kiev through the Tsardom of Muscovy and the Russian Empire to the USSR and the Russian Federation, the largest country in the world by area.",
+  "sum": "A state whose history runs from Kievan Rus', centred on Novgorod and Kyiv and the common starting point of the histories of Russia, Ukraine and Belarus, through the Tsardom of Muscovy and the Russian Empire to the USSR and the Russian Federation, the largest country in the world by area.",
   "ev.0.t": "The calling of Rurik",
-  "ev.0.d": "According to the chronicle tradition, the Varangian Rurik begins to rule in Novgorod. This date is considered the beginning of Russian statehood.",
+  "ev.0.d": "According to the chronicle tradition, the Varangian Rurik begins to rule in Novgorod. Russian historiography traditionally regards this date as the beginning of Russian statehood; Ukrainian and Belarusian historiography also see Kievan Rus' as the origin of their own state traditions.",
   "ev.0.pl": "Novgorod",
   "ev.1.t": "Kiev becomes the capital",
   "ev.1.d": "Prince Oleg seizes Kiev and unites the northern and southern lands of the Eastern Slavs along the trade route \"from the Varangians to the Greeks\".",
