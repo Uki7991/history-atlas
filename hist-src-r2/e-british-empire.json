@@ -67,7 +67,7 @@
 {"y0": 1929, "y1": 1935, "n": "Рамсей Макдональд", "ne": "Ramsay MacDonald", "t": "премьер-министр", "te": "Prime Minister", "s": "Лейбористы / Национальное правительство", "se": "Labour / National Government"},
 {"y0": 1935, "y1": 1937, "n": "Стэнли Болдуин", "ne": "Stanley Baldwin", "t": "премьер-министр", "te": "Prime Minister", "s": "Консерваторы", "se": "Conservative"},
 {"y0": 1936, "y1": 1936, "n": "Эдуард VIII", "ne": "Edward VIII", "t": "король, император Индии (отрёкся)", "te": "King, Emperor of India (abdicated)", "s": "Виндзорская династия", "se": "House of Windsor"},
-{"y0": 1936, "y1": 1952, "n": "Георг VI", "ne": "George VI", "t": "король, император Индии до 1947", "te": "King, Emperor of India until 1947", "s": "Виндзорская династия", "se": "House of Windsor"},
+{"y0": 1936, "y1": 1952, "n": "Георг VI", "ne": "George VI", "t": "король, император Индии (титул упразднён в 1948)", "te": "King, Emperor of India (title abolished in 1948)", "s": "Виндзорская династия", "se": "House of Windsor"},
 {"y0": 1937, "y1": 1940, "n": "Невилл Чемберлен", "ne": "Neville Chamberlain", "t": "премьер-министр", "te": "Prime Minister", "s": "Консерваторы", "se": "Conservative"},
 {"y0": 1940, "y1": 1945, "n": "Уинстон Черчилль", "ne": "Winston Churchill", "t": "премьер-министр", "te": "Prime Minister", "s": "Консерваторы", "se": "Conservative"},
 {"y0": 1945, "y1": 1951, "n": "Клемент Эттли", "ne": "Clement Attlee", "t": "премьер-министр", "te": "Prime Minister", "s": "Лейбористы", "se": "Labour"},
