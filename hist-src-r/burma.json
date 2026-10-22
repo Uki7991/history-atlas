@@ -52,5 +52,6 @@
 {"y0": 2016, "y1": 2021, "n": "Аун Сан Су Чжи", "ne": "Aung San Suu Kyi", "t": "государственный советник (фактический глава правительства)", "te": "State Counsellor (de facto head of government)", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"},
 {"y0": 2018, "y1": 2021, "n": "Вин Мьин", "ne": "Win Myint", "t": "президент", "te": "President", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"},
 {"y0": 2021, "y1": 2024, "n": "Мьин Шве", "ne": "Myint Swe", "t": "исполняющий обязанности президента", "te": "Acting President", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"},
-{"y0": 2021, "y1": null, "n": "Мин Аун Хлайн", "ne": "Min Aung Hlaing", "t": "глава военной хунты, с 2024 — и. о. президента", "te": "Junta leader, Acting President from 2024", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"}
+{"y0": 2021, "y1": 2026, "n": "Мин Аун Хлайн", "ne": "Min Aung Hlaing", "t": "глава военной хунты, с 2024 — и. о. президента", "te": "Junta leader, Acting President from 2024", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"},
+{"y0": 2026, "y1": null, "n": "Мин Аун Хлайн", "ne": "Min Aung Hlaing", "t": "президент (избран парламентом после выборов 2025–2026 гг.)", "te": "President (elected by parliament after the 2025–2026 elections)", "s": "Республика Союз Мьянма", "se": "Republic of the Union of Myanmar"}
 ]}

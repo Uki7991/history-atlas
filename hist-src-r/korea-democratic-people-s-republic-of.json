@@ -13,7 +13,7 @@
 {"y0": 1389, "y1": 1392, "n": "Конъян", "ne": "Gongyang", "t": "ван (последний)", "te": "King (last)", "s": "Корё", "se": "Goryeo"},
 {"y0": 1392, "y1": 1398, "n": "Тхэджо (Ли Сонге)", "ne": "Taejo (Yi Seong-gye)", "t": "ван, основатель", "te": "King, founder", "s": "Чосон", "se": "Joseon"},
 {"y0": 1418, "y1": 1450, "n": "Седжон Великий", "ne": "Sejong the Great", "t": "ван", "te": "King", "s": "Чосон", "se": "Joseon"},
-{"y0": 1863, "y1": 1907, "n": "Коджон", "ne": "Gojong", "t": "ван, с 1897 — император", "te": "King, Emperor from 1897", "s": "Чосон / Корейская империя", "se": "Joseon / Korean Empire"},
+{"y0": 1864, "y1": 1907, "n": "Коджон", "ne": "Gojong", "t": "ван, с 1897 — император", "te": "King, Emperor from 1897", "s": "Чосон / Корейская империя", "se": "Joseon / Korean Empire"},
 {"y0": 1907, "y1": 1910, "n": "Сунджон", "ne": "Sunjong", "t": "император (последний)", "te": "Emperor (last)", "s": "Корейская империя", "se": "Korean Empire"},
 {"y0": 1910, "y1": 1945, "n": "Японские генерал-губернаторы", "ne": "Japanese Governors-General", "t": "колониальная администрация", "te": "Colonial administration", "s": "Корея под властью Японии", "se": "Korea under Japanese rule"},
 {"y0": 1945, "y1": 1948, "n": "Терентий Штыков", "ne": "Terentii Shtykov", "t": "фактический руководитель Советской гражданской администрации", "te": "De facto head of the Soviet Civil Administration", "s": "Советская оккупация Северной Кореи", "se": "Soviet occupation of North Korea"},
@@ -23,5 +23,7 @@
 {"y0": 1957, "y1": 1972, "n": "Чхве Ён Гон", "ne": "Choe Yong-gon", "t": "председатель Президиума ВНС (формальный глава государства)", "te": "Chairman of the SPA Standing Committee (nominal head of state)", "s": "КНДР", "se": "DPRK"},
 {"y0": 1994, "y1": 2011, "n": "Ким Чен Ир", "ne": "Kim Jong Il", "t": "верховный руководитель, председатель ГКО", "te": "Supreme Leader, Chairman of the National Defence Commission", "s": "КНДР", "se": "DPRK"},
 {"y0": 1998, "y1": 2019, "n": "Ким Ён Нам", "ne": "Kim Yong-nam", "t": "председатель Президиума ВНС (формальный глава государства)", "te": "President of the SPA Presidium (nominal head of state)", "s": "КНДР", "se": "DPRK"},
-{"y0": 2011, "y1": null, "n": "Ким Чен Ын", "ne": "Kim Jong Un", "t": "верховный руководитель, председатель Госсовета", "te": "Supreme Leader, President of the State Affairs Commission", "s": "КНДР", "se": "DPRK"}
+{"y0": 2019, "y1": 2026, "n": "Чхве Рён Хэ", "ne": "Choe Ryong-hae", "t": "председатель Постоянного комитета ВНС", "te": "Chairman of the SPA Standing Committee", "s": "КНДР", "se": "DPRK"},
+{"y0": 2011, "y1": null, "n": "Ким Чен Ын", "ne": "Kim Jong Un", "t": "верховный руководитель, председатель Госсовета", "te": "Supreme Leader, President of the State Affairs Commission", "s": "КНДР", "se": "DPRK"},
+{"y0": 2026, "y1": null, "n": "Чо Ён Вон", "ne": "Jo Yong-won", "t": "председатель Постоянного комитета ВНС", "te": "Chairman of the SPA Standing Committee", "s": "КНДР", "se": "DPRK"}
 ]}

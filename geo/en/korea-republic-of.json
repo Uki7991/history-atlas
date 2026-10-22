@@ -238,11 +238,11 @@
      "p": [126.98, 37.57], "pl": "Seoul"},
     {"y": 1919.17, "yl": "1 March 1919", "k": "turn", "x": 1,
      "t": "The March 1st Movement",
-     "d": "In Seoul's Tapgol Park a Declaration of Independence signed by 33 religious and public figures was read out. Peaceful demonstrations spread across the whole country, with about 2 million participants. The Japanese authorities brutally suppressed the movement: thousands were killed and tens of thousands arrested. In April 1919 émigrés set up the Provisional Government of Korea in Shanghai.",
+     "d": "In Seoul's Tapgol Park a Declaration of Independence signed by 33 religious and public figures was read out. Peaceful demonstrations spread across the whole country, with about 2 million participants according to Korean estimates. The Japanese authorities brutally suppressed the movement: according to Korean figures about 7,500 people were killed, according to official Japanese figures about 550; tens of thousands were arrested. In April 1919 émigrés set up the Provisional Government of Korea in Shanghai.",
      "p": [126.99, 37.57], "pl": "Seoul"},
     {"y": 1939.5, "yl": "1939–1945", "k": "move",
      "t": "Forced mobilization",
-     "d": "During the war Japan mobilized hundreds of thousands of Koreans to work in mines, factories and construction sites in Japan and southern Sakhalin, and later conscripted them into the army. Tens of thousands of Korean girls and women were forcibly sent to military brothels (the 'comfort women'). By 1945 about 2 million Koreans were living in Japan.",
+     "d": "During the war Japan mobilized hundreds of thousands of Koreans to work in mines, factories and construction sites in Japan and southern Sakhalin, and later conscripted them into the army. Many Korean girls and women ended up in the Japanese system of military brothels (the 'comfort women'): historians estimate that between several tens of thousands and 200,000 women from Korea, China and other countries passed through it. In 1993 the Japanese government (the Kono Statement) acknowledged the army's involvement and the use of coercion; the scale, responsibility and compensation remain a matter of dispute between Japan and the Republic of Korea. By 1945 about 2 million Koreans were living in Japan.",
      "p": [129.04, 35.1], "pl": "Busan",
      "am": [["#3c5aa8", [[129.04, 35.1], [130.0, 34.5], [130.94, 33.96], [133.0, 34.3], [135.5, 34.69]]], ["#3c5aa8", [[129.04, 35.1], [131.0, 38.0], [139.0, 43.0], [141.8, 45.5], [142.73, 46.95]]]]},
     {"y": 1945.62, "yl": "15 August 1945", "k": "turn", "x": 1,
@@ -299,7 +299,7 @@
      "p": [127.03, 37.52], "pl": "Seoul (Gangnam)"},
     {"y": 2024.92, "yl": "3 December 2024", "k": "turn",
      "t": "The martial law crisis",
-     "d": "President Yoon Suk Yeol unexpectedly declared martial law, accusing the opposition of 'anti-state activities'. Thousands of citizens surrounded the parliament, and lawmakers, climbing over the fence, gathered and within a few hours unanimously revoked the decree. Yoon was impeached and suspended, and in April 2025 he was removed by the Constitutional Court; Lee Jae-myung won the snap election.",
+     "d": "President Yoon Suk Yeol unexpectedly declared martial law, accusing the opposition of 'anti-state activities'. Thousands of citizens surrounded the parliament, and lawmakers, climbing over the fence, gathered and within a few hours unanimously revoked the decree. Yoon was impeached and suspended, and in April 2025 he was removed by the Constitutional Court; Lee Jae-myung won the snap election of 3 June 2025. In February 2026 a court of first instance sentenced Yoon to life imprisonment for leading an insurrection; Yoon denies the charges.",
      "p": [126.91, 37.53], "pl": "Seoul (National Assembly)"}
   ]
 }}

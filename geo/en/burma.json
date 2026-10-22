@@ -221,12 +221,16 @@
      "p": [96.13, 19.75], "pl": "Naypyidaw"},
     {"y": 2017.65, "yl": "August 2017", "k": "move",
      "t": "The Rohingya exodus",
-     "d": "After insurgent attacks on border posts, the army carried out a punitive operation in Rakhine against the Muslim Rohingya, whom the authorities did not recognize as citizens. Villages were burned and thousands of people were killed. More than 700,000 Rohingya fled to neighbouring Bangladesh, where the world's largest refugee camp grew up near Cox's Bazar. The UN called the operation ethnic cleansing.",
+     "d": "After insurgent attacks on border posts, the army carried out a punitive operation in Rakhine against the Muslim Rohingya, whom the authorities did not recognize as citizens. Villages were burned and thousands of people were killed. More than 700,000 Rohingya fled to neighbouring Bangladesh, where the world's largest refugee camp grew up near Cox's Bazar. The UN High Commissioner for Human Rights called the operation 'a textbook example of ethnic cleansing', and the UN Fact-Finding Mission (2018) pointed to indications of genocidal intent. The Myanmar authorities deny the accusations, describing the operation as counter-terrorism; since 2019 the International Court of Justice has been hearing a case brought by the Gambia against Myanmar under the Genocide Convention.",
      "p": [92.37, 20.82], "pl": "Maungdaw",
      "am": [["#8a5a2b", [[92.6, 20.6], [92.37, 20.82], [92.2, 21.1], [92.0, 21.3]]], ["#8a5a2b", [[92.9, 20.4], [92.4, 20.5], [92.2, 20.9]]]]},
     {"y": 2021.08, "yl": "1 February 2021", "k": "battle", "x": 1,
      "t": "Coup and civil war",
-     "d": "The army under General Min Aung Hlaing refused to recognize the opposition's victory in the 2020 elections, arrested Aung San Suu Kyi and seized power. Peaceful protests were met with gunfire, and young people went into the jungle and formed the People's Defence Force. Since 2023 an offensive by an alliance of ethnic armies has taken much of the border regions from the junta; millions of people have become refugees.",
+     "d": "The army under General Min Aung Hlaing claimed fraud in the 2020 elections, won by Aung San Suu Kyi's party (the election commission found no evidence of it), arrested Aung San Suu Kyi and seized power. Peaceful protests were met with gunfire, and young people went into the jungle and formed the People's Defence Force. Since 2023 an offensive by an alliance of ethnic armies has taken much of the border regions from the junta; millions of people have become refugees.",
+     "p": [96.13, 19.75], "pl": "Naypyidaw"},
+    {"y": 2026.26, "yl": "December 2025 – April 2026", "k": "rule",
+     "t": "Army-run elections and Min Aung Hlaing's presidency",
+     "d": "The military authorities held parliamentary elections in three phases (from 28 December 2025 to January 2026) without the dissolved NLD; because of the war, voting took place in only 263 of the country's 330 townships. Most seats went to the pro-army Union Solidarity and Development Party, and a further quarter of the seats belong to the military under the constitution. ASEAN declined to endorse the process, and human rights groups and a number of Western governments called the elections a sham; the authorities maintain that they were free. On 3 April 2026 parliament elected Min Aung Hlaing president, and General Ye Win Oo took over as commander-in-chief.",
      "p": [96.13, 19.75], "pl": "Naypyidaw"}
   ]
 }}
