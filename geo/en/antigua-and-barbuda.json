@@ -1,0 +1,33 @@
+{
+"a":{
+  "n": "Antigua and Barbuda",
+  "sum": "The islands were settled by Archaic-age hunters and gatherers around 3000 BC, later by Saladoid farmers, and then by Arawakan-speaking Taíno and Kalinago.",
+  "ev": [
+    {"y":-2900,"yl":"c. 2900 BC","k":"move","t":"The first people of Antigua","d":"People of the Archaic culture, known from excavations at Jolly Beach, came from the South American mainland and settled beside sea lagoons. They fished and gathered shellfish, leaving shell middens and stone tools. Later Saladoid farmers arrived from the lower Orinoco.","p":[-61.89,17.07],"pl":"Jolly Beach, Antigua"},
+    {"y":300,"yl":"c. 300–1000","k":"life","t":"Saladoid and Taíno peoples","d":"Farmers who grew manioc and made painted pottery founded villages on Antigua, such as Mamora Bay. Later the islands were home to Taíno, and by the arrival of Europeans Antigua, which the Kalinago called Wadadli, was used by the Kalinago.","p":[-61.72,17.04],"pl":"Mamora Bay, Antigua"}
+  ]
+},
+"m":{
+  "n": "Antigua and Barbuda",
+  "sum": "In 1000–1499 the islands were inhabited by Taíno and Kalinago, and in 1493 Columbus sailed by.",
+  "ev": [
+    {"y":1493.8,"yl":"November 1493","k":"move","x":1,"t":"Columbus names the island Antigua","d":"On his second voyage Columbus sighted the island and named it Santa María la Antigua after a church in Seville. Barbuda is thought to be named for its bearded fig trees, or for bearded inhabitants. The Spaniards founded no settlements, finding neither gold nor fresh water.","q":"The island received a European name but no European settlers.","p":[-61.8,17.1],"pl":"Antigua"}
+  ]
+},
+"h":{
+  "n": "Antigua and Barbuda",
+  "sum": "From 1632 Antigua was an English sugar colony built on enslaved African labour; slavery ended in 1834. The country became independent in 1981, and in 2017 Hurricane Irma devastated Barbuda.",
+  "ev": [
+    {"y":1632.1,"yl":"1632","k":"move","x":1,"t":"The English colony","d":"Edward Warner brought settlers from St Kitts to Antigua and the colony became English. French forces briefly held the island in 1667 but returned it under the Treaty of Breda. By the late 17th century sugar cane was the main crop, worked by enslaved people from West Africa.","q":"The island quickly became a colony dependent on sugar and enslaved labour.","p":[-61.85,17.06],"pl":"Falmouth, Antigua"},
+    {"y":1685,"yl":"1685","k":"rule","t":"Barbuda leased to the Codringtons","d":"The Crown leased Barbuda to the Codrington brothers, planters from Antigua. They raised livestock and grain on the island and sent enslaved people to their Antiguan plantations. The lease ended in 1898, after which the land came to be held in common by the islanders.","p":[-61.8,17.63],"pl":"Codrington, Barbuda"},
+    {"y":1725,"yl":"18th century","k":"life","t":"English Harbour","d":"A deep bay on the south of Antigua became the main base of the British navy in the Caribbean, and the future admiral Horatio Nelson served at the dockyard. Today the harbour and Nelson's Dockyard are a UNESCO World Heritage Site.","p":[-61.76,17],"pl":"English Harbour"},
+    {"y":1736.8,"yl":"1736","k":"battle","t":"Prince Klaas's conspiracy","d":"An enslaved man known as Prince Klaas, crowned \"king\" of the enslaved, planned an uprising against the planters in St John's. The plot was discovered and the authorities executed some ninety people. Klaas is counted among the national heroes.","p":[-61.85,17.12],"pl":"St John's"},
+    {"y":1834.6,"yl":"1 August 1834","k":"turn","x":1,"t":"Emancipation","d":"The Slavery Abolition Act took effect and Antigua skipped the compulsory \"apprenticeship\" period: all the enslaved became free at once. Former owners were compensated, the formerly enslaved were not. 1 August is still observed as Emancipation Day.","q":"Antigua left slavery without a transitional period.","p":[-61.85,17.12],"pl":"St John's"},
+    {"y":1939,"yl":"1939–1943","k":"turn","t":"Vere Bird and the labour movement","d":"After the strikes of the 1930s Vere Cornwall Bird led the Antigua Trades and Labour Union. The union and the allied Labour Party widened the franchise, and universal adult suffrage was introduced at the 1951 elections.","p":[-61.85,17.12],"pl":"St John's"},
+    {"y":1981.8,"yl":"1 November 1981","k":"turn","x":1,"t":"Independence","d":"Antigua and Barbuda, an associated state of the United Kingdom since 1967, became an independent monarchy under the British Crown. Vere Bird was the first prime minister and ruled until 1994, followed by his son Lester Bird until 2004. A movement for greater autonomy among Barbudans continued through the 1970s and 1980s.","q":"Independence came peacefully, but Barbuda kept its own arrangements.","p":[-61.85,17.12],"pl":"St John's"},
+    {"y":2003.2,"yl":"2003–2005","k":"turn","t":"The online gambling dispute at the WTO","d":"Antigua brought a complaint to the WTO against the United States, which had barred cross-border online betting. The WTO panel ruled partly in Antigua's favour, but the dispute was never fully settled. Online services and tourism were important sectors of the economy.","p":[-61.85,17.12],"pl":"St John's"},
+    {"y":2017.7,"yl":"6 September 2017","k":"life","x":1,"t":"Hurricane Irma and Barbuda","d":"Category 5 Hurricane Irma passed over Barbuda and destroyed almost all buildings; one person died. All residents, about 1,800 people, were evacuated to Antigua and the island was briefly empty. Reconstruction was slow, and disputes over land held in common under the Barbuda Land Act of 2007 sharpened after later amendments.","q":"A storm briefly emptied Barbuda and reopened the dispute over its land.","p":[-61.8,17.63],"pl":"Codrington, Barbuda"},
+    {"y":2026.3,"yl":"30 April 2026","k":"rule","t":"The 2026 election","d":"In the general election the Antigua and Barbuda Labour Party under Gaston Browne won 15 of the 17 seats in the House of Representatives and kept power for a fourth consecutive term. Browne has been prime minister since 2014.","p":[-61.85,17.12],"pl":"St John's"}
+  ]
+}
+}

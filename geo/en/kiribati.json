@@ -1,0 +1,196 @@
+{
+ "a": {
+  "n": "Kiribati",
+  "sum": "The Gilbert Islands were settled by Austronesian seafarers, the Micronesians, who by archaeological and linguistic evidence arrived some two thousand years ago. The atolls, with almost no fresh water or soil, supported only skilled fishermen and navigators.",
+  "ev": [
+   {
+    "y": 0,
+    "yl": "c. 1st century AD",
+    "k": "move",
+    "x": 1,
+    "t": "Settlement of the Gilbert Islands",
+    "d": "Austronesian seafarers, probably from western Micronesia and Melanesia, spread across the Gilbert atolls. They grew babai (giant swamp taro) and coconuts and fished the lagoons and the open ocean.",
+    "q": "To survive on an atoll meant knowing the sea and being able to store food.",
+    "p": [
+     172.97,
+     1.45
+    ],
+    "pl": "Tarawa Atoll"
+   }
+  ]
+ },
+ "m": {
+  "n": "Kiribati",
+  "sum": "Between 1000 and 1500 the atolls developed a society of clan assemblies (maneaba) and elders (unimane); according to tradition, settlers from Samoa and Tuvalu joined the earlier population.",
+  "ev": [
+   {
+    "y": 1350,
+    "yl": "c. 14th century",
+    "k": "move",
+    "t": "Migrants from Samoa and Tuvalu",
+    "d": "According to oral tradition and linguistic evidence, groups from Samoa and Tuvalu reached the northern and central islands, and later others from Tonga and Fiji. They mingled with the earlier inhabitants and formed the present I-Kiribati. Social order rested on clan assemblies in large maneaba meeting houses.",
+    "p": [
+     172.98,
+     3.07
+    ],
+    "pl": "Butaritari"
+   }
+  ]
+ },
+ "h": {
+  "n": "Kiribati",
+  "sum": "From the 16th century European navigators sighted the islands; in the 19th century whalers and traders arrived, followed in 1892 by a British protectorate. In 1943 a bloody battle was fought on Tarawa, in 1979 Kiribati became independent, and today the country faces rising seas.",
+  "ev": [
+   {
+    "y": 1788,
+    "yl": "1788",
+    "k": "life",
+    "t": "Captain Gilbert at the islands",
+    "d": "In 1788 the British captains Thomas Gilbert and John Marshall passed the atolls, and the archipelago took Gilbert's name. The Spaniards Mendaña and Quirós had sighted the islands earlier, in 1568 and 1606. In the 1820s the Russian navigator Krusenstern fixed the name on maps.",
+    "p": [
+     173,
+     1.4
+    ],
+    "pl": "Gilbert Islands"
+   },
+   {
+    "y": 1860,
+    "yl": "1860s",
+    "k": "turn",
+    "t": "Whalers and labour recruiters",
+    "d": "From the 1820s whalers visited the islands, and in the 1860s–1870s labour recruiters took islanders to plantations in Fiji, Samoa, Hawaii, Queensland and Peru. Imported diseases and the removal of people cut the population sharply. American and Samoan missionaries converted the islanders to Christianity.",
+    "p": [
+     172.93,
+     1.36
+    ],
+    "pl": "Tarawa"
+   },
+   {
+    "y": 1892,
+    "yl": "1892",
+    "k": "rule",
+    "x": 1,
+    "t": "British protectorate",
+    "d": "In 1892 the British naval captain E. Davis proclaimed a British protectorate over the Gilbert and Ellice Islands. In 1916 they became the Gilbert and Ellice Islands Colony, to which Banaba and later the Line and Phoenix Islands were added.",
+    "q": "The atolls entered the empire for their strategic position and phosphate.",
+    "p": [
+     173,
+     1.35
+    ],
+    "pl": "Tarawa"
+   },
+   {
+    "y": 1900,
+    "yl": "1900",
+    "k": "life",
+    "t": "Banaba phosphate",
+    "d": "In 1900 rich phosphate deposits were found on Banaba (Ocean Island), and the Pacific Phosphate Company mined them until 1979. Mining devastated the island, and many Banabans were resettled on Rabi Island in Fiji. The Banabans kept raising the question of compensation after independence.",
+    "p": [
+     169.53,
+     -0.85
+    ],
+    "pl": "Banaba"
+   },
+   {
+    "y": 1943.9,
+    "yl": "20–23 November 1943",
+    "k": "battle",
+    "x": 1,
+    "t": "Battle of Tarawa",
+    "d": "The Japanese occupied the Gilbert Islands in December 1941. In November 1943 US Marines landed on Betio island of Tarawa Atoll and took it after three days of fighting, losing about a thousand killed. Of nearly 4,700 Japanese and Korean troops only a handful survived.",
+    "q": "For the Americans Tarawa became a lesson in the cost of assaulting a fortified atoll.",
+    "p": [
+     172.93,
+     1.36
+    ],
+    "pl": "Betio, Tarawa"
+   },
+   {
+    "y": 1957.4,
+    "yl": "1957–1962",
+    "k": "turn",
+    "t": "Nuclear tests on Kiritimati",
+    "d": "In 1957–1958 Britain conducted the Grapple test series near Malden and Kiritimati (Christmas) Islands, and in 1962 the United States conducted Operation Dominic over Kiritimati. Questions of health and compensation for test participants later arose in Britain, Fiji and New Zealand.",
+    "p": [
+     -157.4,
+     1.87
+    ],
+    "pl": "Kiritimati"
+   },
+   {
+    "y": 1979.5,
+    "yl": "12 July 1979",
+    "k": "rule",
+    "x": 1,
+    "t": "Independence of Kiribati",
+    "d": "The Ellice Islands separated in 1975 to become Tuvalu, and the remaining Gilbert Islands gained independence on 12 July 1979 as Kiribati. Ieremia Tabai became the first president (beretitenti). By a 1979 treaty the United States gave up its claims to the Line and Phoenix Islands.",
+    "q": "The name Kiribati is the local rendering of \"Gilberts\".",
+    "p": [
+     173.03,
+     1.33
+    ],
+    "pl": "Bairiki, Tarawa"
+   },
+   {
+    "y": 1995,
+    "yl": "1 January 1995",
+    "k": "turn",
+    "t": "The date line moved",
+    "d": "Because the international date line ran through Kiribati, parts of the country lived on different days. From 1 January 1995 the line was shifted east so the entire country shares one day. Caroline Island, renamed Millennium Island, saw one of the first sunrises of 1 January 2000.",
+    "p": [
+     -150.2,
+     -9.95
+    ],
+    "pl": "Millennium Island"
+   },
+   {
+    "y": 2008,
+    "yl": "2008",
+    "k": "turn",
+    "t": "Phoenix Islands Protected Area",
+    "d": "In 2008 the government of Anote Tong declared the Phoenix Islands Protected Area of about 410,000 square kilometres, one of the world's largest marine reserves. It was inscribed on the UNESCO World Heritage list in 2010. The authorities have repeatedly warned that rising seas threaten the low-lying atolls.",
+    "p": [
+     -171.7,
+     -3.7
+    ],
+    "pl": "Phoenix Islands"
+   },
+   {
+    "y": 2014,
+    "yl": "2014",
+    "k": "life",
+    "t": "Land in Fiji for resettlement",
+    "d": "In 2014 Kiribati bought about 20 square kilometres of land on Vanua Levu in Fiji as a possible reserve in case of sea-level rise and for food production. The government of Tong spoke repeatedly of \"migration with dignity\".",
+    "p": [
+     179,
+     -16.6
+    ],
+    "pl": "Vanua Levu, Fiji"
+   },
+   {
+    "y": 2019.7,
+    "yl": "20 September 2019",
+    "k": "turn",
+    "t": "Switch to Beijing",
+    "d": "In September 2019 the government of Taneti Maamau broke diplomatic relations with Taiwan and recognised the People's Republic of China. In 2003 Kiribati had switched recognition the other way. In 2022 the country briefly left the Pacific Islands Forum and rejoined in 2023.",
+    "p": [
+     173.03,
+     1.33
+    ],
+    "pl": "Tarawa"
+   },
+   {
+    "y": 2024.9,
+    "yl": "2024",
+    "k": "rule",
+    "t": "Maamau re-elected",
+    "d": "Taneti Maamau, president since 2016, was re-elected for a third term in the 2024 election. The country's main concerns are sea-level rise, shortages of fresh water, fishing licences and relations with China and the West.",
+    "p": [
+     173.03,
+     1.33
+    ],
+    "pl": "Tarawa"
+   }
+  ]
+ }
+}

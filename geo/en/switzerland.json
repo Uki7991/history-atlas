@@ -1,0 +1,446 @@
+{
+ "a": {
+  "n": "Switzerland",
+  "sum": "The lands of Switzerland were home to the Celtic Helvetii, halted by Caesar in 58 BC, and then became part of the Roman Empire. After its collapse the Burgundians and Alemanni settled here, and in the 8th century abbeys such as St Gallen arose.",
+  "ev": [
+   {
+    "y": -450,
+    "yl": "5th–1st centuries BC",
+    "k": "life",
+    "t": "La Tène culture and the Helvetii",
+    "d": "On the shore of Lake Neuchâtel a settlement was found that gave its name to a whole Iron Age culture, La Tène. Later the Celtic Helvetii, living in fortified oppida, dominated the Swiss Plateau.",
+    "p": [
+     7.02,
+     47.01
+    ],
+    "pl": "La Tène, Lake Neuchâtel"
+   },
+   {
+    "y": -58,
+    "yl": "58 BC",
+    "k": "battle",
+    "t": "The Helvetii against Caesar",
+    "d": "According to Caesar, about 368,000 Helvetii and their allies set off from Switzerland west into Gaul, having burned their towns. Caesar stopped them at Bibracte and forced them back, which opened the Gallic War. Their lands soon came under Rome.",
+    "p": [
+     6.14,
+     46.2
+    ],
+    "pl": "Geneva, start of the migration"
+   },
+   {
+    "y": 71,
+    "yl": "c. 71",
+    "k": "rule",
+    "t": "Aventicum, capital of Roman Helvetia",
+    "d": "The Romans built Aventicum, today's Avenches, the main town of Helvetia. Its amphitheatre and a stretch of the town wall survive. Roads to Gaul and Germany ran over the Great St Bernard and other passes.",
+    "p": [
+     7.04,
+     46.88
+    ],
+    "pl": "Avenches (Aventicum)"
+   },
+   {
+    "y": 443,
+    "yl": "443",
+    "k": "move",
+    "t": "Burgundians and Alemanni",
+    "d": "After Roman rule fell, the west was settled by the Burgundians (Aetius placed them in Sapaudia in 443) and the northeast by the Germanic Alemanni. This border laid the foundation of Switzerland's division into French- and German-speaking parts. From 534 the Burgundians were under the Franks.",
+    "p": [
+     6.14,
+     46.2
+    ],
+    "pl": "Geneva"
+   },
+   {
+    "y": 720,
+    "yl": "c. 719–720",
+    "k": "life",
+    "t": "Abbey of St Gallen",
+    "d": "The monk Othmar founded a monastery on the site of the cell of the Irish missionary Gall. Its library and scriptorium became one of the great cultural centres of early medieval Europe. The abbey is now a UNESCO World Heritage Site.",
+    "p": [
+     9.38,
+     47.42
+    ],
+    "pl": "St Gallen"
+   }
+  ]
+ },
+ "m": {
+  "n": "Switzerland",
+  "sum": "Between 1000 and 1500 Switzerland belonged to the Holy Roman Empire, but its Alpine communities won independence: a league of three cantons formed in 1291, and victories over the Habsburgs and the Duke of Burgundy gave Swiss infantry European fame.",
+  "ev": [
+   {
+    "y": 1291,
+    "yl": "early August 1291",
+    "k": "rule",
+    "x": 1,
+    "t": "The Federal Charter",
+    "d": "The rural communities of Uri, Schwyz and Nidwalden concluded a perpetual league for mutual defence and judicial autonomy. The surviving charter is dated early August 1291, and 1 August is celebrated as the national day. The legend of William Tell and the oath on the Rütli meadow arose later.",
+    "p": [
+     8.58,
+     46.97
+    ],
+    "pl": "Rütli, Lake Lucerne"
+   },
+   {
+    "y": 1315,
+    "yl": "15 November 1315",
+    "k": "battle",
+    "t": "Battle of Morgarten",
+    "d": "The Confederates ambushed the army of Duke Leopold of Habsburg on a narrow road between a mountain and Lake Ägeri and routed the knights. After the victory the league was renewed at Brunnen. The battle became a symbol of the struggle for liberty.",
+    "p": [
+     8.62,
+     47.1
+    ],
+    "pl": "Morgarten"
+   },
+   {
+    "y": 1353,
+    "yl": "1332–1353",
+    "k": "turn",
+    "t": "The league grows to eight cantons",
+    "d": "Lucerne (1332), Zurich (1351), Glarus and Zug (1352) and Bern (1353) joined the league. This formed the Old Confederacy of Eight Cantons, bound by a web of treaties rather than a single law.",
+    "p": [
+     7.45,
+     46.95
+    ],
+    "pl": "Bern"
+   },
+   {
+    "y": 1386,
+    "yl": "9 July 1386",
+    "k": "battle",
+    "t": "Battle of Sempach",
+    "d": "The Swiss again defeated a Habsburg knightly army, and Duke Leopold III fell in the battle. The victory strengthened the Confederacy in central Switzerland. Tradition credits the outcome to the deed of Arnold Winkelried.",
+    "p": [
+     8.19,
+     47.13
+    ],
+    "pl": "Sempach"
+   },
+   {
+    "y": 1476,
+    "yl": "1476–1477",
+    "k": "battle",
+    "t": "The Burgundian Wars",
+    "d": "The Swiss defeated Charles the Bold at Grandson (March 1476) and Murten (June 1476), and he died at Nancy in January 1477. Swiss pikemen became the most sought-after mercenaries in Europe. Part of the Burgundian inheritance went to the Confederacy.",
+    "p": [
+     6.65,
+     46.81
+    ],
+    "pl": "Grandson"
+   },
+   {
+    "y": 1481,
+    "yl": "1481",
+    "k": "rule",
+    "t": "The Stans Agreement",
+    "d": "After a dispute over war booty and the admission of Fribourg and Solothurn, Niklaus von Flüe (Brother Klaus) helped broker a compromise. The Stans Agreement averted the league's break-up and Fribourg and Solothurn joined.",
+    "p": [
+     8.37,
+     46.96
+    ],
+    "pl": "Stans"
+   },
+   {
+    "y": 1499,
+    "yl": "1499",
+    "k": "battle",
+    "t": "The Swabian War",
+    "d": "In the war with Emperor Maximilian I and the Swabian League the Swiss won, notably at Dornach (July 1499). By the Peace of Basel the Confederacy in practice left imperial jurisdiction, though independence was legally recognised only in 1648.",
+    "p": [
+     7.62,
+     47.48
+    ],
+    "pl": "Dornach"
+   }
+  ]
+ },
+ "h": {
+  "n": "Switzerland",
+  "sum": "Since 1500 Switzerland has gone through the Reformation, religious wars and French invasion, and in 1848 became a federal state. Neutrality, the Red Cross, international organisations and referendums became its hallmarks; in 2002 it joined the UN.",
+  "ev": [
+   {
+    "y": 1515,
+    "yl": "13–14 September 1515",
+    "k": "battle",
+    "t": "Marignano and the end of expansion",
+    "d": "The Swiss, trying to hold Lombardy, were beaten by the army of Francis I at Marignano. Afterwards the Confederacy gave up conquest, and in 1516 an eternal peace was signed with France. Neutrality grew gradually out of this defeat.",
+    "p": [
+     9.32,
+     45.35
+    ],
+    "pl": "Marignano (Melegnano)"
+   },
+   {
+    "y": 1523,
+    "yl": "1519–1531",
+    "k": "turn",
+    "t": "Zwingli's Reformation",
+    "d": "Huldrych Zwingli began preaching in Zurich in 1519 and the city adopted reform in 1523. The Catholic inner cantons fought the Protestants, and Zwingli fell at Kappel in 1531. The confessional divide shaped Switzerland's map for centuries.",
+    "p": [
+     8.54,
+     47.37
+    ],
+    "pl": "Zurich"
+   },
+   {
+    "y": 1536,
+    "yl": "1536",
+    "k": "life",
+    "t": "Calvin in Geneva",
+    "d": "Jean Calvin, who published the Institutes of the Christian Religion in Basel, settled in Geneva in 1536, which after his reforms became a Protestant Rome. The city received Huguenot refugees from all over Europe.",
+    "p": [
+     6.14,
+     46.2
+    ],
+    "pl": "Geneva"
+   },
+   {
+    "y": 1648,
+    "yl": "24 October 1648",
+    "k": "rule",
+    "x": 1,
+    "t": "Independence recognised",
+    "d": "The Basel mayor Johann Rudolf Wettstein secured at the Westphalian peace talks the Confederacy's exemption from imperial jurisdiction. From then on Switzerland was sovereign, though it remained a loose league.",
+    "p": [
+     7.59,
+     47.56
+    ],
+    "pl": "Basel"
+   },
+   {
+    "y": 1798,
+    "yl": "12 April 1798",
+    "k": "turn",
+    "t": "The Helvetic Republic",
+    "d": "A French army invaded and the Old Confederacy collapsed. A unitary Helvetic Republic was proclaimed, but centralism did not take root: in 1803 Napoleon gave the country the Act of Mediation, restoring cantonal autonomy.",
+    "p": [
+     8.05,
+     47.39
+    ],
+    "pl": "Aarau, first capital of the republic"
+   },
+   {
+    "y": 1815,
+    "yl": "20 November 1815",
+    "k": "rule",
+    "t": "Congress of Vienna and neutrality",
+    "d": "The great powers recognised Switzerland's perpetual neutrality and the inviolability of its territory. The number of cantons rose to 22 with Geneva, Valais and Neuchâtel. Neutrality became the basis of foreign policy.",
+    "p": [
+     7.45,
+     46.95
+    ],
+    "pl": "Bern"
+   },
+   {
+    "y": 1847,
+    "yl": "November 1847",
+    "k": "battle",
+    "t": "The Sonderbund War",
+    "d": "Seven Catholic cantons formed the defensive Sonderbund, and General Dufour's federal army defeated it in under four weeks at low cost (about a hundred dead). The victory opened the way to constitutional reform.",
+    "p": [
+     8.31,
+     47.05
+    ],
+    "pl": "Lucerne"
+   },
+   {
+    "y": 1848,
+    "yl": "12 September 1848",
+    "k": "turn",
+    "x": 1,
+    "t": "The federal state",
+    "d": "The constitution adopted after a vote of the cantons turned an alliance of states into a federation with a two-chamber parliament (National Council and Council of States) and a seven-member Federal Council government. Bern became the federal city. The 1874 revision introduced the optional referendum.",
+    "p": [
+     7.45,
+     46.95
+    ],
+    "pl": "Bern"
+   },
+   {
+    "y": 1864,
+    "yl": "22 August 1864",
+    "k": "turn",
+    "x": 1,
+    "t": "Red Cross and Geneva Convention",
+    "d": "After seeing the aftermath of Solferino, the Genevan Henry Dunant founded in 1863 the committee that became the ICRC. In 1864 twelve states signed in Geneva the first convention protecting the wounded in war. Geneva became a centre of humanitarian law.",
+    "p": [
+     6.14,
+     46.2
+    ],
+    "pl": "Geneva"
+   },
+   {
+    "y": 1882,
+    "yl": "1 June 1882",
+    "k": "move",
+    "t": "The Gotthard Railway",
+    "d": "The opening of the 15-kilometre tunnel under the St Gotthard linked northern and southern Europe and boosted the economy. The modern 57-km Gotthard Base Tunnel opened in 2016.",
+    "p": [
+     8.59,
+     46.67
+    ],
+    "pl": "Göschenen"
+   },
+   {
+    "y": 1918,
+    "yl": "12–14 November 1918",
+    "k": "life",
+    "t": "The general strike",
+    "d": "At the end of the First World War, amid hardship and inflation, around 250,000 workers joined a nationwide strike. The army was sent into the cities and the strike ended; some demands, such as proportional elections and the 48-hour week, were met later.",
+    "p": [
+     8.54,
+     47.37
+    ],
+    "pl": "Zurich"
+   },
+   {
+    "y": 1920,
+    "yl": "16 May 1920",
+    "k": "turn",
+    "t": "The League of Nations in Geneva",
+    "d": "Swiss voters approved joining the League of Nations, whose headquarters were placed in Geneva. The country kept its neutrality under a special status. Geneva later also became home to the UN's European office.",
+    "p": [
+     6.14,
+     46.22
+    ],
+    "pl": "Geneva, Palace of Nations"
+   },
+   {
+    "y": 1940,
+    "yl": "25 July 1940",
+    "k": "turn",
+    "t": "Neutrality in the Second World War",
+    "d": "Surrounded by the Axis, Switzerland mobilised its army, and General Henri Guisan announced at the Rütli the strategy of a national redoubt in the Alps. The country took in refugees but turned many Jews away; trade with Germany and gold dealings were examined in the 1990s by the Bergier Commission. In 1944 American bombers hit Schaffhausen by mistake.",
+    "p": [
+     8.58,
+     46.97
+    ],
+    "pl": "Rütli"
+   },
+   {
+    "y": 1954,
+    "yl": "29 September 1954",
+    "k": "life",
+    "t": "CERN",
+    "d": "The European Organization for Nuclear Research was founded near Geneva and became the world's largest particle physics laboratory. In 2012 the Higgs boson was discovered at the Large Hadron Collider.",
+    "p": [
+     6.05,
+     46.23
+    ],
+    "pl": "Meyrin, Geneva"
+   },
+   {
+    "y": 1959,
+    "yl": "December 1959",
+    "k": "rule",
+    "t": "The magic formula",
+    "d": "Four parties agreed to share the seven Federal Council seats 2–2–2–1 (Radicals, Christian Democrats, Social Democrats and the Swiss People's Party). The formula lasted until 2003 and gave the country a stable coalition.",
+    "p": [
+     7.45,
+     46.95
+    ],
+    "pl": "Bern"
+   },
+   {
+    "y": 1971,
+    "yl": "7 February 1971",
+    "k": "turn",
+    "x": 1,
+    "t": "Women's suffrage",
+    "d": "In a referendum men approved women's suffrage at the federal level (about 66 per cent in favour). The last canton, Appenzell Innerrhoden, was forced to introduce it by a Federal Supreme Court ruling in 1990. Elisabeth Kopp became the first woman in the Federal Council in 1984.",
+    "p": [
+     9.41,
+     47.33
+    ],
+    "pl": "Appenzell"
+   },
+   {
+    "y": 1979,
+    "yl": "1 January 1979",
+    "k": "turn",
+    "t": "Canton of Jura",
+    "d": "After a series of referendums the French-speaking Catholic north of the canton of Bern became independent as the 26th canton. It is the only new canton created in the country's modern history.",
+    "p": [
+     7.34,
+     47.37
+    ],
+    "pl": "Delémont"
+   },
+   {
+    "y": 1992,
+    "yl": "6 December 1992",
+    "k": "turn",
+    "t": "Rejection of the EEA",
+    "d": "By a narrow majority (50.3 per cent) voters rejected joining the European Economic Area. Relations with the EU have since rested on bilateral treaties; Switzerland joined Schengen (2008) but not the EU.",
+    "p": [
+     7.45,
+     46.95
+    ],
+    "pl": "Bern"
+   },
+   {
+    "y": 2002,
+    "yl": "10 September 2002",
+    "k": "turn",
+    "x": 1,
+    "t": "Joining the UN",
+    "d": "After a referendum on 3 March 2002 (54.6 per cent in favour) Switzerland became the 190th UN member. Before that it had been an observer and hosted many of the organisation's bodies. Neutrality remained a principle of foreign policy.",
+    "p": [
+     7.45,
+     46.95
+    ],
+    "pl": "Bern"
+   },
+   {
+    "y": 2009,
+    "yl": "29 November 2009",
+    "k": "life",
+    "t": "The minaret referendum",
+    "d": "The initiative banning minaret construction won 57.5 per cent of the vote though the government and parliament opposed it. The result sparked debate over religious freedom and the limits of direct democracy.",
+    "p": [
+     8.54,
+     47.37
+    ],
+    "pl": "Zurich"
+   },
+   {
+    "y": 2023,
+    "yl": "19 March 2023",
+    "k": "turn",
+    "t": "UBS takes over Credit Suisse",
+    "d": "The country's second-largest bank, Credit Suisse, neared collapse and authorities arranged its sale to UBS with state and National Bank guarantees. This created one of the world's largest banks, and debate about regulation continues.",
+    "p": [
+     8.54,
+     47.37
+    ],
+    "pl": "Zurich, Paradeplatz"
+   },
+   {
+    "y": 2025,
+    "yl": "August – November 2025",
+    "k": "turn",
+    "t": "US tariffs",
+    "d": "In August 2025 the US imposed a 39 per cent tariff on Swiss goods. After negotiations the sides announced in November a framework deal cutting the rate to 15 per cent. The episode sparked debate on the Swiss economy's export dependence.",
+    "p": [
+     7.45,
+     46.95
+    ],
+    "pl": "Bern"
+   },
+   {
+    "y": 2026,
+    "yl": "from 1 January 2026",
+    "k": "rule",
+    "t": "Guy Parmelin becomes President of the Confederation",
+    "d": "Parliament elected Guy Parmelin (Swiss People's Party, head of the Economics Department) president for 2026, with 203 of 210 valid votes. It is his second term after 2021. The president is first among equals in the collegial Federal Council and rotates annually.",
+    "p": [
+     7.45,
+     46.95
+    ],
+    "pl": "Bern, Federal Palace"
+   }
+  ]
+ }
+}

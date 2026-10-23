@@ -1,0 +1,165 @@
+{
+ "a": {
+  "n": "Nauru",
+  "sum": "Nauru was settled some three thousand years ago by Micronesians and possibly Polynesians. The population divided into twelve clans, which are still represented today by the twelve-pointed star on the national flag.",
+  "ev": [
+   {
+    "y": -1000,
+    "yl": "c. 1000 BC",
+    "k": "move",
+    "x": 1,
+    "t": "Settlement of Nauru",
+    "d": "The first inhabitants, Micronesians and possibly Polynesians, sailed to Nauru about three thousand years ago. They lived on fishing, coconuts and pandanus. Society was divided into twelve clans with descent through the mother's line.",
+    "p": [
+     166.93,
+     -0.52
+    ],
+    "pl": "Nauru"
+   }
+  ]
+ },
+ "h": {
+  "n": "Nauru",
+  "sum": "A British captain sighted the island in 1798, Germany annexed it in 1888 and phosphate was discovered in 1900. From 1914 it was under Australian administration and in 1942–1945 under Japanese occupation. Independence came in 1968; after phosphate ran low the country suffered a crisis and became a centre of Australian migration policy.",
+  "ev": [
+   {
+    "y": 1798,
+    "yl": "1798",
+    "k": "life",
+    "t": "\"Pleasant Island\"",
+    "d": "In 1798 the British captain John Fearn, on the ship Hunter, sighted the island and named it Pleasant Island. In the 19th century whalers, traders and escaped sailors came here, bringing firearms and liquor.",
+    "p": [
+     166.93,
+     -0.52
+    ],
+    "pl": "Nauru"
+   },
+   {
+    "y": 1878,
+    "yl": "1878–1888",
+    "k": "battle",
+    "t": "Civil war among clans",
+    "d": "From 1878 to 1888 the clans of Nauru fought one another and the population fell. The conflict was worsened by European-supplied firearms. German intervention ended the war.",
+    "p": [
+     166.93,
+     -0.52
+    ],
+    "pl": "Nauru"
+   },
+   {
+    "y": 1888.3,
+    "yl": "April 1888",
+    "k": "rule",
+    "x": 1,
+    "t": "German annexation",
+    "d": "In 1888 Germany attached Nauru to its Marshall Islands protectorate. The Germans disarmed the inhabitants, banned alcohol and kept the chiefs. The island remained of little note until phosphate was discovered.",
+    "p": [
+     166.93,
+     -0.52
+    ],
+    "pl": "Nauru"
+   },
+   {
+    "y": 1900,
+    "yl": "1900–1906",
+    "k": "turn",
+    "x": 1,
+    "t": "Discovery of phosphate",
+    "d": "In 1900 Albert Ellis found rich phosphate deposits on Nauru, and from 1906 the Pacific Phosphate Company mined them. Phosphate is fossilised bird guano, a valuable fertiliser. Mining eventually left only a small part of the island habitable.",
+    "q": "The source of Nauru's wealth became the source of its deepest trouble.",
+    "p": [
+     166.93,
+     -0.52
+    ],
+    "pl": "Central plateau, Nauru"
+   },
+   {
+    "y": 1914.9,
+    "yl": "November 1914",
+    "k": "rule",
+    "t": "Australian administration",
+    "d": "In November 1914 Australian forces occupied Nauru. From 1920 the island was a League of Nations mandate administered by Australia, New Zealand and Britain, with mining run by the British Phosphate Commission. After the Second World War it became a UN trust territory.",
+    "p": [
+     166.91,
+     -0.55
+    ],
+    "pl": "Yaren, Nauru"
+   },
+   {
+    "y": 1942.6,
+    "yl": "August 1942 – September 1945",
+    "k": "battle",
+    "x": 1,
+    "t": "Japanese occupation",
+    "d": "The Japanese occupied Nauru in August 1942. In 1943 they deported about 1,200 Nauruans to Chuuk (Truk) for forced labour, where about 460 died. 737 returned. The Japanese garrison surrendered on 13 September 1945.",
+    "p": [
+     166.93,
+     -0.52
+    ],
+    "pl": "Nauru"
+   },
+   {
+    "y": 1968.1,
+    "yl": "31 January 1968",
+    "k": "rule",
+    "x": 1,
+    "t": "Independence of Nauru",
+    "d": "On 31 January 1968 Nauru became an independent republic with Hammer DeRoburt as its first president. The world's smallest republic (about 21 square kilometres) bought out the phosphate industry in 1970, and the revenues made its citizens among the richest in the world per capita.",
+    "p": [
+     166.91,
+     -0.55
+    ],
+    "pl": "Yaren"
+   },
+   {
+    "y": 1989.5,
+    "yl": "1989–1993",
+    "k": "turn",
+    "t": "Case against Australia",
+    "d": "In 1989 Nauru took Australia to the International Court of Justice over rehabilitation of the mined land, as about 80% of the island had been ruined by mining. In 1993 the parties settled: Australia paid about 107 million Australian dollars.",
+    "p": [
+     166.93,
+     -0.52
+    ],
+    "pl": "Nauru"
+   },
+   {
+    "y": 2001.7,
+    "yl": "September 2001",
+    "k": "turn",
+    "x": 1,
+    "t": "Detention centre for asylum seekers",
+    "d": "After phosphate ran low and a financial crisis hit, Nauru agreed in 2001 to host a centre for asylum seekers sent by Australia (the \"Pacific Solution\") in return for aid. It operated until 2008 and again from 2012. Human rights groups criticise conditions, while the Australian government defends the policy.",
+    "p": [
+     166.93,
+     -0.52
+    ],
+    "pl": "Nauru"
+   },
+   {
+    "y": 2024,
+    "yl": "2024",
+    "k": "turn",
+    "t": "Switch to Beijing",
+    "d": "In January 2024 Nauru ended diplomatic relations with Taiwan and recognised the PRC; it had also switched recognition in 2002 and 2005. In December 2024 Nauru signed the Nakamarra treaty with Australia on cooperation, including consultation on security matters and funding.",
+    "p": [
+     166.93,
+     -0.52
+    ],
+    "pl": "Nauru"
+   },
+   {
+    "y": 2025.8,
+    "yl": "14 October 2025",
+    "k": "rule",
+    "t": "Adeang re-elected",
+    "d": "After the parliamentary elections of 11 October 2025 David Adeang was elected president unopposed. He had led the country since October 2023. The country is trying to build climate resilience and new sources of income.",
+    "p": [
+     166.91,
+     -0.55
+    ],
+    "pl": "Yaren"
+   }
+  ]
+ }
+}

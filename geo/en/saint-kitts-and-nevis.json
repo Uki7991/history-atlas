@@ -1,0 +1,33 @@
+{
+"a":{
+  "n": "Saint Kitts and Nevis",
+  "sum": "The islands were settled around 3000 BC by hunters and gatherers, then by Saladoid farmers; later Arawakan-speaking peoples and the Kalinago lived here.",
+  "ev": [
+    {"y":-2900,"yl":"c. 3000 BC","k":"move","t":"The first people of St Kitts","d":"People of the Archaic period came to St Kitts from the South American mainland around 3000 BC. Traces of their settlements are found on the coast, for example near Old Road. Later Saladoid farmers left pottery and stone tools.","p":[-62.8,17.4],"pl":"Old Road"}
+  ]
+},
+"m":{
+  "n": "Saint Kitts and Nevis",
+  "sum": "By about 1000 St Kitts, which the Kalinago called Liamuiga (\"fertile land\"), was inhabited by the Kalinago.",
+  "ev": [
+    {"y":1000,"yl":"c. 1000–1499","k":"life","t":"Liamuiga and Oualie","d":"The Kalinago called St Kitts Liamuiga and Nevis Oualie, \"land of beautiful waters\". They grew manioc, fished and paddled canoes between the islands. Petroglyphs and pottery found on St Kitts attest a long indigenous presence.","p":[-62.73,17.35],"pl":"St Kitts"}
+  ]
+},
+"h":{
+  "n": "Saint Kitts and Nevis",
+  "sum": "From 1623 St Kitts was the first English colony in the Caribbean and then a sugar island worked by enslaved people; slavery ended in 1834. The federation became independent in 1983.",
+  "ev": [
+    {"y":1493.8,"yl":"November 1493","k":"move","t":"Columbus names St Christopher","d":"On his second voyage Columbus sighted the island and named it for St Christopher, patron of travellers. The name later shortened to St Kitts. Nevis takes its name from the Spanish \"Nuestra Señora de las Nieves\", \"Our Lady of the Snows\".","p":[-62.73,17.35],"pl":"St Kitts"},
+    {"y":1623.1,"yl":"1623–1625","k":"move","x":1,"t":"The first English colony in the Caribbean","d":"Thomas Warner landed on St Kitts in 1623 and founded a settlement at Sandy Point, and in 1625 the English and French divided the island. The colony became a base for English and French expansion in the West Indies, and the English also settled Nevis in 1628.","q":"The island was the springboard of English colonisation in the Caribbean.","p":[-62.84,17.38],"pl":"Sandy Point"},
+    {"y":1626.3,"yl":"1626","k":"battle","x":1,"t":"The Bloody Point massacre","d":"The English and French, fearing an attack by the Kalinago, jointly assaulted their settlement in 1626 and killed an estimated 2,000 people. After this practically no indigenous inhabitants remained on the island.","q":"The island lost its indigenous population in the first years of colonisation.","p":[-62.82,17.33],"pl":"Bloody Point"},
+    {"y":1690,"yl":"17th–18th centuries","k":"life","t":"Sugar and slavery","d":"From the mid-17th century sugar cane plantations covered the lowlands of St Kitts and Nevis, worked by enslaved Africans who formed the great majority of the population. St Kitts was called the \"Gibraltar of the West Indies\" for the Brimstone Hill fortress, built on the hill by enslaved labour.","p":[-62.84,17.34],"pl":"Brimstone Hill"},
+    {"y":1713,"yl":"1713–1783","k":"rule","t":"Finally British","d":"By the Treaty of Utrecht of 1713 France ceded its part of St Kitts to Britain. In January–February 1782 the French took Brimstone Hill after a siege, but the Treaty of Paris of 1783 returned the islands to Britain for good.","p":[-62.84,17.34],"pl":"Brimstone Hill"},
+    {"y":1757,"yl":"1755 or 1757","k":"life","t":"Birth of Alexander Hamilton","d":"Alexander Hamilton, the future first US Secretary of the Treasury, was born in Charlestown on Nevis. Sources give different years of birth: 1755 or 1757. The house of his birth is now a museum.","p":[-62.62,17.14],"pl":"Charlestown, Nevis"},
+    {"y":1834.6,"yl":"1 August 1834","k":"turn","t":"Emancipation","d":"Slavery was abolished, though the freed remained \"apprentices\" until 1838. Sugar remained the main industry until 2005, when the state closed the loss-making sugar industry on St Kitts.","p":[-62.72,17.3],"pl":"Basseterre"},
+    {"y":1983.7,"yl":"19 September 1983","k":"turn","x":1,"t":"Independence of the federation","d":"St Kitts and Nevis, joined with Anguilla as an associated state since 1967, became an independent monarchy. Anguilla had withdrawn in 1971. The constitution provided for Nevis to have its own government and a right to secede; the first prime minister was Kennedy Simmonds.","q":"The smallest country in the Americas by area and population became independent.","p":[-62.72,17.3],"pl":"Basseterre"},
+    {"y":1998.6,"yl":"10 August 1998","k":"turn","t":"Nevis secession referendum","d":"In the referendum on Nevis leaving the federation about 62% voted in favour against the two thirds required, so secession did not proceed. The status of Nevis remains a political issue, and the island has its own assembly.","p":[-62.62,17.14],"pl":"Charlestown, Nevis"},
+    {"y":2022.6,"yl":"5 August 2022","k":"rule","t":"Terrance Drew","d":"The St Kitts and Nevis Labour Party led by Terrance Drew won the 2022 elections and Drew became prime minister, succeeding Timothy Harris. The country continues to grant citizenship by investment, a programme running since 1984.","p":[-62.72,17.3],"pl":"Basseterre"},
+    {"y":2026.6,"yl":"August–September 2026","k":"life","t":"The prime minister's illness","d":"On 30 August 2026 Drew was admitted to hospital in Basseterre and then sent abroad for observation. Deputy Prime Minister Geoffrey Hanley said the government's work continued. The governor-general is Marcella Liburd.","p":[-62.72,17.3],"pl":"Basseterre"}
+  ]
+}
+}

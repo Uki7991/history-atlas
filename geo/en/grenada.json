@@ -1,0 +1,34 @@
+{
+"a":{
+  "n": "Grenada",
+  "sum": "Around the start of the Common Era Saladoid farmers settled Grenada, and later Arawakan-speaking peoples who were in turn displaced by the Kalinago.",
+  "ev": [
+    {"y":200,"yl":"c. 200","k":"move","t":"The first farmers of Grenada","d":"Saladoid peoples reached Grenada by boat from the lower Orinoco and founded coastal villages, as at Grenville. They grew manioc, fished and made painted pottery, and carved petroglyphs that survive at sites such as Mount Rich and Duquesne.","p":[-61.62,12.12],"pl":"Grenville"}
+  ]
+},
+"m":{
+  "n": "Grenada",
+  "sum": "By about 1000 the Kalinago were established on the island, which they called Camahogne; Europeans did not yet know Grenada.",
+  "ev": [
+    {"y":1000,"yl":"c. 1000–1499","k":"move","t":"The Kalinago and Camahogne","d":"The Kalinago, arriving from the mainland, gradually displaced or absorbed earlier inhabitants. They called the island Camahogne and lived in coastal villages, growing manioc and making sea raids on neighbouring islands.","p":[-61.68,12.12],"pl":"Grenada"}
+  ]
+},
+"h":{
+  "n": "Grenada",
+  "sum": "The island was a French and then a British plantation colony; slavery ended in 1834. After independence in 1974 the country went through the revolution of 1979 and the events of 1983, and since 1984 it has held multiparty elections.",
+  "ev": [
+    {"y":1498.6,"yl":"August 1498","k":"move","t":"Columbus sights the island","d":"On his third voyage Columbus sighted the island and named it Concepción but did not land. The name Grenada took hold later, probably after Granada in Spain. The Spaniards founded no settlements.","p":[-61.68,12.12],"pl":"Grenada"},
+    {"y":1650,"yl":"1649–1651","k":"battle","x":1,"t":"French colonisation and Sauteurs","d":"In 1649 Jacques Dyel du Parquet brought settlers from Martinique. Conflicts with the Kalinago ended in their defeat; by tradition the last defenders leapt from a cliff at Sauteurs, \"the leapers\". The place is remembered today as a memorial to the island's first inhabitants.","q":"Grenada's indigenous population was driven out in the first years of colonisation.","p":[-61.63,12.22],"pl":"Sauteurs"},
+    {"y":1763.1,"yl":"1762–1783","k":"rule","t":"From France to Britain","d":"The British took the island in 1762 and under the Treaty of Paris of 1763 Grenada passed to Britain. The French retook it in 1779, but by the Treaty of Versailles of 1783 it went finally to Britain. French place names and Creole culture survived.","p":[-61.75,12.05],"pl":"St George's"},
+    {"y":1795.2,"yl":"March 1795 – June 1796","k":"battle","x":1,"t":"Fédon's rebellion","d":"Julien Fédon, a free planter of colour, led a revolt against the British, supported by enslaved people and inspired by the French Revolution. The rebels held most of the island, but British forces crushed it by June 1796 and Fédon disappeared. It is regarded as one of the most serious uprisings in the British Caribbean.","q":"The island was held by rebels for almost a year.","p":[-61.66,12.05],"pl":"Fédon's camp, Belvidere"},
+    {"y":1834.6,"yl":"1 August 1834","k":"turn","t":"Emancipation","d":"Slavery was abolished, though the freed had to serve an \"apprenticeship\" to their owners until 1838. From 1843 nutmeg was grown on the island and became its leading export, earning Grenada the name \"Spice Isle\".","p":[-61.75,12.05],"pl":"St George's"},
+    {"y":1974.1,"yl":"7 February 1974","k":"turn","x":1,"t":"Independence","d":"Grenada became an independent state in the Commonwealth under Eric Gairy, who had led the labour movement since the 1950s. The opposition, notably Maurice Bishop's New JEWEL Movement, accused the government of authoritarianism and violence.","p":[-61.75,12.05],"pl":"St George's"},
+    {"y":1979.2,"yl":"13 March 1979","k":"turn","x":1,"t":"The 1979 revolution","d":"While Gairy was abroad, the New JEWEL Movement led by Maurice Bishop took power without bloodshed and proclaimed a People's Revolutionary Government. The constitution was suspended and no elections were held; with Cuban help a new airport was begun at Point Salines. Supporters called it a revolution, opponents a coup.","q":"The government that took power held no elections.","p":[-61.75,12.05],"pl":"St George's"},
+    {"y":1983.8,"yl":"19–25 October 1983","k":"battle","x":1,"t":"Bishop's death and the intervention","d":"After a struggle within the leadership Bishop was placed under house arrest on 13 October, and on 19 October he and several members of his government were killed in the courtyard of Fort Rupert. Power passed to a Revolutionary Military Council under Hudson Austin. On 25 October the United States and a group of Caribbean states landed on the island, citing a request from the Organisation of Eastern Caribbean States and the protection of American students; the UN General Assembly adopted a resolution expressing regret.","q":"Bishop's death ended the revolution and brought outside intervention.","p":[-61.75,12.05],"pl":"Fort Rupert, St George's"},
+    {"y":1984.9,"yl":"3 December 1984","k":"rule","t":"Elections return","d":"The first elections since 1976 were won by Herbert Blaize's New National Party. The trial of those accused of Bishop's killing ended in 1986 with sentences, some later commuted to long prison terms; the last prisoners were released in 2009.","p":[-61.75,12.05],"pl":"St George's"},
+    {"y":2004.7,"yl":"7 September 2004","k":"life","x":1,"t":"Hurricane Ivan","d":"Category 4 Hurricane Ivan passed directly over the island and damaged about 90% of buildings. About 40 people died and nutmeg plantations were wrecked and took years to recover. In 2005 Hurricane Emily caused further damage.","q":"The hurricane crippled the country's economy for years.","p":[-61.75,12.05],"pl":"St George's"},
+    {"y":2022.4,"yl":"23 June 2022","k":"rule","t":"Dickon Mitchell","d":"The National Democratic Congress led by Dickon Mitchell won the general election with 9 of 15 seats, displacing the New National Party, in power since 2013. Mitchell became prime minister.","p":[-61.75,12.05],"pl":"St George's"},
+    {"y":2026.8,"yl":"5 November 2026","k":"rule","t":"The 2026 election","d":"Prime Minister Mitchell has called the next general election for 5 November 2026. The governor-general is Cécile La Grenade, and King Charles III remains head of state.","p":[-61.75,12.05],"pl":"St George's"}
+  ]
+}
+}

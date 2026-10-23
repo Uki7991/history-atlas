@@ -1,0 +1,210 @@
+{
+ "a": {
+  "n": "Solomon Islands",
+  "sum": "The Solomon Islands are one of the oldest settled places in Oceania: Papuan hunter-gatherers lived here tens of thousands of years ago, and around 1000 BC Austronesians of the Lapita culture arrived.",
+  "ev": [
+   {
+    "y": -30000,
+    "yl": "c. 30,000 years ago",
+    "k": "move",
+    "x": 1,
+    "t": "The first inhabitants",
+    "d": "The ancestors of the Papuan peoples reached the northern Solomon Islands as early as the Pleistocene, the earliest settlement of Oceania east of New Guinea. They lived by hunting, gathering and growing root crops. These people are considered ancestors of many modern Melanesians.",
+    "p": [
+     155.5,
+     -6.2
+    ],
+    "pl": "Northern Solomon Islands"
+   },
+   {
+    "y": -1000,
+    "yl": "c. 1000 BC",
+    "k": "move",
+    "t": "The Lapita culture",
+    "d": "Around 1000 BC Austronesians reached Santa Cruz and the southeastern Solomon Islands, leaving distinctive Lapita pottery. They brought pigs, chickens, dogs and root crops and sailed large boats. Further east they reached Tonga and Samoa.",
+    "p": [
+     165.9,
+     -10.7
+    ],
+    "pl": "Santa Cruz Islands"
+   }
+  ]
+ },
+ "m": {
+  "n": "Solomon Islands",
+  "sum": "Between 1000 and 1500 hundreds of languages were spoken on the islands; Polynesians who had come from the east lived on Rennell, Bellona, Ontong Java and Sikaiana.",
+  "ev": [
+   {
+    "y": 1200,
+    "yl": "c. 13th century",
+    "k": "move",
+    "t": "Polynesian outliers",
+    "d": "Polynesians arrived from the east and settled on Rennell, Bellona, Ontong Java, Sikaiana and Tikopia. Polynesian languages are still spoken there, and East Rennell is on the UNESCO World Heritage list. The other islands were populated by Melanesians.",
+    "p": [
+     160.2,
+     -11.6
+    ],
+    "pl": "Rennell"
+   }
+  ]
+ },
+ "h": {
+  "n": "Solomon Islands",
+  "sum": "In 1568 the Spaniard Mendaña named the islands Solomon. From 1893 they were a British protectorate; in 1942–1943 decisive battles of the Pacific War were fought on Guadalcanal. The country has been independent since 1978; after the ethnic crisis of 1998–2003 the RAMSI mission came in.",
+  "ev": [
+   {
+    "y": 1568.1,
+    "yl": "7 February 1568",
+    "k": "life",
+    "x": 1,
+    "t": "Mendaña names the \"Islands of Solomon\"",
+    "d": "In 1568 the Spanish navigator Álvaro de Mendaña sailed from Peru and reached Santa Isabel. He called the archipelago the Solomon Islands, reportedly hoping to find the gold of King Solomon. An attempt to found a colony in 1595 failed, and Europeans lost sight of the islands for nearly two centuries.",
+    "q": "The name stuck, though no gold was found.",
+    "p": [
+     159.5,
+     -8
+    ],
+    "pl": "Santa Isabel"
+   },
+   {
+    "y": 1870,
+    "yl": "1870s–1900s",
+    "k": "turn",
+    "t": "Labour recruitment",
+    "d": "In the 1870s–1900s recruiters took islanders to plantations in Queensland and Fiji, often by deception and force. Thousands of Solomon Islanders worked there under contract and many died. The practice ended in the early 20th century.",
+    "p": [
+     160.7,
+     -8.9
+    ],
+    "pl": "Malaita"
+   },
+   {
+    "y": 1893,
+    "yl": "1893–1900",
+    "k": "rule",
+    "x": 1,
+    "t": "British protectorate",
+    "d": "In 1893 Britain declared a protectorate over the southern Solomon Islands and then extended it. Under the 1899 convention Germany handed over Choiseul, Santa Isabel and other islands. Charles Woodford became the first Resident Commissioner.",
+    "p": [
+     160.15,
+     -9.1
+    ],
+    "pl": "Tulagi"
+   },
+   {
+    "y": 1942.6,
+    "yl": "7 August 1942 – 9 February 1943",
+    "k": "battle",
+    "x": 1,
+    "t": "Guadalcanal Campaign",
+    "d": "The Japanese occupied Tulagi in May 1942 and began building an airfield on Guadalcanal. On 7 August 1942 the Americans landed and seized the airfield, renamed Henderson Field. Six months of fighting on land, in the air and at sea (Savo Island, Cape Esperance, Guadalcanal) ended with the Japanese evacuation in February 1943.",
+    "q": "Guadalcanal was the first major Allied offensive against Japan.",
+    "p": [
+     160.05,
+     -9.43
+    ],
+    "pl": "Henderson Field, Guadalcanal"
+   },
+   {
+    "y": 1943.6,
+    "yl": "2 August 1943",
+    "k": "life",
+    "t": "Motor torpedo boat PT-109",
+    "d": "On the night of 2 August 1943 the Japanese destroyer Amagiri rammed the US motor torpedo boat PT-109 in Blackett Strait. Its commander, Lieutenant John F. Kennedy, helped save the crew. Solomon Islanders Biuku Gasa and Eroni Kumana found them and carried a rescue message.",
+    "p": [
+     157.1,
+     -8
+    ],
+    "pl": "Kolombangara"
+   },
+   {
+    "y": 1944,
+    "yl": "1944–1952",
+    "k": "turn",
+    "t": "Maasina Rule",
+    "d": "In 1944–1952 the Maasina Rule movement arose on Malaita and neighbouring islands, demanding self-government, cooperation and preservation of custom. British authorities jailed its leaders. In 1952 Honiara became the capital.",
+    "p": [
+     160.7,
+     -9
+    ],
+    "pl": "Malaita"
+   },
+   {
+    "y": 1978.5,
+    "yl": "7 July 1978",
+    "k": "rule",
+    "x": 1,
+    "t": "Independence",
+    "d": "Self-government came in 1976 and on 7 July 1978 the country became independent within the Commonwealth with the Queen as head of state. Peter Kenilorea became the first prime minister. Since then governments have frequently changed through votes of no confidence.",
+    "p": [
+     159.95,
+     -9.43
+    ],
+    "pl": "Honiara"
+   },
+   {
+    "y": 1998.9,
+    "yl": "1998–2003",
+    "k": "battle",
+    "x": 1,
+    "t": "The \"Tensions\": ethnic conflict",
+    "d": "From 1998 Guadalcanal residents, the Isatabu Freedom Movement, turned against settlers from Malaita, citing land and jobs. The Malaita Eagle Force arose in response. In June 2000 it seized an armoury and Prime Minister Bartholomew Ulufa'alu. About 200 people died over five years and tens of thousands were displaced.",
+    "q": "A dispute over land and power led to armed crisis.",
+    "p": [
+     160,
+     -9.5
+    ],
+    "pl": "Guadalcanal"
+   },
+   {
+    "y": 2003.6,
+    "yl": "24 July 2003",
+    "k": "turn",
+    "x": 1,
+    "t": "The RAMSI mission",
+    "d": "After a request from the Solomon Islands government, in July 2003 Australia and other Pacific Islands Forum members sent the RAMSI mission (about 2,200 personnel). It disarmed the militias and restored order. The mission ran until June 2017.",
+    "p": [
+     159.95,
+     -9.43
+    ],
+    "pl": "Honiara"
+   },
+   {
+    "y": 2006.3,
+    "yl": "April 2006",
+    "k": "turn",
+    "t": "Honiara riots",
+    "d": "After the April 2006 election and the choice of Snyder Rini as prime minister, riots broke out in Honiara and Chinatown was burned. Rini resigned and Manasseh Sogavare became prime minister. Riots recurred in November 2021.",
+    "p": [
+     159.95,
+     -9.43
+    ],
+    "pl": "Honiara"
+   },
+   {
+    "y": 2019.7,
+    "yl": "16 September 2019",
+    "k": "turn",
+    "t": "Switch to Beijing",
+    "d": "In September 2019 Sogavare's government broke ties with Taiwan and recognised the PRC. Malaita province opposed this. In April 2022 the Solomon Islands and China signed a security agreement, which alarmed Australia, the United States and New Zealand.",
+    "p": [
+     159.95,
+     -9.43
+    ],
+    "pl": "Honiara"
+   },
+   {
+    "y": 2026.4,
+    "yl": "May 2026",
+    "k": "rule",
+    "t": "Change of prime minister",
+    "d": "After the 2024 election Jeremiah Manele became prime minister. On 7 May 2026 parliament passed a no-confidence vote against him, and on 15 May 2026 Matthew Wale was elected prime minister.",
+    "p": [
+     159.95,
+     -9.43
+    ],
+    "pl": "Honiara"
+   }
+  ]
+ }
+}

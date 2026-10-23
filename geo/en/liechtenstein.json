@@ -1,0 +1,216 @@
+{
+ "a": {
+  "n": "Liechtenstein",
+  "sum": "The upper Rhine valley, where Liechtenstein lies, belonged to the Roman province of Raetia and in the early Middle Ages passed to the Alemanni and the Franks.",
+  "ev": [
+   {
+    "y": -15,
+    "yl": "15 BC",
+    "k": "rule",
+    "t": "Roman Raetia",
+    "d": "The armies of Tiberius and Drusus subdued the Alpine tribes and the lands on the upper Rhine became part of the province of Raetia. Roman settlers lived on the Schellenberg hill and on the plain, and a road ran along the Rhine.",
+    "p": [
+     9.52,
+     47.17
+    ],
+    "pl": "Vaduz, Rhine valley"
+   },
+   {
+    "y": 536,
+    "yl": "6th century",
+    "k": "move",
+    "t": "Under the Franks and Alemanni",
+    "d": "After Rome's decline the area passed to the Ostrogoths and then to the Franks; from the 6th–7th centuries Alemanni settled here and the population was gradually Germanised. In the 9th century the lands belonged to the Carolingian Empire as part of Raetia Curiensis.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Schaan, Liechtenstein"
+   }
+  ]
+ },
+ "m": {
+  "n": "Liechtenstein",
+  "sum": "Between 1000 and 1500 these lands belonged to counts of Upper Swabia and the Upper Rhine; the County of Vaduz arose in 1342 and survived devastation in the Swabian War.",
+  "ev": [
+   {
+    "y": 1342,
+    "yl": "1342",
+    "k": "rule",
+    "t": "County of Vaduz",
+    "d": "Count Hartmann III of Werdenberg-Sargans carved out a lordship with Vaduz Castle on the rock above the Rhine. This was the core of future Liechtenstein. By the 15th century it was held by the Barons of Brandis and later the Counts of Sulz.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz Castle"
+   },
+   {
+    "y": 1499,
+    "yl": "1499",
+    "k": "battle",
+    "t": "The Swabian War",
+    "d": "During the war between the Swiss Confederacy and the Habsburgs the Swiss invaded the Rhine lands, plundered Vaduz and burned the castle. The county stayed under imperial authority but was impoverished for a long time.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   }
+  ]
+ },
+ "h": {
+  "n": "Liechtenstein",
+  "sum": "The Princes of Liechtenstein from Vienna bought these lands to win a seat in the imperial diet, and in 1719 they became a principality. Sovereign since 1806 and fully independent of German unions since 1866, in the 20th century it became a small monarchy with direct democracy, a wealthy finance centre and a UN member since 1990.",
+  "ev": [
+   {
+    "y": 1719,
+    "yl": "23 January 1719",
+    "k": "rule",
+    "x": 1,
+    "t": "The Principality of Liechtenstein",
+    "d": "In 1699 the Viennese princely House of Liechtenstein bought Schellenberg, and in 1712 the County of Vaduz. On 23 January 1719 Emperor Charles VI united them as the Imperial Principality of Liechtenstein. The princes, who lived in Vienna, did not visit it for generations.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   },
+   {
+    "y": 1806,
+    "yl": "12 July 1806",
+    "k": "turn",
+    "x": 1,
+    "t": "Sovereignty",
+    "d": "By joining Napoleon's Confederation of the Rhine, Liechtenstein became a sovereign principality. After the Congress of Vienna in 1815 it joined the German Confederation. The tiny state was for the first time independent of the Empire.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   },
+   {
+    "y": 1866,
+    "yl": "1866",
+    "k": "turn",
+    "t": "Independence after the dissolution of the German Confederation",
+    "d": "After the Austro-Prussian War the German Confederation was dissolved and Liechtenstein became fully independent. In 1868 Prince Johann II disbanded the army of 80 men; the country has had no armed forces since.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   },
+   {
+    "y": 1921,
+    "yl": "5 October 1921",
+    "k": "rule",
+    "t": "The 1921 Constitution",
+    "d": "The new constitution made the country a parliamentary monarchy with elements of direct democracy (referendum, initiative). A customs union with Switzerland followed in 1923, and the Swiss franc became the currency.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   },
+   {
+    "y": 1938,
+    "yl": "1938",
+    "k": "turn",
+    "t": "The prince moves to Vaduz",
+    "d": "After the Anschluss of Austria Prince Franz Josef II became the first ruler to live permanently in Liechtenstein. In March 1939 local Nazis made a failed coup attempt. The country stayed neutral in the Second World War.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz Castle"
+   },
+   {
+    "y": 1945,
+    "yl": "May 1945",
+    "k": "life",
+    "t": "Russian soldiers of the Wehrmacht",
+    "d": "About 500 fighters of the First Russian National Army, which had fought alongside Germany, crossed the border and were interned. Liechtenstein refused to hand them over to the USSR, and most went on to Argentina.",
+    "p": [
+     9.5,
+     47.2
+    ],
+    "pl": "Schellenberg, border"
+   },
+   {
+    "y": 1984,
+    "yl": "1 July 1984",
+    "k": "turn",
+    "x": 1,
+    "t": "Women get the vote",
+    "d": "In a referendum men narrowly (51.3 per cent) approved women's suffrage. Liechtenstein became one of the last countries in Europe to give women the vote.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   },
+   {
+    "y": 1990,
+    "yl": "18 September 1990",
+    "k": "turn",
+    "x": 1,
+    "t": "Joining the UN",
+    "d": "Liechtenstein became the 160th UN member. It joined EFTA in 1991 and the European Economic Area in 1995, while staying outside the EU.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   },
+   {
+    "y": 2003,
+    "yl": "16 March 2003",
+    "k": "rule",
+    "t": "Expanded powers of the prince",
+    "d": "In a referendum 64 per cent backed constitutional amendments extending the prince's powers, including a veto over laws and the power to dismiss the government. Prince Hans-Adam II had threatened to leave for Austria if they failed. Critics saw a shift toward absolute monarchy, supporters saw stability.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   },
+   {
+    "y": 2004,
+    "yl": "15 August 2004",
+    "k": "rule",
+    "t": "Alois becomes regent",
+    "d": "Prince Hans-Adam II handed day-to-day rule to his son, Hereditary Prince Alois, while remaining head of state. Alois signs laws and represents the country; Hans-Adam II remains the reigning prince.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz Castle"
+   },
+   {
+    "y": 2008,
+    "yl": "2008",
+    "k": "life",
+    "t": "The tax scandal",
+    "d": "A former employee of LGT bank sold clients' account data to German intelligence, and Germany launched tax-evasion investigations. Liechtenstein then signed tax information exchange agreements and tightened its banking secrecy.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   },
+   {
+    "y": 2025,
+    "yl": "April 2025",
+    "k": "rule",
+    "t": "Brigitte Haas becomes Prime Minister",
+    "d": "After the February 2025 parliamentary elections Brigitte Haas (Patriotic Union) took over the government from Daniel Risch. She is the first woman in the post.",
+    "p": [
+     9.52,
+     47.14
+    ],
+    "pl": "Vaduz"
+   }
+  ]
+ }
+}

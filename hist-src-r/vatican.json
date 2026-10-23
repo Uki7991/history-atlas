@@ -1,0 +1,21 @@
+{"r": [
+{"y0":752,"y1":757,"n":"Стефан II","ne":"Stephen II","t":"папа римский","te":"Pope","s":"Папское государство","se":"Papal States","c":1},
+{"y0":1503,"y1":1513,"n":"Юлий II","ne":"Julius II","t":"папа римский","te":"Pope","s":"Папская область","se":"Papal States"},
+{"y0":1800,"y1":1823,"n":"Пий VII","ne":"Pius VII","t":"папа римский","te":"Pope","s":"Папская область","se":"Papal States"},
+{"y0":1831,"y1":1846,"n":"Григорий XVI","ne":"Gregory XVI","t":"папа римский","te":"Pope","s":"Папская область","se":"Papal States"},
+{"y0":1846,"y1":1870,"n":"Пий IX","ne":"Pius IX","t":"папа римский","te":"Pope","s":"Папская область","se":"Papal States"},
+{"y0":1870,"y1":1878,"n":"Пий IX","ne":"Pius IX","t":"папа римский","te":"Pope","s":"Святой Престол (Римский вопрос)","se":"Holy See (Roman Question)"},
+{"y0":1878,"y1":1903,"n":"Лев XIII","ne":"Leo XIII","t":"папа римский","te":"Pope","s":"Святой Престол (Римский вопрос)","se":"Holy See (Roman Question)"},
+{"y0":1903,"y1":1914,"n":"Пий X","ne":"Pius X","t":"папа римский","te":"Pope","s":"Святой Престол (Римский вопрос)","se":"Holy See (Roman Question)"},
+{"y0":1914,"y1":1922,"n":"Бенедикт XV","ne":"Benedict XV","t":"папа римский","te":"Pope","s":"Святой Престол (Римский вопрос)","se":"Holy See (Roman Question)"},
+{"y0":1922,"y1":1929,"n":"Пий XI","ne":"Pius XI","t":"папа римский","te":"Pope","s":"Святой Престол (Римский вопрос)","se":"Holy See (Roman Question)"},
+{"y0":1929,"y1":1939,"n":"Пий XI","ne":"Pius XI","t":"папа римский","te":"Pope","s":"Государство Ватикан","se":"Vatican City State"},
+{"y0":1939,"y1":1958,"n":"Пий XII","ne":"Pius XII","t":"папа римский","te":"Pope","s":"Государство Ватикан","se":"Vatican City State"},
+{"y0":1958,"y1":1963,"n":"Иоанн XXIII","ne":"John XXIII","t":"папа римский","te":"Pope","s":"Государство Ватикан","se":"Vatican City State"},
+{"y0":1963,"y1":1978,"n":"Павел VI","ne":"Paul VI","t":"папа римский","te":"Pope","s":"Государство Ватикан","se":"Vatican City State"},
+{"y0":1978,"y1":1978,"n":"Иоанн Павел I","ne":"John Paul I","t":"папа римский","te":"Pope","s":"Государство Ватикан","se":"Vatican City State"},
+{"y0":1978,"y1":2005,"n":"Иоанн Павел II","ne":"John Paul II","t":"папа римский","te":"Pope","s":"Государство Ватикан","se":"Vatican City State"},
+{"y0":2005,"y1":2013,"n":"Бенедикт XVI","ne":"Benedict XVI","t":"папа римский","te":"Pope","s":"Государство Ватикан","se":"Vatican City State"},
+{"y0":2013,"y1":2025,"n":"Франциск","ne":"Francis","t":"папа римский","te":"Pope","s":"Государство Ватикан","se":"Vatican City State"},
+{"y0":2025,"y1":null,"n":"Лев XIV","ne":"Leo XIV","t":"папа римский","te":"Pope","s":"Государство Ватикан","se":"Vatican City State"}
+]}

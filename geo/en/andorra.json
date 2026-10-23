@@ -1,0 +1,143 @@
+{
+ "a": {
+  "n": "Andorra",
+  "sum": "Iberian tribes called the Andosins lived in the Pyrenean valleys; according to legend Charlemagne granted these lands special status for help against the Moors. Reliable evidence begins in the 9th century, when the valleys came under the bishops of Urgell.",
+  "ev": [
+   {
+    "y": -200,
+    "yl": "3rd–2nd centuries BC",
+    "k": "life",
+    "t": "The Andosins and the Romans",
+    "d": "The Iberian tribe of the Andosins lived in the upper Valira valley. The Greek historian Polybius mentions them in connection with Hannibal's campaign. The valleys later became part of Roman Hispania.",
+    "p": [
+     1.52,
+     42.51
+    ],
+    "pl": "Valira valley"
+   },
+   {
+    "y": 839,
+    "yl": "839",
+    "k": "rule",
+    "t": "Charter of Charles the Bald",
+    "d": "King Charles the Bald handed the Andorran valleys to Bishop Sisebut of Urgell, according to the consecration document of the Urgell cathedral. Since then the bishops of Urgell have been the country's oldest lords. In 988 Count Borrell II of Urgell exchanged them for lands in Cerdanya.",
+    "p": [
+     1.45,
+     42.36
+    ],
+    "pl": "La Seu d'Urgell, bishopric"
+   }
+  ]
+ },
+ "m": {
+  "n": "Andorra",
+  "sum": "Between 1000 and 1500 the Andorran valleys were disputed between the Bishop of Urgell and the Counts of Foix. The 1278 treaty of joint rule settled the dispute and is the basis of the modern country.",
+  "ev": [
+   {
+    "y": 1278,
+    "yl": "8 September 1278",
+    "k": "rule",
+    "x": 1,
+    "t": "The Pareatges",
+    "d": "Bishop Pere d'Urtx of Urgell and Count Roger-Bernard III of Foix signed a treaty of joint sovereignty over the valleys. It is the basis of the co-principality: two princes jointly hold the country, and its people pay both dues. The treaty was confirmed in 1288.",
+    "p": [
+     1.52,
+     42.51
+    ],
+    "pl": "Andorra"
+   },
+   {
+    "y": 1419,
+    "yl": "1419",
+    "k": "rule",
+    "x": 1,
+    "t": "The Council of the Land",
+    "d": "The people of the valleys created the Council of the Land, a forerunner of parliament, and elected parish representatives. The Casa de la Vall in Andorra la Vella, built in 1580, has housed it since 1702 and is still in use.",
+    "p": [
+     1.52,
+     42.51
+    ],
+    "pl": "Andorra la Vella"
+   }
+  ]
+ },
+ "h": {
+  "n": "Andorra",
+  "sum": "In 1607 the rights of the Counts of Foix passed to the King of France and later to the French president; today the co-princes remain the French president and the Bishop of Urgell. In 1993 Andorra adopted a constitution and joined the UN; from a poor mountain country it became a tourism and trade centre.",
+  "ev": [
+   {
+    "y": 1607,
+    "yl": "1607",
+    "k": "rule",
+    "t": "The French crown as co-prince",
+    "d": "King Henry IV, who inherited the title Count of Foix, decreed that the head of the French state would be co-prince of Andorra. The tradition has survived since, through the Revolution and the Empire.",
+    "p": [
+     1.52,
+     42.51
+    ],
+    "pl": "Andorra"
+   },
+   {
+    "y": 1933,
+    "yl": "8 July 1933",
+    "k": "life",
+    "t": "\"King Boris I\"",
+    "d": "After the unrest of 1933 the adventurer Boris Skossyreff, of Russian origin, proclaimed himself King of Andorra. Spanish authorities arrested and expelled him within weeks. The episode inspired writers; in the same year Andorra introduced universal male suffrage (women received the vote in 1970).",
+    "p": [
+     1.53,
+     42.51
+    ],
+    "pl": "Andorra la Vella"
+   },
+   {
+    "y": 1993,
+    "yl": "14 March 1993",
+    "k": "turn",
+    "x": 1,
+    "t": "The 1993 Constitution",
+    "d": "A referendum approved the constitution (74 per cent in favour): the co-princes remained but became heads of state with limited powers, and the government answers to parliament (the General Council). The country officially became a parliamentary co-principality.",
+    "p": [
+     1.52,
+     42.51
+    ],
+    "pl": "Andorra la Vella"
+   },
+   {
+    "y": 1993.55,
+    "yl": "28 July 1993",
+    "k": "turn",
+    "t": "Joining the UN",
+    "d": "Andorra joined the UN as the 184th member. Its customs union with the EU dates from 1991, the euro from 2002, and Andorra remains outside the EU. Most income comes from tourism and trade.",
+    "p": [
+     1.52,
+     42.51
+    ],
+    "pl": "Andorra la Vella"
+   },
+   {
+    "y": 2015,
+    "yl": "March 2015",
+    "k": "life",
+    "t": "End of banking secrecy",
+    "d": "The US Treasury accused Banca Privada d'Andorra of money laundering and the bank was taken under state control. Andorra signed tax information exchange agreements and introduced income tax of up to 10 per cent in 2015.",
+    "p": [
+     1.52,
+     42.51
+    ],
+    "pl": "Andorra la Vella"
+   },
+   {
+    "y": 2019,
+    "yl": "16 May 2019",
+    "k": "rule",
+    "t": "Xavier Espot",
+    "d": "Xavier Espot Zamora (Democrats for Andorra) became head of government and remains so after the 2023 elections. Andorra is negotiating an association agreement with the European Union.",
+    "p": [
+     1.52,
+     42.51
+    ],
+    "pl": "Andorra la Vella"
+   }
+  ]
+ }
+}

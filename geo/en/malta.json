@@ -1,0 +1,350 @@
+{
+ "a": {
+  "n": "Malta",
+  "sum": "In the 4th millennium BC Malta saw some of the world's oldest stone temples. From the 8th century BC the islands were settled by Phoenicians and then Carthaginians; in 218 BC Malta passed to Rome, tradition says the apostle Paul landed here in AD 60, and in 870 the Arabs conquered the islands.",
+  "ev": [
+   {
+    "y": -5900,
+    "yl": "c. 5900 BC",
+    "k": "move",
+    "t": "The first settlers",
+    "d": "The first farmers and herders arrived in Malta, apparently from Sicily, around 5900 BC. They grew barley and lentils and kept sheep and goats.",
+    "p": [
+     14.43,
+     35.92
+    ],
+    "pl": "Skorba, Malta"
+   },
+   {
+    "y": -3600,
+    "yl": "c. 3600–2500 BC",
+    "k": "life",
+    "t": "The megalithic temples",
+    "d": "The temple culture built Ġgantija on Gozo, and Ħaġar Qim, Mnajdra and Tarxien, older than Stonehenge and the Egyptian pyramids. The underground Ħal Saflieni Hypogeum served as sanctuary and necropolis. Around 2500 BC the culture vanished for unclear reasons; the temples are UNESCO World Heritage.",
+    "p": [
+     14.27,
+     36.05
+    ],
+    "pl": "Ġgantija, Gozo"
+   },
+   {
+    "y": -750,
+    "yl": "c. 8th century BC",
+    "k": "move",
+    "t": "The Phoenicians",
+    "d": "Phoenician seafarers founded settlements on Malta, and the island became a trading post between Tyre and the western Mediterranean. Phoenician heritage survives in the Maltese language and in the name Melita (\"refuge\").",
+    "p": [
+     14.4,
+     35.89
+    ],
+    "pl": "Mdina, Malta"
+   },
+   {
+    "y": -218,
+    "yl": "218 BC",
+    "k": "turn",
+    "t": "Roman Malta",
+    "d": "At the start of the Second Punic War the Roman consul Tiberius Sempronius Longus took the island from Carthage. Malta became a municipium and flourished, producing textiles and exporting olive oil; Roman villas survive.",
+    "p": [
+     14.4,
+     35.89
+    ],
+    "pl": "Roman villa, Rabat"
+   },
+   {
+    "y": 60,
+    "yl": "c. 60",
+    "k": "life",
+    "t": "The shipwreck of the apostle Paul",
+    "d": "According to the Acts of the Apostles, the ship carrying the apostle Paul to Rome was wrecked off the island of Melita. The islanders received the travellers kindly. Tradition identifies Melita with Malta, which was among the first lands to accept Christianity.",
+    "p": [
+     14.4,
+     35.95
+    ],
+    "pl": "St Paul's Bay"
+   },
+   {
+    "y": 870,
+    "yl": "870",
+    "k": "turn",
+    "t": "The Arab conquest",
+    "d": "Aghlabid Arabs from Ifriqiya conquered Malta. The Arabs are linked to the rise of the Maltese language, Semitic in origin, as well as irrigation and cotton. In 1091 the Normans under Count Roger took the island.",
+    "p": [
+     14.4,
+     35.89
+    ],
+    "pl": "Mdina"
+   }
+  ]
+ },
+ "m": {
+  "n": "Malta",
+  "sum": "Between 1000 and 1500 Malta belonged to the Normans of Sicily, then to the Hohenstaufen and Angevins, and from 1283 to the Crown of Aragon. The island was poor and subject to pirate raids, but kept its Arab-Romance character and language.",
+  "ev": [
+   {
+    "y": 1091,
+    "yl": "1091",
+    "k": "turn",
+    "t": "The Normans on Malta",
+    "d": "Count Roger I of Sicily landed on Malta, and the island's Arab ruler acknowledged his authority. Malta became part of the County and then Kingdom of Sicily. Christian captives were freed.",
+    "p": [
+     14.4,
+     35.89
+    ],
+    "pl": "Mdina"
+   },
+   {
+    "y": 1283,
+    "yl": "8 June 1283",
+    "k": "battle",
+    "t": "Battle of Malta",
+    "d": "In the War of the Sicilian Vespers the Aragonese under Roger of Lauria defeated the Angevin French fleet off the Grand Harbour. After the victory Malta passed to the Crown of Aragon and for centuries followed the history of Sicily.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Grand Harbour"
+   },
+   {
+    "y": 1428,
+    "yl": "1428–1429",
+    "k": "turn",
+    "t": "Hafsid raid and the Universitas",
+    "d": "The Maltese repelled a Hafsid raid from Tunis (1429) and bought the island back from a feudal lord, confirming its status as a royal town. The island was governed by its self-ruling community, the Universitas.",
+    "p": [
+     14.4,
+     35.89
+    ],
+    "pl": "Mdina"
+   }
+  ]
+ },
+ "h": {
+  "n": "Malta",
+  "sum": "In 1530 Malta passed to the Knights of St John, who withstood the Great Siege of 1565 and built Valletta. After Napoleon (1798) the island became British (1800–1964). Malta endured a siege in the Second World War, gained independence in 1964, became a republic (1974) and joined the EU (2004).",
+  "ev": [
+   {
+    "y": 1530,
+    "yl": "26 October 1530",
+    "k": "turn",
+    "x": 1,
+    "t": "The Knights of St John arrive",
+    "d": "Emperor Charles V granted Malta, Gozo and Tripoli to the Order of St John, expelled from Rhodes by the Ottomans. The condition was an annual rent of one falcon to the Viceroy of Sicily. Philippe Villiers de L'Isle-Adam became Grand Master.",
+    "p": [
+     14.52,
+     35.89
+    ],
+    "pl": "Birgu (Vittoriosa)"
+   },
+   {
+    "y": 1565,
+    "yl": "18 May – 8 September 1565",
+    "k": "battle",
+    "x": 1,
+    "t": "The Great Siege",
+    "d": "The Ottoman fleet and army under Mustafa Pasha and Piyale Pasha besieged Malta. Grand Master Jean de Valette held the forts of St Elmo, St Angelo and St Michael, and the Turks withdrew. The victory became a symbol of Christian defence.",
+    "p": [
+     14.52,
+     35.9
+    ],
+    "pl": "Fort St Elmo"
+   },
+   {
+    "y": 1566,
+    "yl": "28 March 1566",
+    "k": "life",
+    "t": "The founding of Valletta",
+    "d": "Jean de Valette laid the foundation of a new capital on the Sciberras peninsula; the city was designed by the Italian architect Francesco Laparelli. Valletta is a Renaissance planned city and a UNESCO site. St John's Co-Cathedral was built from 1573 and later adorned by Caravaggio.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 1798,
+    "yl": "12 June 1798",
+    "k": "turn",
+    "x": 1,
+    "t": "Napoleon on Malta",
+    "d": "On his way to Egypt Napoleon seized Malta: Grand Master Ferdinand von Hompesch surrendered the islands almost without a fight. The French abolished the Order and made reforms, but requisitions of church property sparked a Maltese uprising in September. With British naval help the French were blockaded until 1800.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 1800,
+    "yl": "5 September 1800",
+    "k": "rule",
+    "x": 1,
+    "t": "British Malta",
+    "d": "The French garrison surrendered to the British, and the Maltese invited the British crown. By the Treaty of Paris of 1814 Malta formally became part of the British Empire. The island became the main base of the Mediterranean Fleet.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 1919,
+    "yl": "7 June 1919",
+    "k": "life",
+    "t": "The Sette Giugno riots",
+    "d": "During protests against prices and taxes British soldiers shot four Maltese. The event accelerated constitutional reform; in 1921 Malta received limited self-government, and 7 June is a national holiday.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 1934,
+    "yl": "1934",
+    "k": "rule",
+    "t": "Maltese becomes official",
+    "d": "Maltese replaced Italian as an official language alongside English. Maltese is the only Semitic language written in Latin script and official in the EU.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 1940,
+    "yl": "1940–1943",
+    "k": "battle",
+    "t": "The Siege of Malta",
+    "d": "After Italy entered the war in June 1940 Malta came under constant bombing by the Luftwaffe and the Italian air force. The island became a base from which convoys to the Afrika Korps were attacked. In April 1942 King George VI awarded the George Cross to the whole people of Malta; it appears on the flag.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 1942,
+    "yl": "15 August 1942",
+    "k": "battle",
+    "t": "Operation Pedestal",
+    "d": "Of the convoy's 14 merchant ships five reached Malta, including the damaged tanker Ohio. The delivery of fuel and food saved the island from surrender.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Grand Harbour"
+   },
+   {
+    "y": 1964,
+    "yl": "21 September 1964",
+    "k": "turn",
+    "x": 1,
+    "t": "Independence",
+    "d": "Malta became independent within the Commonwealth with Queen Elizabeth II as head of state. The first prime minister was George Borg Olivier. 21 September is Independence Day.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 1974,
+    "yl": "13 December 1974",
+    "k": "rule",
+    "t": "Republic",
+    "d": "Malta became a republic headed by a president. The first president was Anthony Mamo. 13 December is Republic Day.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 1979,
+    "yl": "31 March 1979",
+    "k": "turn",
+    "t": "Departure of British forces",
+    "d": "Under an agreement with Dom Mintoff's government the last British serviceman left the island; 31 March is celebrated as Freedom Day. In 1980 Malta declared neutrality, written into the constitution.",
+    "p": [
+     14.52,
+     35.89
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 1989,
+    "yl": "2–3 December 1989",
+    "k": "turn",
+    "t": "The Malta Summit",
+    "d": "President George H. W. Bush and Mikhail Gorbachev met aboard ships off Malta and declared the Cold War ending. The summit raised the island's international profile.",
+    "p": [
+     14.55,
+     35.87
+    ],
+    "pl": "Marsaxlokk"
+   },
+   {
+    "y": 2004,
+    "yl": "1 May 2004",
+    "k": "turn",
+    "x": 1,
+    "t": "Joining the EU",
+    "d": "After a 2003 referendum (53.6 per cent in favour) Malta joined the European Union. In 2008 it adopted the euro. The EU's most densely populated member relies on tourism, online gaming and financial services.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 2011,
+    "yl": "28 May 2011",
+    "k": "turn",
+    "t": "The divorce referendum",
+    "d": "In a referendum 53 per cent of Maltese supported legalising divorce, the last EU country where it was banned. The law came into force in October 2011. In 2017 Malta legalised same-sex marriage.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 2017,
+    "yl": "16 October 2017",
+    "k": "life",
+    "t": "The murder of Daphne Caruana Galizia",
+    "d": "The investigative journalist who wrote about corruption was killed by a car bomb. The murder triggered mass protests and the resignation of Prime Minister Joseph Muscat in 2020. The businessman Yorgen Fenech, accused of masterminding it, has been charged; his trial is pending.",
+    "p": [
+     14.4,
+     35.9
+    ],
+    "pl": "Bidnija"
+   },
+   {
+    "y": 2020,
+    "yl": "13 January 2020",
+    "k": "rule",
+    "t": "Robert Abela",
+    "d": "Robert Abela (Labour) became prime minister and won the 2022 election. He remains head of government.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "Valletta"
+   },
+   {
+    "y": 2024,
+    "yl": "4 April 2024",
+    "k": "rule",
+    "t": "Myriam Spiteri Debono becomes President",
+    "d": "Myriam Spiteri Debono, a notary and former Speaker of the House (1996–1998), became President of Malta, the third woman in the post. The presidency is largely ceremonial.",
+    "p": [
+     14.51,
+     35.9
+    ],
+    "pl": "San Anton Palace, Attard"
+   }
+  ]
+ }
+}

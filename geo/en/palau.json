@@ -1,0 +1,196 @@
+{
+ "a": {
+  "n": "Palau",
+  "sum": "Palau was settled about three thousand years ago by seafarers from Southeast Asia or the Philippines; ancient settlements and burials have been found on the Rock Islands.",
+  "ev": [
+   {
+    "y": -1000,
+    "yl": "c. 1000 BC",
+    "k": "move",
+    "x": 1,
+    "t": "First settlers of Palau",
+    "d": "About three thousand years ago the first people landed on Palau, probably from the Philippines or Indonesia. They lived in caves and on the shores of the Rock Islands, fishing and gathering shellfish. Traces of early farming have been found in the settlements.",
+    "p": [
+     134.38,
+     7.25
+    ],
+    "pl": "Rock Islands"
+   }
+  ]
+ },
+ "m": {
+  "n": "Palau",
+  "sum": "Between 1000 and 1500 earthen terraces and stone platforms were built on Babeldaob, and Palauan clans developed an elaborate hierarchy of chiefs and village alliances.",
+  "ev": [
+   {
+    "y": 1000,
+    "yl": "c. 1000–1500",
+    "k": "life",
+    "t": "Terraces of Babeldaob",
+    "d": "On Babeldaob, the country's largest island, people carved stepped terraces out of the hills, probably for farming and fortified villages. These earthworks, in Ngeruktabel and elsewhere, are visible from the air and are still studied by archaeologists. A system of village alliances developed.",
+    "p": [
+     134.6,
+     7.5
+    ],
+    "pl": "Babeldaob"
+   }
+  ]
+ },
+ "h": {
+  "n": "Palau",
+  "sum": "Palau became known to the English in the 18th century, then was held by Spain, Germany and Japan; in 1944 the Battle of Peleliu was fought here. The country gained independence in free association with the US in 1994; today Palau is known for its nuclear-free constitution and ocean protection.",
+  "ev": [
+   {
+    "y": 1783,
+    "yl": "1783",
+    "k": "life",
+    "x": 1,
+    "t": "Wreck of the Antelope",
+    "d": "In August 1783 the English packet Antelope under Captain Henry Wilson was wrecked on a reef off Palau. The chief Ibedul helped the sailors and his son Lee Boo went with them to England, where he died of smallpox in 1784. A book about these events made Palau known in Europe.",
+    "q": "Palau's first meeting with Europe ended in both friendship and tragedy.",
+    "p": [
+     134.5,
+     7.05
+    ],
+    "pl": "Ulong"
+   },
+   {
+    "y": 1885,
+    "yl": "1885–1899",
+    "k": "rule",
+    "t": "Spanish and German rule",
+    "d": "Spain claimed the Caroline Islands including Palau; in 1885 Pope Leo XIII upheld its rights, leaving trade to Germany. In 1899 Germany bought the islands from Spain. In the 1900s phosphate was mined on Angaur.",
+    "p": [
+     134.15,
+     6.9
+    ],
+    "pl": "Angaur"
+   },
+   {
+    "y": 1914.8,
+    "yl": "October 1914",
+    "k": "rule",
+    "x": 1,
+    "t": "Japanese rule",
+    "d": "In October 1914 Japan occupied Palau and from 1920 governed it under a League of Nations mandate. Koror became the administrative centre of the South Seas Mandate. The Japanese brought settlers and developed fishing and phosphate; the Japanese population exceeded the Palauan one.",
+    "p": [
+     134.48,
+     7.34
+    ],
+    "pl": "Koror"
+   },
+   {
+    "y": 1944.7,
+    "yl": "15 September – November 1944",
+    "k": "battle",
+    "x": 1,
+    "t": "Battle of Peleliu",
+    "d": "On 15 September 1944 US Marines landed on Peleliu. The Japanese garrison held out in caves and fortifications until November; about 2,000 Americans and more than 10,000 Japanese died. Japanese losses were nearly total, and historians debate the battle's value to the war.",
+    "p": [
+     134.25,
+     7
+    ],
+    "pl": "Peleliu"
+   },
+   {
+    "y": 1947,
+    "yl": "1947",
+    "k": "rule",
+    "t": "UN trusteeship",
+    "d": "In 1947 Palau became part of the Trust Territory of the Pacific Islands under US administration. The Japanese residents were repatriated. In the 1960s–70s Palauans began seeking self-government.",
+    "p": [
+     134.48,
+     7.34
+    ],
+    "pl": "Koror"
+   },
+   {
+    "y": 1981,
+    "yl": "1979–1981",
+    "k": "rule",
+    "x": 1,
+    "t": "The nuclear-free constitution",
+    "d": "In 1978 Palauans rejected federation with the rest of Micronesia and in 1979 approved their own constitution, which took effect on 1 January 1981. It bans nuclear weapons and waste without approval by 75% of voters. This blocked approval of a compact of free association with the US for years.",
+    "q": "The constitution made Palau a country where the question of a nuclear presence is decided by its own people.",
+    "p": [
+     134.48,
+     7.34
+    ],
+    "pl": "Koror"
+   },
+   {
+    "y": 1985.4,
+    "yl": "30 June 1985",
+    "k": "turn",
+    "t": "Assassination of President Remeliik",
+    "d": "On 30 June 1985 President Haruo Remeliik was shot dead near his home; the circumstances of the killing long remained a matter of legal proceedings. In 1988 President Lazarus Salii died of a gunshot wound, officially ruled a suicide. The dispute over the compact with the US divided the country.",
+    "p": [
+     134.48,
+     7.34
+    ],
+    "pl": "Koror"
+   },
+   {
+    "y": 1994.8,
+    "yl": "1 October 1994",
+    "k": "rule",
+    "x": 1,
+    "t": "Independence of Palau",
+    "d": "After several referendums the compact of free association with the US was approved in 1993, and on 1 October 1994 Palau became an independent republic. It joined the UN in December 1994. The US is responsible for defence and provides aid; the compact was reviewed in 2010 and 2023–2024.",
+    "p": [
+     134.48,
+     7.34
+    ],
+    "pl": "Koror"
+   },
+   {
+    "y": 2006.8,
+    "yl": "7 October 2006",
+    "k": "turn",
+    "t": "The new capital Ngerulmud",
+    "d": "On 7 October 2006 Ngerulmud in Melekeok state on Babeldaob replaced overcrowded Koror as the capital. The government complex is one of the least populous capitals in the world.",
+    "p": [
+     134.63,
+     7.5
+    ],
+    "pl": "Ngerulmud"
+   },
+   {
+    "y": 2009.8,
+    "yl": "October 2009",
+    "k": "life",
+    "t": "Uyghurs from Guantánamo",
+    "d": "In October 2009 Palau agreed to take six Uyghur men held by the US at Guantánamo and cleared of threat. China protested. That same year the country declared the world's first shark sanctuary.",
+    "p": [
+     134.48,
+     7.34
+    ],
+    "pl": "Koror"
+   },
+   {
+    "y": 2015,
+    "yl": "2015–2020",
+    "k": "turn",
+    "t": "Palau National Marine Sanctuary",
+    "d": "In 2015 a law created a national marine sanctuary, which took full effect in 2020: about 80% of the exclusive economic zone is closed to commercial fishing. In 2017 the \"Palau Pledge\" was introduced: visitors sign a commitment to protect nature in their passport.",
+    "p": [
+     134.38,
+     7.25
+    ],
+    "pl": "Rock Islands"
+   },
+   {
+    "y": 2024.9,
+    "yl": "2024",
+    "k": "rule",
+    "t": "Whipps re-elected",
+    "d": "Surangel Whipps Jr., president since 2021, was re-elected in November 2024. Palau maintains diplomatic relations with Taiwan and close ties with the US, Japan and Australia.",
+    "p": [
+     134.63,
+     7.5
+    ],
+    "pl": "Ngerulmud"
+   }
+  ]
+ }
+}

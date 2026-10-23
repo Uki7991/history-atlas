@@ -1,0 +1,216 @@
+{
+ "a": {
+  "n": "San Marino",
+  "sum": "According to tradition San Marino was founded in 301 by the stonemason Marinus, who fled persecution from the island of Rab. The first documentary mentions of the community date from the 9th century.",
+  "ev": [
+   {
+    "y": 301,
+    "yl": "3 September 301",
+    "k": "life",
+    "x": 1,
+    "t": "Traditional founding",
+    "d": "The stonemason Marinus of Dalmatia settled on Mount Titano and founded a Christian community. The date of 3 September 301 is taken as the republic's founding day. Historians regard the tradition as late, but it underlies national identity.",
+    "p": [
+     12.45,
+     43.94
+    ],
+    "pl": "Mount Titano"
+   },
+   {
+    "y": 885,
+    "yl": "885",
+    "k": "life",
+    "t": "First mention",
+    "d": "The Placitum of Rizzano is the first written mention of the monastery and community on Monte Titano. The community later developed into a self-governing commune.",
+    "p": [
+     12.45,
+     43.94
+    ],
+    "pl": "San Marino"
+   }
+  ]
+ },
+ "m": {
+  "n": "San Marino",
+  "sum": "In the 12th–15th centuries San Marino grew into a self-governing commune: a Grand and General Council and two Captains Regent appeared. The territory reached its present size.",
+  "ev": [
+   {
+    "y": 1243,
+    "yl": "1243",
+    "k": "rule",
+    "x": 1,
+    "t": "The first Captains Regent",
+    "d": "The first mention of two captains elected by the General Council dates from 1243. They rule jointly for six months and take office on 1 April and 1 October. The system still operates, making San Marino one of the world's oldest republics.",
+    "p": [
+     12.447,
+     43.936
+    ],
+    "pl": "Palazzo Pubblico"
+   },
+   {
+    "y": 1463,
+    "yl": "1463",
+    "k": "rule",
+    "t": "Territorial expansion",
+    "d": "In Pope Pius II's war against the Malatesta, San Marino received the castles of Fiorentino, Montegiardino, Serravalle and Faetano. The republic's borders have stayed the same since.",
+    "p": [
+     12.48,
+     43.9
+    ],
+    "pl": "Serravalle"
+   }
+  ]
+ },
+ "h": {
+  "n": "San Marino",
+  "sum": "Since 1500 the republic has survived brief occupations, kept its independence in the age of Napoleon and Italian unification and sheltered Garibaldi. It declared neutrality in the Second World War but was touched by fighting, and joined the UN in 1992.",
+  "ev": [
+   {
+    "y": 1503,
+    "yl": "1503",
+    "k": "turn",
+    "t": "Cesare Borgia",
+    "d": "Cesare Borgia, after conquering Romagna, briefly took San Marino too. After the death of his father, Pope Alexander VI, the republic regained its independence. It is one of the few times it lost autonomy.",
+    "p": [
+     12.45,
+     43.94
+    ],
+    "pl": "San Marino"
+   },
+   {
+    "y": 1600,
+    "yl": "1600",
+    "k": "rule",
+    "t": "The Statutes of 1600",
+    "d": "The code of laws, six books in Latin, set down the republic's institutions. The Statutes remain a basis of its constitutional order, supplemented by the Declaration of Rights of 1974.",
+    "p": [
+     12.447,
+     43.936
+    ],
+    "pl": "San Marino"
+   },
+   {
+    "y": 1739,
+    "yl": "1739–1740",
+    "k": "turn",
+    "t": "The Alberoni occupation",
+    "d": "Cardinal Giulio Alberoni, papal legate in Ravenna, occupied the republic with troops and made it swear allegiance. In February 1740 Pope Clement XII declared the occupation unlawful and independence was restored. 5 February is celebrated as the feast of St Agatha.",
+    "p": [
+     12.45,
+     43.94
+    ],
+    "pl": "San Marino"
+   },
+   {
+    "y": 1797,
+    "yl": "1797",
+    "k": "turn",
+    "t": "Napoleon and the republic",
+    "d": "Napoleon recognised the republic and reportedly offered to enlarge its territory; the regents declined, fearing for their independence. The Congress of 1815 confirmed independence.",
+    "p": [
+     12.45,
+     43.94
+    ],
+    "pl": "San Marino"
+   },
+   {
+    "y": 1849,
+    "yl": "31 August 1849",
+    "k": "life",
+    "t": "Garibaldi in San Marino",
+    "d": "Giuseppe Garibaldi, pursued by the Austrians after the fall of the Roman Republic, found refuge in the republic; the regents let him and his men leave. The episode strengthened ties with the Italian movement. In 1862 a friendship treaty with Italy was signed.",
+    "p": [
+     12.45,
+     43.94
+    ],
+    "pl": "San Marino"
+   },
+   {
+    "y": 1944,
+    "yl": "June – September 1944",
+    "k": "battle",
+    "x": 1,
+    "t": "The Second World War",
+    "d": "The republic declared neutrality but on 26 June 1944 British aircraft bombed its territory by mistake, killing dozens. In September German and Allied forces fought over the country before the Allies entered it. In 1945 a government of Communists and Socialists took office and lasted until 1957.",
+    "p": [
+     12.45,
+     43.94
+    ],
+    "pl": "San Marino"
+   },
+   {
+    "y": 1957,
+    "yl": "1957",
+    "k": "turn",
+    "t": "The Rovereta crisis",
+    "d": "The government and opposition clashed over the dissolution of the left coalition; a provisional government gathered at Rovereta, and the republic came close to civil conflict. The crisis was resolved without violence and brought the Christian Democrats to power.",
+    "p": [
+     12.49,
+     43.96
+    ],
+    "pl": "Rovereta"
+   },
+   {
+    "y": 1981,
+    "yl": "1 April 1981",
+    "k": "turn",
+    "t": "First woman Captain Regent",
+    "d": "Maria Lea Pedini-Angelini became the first woman Captain Regent. Women had received the vote only in 1959.",
+    "p": [
+     12.447,
+     43.936
+    ],
+    "pl": "Palazzo Pubblico"
+   },
+   {
+    "y": 1992,
+    "yl": "2 March 1992",
+    "k": "turn",
+    "x": 1,
+    "t": "Joining the UN",
+    "d": "San Marino joined the UN as the 179th member. It has been in the Council of Europe since 1988 and has used the euro under an EU agreement since 2002. Its economy rests on tourism, finance and stamps.",
+    "p": [
+     12.45,
+     43.94
+    ],
+    "pl": "San Marino"
+   },
+   {
+    "y": 2008,
+    "yl": "2008",
+    "k": "life",
+    "t": "World Heritage",
+    "d": "San Marino's historic centre and Mount Titano were inscribed on the UNESCO World Heritage List. The three towers, Guaita, Cesta and Montale, are the republic's symbol and appear on its flag and arms.",
+    "p": [
+     12.446,
+     43.937
+    ],
+    "pl": "Guaita Tower"
+   },
+   {
+    "y": 2022,
+    "yl": "September 2022",
+    "k": "turn",
+    "t": "Legalisation of abortion",
+    "d": "A year after a referendum in which 77 per cent voted in favour, parliament passed a law allowing abortion up to the 12th week. Previously it had been almost entirely banned.",
+    "p": [
+     12.45,
+     43.94
+    ],
+    "pl": "San Marino"
+   },
+   {
+    "y": 2026,
+    "yl": "1 October 2026",
+    "k": "rule",
+    "t": "New Captains Regent",
+    "d": "Gerardo Giovagnoli and William Casali took office, succeeding Alice Mina and Vladimiro Selva. The ceremony was held at the Palazzo Pubblico.",
+    "p": [
+     12.447,
+     43.936
+    ],
+    "pl": "Palazzo Pubblico"
+   }
+  ]
+ }
+}

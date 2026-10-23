@@ -1,0 +1,230 @@
+{
+ "a": {
+  "n": "Vatican City",
+  "sum": "In antiquity the Vatican Hill in Rome was outside the city centre; by tradition the apostle Peter was executed and buried here under Nero in AD 64–67, and a basilica grew over his tomb. In the 8th century the popes became temporal rulers of the Papal States.",
+  "ev": [
+   {
+    "y": 64,
+    "yl": "c. 64–67",
+    "k": "life",
+    "t": "The tomb of the apostle Peter",
+    "d": "By Christian tradition the apostle Peter was crucified under Nero and buried in the necropolis near Nero's circus. Emperor Constantine built a basilica over the spot, consecrated in 326. Excavations in the 20th century found a 2nd-century necropolis under the church.",
+    "p": [
+     12.453,
+     41.902
+    ],
+    "pl": "St Peter's Basilica"
+   },
+   {
+    "y": 756,
+    "yl": "756",
+    "k": "rule",
+    "x": 1,
+    "t": "Donation of Pepin and the Papal States",
+    "d": "The Frankish king Pepin the Short gave Pope Stephen II lands wrested from the Lombards, the Exarchate of Ravenna and other cities. This created the Papal States, the popes' temporal state, which lasted until 1870.",
+    "p": [
+     12.45,
+     41.9
+    ],
+    "pl": "Rome"
+   },
+   {
+    "y": 800,
+    "yl": "25 December 800",
+    "k": "turn",
+    "t": "Coronation of Charlemagne",
+    "d": "In St Peter's Basilica Pope Leo III crowned Charlemagne emperor. The event began the tradition of papal coronation of Western emperors and the dispute over the balance of secular and spiritual power.",
+    "p": [
+     12.453,
+     41.902
+    ],
+    "pl": "Old St Peter's"
+   }
+  ]
+ },
+ "m": {
+  "n": "Vatican City",
+  "sum": "Between 1000 and 1500 the popes were political leaders of Europe and fought emperors for power. From 1309 to 1377 they lived in Avignon, then returned to Rome, and in the 15th century Renaissance Rome began to grow around the Vatican.",
+  "ev": [
+   {
+    "y": 1309,
+    "yl": "1309–1377",
+    "k": "turn",
+    "x": 1,
+    "t": "The Avignon papacy",
+    "d": "Because of conflicts in Rome and the pressure of the French king, Pope Clement V moved the papal seat to Avignon. Gregory XI returned to Rome in 1377, followed by the Western Schism (1378–1417) with rival popes.",
+    "p": [
+     12.453,
+     41.902
+    ],
+    "pl": "Rome, Vatican"
+   },
+   {
+    "y": 1447,
+    "yl": "1447–1455",
+    "k": "rule",
+    "t": "Nicholas V and the renewal of Rome",
+    "d": "Pope Nicholas V, a humanist, founded the Vatican Library and began rebuilding the Vatican and Rome. This started the Vatican's transformation into a centre of the Renaissance.",
+    "p": [
+     12.454,
+     41.904
+    ],
+    "pl": "Vatican Library"
+   }
+  ]
+ },
+ "h": {
+  "n": "Vatican City",
+  "sum": "Since 1500 the Vatican has been the centre of the Catholic Church and Renaissance art: St Peter's and the Sistine Chapel were built. In 1870 Rome joined the Kingdom of Italy and the Papal States ceased to exist. Vatican City was created by the Lateran Treaty of 1929; from 1978 non-Italians became popes for the first time in centuries, and in 2025 Leo XIV was elected.",
+  "ev": [
+   {
+    "y": 1506,
+    "yl": "1506",
+    "k": "life",
+    "t": "The Swiss Guard and the new basilica",
+    "d": "On 22 January 1506 the first contingent of Swiss mercenaries of Pope Julius II arrived in Rome. On 18 April that year Julius laid the foundation stone of the new St Peter's, built until 1626 to designs by Bramante, Michelangelo and Maderno.",
+    "p": [
+     12.453,
+     41.902
+    ],
+    "pl": "St Peter's Basilica"
+   },
+   {
+    "y": 1512,
+    "yl": "1508–1512",
+    "k": "life",
+    "t": "The Sistine Chapel",
+    "d": "Commissioned by Julius II, Michelangelo painted the chapel ceiling with scenes from Genesis. He later added the Last Judgment (1536–1541). The chapel is the setting for conclaves.",
+    "p": [
+     12.454,
+     41.903
+    ],
+    "pl": "Sistine Chapel"
+   },
+   {
+    "y": 1527,
+    "yl": "6 May 1527",
+    "k": "battle",
+    "t": "Sack of Rome",
+    "d": "The troops of Emperor Charles V, landsknechts and Spaniards, took Rome; the Swiss Guard lost 147 of 189 men covering Pope Clement VII's flight to Castel Sant'Angelo. The event is seen as the end of Renaissance Rome.",
+    "p": [
+     12.453,
+     41.902
+    ],
+    "pl": "Vatican"
+   },
+   {
+    "y": 1626,
+    "yl": "18 November 1626",
+    "k": "life",
+    "t": "Consecration of St Peter's",
+    "d": "Pope Urban VIII consecrated the new basilica, the largest Christian church. Bernini later designed the colonnade of the square (1656–1667).",
+    "p": [
+     12.4534,
+     41.9022
+    ],
+    "pl": "St Peter's Square"
+   },
+   {
+    "y": 1798,
+    "yl": "1798–1814",
+    "k": "turn",
+    "t": "The French invasion",
+    "d": "French troops occupied Rome, proclaimed the Roman Republic and took Pope Pius VI to France, where he died. In 1809 Napoleon annexed the Papal States and Pope Pius VII was held captive; papal rule was restored in 1814.",
+    "p": [
+     12.49,
+     41.9
+    ],
+    "pl": "Rome"
+   },
+   {
+    "y": 1870,
+    "yl": "20 September 1870",
+    "k": "turn",
+    "x": 1,
+    "t": "Fall of the Papal States",
+    "d": "The Italian army breached the wall at Porta Pia and Rome became the capital of the Kingdom of Italy. Pius IX declared himself a prisoner of the Vatican and refused to recognise the loss of temporal power; the Roman Question lasted until 1929. Shortly before, on 18 July 1870, the First Vatican Council had proclaimed the dogma of papal infallibility.",
+    "p": [
+     12.5,
+     41.9
+    ],
+    "pl": "Porta Pia, Rome"
+   },
+   {
+    "y": 1929,
+    "yl": "11 February 1929",
+    "k": "turn",
+    "x": 1,
+    "t": "The Lateran Treaty",
+    "d": "Mussolini and Cardinal Gasparri signed treaties recognising the sovereignty of the Holy See over Vatican City State on 44 hectares. Italy also paid compensation for lost territories. The Vatican became the smallest state in the world.",
+    "p": [
+     12.4534,
+     41.9022
+    ],
+    "pl": "Lateran Palace, Rome"
+   },
+   {
+    "y": 1962,
+    "yl": "11 October 1962",
+    "k": "turn",
+    "x": 1,
+    "t": "Second Vatican Council",
+    "d": "John XXIII opened the council, which continued until 1965 under Paul VI. It introduced worship in national languages, reformed the liturgy and changed the Church's approach to other religions and the modern world.",
+    "p": [
+     12.4534,
+     41.9022
+    ],
+    "pl": "St Peter's Basilica"
+   },
+   {
+    "y": 1978,
+    "yl": "16 October 1978",
+    "k": "turn",
+    "t": "John Paul II",
+    "d": "In the year of three popes the cardinals elected Karol Wojtyła, the first non-Italian pope in 455 years. His pontificate until 2005 was among the longest and is linked to the fall of communism in Europe. He was canonised in 2014.",
+    "p": [
+     12.4534,
+     41.9022
+    ],
+    "pl": "Vatican"
+   },
+   {
+    "y": 2013,
+    "yl": "28 February 2013",
+    "k": "turn",
+    "t": "Resignation of Benedict XVI",
+    "d": "Benedict XVI became the first pope in 598 years to resign voluntarily. On 13 March the conclave elected Jorge Mario Bergoglio, who took the name Francis, the first pope from Latin America and the first Jesuit.",
+    "p": [
+     12.4534,
+     41.9022
+    ],
+    "pl": "Vatican"
+   },
+   {
+    "y": 2025,
+    "yl": "21 April 2025",
+    "k": "turn",
+    "t": "Death of Pope Francis",
+    "d": "Pope Francis died in the Casa Santa Marta at the age of 88, the day after Easter Sunday. He served twelve years, emphasising the poor, migrants and climate.",
+    "p": [
+     12.4534,
+     41.9022
+    ],
+    "pl": "Casa Santa Marta"
+   },
+   {
+    "y": 2025.35,
+    "yl": "8 May 2025",
+    "k": "rule",
+    "x": 1,
+    "t": "Leo XIV",
+    "d": "The conclave elected Cardinal Robert Francis Prevost on the fourth ballot, the first pope from the United States. He took the name Leo XIV; he had been a missionary and bishop in Peru and prior general of the Augustinians.",
+    "p": [
+     12.4534,
+     41.9022
+    ],
+    "pl": "Sistine Chapel"
+   }
+  ]
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "a": {
+  "n": "Monaco",
+  "sum": "The rocky headland of Monaco was known to Phoenicians and Greeks as a harbour and refuge; in Roman times it held a temple of Heracles Monoikos (\"the solitary house\"), which gave the future principality its name.",
+  "ev": [
+   {
+    "y": -550,
+    "yl": "6th century BC",
+    "k": "life",
+    "t": "The port of Heracles Monoikos",
+    "d": "The Phocaean Greeks who founded Massalia used the natural harbour as an anchorage. Ancient authors, including Strabo, mention a sanctuary of Heracles Monoikos here. The name Monaco probably derives from it.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "The Rock of Monaco"
+   }
+  ]
+ },
+ "m": {
+  "n": "Monaco",
+  "sum": "Between 1000 and 1500 Monaco was a Genoese possession seized in 1297 by the Grimaldi; in 1419 they bought it and established themselves on the Rock.",
+  "ev": [
+   {
+    "y": 1215,
+    "yl": "1215",
+    "k": "rule",
+    "t": "The Genoese fortress",
+    "d": "Genoa built a fortress on the Rock to control the coast between France and Italy. The princes' palace later grew from it. Monaco then belonged to the Republic of Genoa.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "The Rock of Monaco"
+   },
+   {
+    "y": 1297,
+    "yl": "8 January 1297",
+    "k": "turn",
+    "x": 1,
+    "t": "Francesco Grimaldi seizes the Rock",
+    "d": "Francesco Grimaldi, a Guelph from Genoa, disguised as a Franciscan friar asked for shelter and with his men took the fortress. Hence the arms of Monaco, with two monks holding swords. The Grimaldi held the Rock only briefly, but 1297 is counted as the dynasty's start.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "The Rock of Monaco"
+   },
+   {
+    "y": 1419,
+    "yl": "1419",
+    "k": "rule",
+    "x": 1,
+    "t": "The Grimaldi buy Monaco",
+    "d": "After years of struggle the Grimaldi finally secured the Rock: in 1419 Lambert Grimaldi bought the rights to Monaco. The dynasty has ruled ever since, apart from interruptions under French occupation.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "The Rock of Monaco"
+   },
+   {
+    "y": 1489,
+    "yl": "1489",
+    "k": "rule",
+    "t": "Independence recognised",
+    "d": "King Charles VIII of France and the Duke of Savoy recognised Monaco as an independent lordship. The small state manoeuvred between France, Spain and Savoy, keeping its independence.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "Monaco"
+   }
+  ]
+ },
+ "h": {
+  "n": "Monaco",
+  "sum": "Since 1500 Monaco has lived under Spanish and French protection, revolutionary annexation in 1793 and the loss of Menton. The casino founded in the 1860s brought prosperity; in the 20th century the principality, with Prince Rainier III and Grace Kelly, became a symbol of luxury. A UN member since 1993.",
+  "ev": [
+   {
+    "y": 1524,
+    "yl": "1524",
+    "k": "rule",
+    "t": "Spanish protectorate",
+    "d": "Prince Augustin Grimaldi placed himself under the protection of Emperor Charles V after falling out with France. A Spanish garrison stayed in Monaco for over a hundred years until, in 1641, Prince Honoré II made a treaty with Louis XIII.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "Monaco"
+   },
+   {
+    "y": 1641,
+    "yl": "14 September 1641",
+    "k": "turn",
+    "x": 1,
+    "t": "The Treaty of Péronne",
+    "d": "Honoré II expelled the Spaniards and signed with Louis XIII a treaty placing the principality under French protection while preserving sovereignty. The king rewarded the prince with lands and titles in France. The Grimaldi palace was rebuilt in the Baroque style.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "Grimaldi Palace"
+   },
+   {
+    "y": 1793,
+    "yl": "February 1793",
+    "k": "turn",
+    "t": "Revolutionary annexation",
+    "d": "Revolutionary France annexed Monaco, Prince Honoré III was arrested and died in 1795. The principality returned to the Grimaldi after Napoleon's fall in 1814; from 1815 to 1861 it was under the protection of the Kingdom of Sardinia.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "Monaco"
+   },
+   {
+    "y": 1861,
+    "yl": "2 February 1861",
+    "k": "turn",
+    "x": 1,
+    "t": "The loss of Menton and Roquebrune",
+    "d": "Menton and Roquebrune, which had declared independence in 1848, were sold to France for 4 million francs, leaving Monaco with 2 km². In exchange France recognised the principality's sovereignty. The loss deprived the treasury of taxes and pushed Prince Charles III to seek other income.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "Monaco"
+   },
+   {
+    "y": 1863,
+    "yl": "1863",
+    "k": "life",
+    "x": 1,
+    "t": "The casino and Monte Carlo",
+    "d": "Prince Charles III granted a gambling concession to the French businessman François Blanc, who founded the Société des Bains de Mer. The Monte Carlo quarter, named after the prince in 1866, became a European resort. Citizens' taxes were abolished.",
+    "p": [
+     7.43,
+     43.74
+    ],
+    "pl": "Monte Carlo"
+   },
+   {
+    "y": 1911,
+    "yl": "5 January 1911",
+    "k": "rule",
+    "t": "The first constitution",
+    "d": "Prince Albert I, an oceanographer, introduced a constitution and a National Council. The Oceanographic Museum opened in 1910. A 1918 treaty with France stipulated that Monaco's policy must align with French interests.",
+    "p": [
+     7.43,
+     43.73
+    ],
+    "pl": "Monaco"
+   },
+   {
+    "y": 1929,
+    "yl": "14 April 1929",
+    "k": "life",
+    "t": "First Monaco Grand Prix",
+    "d": "The race through the city streets was organised by Antony Noghès and the Automobile Club. William Grover-Williams won in a Bugatti. The Grand Prix became one of motor racing's major events.",
+    "p": [
+     7.43,
+     43.74
+    ],
+    "pl": "Monte Carlo"
+   },
+   {
+    "y": 1949,
+    "yl": "9 May 1949",
+    "k": "rule",
+    "t": "Rainier III",
+    "d": "Prince Rainier III reigned for 56 years. In 1956 he married the American actress Grace Kelly, whose wedding drew worldwide attention. In 1962 he introduced a new constitution and ended absolutism; in 1963, after a dispute with de Gaulle, Monaco kept its tax advantages but confirmed its customs union with France.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "Monaco"
+   },
+   {
+    "y": 1993,
+    "yl": "28 May 1993",
+    "k": "turn",
+    "t": "Joining the UN",
+    "d": "Monaco joined the UN as the 183rd member. A 2002 treaty with France changed the succession rule: if the dynasty has no heir the principality remains independent rather than passing to France. In 2004 it joined the Council of Europe.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "Monaco"
+   },
+   {
+    "y": 2005,
+    "yl": "6 April 2005",
+    "k": "rule",
+    "x": 1,
+    "t": "Albert II",
+    "d": "After Rainier III's death Albert II took the throne. In 2011 he married Charlene Wittstock, a former South African swimmer; their children, Hereditary Prince Jacques and Princess Gabriella, were born in 2014. Albert II is a prominent advocate for the oceans and climate.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "Monaco"
+   },
+   {
+    "y": 2024,
+    "yl": "1 February 2024",
+    "k": "rule",
+    "t": "Christophe Mirmand becomes Minister of State",
+    "d": "The French prefect Christophe Mirmand was appointed head of Monaco's government, succeeding Pierre Dartout. The Minister of State is appointed by the prince from candidates proposed by the French government.",
+    "p": [
+     7.42,
+     43.73
+    ],
+    "pl": "Monaco"
+   }
+  ]
+ }
+}

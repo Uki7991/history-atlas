@@ -1,0 +1,34 @@
+{
+"a":{
+  "n": "Saint Lucia",
+  "sum": "Around AD 200 Arawakan-speaking Saladoid farmers reached Saint Lucia; around 800 they were succeeded by the Kalinago.",
+  "ev": [
+    {"y":200,"yl":"c. 200","k":"move","t":"Saladoid settlers on Iouanalao","d":"Arawakan-speaking farmers sailed to the island from the lower Orinoco and founded coastal villages, including at Grand Anse and the Mabouya Valley. They called the island Iouanalao, \"the island of iguanas\". They grew manioc, fished and left painted pottery and petroglyphs.","p":[-60.9,13.85],"pl":"Grand Anse"},
+    {"y":800,"yl":"c. 800–1000","k":"move","t":"Arrival of the Kalinago","d":"Around 800 the Kalinago came to the island, which they called Hewanorra, \"land of the iguana\"; the name survives in Hewanorra International Airport. They fought the earlier inhabitants and displaced them.","p":[-60.95,13.73],"pl":"Vieux Fort"}
+  ]
+},
+"m":{
+  "n": "Saint Lucia",
+  "sum": "In 1000–1499 the island belonged to the Kalinago while Europeans only passed by.",
+  "ev": [
+    {"y":1200,"yl":"1000–1499","k":"life","t":"The Kalinago of Hewanorra","d":"The Kalinago lived in coastal villages, grew manioc and travelled by canoe to neighbouring islands, raiding their enemies. They used the island's forests and hunted iguanas.","p":[-60.97,13.9],"pl":"Saint Lucia"}
+  ]
+},
+"h":{
+  "n": "Saint Lucia",
+  "sum": "The island changed hands fourteen times between France and Britain and became finally British in 1814; slavery ended in 1834. Saint Lucia has been independent since 1979 and is known for two Nobel laureates.",
+  "ev": [
+    {"y":1605.2,"yl":"1605","k":"move","t":"The first Europeans: the Olive Branch","d":"The English ship Olive Branch, bound for Guiana, was wrecked off Saint Lucia. The English tried to settle but were driven out by the Kalinago within weeks. An attempt in 1639 from St Kitts also failed.","p":[-60.95,13.73],"pl":"Vieux Fort"},
+    {"y":1650.1,"yl":"1650","k":"move","x":1,"t":"The French colony","d":"The French West India Company sent settlers from Martinique under Jacques Dyel du Parquet, and a colony was founded in 1650. Until 1814 the island passed back and forth between French and British hands, fourteen times in all, and was therefore called the \"Helen of the West Indies\".","q":"The island was a contested possession for 160 years.","p":[-60.99,14],"pl":"Castries"},
+    {"y":1795.2,"yl":"1794–1797","k":"battle","x":1,"t":"The Brigands' War","d":"In 1794 French commissioners declared the enslaved free and fierce fighting broke out on the island between republicans and royalists and then between French and British forces. The British took the island in 1796, and bands of former slaves, called the \"Brigands\", held out in the forests until 1797.","p":[-60.99,13.88],"pl":"Morne Fortune"},
+    {"y":1814.4,"yl":"30 May 1814","k":"rule","x":1,"t":"Finally British","d":"By the Treaty of Paris France ceded Saint Lucia to Britain for good. The British kept French customs and law, and Kwéyòl and the Catholic Church stayed at the base of the culture. Castries became an important coaling port.","p":[-60.99,14],"pl":"Castries"},
+    {"y":1834.6,"yl":"1 August 1834","k":"turn","t":"Emancipation","d":"Slavery was abolished, though the freed remained \"apprentices\" until 1838. The economy still depended on sugar, and in the 20th century bananas became the main crop.","p":[-60.99,14],"pl":"Castries"},
+    {"y":1967.1,"yl":"1 March 1967","k":"turn","t":"Associated State","d":"Saint Lucia gained internal self-government while defence and foreign affairs stayed with Britain. Universal suffrage had been introduced in 1951. The parties, John Compton's United Workers Party and the Saint Lucia Labour Party, have shaped politics ever since.","p":[-60.99,14],"pl":"Castries"},
+    {"y":1979.1,"yl":"22 February 1979","k":"turn","x":1,"t":"Independence","d":"Saint Lucia became an independent monarchy in the Commonwealth; John Compton was the first prime minister and was replaced a few months later by Allan Louisy. In the same year the economist Arthur Lewis, a native of the island, won the Nobel Prize, and in 1992 the poet Derek Walcott did.","q":"A small island produced two Nobel laureates.","p":[-60.99,14],"pl":"Castries"},
+    {"y":1995,"yl":"1990s","k":"life","t":"Bananas and the economy","d":"By the 1990s bananas provided a large part of exports, but the loss of preferential access to the European market shrank the industry. Today tourism, services and a small industrial sector are most important.","p":[-60.89,13.91],"pl":"Dennery"},
+    {"y":2004.5,"yl":"2004","k":"life","t":"The Pitons as a World Heritage Site","d":"The volcanic peaks Gros Piton and Petit Piton in the southwest, together with the surrounding area, were listed as a UNESCO World Heritage Site. The area has become a symbol of the island and draws tourists.","p":[-61.06,13.82],"pl":"The Pitons"},
+    {"y":2021.6,"yl":"26 July 2021","k":"rule","t":"Philip J. Pierre","d":"The Saint Lucia Labour Party won the election and Philip J. Pierre became prime minister, succeeding Allen Chastanet. The party retained its majority in the election of 1 December 2025.","p":[-60.99,14],"pl":"Castries"},
+    {"y":2026.5,"yl":"July–August 2026","k":"rule","t":"CARICOM chair","d":"From 1 July to 31 December 2026 Pierre's government chairs the Caribbean Community. The governor-general, Errol Charles, stepped down on 31 July and Felix Finisterre has been acting since 1 August.","p":[-60.99,14],"pl":"Castries"}
+  ]
+}
+}

@@ -1,0 +1,196 @@
+{
+ "a": {
+  "n": "Vanuatu",
+  "sum": "Vanuatu was settled around 1200–1000 BC by seafarers of the Lapita culture. The Teouma cemetery on Efate is one of the oldest sites of their presence in Oceania.",
+  "ev": [
+   {
+    "y": -1200,
+    "yl": "c. 1200–1000 BC",
+    "k": "move",
+    "x": 1,
+    "t": "Lapita on Efate",
+    "d": "The first Austronesian settlers arrived in Vanuatu about 3,000 years ago and left distinctive Lapita pottery. At Teouma on Efate the oldest known Lapita cemetery has been found; DNA shows the first inhabitants were close to peoples of Taiwan and the Philippines, while later Papuan ancestry became predominant.",
+    "p": [
+     168.37,
+     -17.78
+    ],
+    "pl": "Teouma, Efate"
+   }
+  ]
+ },
+ "m": {
+  "n": "Vanuatu",
+  "sum": "Between 1000 and 1500 chiefdoms formed on the islands; the legendary chief Roy Mata united Efate, and the catastrophic Kuwae eruption of the mid-15th century transformed the central islands.",
+  "ev": [
+   {
+    "y": 1265,
+    "yl": "c. 1265",
+    "k": "rule",
+    "t": "Roy Mata",
+    "d": "According to tradition the chief Roy Mata united the clans of Efate and introduced laws of peace. On Retoka island a burial was found with dozens of people accompanying the chief; UNESCO has inscribed \"Chief Roi Mata's Domain\" on the World Heritage list. The dating remains approximate.",
+    "p": [
+     168.3,
+     -17.5
+    ],
+    "pl": "Retoka, Efate"
+   },
+   {
+    "y": 1452,
+    "yl": "c. 1452",
+    "k": "life",
+    "t": "The Kuwae eruption",
+    "d": "Around 1452 a powerful eruption of the Kuwae volcano between Epi and Tongoa formed a caldera; by tradition the island of Kuwae vanished. The ejecta affected the Earth's climate. The island populations shrank and mixed.",
+    "p": [
+     168.5,
+     -16.8
+    ],
+    "pl": "Kuwae, between Epi and Tongoa"
+   }
+  ]
+ },
+ "h": {
+  "n": "Vanuatu",
+  "sum": "In 1606 Quirós founded a short-lived settlement on Espiritu Santo; in 1774 Cook named the islands the New Hebrides. From 1906 they were an Anglo-French condominium; in 1942–1945 a huge American base stood on Santo. Vanuatu became independent on 30 July 1980 after the \"Coconut War\".",
+  "ev": [
+   {
+    "y": 1606,
+    "yl": "3 May 1606",
+    "k": "life",
+    "x": 1,
+    "t": "Quirós on Espiritu Santo",
+    "d": "In 1606 the navigator Pedro Fernandes de Queirós (in Spanish service) reached Espiritu Santo, believing he had found the southern continent, and founded the settlement \"New Jerusalem\". It was abandoned after about a month because of conflicts with the locals and internal disputes.",
+    "p": [
+     167.1,
+     -15.2
+    ],
+    "pl": "Espiritu Santo"
+   },
+   {
+    "y": 1774,
+    "yl": "July 1774",
+    "k": "life",
+    "t": "Cook names the New Hebrides",
+    "d": "In July 1774 James Cook sailed round the archipelago and named it the New Hebrides. He charted nearly all of the islands. The name lasted until 1980.",
+    "p": [
+     169.3,
+     -19.5
+    ],
+    "pl": "Tanna"
+   },
+   {
+    "y": 1840,
+    "yl": "1830s–1860s",
+    "k": "turn",
+    "t": "Sandalwood and missionaries",
+    "d": "From 1825 sandalwood was cut on Erromango, causing clashes with islanders. In 1839 the missionary John Williams was killed on Erromango. Later Presbyterian and Anglican missionaries came, and in the 1860s labour recruiters for plantations in Queensland and Fiji.",
+    "p": [
+     169.1,
+     -18.8
+    ],
+    "pl": "Erromango"
+   },
+   {
+    "y": 1906.8,
+    "yl": "20 October 1906",
+    "k": "rule",
+    "x": 1,
+    "t": "The Anglo-French Condominium",
+    "d": "Britain and France, whose settlers competed on the islands, established joint rule in 1906 as a condominium. There were two administrations, two police forces and two legal systems, so it was nicknamed \"pandemonium\". The indigenous people had citizenship of neither country.",
+    "q": "Dual rule delayed the islands' national unity.",
+    "p": [
+     168.32,
+     -17.73
+    ],
+    "pl": "Port Vila"
+   },
+   {
+    "y": 1940,
+    "yl": "from 1940",
+    "k": "life",
+    "t": "The John Frum movement",
+    "d": "On Tanna from 1940 the John Frum movement arose, promising the return of a saviour and rejection of colonial ways. It became both a religious and a political force; followers mark 15 February as a holiday.",
+    "p": [
+     169.4,
+     -19.5
+    ],
+    "pl": "Tanna"
+   },
+   {
+    "y": 1942,
+    "yl": "1942–1945",
+    "k": "battle",
+    "x": 1,
+    "t": "The American base on Santo",
+    "d": "From 1942 Espiritu Santo became the main US base in the South Pacific: ports, airfields, hospitals and tens of thousands of troops. The soldiers brought machinery and goods. These events influenced movements such as John Frum on Tanna.",
+    "p": [
+     167.17,
+     -15.51
+    ],
+    "pl": "Luganville, Santo"
+   },
+   {
+    "y": 1980.5,
+    "yl": "May–July 1980",
+    "k": "battle",
+    "x": 1,
+    "t": "The \"Coconut War\" and independence",
+    "d": "Before independence an uprising of the Nagriamel movement led by Jimmy Stevens broke out on Santo, backed by French settlers. The government of Walter Lini asked Papua New Guinea for help and its troops put down the revolt. On 30 July 1980 Vanuatu became an independent republic, with Lini as its first prime minister.",
+    "p": [
+     167.17,
+     -15.51
+    ],
+    "pl": "Santo"
+   },
+   {
+    "y": 2015.2,
+    "yl": "13–14 March 2015",
+    "k": "life",
+    "t": "Cyclone Pam",
+    "d": "Category 5 Tropical Cyclone Pam struck Vanuatu on 13–14 March 2015, destroying homes and crops; 11 people died and about 166,000 were affected. After Pam, Vanuatu became one of the leading voices of climate-vulnerable countries.",
+    "p": [
+     168.32,
+     -17.73
+    ],
+    "pl": "Port Vila"
+   },
+   {
+    "y": 2023.2,
+    "yl": "29 March 2023",
+    "k": "turn",
+    "x": 1,
+    "t": "Vanuatu and the ICJ on climate",
+    "d": "On 29 March 2023 the UN General Assembly, on Vanuatu's initiative, asked the International Court of Justice by consensus for an advisory opinion on states' obligations on climate change. The court delivered its opinion on 23 July 2025, stating that states have obligations to protect the climate.",
+    "q": "A small island state took the climate question to the world's highest court.",
+    "p": [
+     168.32,
+     -17.73
+    ],
+    "pl": "Port Vila"
+   },
+   {
+    "y": 2024.97,
+    "yl": "17 December 2024",
+    "k": "life",
+    "t": "Port Vila earthquake",
+    "d": "On 17 December 2024 a magnitude 7.3 earthquake near Port Vila killed 14 people and destroyed buildings, including embassies. The strong cyclones Judy and Kevin in March 2023 had also caused damage.",
+    "p": [
+     168.32,
+     -17.73
+    ],
+    "pl": "Port Vila"
+   },
+   {
+    "y": 2025.1,
+    "yl": "11 February 2025",
+    "k": "rule",
+    "t": "Jotham Napat becomes prime minister",
+    "d": "After the 2024 constitutional reform against MPs switching parties and snap elections in January 2025, parliament chose Jotham Napat as prime minister. In October 2026 he remains prime minister, though a possible no-confidence motion has been discussed.",
+    "p": [
+     168.32,
+     -17.73
+    ],
+    "pl": "Port Vila"
+   }
+  ]
+ }
+}

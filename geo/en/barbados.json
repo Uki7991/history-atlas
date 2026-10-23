@@ -1,0 +1,34 @@
+{
+"a":{
+  "n": "Barbados",
+  "sum": "Barbados was settled around AD 350 by Arawakan-speaking Saladoid farmers from the Orinoco; the Kalinago visited the island later.",
+  "ev": [
+    {"y":350,"yl":"c. 350","k":"move","t":"Saladoid settlers on Barbados","d":"Saladoid farmers reached Barbados by boat from the mainland and founded villages, including at Heywoods in the northwest. They grew manioc, fished and made pottery. The same people had settled the Lesser Antilles.","p":[-59.64,13.25],"pl":"Heywoods"}
+  ]
+},
+"m":{
+  "n": "Barbados",
+  "sum": "Around 1200 the Kalinago came to the island; in the 15th century the population declined, and Barbados remained unknown to Europeans.",
+  "ev": [
+    {"y":1200,"yl":"c. 1200","k":"move","t":"The Kalinago on Barbados","d":"The Kalinago, moving up from the south, settled on Barbados beside the earlier Taíno. The island lies east of the rest of the Antilles, and its inhabitants generally used it only seasonally.","p":[-59.54,13.19],"pl":"Barbados"}
+  ]
+},
+"h":{
+  "n": "Barbados",
+  "sum": "From 1627 Barbados was an English sugar colony worked by enslaved Africans. The island became independent in 1966 and a republic in 2021.",
+  "ev": [
+    {"y":1536,"yl":"1536","k":"move","t":"The emptied island","d":"The Portuguese navigator Pedro a Campos stopped at Barbados in 1536 and found the island without people. Spanish slave raids in the 16th century had carried off or driven out the native inhabitants. The Portuguese left pigs, and the name \"Barbados\" derives from the \"bearded fig trees\".","p":[-59.54,13.19],"pl":"Barbados"},
+    {"y":1627.1,"yl":"1627","k":"move","x":1,"t":"English settlement","d":"The English captain John Powell claimed the island for King James I in 1625. The first settlers under Henry Powell landed in 1627 at what is now Holetown. At first tobacco and cotton were grown, and from the 1640s sugar cane.","q":"The island was settled from scratch and became Britain's first sugar colony.","p":[-59.64,13.18],"pl":"Holetown"},
+    {"y":1650,"yl":"1640s–1660s","k":"life","t":"The sugar revolution and slavery","d":"The switch to sugar demanded a vast workforce, and enslaved Africans replaced English indentured servants. The Barbados Slave Code of 1661 fixed their legal status as chattels and served as a model for other colonies. By the 18th century tens of thousands of enslaved people lived on the island.","p":[-59.55,13.1],"pl":"Bridgetown"},
+    {"y":1652,"yl":"January 1652","k":"rule","t":"The Charter of Barbados","d":"After the English Civil War the island resisted Parliament but in January 1652 agreed terms with it at Oistins. The Charter confirmed the island assembly's self-government and taxation only with its consent. The Barbados Parliament is one of the oldest in the Western Hemisphere.","p":[-59.61,13.1],"pl":"Bridgetown"},
+    {"y":1816.3,"yl":"14 April 1816","k":"battle","x":1,"t":"Bussa's rebellion","d":"Bussa, an African-born overseer, led an uprising of the enslaved that spread across the south of the island. Troops suppressed it within days; Bussa was killed in battle and hundreds of rebels were executed or exiled. Bussa is a national hero.","q":"The island's largest slave revolt helped bring abolition closer.","p":[-59.46,13.12],"pl":"Bayley's plantation, near Five Roads"},
+    {"y":1834.6,"yl":"1 August 1834","k":"turn","t":"Emancipation","d":"Slavery was legally abolished, but the freed people remained \"apprentices\" of their former masters until 1838. The planters were compensated, while the formerly enslaved received no land and went on working the same plantations. Emancipation Day is observed on 1 August.","p":[-59.61,13.1],"pl":"Bridgetown"},
+    {"y":1937.5,"yl":"July 1937","k":"turn","t":"The 1937 disturbances","d":"Workers' protests against poverty and unemployment, beginning in Bridgetown, led to clashes with the police and 14 deaths. The reforms that followed brought trade unions and Grantley Adams's Barbados Labour Party, and universal suffrage came in 1951.","p":[-59.61,13.1],"pl":"Bridgetown"},
+    {"y":1966.8,"yl":"30 November 1966","k":"turn","x":1,"t":"Independence","d":"Barbados became an independent state in the Commonwealth with the British monarch as head of state. Errol Barrow, founder of the Democratic Labour Party, became the first prime minister. After the collapse of the West Indies Federation in 1962 the island chose independence on its own.","q":"An island that had been English for nearly 340 years became independent.","p":[-59.61,13.1],"pl":"Bridgetown"},
+    {"y":2018.3,"yl":"25 May 2018","k":"rule","t":"Mia Mottley, first woman prime minister","d":"The Barbados Labour Party won all 30 seats in the election and Mia Mottley became the first woman to hold the office of prime minister. The government dealt with a debt crisis and in 2018 agreed a restructuring with IMF support.","p":[-59.61,13.1],"pl":"Bridgetown"},
+    {"y":2021.8,"yl":"30 November 2021","k":"turn","x":1,"t":"Barbados becomes a republic","d":"Parliament elected the last governor-general, Sandra Mason, as the first president, and Queen Elizabeth II ceased to be head of state. Barbados remained in the Commonwealth. At the ceremony the singer Rihanna was named a National Hero.","q":"The island became a republic 55 years after independence.","p":[-59.61,13.1],"pl":"Heroes Square, Bridgetown"},
+    {"y":2025.8,"yl":"30 November 2025","k":"rule","t":"President Jeffrey Bostic","d":"In October 2025 Parliament elected Jeffrey Bostic, a former army officer and health minister, as the second president, and he took office on Independence Day. He succeeded Sandra Mason.","p":[-59.61,13.1],"pl":"Bridgetown"},
+    {"y":2026.1,"yl":"11 February 2026","k":"rule","t":"The 2026 election","d":"In a snap election Mia Mottley's Labour Party won all 30 seats in Parliament for the third time running. The leader of the opposition Democratic Labour Party lost his seat. Mottley remains prime minister.","p":[-59.61,13.1],"pl":"Bridgetown"}
+  ]
+}
+}

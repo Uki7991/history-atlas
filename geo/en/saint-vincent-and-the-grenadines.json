@@ -1,0 +1,31 @@
+{
+"a":{
+  "n": "Saint Vincent and the Grenadines",
+  "sum": "Around the start of the Common Era Saladoid farmers came to Saint Vincent; later the island, called Yurumein, was settled by the Kalinago.",
+  "ev": [
+    {"y":200,"yl":"c. 200–1000","k":"move","t":"The first farmers of Saint Vincent","d":"Saladoid farmers sailed to the island from the mainland and founded coastal villages. They grew manioc and sweet potato and made pottery, and some petroglyphs found on the island, for example at Layou, are attributed to them or their successors.","p":[-61.28,13.2],"pl":"Layou"}
+  ]
+},
+"m":{
+  "n": "Saint Vincent and the Grenadines",
+  "sum": "By about 1000 the island was held by the Kalinago, who called it Yurumein, \"the blessed land\".",
+  "ev": [
+    {"y":1200,"yl":"c. 1000–1499","k":"life","t":"The Kalinago of Yurumein","d":"The Kalinago lived on Saint Vincent in villages, growing manioc and fishing. Its steep terrain and its volcano made the island hard for Europeans to settle, and it kept its indigenous independence longer than most.","p":[-61.2,13.25],"pl":"Saint Vincent"}
+  ]
+},
+"h":{
+  "n": "Saint Vincent and the Grenadines",
+  "sum": "The island long remained a stronghold of the Kalinago and Garifuna before becoming a British colony; slavery ended in 1834. Saint Vincent and the Grenadines have been independent since 1979, and in 2025 power changed hands for the first time in 24 years.",
+  "ev": [
+    {"y":1635,"yl":"c. 1635","k":"move","x":1,"t":"The origins of the Garifuna","d":"By tradition, around 1635 a ship carrying Africans into slavery was wrecked near the island and the survivors settled among the Kalinago. From the mingling of the two peoples came the \"Black Caribs\", later called the Garifuna. They kept their own language and culture, inscribed by UNESCO on its intangible heritage list.","q":"Saint Vincent became the cradle of the Garifuna people.","p":[-61.2,13.25],"pl":"Saint Vincent"},
+    {"y":1719,"yl":"1719","k":"move","t":"French settlement","d":"The French from Martinique founded the first European settlement at Barrouallie on the west coast. By a treaty of 1748 France and Britain recognised the island as a neutral possession of the Kalinago, but in 1763 it passed to Britain under the Treaty of Paris.","p":[-61.28,13.23],"pl":"Barrouallie"},
+    {"y":1769,"yl":"1769–1773","k":"battle","t":"The First Carib War","d":"The British began building roads and taking Garifuna land, and war broke out between the two sides. By the treaty of 1773 the Garifuna kept the northern part of the island and the British took the rest for plantations.","p":[-61.15,13.3],"pl":"northern Saint Vincent"},
+    {"y":1795.2,"yl":"1795–1797","k":"battle","x":1,"t":"The Second Carib War and the deportation","d":"The Garifuna led by Joseph Chatoyer, with French support, rose in revolt; Chatoyer was killed in battle on 14 March 1795. After the surrender in 1797 about 5,000 Garifuna were deported to the island of Roatán off Honduras. Descendants of the deportees live today in Central America and the United States.","q":"The Garifuna lost their homeland but kept their culture.","p":[-61.2,13.17],"pl":"Dorsetshire Hill, near Kingstown"},
+    {"y":1834.6,"yl":"1 August 1834","k":"turn","t":"Emancipation","d":"Slavery was abolished, but the freed remained \"apprentices\" of their former owners until 1838. Many former slaves left for other islands and Guiana, and in the 19th century Portuguese from Madeira and Indian indentured workers came to the islands.","p":[-61.22,13.16],"pl":"Kingstown"},
+    {"y":1902.4,"yl":"7 May 1902","k":"life","x":1,"t":"The eruption of La Soufrière","d":"La Soufrière volcano in the north erupted a day before Mont Pelée on Martinique, killing about 1,600 people. A new eruption in April 1979 caused no deaths, and in April 2021 another forced the evacuation of about 16,000 people.","q":"The volcano remains the island's main natural hazard.","p":[-61.18,13.33],"pl":"La Soufrière volcano"},
+    {"y":1979.8,"yl":"27 October 1979","k":"turn","x":1,"t":"Independence","d":"Saint Vincent and the Grenadines became an independent monarchy in the Commonwealth; Milton Cato was the first prime minister. Two months later a brief rebellion on Union Island was put down. From 1984 the country was led by James Mitchell.","p":[-61.22,13.16],"pl":"Kingstown"},
+    {"y":2001.2,"yl":"2001–2025","k":"rule","t":"Ralph Gonsalves","d":"The Unity Labour Party led by Ralph Gonsalves won the 2001 election and governed for 24 years. In a 2009 referendum voters rejected a draft new constitution, and in 2020 the party won again.","p":[-61.22,13.16],"pl":"Kingstown"},
+    {"y":2025.9,"yl":"27–28 November 2025","k":"rule","x":1,"t":"Change of government","d":"The New Democratic Party led by Godwin Friday won the election with an overwhelming majority of seats and replaced Gonsalves. Friday was sworn in on 28 November 2025; in January 2026 Stanley John became governor-general, succeeding Susan Dougan.","p":[-61.22,13.16],"pl":"Kingstown"}
+  ]
+}
+}

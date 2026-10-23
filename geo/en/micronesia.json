@@ -1,0 +1,183 @@
+{
+ "a": {
+  "n": "Micronesia",
+  "sum": "The islands of Yap, Chuuk, Pohnpei and Kosrae were settled by Austronesian seafarers some two to three thousand years ago. Each island developed its own culture, with clans, chiefs and long-distance trade ties.",
+  "ev": [
+   {
+    "y": -500,
+    "yl": "c. 500 BC – early AD",
+    "k": "move",
+    "x": 1,
+    "t": "Settlement of the Caroline Islands",
+    "d": "Austronesian seafarers sailing from the west and south settled Yap, Chuuk, Pohnpei and Kosrae. The people grew taro, breadfruit and coconuts and fished in the lagoons. Navigators used stars and swells for long voyages between atolls.",
+    "p": [
+     158.2,
+     6.9
+    ],
+    "pl": "Pohnpei"
+   }
+  ]
+ },
+ "m": {
+  "n": "Micronesia",
+  "sum": "Between 1000 and 1500 Nan Madol, a city on artificial islets, was built on Pohnpei, the centre of Leluh grew on Kosrae, and Yap developed its exchange system and stone money.",
+  "ev": [
+   {
+    "y": 1180,
+    "yl": "c. 1180–1200",
+    "k": "rule",
+    "x": 1,
+    "t": "Nan Madol",
+    "d": "Construction began off the southeast coast of Pohnpei on Nan Madol, hundreds of artificial islets of basalt columns and coral linked by canals. According to tradition the Saudeleur dynasty ruled here. The ruins are on the UNESCO World Heritage list.",
+    "q": "Without writing or metal, the islanders built a stone city on an immense scale.",
+    "p": [
+     158.33,
+     6.84
+    ],
+    "pl": "Nan Madol, Pohnpei"
+   },
+   {
+    "y": 1250,
+    "yl": "c. 1250–1800",
+    "k": "rule",
+    "t": "Leluh on Kosrae",
+    "d": "On a small island off Kosrae, a centre of chiefs grew up at Leluh, surrounded by stone walls and tombs. The island was governed by a hierarchy of chiefs until the arrival of missionaries in the 19th century.",
+    "p": [
+     163.03,
+     5.32
+    ],
+    "pl": "Leluh, Kosrae"
+   }
+  ]
+ },
+ "h": {
+  "n": "Micronesia",
+  "sum": "Spaniards knew the islands from the 16th century, Germany bought them in 1899, Japan seized them in 1914 and the United States in 1944. Since 1986 the Federated States of Micronesia have been independent in free association with the US.",
+  "ev": [
+   {
+    "y": 1628,
+    "yl": "c. 1628",
+    "k": "turn",
+    "t": "Isokelekel and the end of the Saudeleur",
+    "d": "According to tradition the foreign warrior Isokelekel and his followers overthrew the last Saudeleur and Pohnpei split into several chiefdoms. Historians date this to about the 17th century; no exact date is known.",
+    "p": [
+     158.33,
+     6.84
+    ],
+    "pl": "Nan Madol, Pohnpei"
+   },
+   {
+    "y": 1686,
+    "yl": "1686",
+    "k": "life",
+    "t": "The Caroline Islands",
+    "d": "The Spaniards had long known these islands: in 1525 Diogo da Rocha reached Yap. In 1686 Francisco Lezcano named the archipelago the Carolines after King Charles II of Spain. Spain long counted them as its own but hardly governed them.",
+    "p": [
+     138.13,
+     9.51
+    ],
+    "pl": "Yap"
+   },
+   {
+    "y": 1852,
+    "yl": "1852",
+    "k": "turn",
+    "t": "Missionaries on Pohnpei and Kosrae",
+    "d": "In 1852 American missionaries founded missions on Pohnpei and Kosrae. Diseases arrived via whalers and the population fell sharply. Christianity eventually became the main religion.",
+    "p": [
+     158.2,
+     6.96
+    ],
+    "pl": "Kolonia, Pohnpei"
+   },
+   {
+    "y": 1899,
+    "yl": "1899",
+    "k": "rule",
+    "x": 1,
+    "t": "Germany buys the islands",
+    "d": "After the Spanish–American War Spain sold the Caroline Islands to Germany in 1899 for 25 million pesetas. They were administered as part of German New Guinea. The Sokehs rebellion against the Germans broke out on Pohnpei in 1910–1911.",
+    "p": [
+     158.2,
+     6.96
+    ],
+    "pl": "Kolonia, Pohnpei"
+   },
+   {
+    "y": 1914.8,
+    "yl": "October 1914",
+    "k": "rule",
+    "t": "Japan takes the islands",
+    "d": "In October 1914 Japan occupied the Caroline Islands, and in 1920 the League of Nations gave them to it as a mandate. Japan built ports, plantations and military bases and brought tens of thousands of settlers, more than the native population.",
+    "p": [
+     151.85,
+     7.42
+    ],
+    "pl": "Chuuk (Truk)"
+   },
+   {
+    "y": 1944.1,
+    "yl": "17–18 February 1944",
+    "k": "battle",
+    "x": 1,
+    "t": "Operation Hailstone at Truk",
+    "d": "On 17–18 February 1944 American aircraft crushed the Japanese base in Truk (Chuuk) Lagoon, destroying many ships and aircraft. The sunken vessels still lie in the lagoon and are known today as a diving site and war graves.",
+    "p": [
+     151.85,
+     7.42
+    ],
+    "pl": "Chuuk Lagoon"
+   },
+   {
+    "y": 1979.4,
+    "yl": "10 May 1979",
+    "k": "rule",
+    "x": 1,
+    "t": "FSM Constitution",
+    "d": "After a UN trusteeship under US administration (from 1947), Yap, Chuuk, Pohnpei and Kosrae adopted a common constitution in 1979 and formed the Federated States of Micronesia. Tosiwo Nakayama became the first president. Other parts of the former trust territory, Palau and the Marshall Islands, took their own paths.",
+    "p": [
+     158.16,
+     6.92
+    ],
+    "pl": "Palikir, Pohnpei"
+   },
+   {
+    "y": 1986.8,
+    "yl": "3 November 1986",
+    "k": "rule",
+    "x": 1,
+    "t": "Free association with the US",
+    "d": "On 3 November 1986 the Compact of Free Association with the United States came into force: the country is independent, while the US is responsible for defence and provides aid. The FSM joined the UN in 1991. The compact was renewed in 2003 and again in 2023–2024.",
+    "p": [
+     158.16,
+     6.92
+    ],
+    "pl": "Palikir"
+   },
+   {
+    "y": 2004,
+    "yl": "2004",
+    "k": "life",
+    "t": "Yap, Chuuk and the national economy",
+    "d": "The capital is at Palikir on Pohnpei. Yap is known for its rai stone discs, a form of traditional money, and Chuuk for its lagoon of sunken ships. Tourism and fishing licences, besides American aid, bring the country its main income.",
+    "p": [
+     138.13,
+     9.51
+    ],
+    "pl": "Yap"
+   },
+   {
+    "y": 2023.4,
+    "yl": "May 2023",
+    "k": "rule",
+    "t": "Wesley Simina becomes president",
+    "d": "In May 2023 the FSM Congress elected Wesley Simina president, succeeding David Panuelo. Simina is from Chuuk state. The government continues to develop relations with the United States (including a US defence site on Yap), Japan and Taiwan.",
+    "p": [
+     158.16,
+     6.92
+    ],
+    "pl": "Palikir"
+   }
+  ]
+ }
+}

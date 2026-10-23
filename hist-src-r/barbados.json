@@ -1,0 +1,18 @@
+{"r": [
+{"y0":1625,"y1":1649,"n":"Карл I","ne":"Charles I","t":"король Англии","te":"King of England","s":"Английская колония Барбадос","se":"English colony of Barbados"},
+{"y0":1952,"y1":1966,"n":"Елизавета II","ne":"Elizabeth II","t":"королева Великобритании","te":"Queen of the United Kingdom","s":"Британская колония Барбадос","se":"British colony of Barbados"},
+{"y0":1966,"y1":2021,"n":"Елизавета II","ne":"Elizabeth II","t":"королева Барбадоса","te":"Queen of Barbados","s":"Барбадос","se":"Barbados"},
+{"y0":1966,"y1":1967,"n":"Уинстон Скотт","ne":"Winston Scott","t":"генерал-губернатор","te":"Governor-General","s":"Барбадос","se":"Barbados"},
+{"y0":1966,"y1":1976,"n":"Эрролл Барроу","ne":"Errol Barrow","t":"премьер-министр","te":"Prime Minister","s":"Барбадос","se":"Barbados"},
+{"y0":1976,"y1":1985,"n":"Том Адамс","ne":"Tom Adams","t":"премьер-министр","te":"Prime Minister","s":"Барбадос","se":"Barbados"},
+{"y0":1985,"y1":1986,"n":"Бернард Сент-Джон","ne":"Bernard St John","t":"премьер-министр","te":"Prime Minister","s":"Барбадос","se":"Barbados"},
+{"y0":1986,"y1":1987,"n":"Эрролл Барроу","ne":"Errol Barrow","t":"премьер-министр","te":"Prime Minister","s":"Барбадос","se":"Barbados"},
+{"y0":1987,"y1":1994,"n":"Эрскин Сэндифорд","ne":"Erskine Sandiford","t":"премьер-министр","te":"Prime Minister","s":"Барбадос","se":"Barbados"},
+{"y0":1994,"y1":2008,"n":"Оуэн Артур","ne":"Owen Arthur","t":"премьер-министр","te":"Prime Minister","s":"Барбадос","se":"Barbados"},
+{"y0":2008,"y1":2010,"n":"Дэвид Томпсон","ne":"David Thompson","t":"премьер-министр","te":"Prime Minister","s":"Барбадос","se":"Barbados"},
+{"y0":2010,"y1":2018,"n":"Фрайндел Стюарт","ne":"Freundel Stuart","t":"премьер-министр","te":"Prime Minister","s":"Барбадос","se":"Barbados"},
+{"y0":2018,"y1":null,"n":"Миа Мотли","ne":"Mia Mottley","t":"премьер-министр","te":"Prime Minister","s":"Барбадос","se":"Barbados"},
+{"y0":2018,"y1":2021,"n":"Сандра Мэйсон","ne":"Sandra Mason","t":"генерал-губернатор, затем первый президент (с 2021)","te":"Governor-General, then first President (from 2021)","s":"Барбадос","se":"Barbados"},
+{"y0":2021,"y1":2025,"n":"Сандра Мэйсон","ne":"Sandra Mason","t":"президент","te":"President","s":"Республика Барбадос","se":"Republic of Barbados"},
+{"y0":2025,"y1":null,"n":"Джеффри Бостик","ne":"Jeffrey Bostic","t":"президент","te":"President","s":"Республика Барбадос","se":"Republic of Barbados"}
+]}
