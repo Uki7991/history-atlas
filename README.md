@@ -25,7 +25,10 @@ npx serve .
 ## Источники и оговорки
 
 - Исторические границы: [historical-basemaps](https://github.com/aourednik/historical-basemaps) (A. Ourednik et al., GPL-3.0)
-- Суша и береговые линии: [Natural Earth](https://www.naturalearthdata.com/) (public domain)
+- Суша и береговые линии: [Natural Earth](https://www.naturalearthdata.com/) 1:50m (public domain); политический слой обрезается по ней
+- Современная карта `geo/w2022.json`: Natural Earth 5.1.2 `ne_50m_admin_0_countries`; спорные территории вырезаны по `ne_50m_admin_0_breakaway_disputed_areas` и показаны штриховкой; имена приведены к именам historical-basemaps
+- Исторические карты `geo/w*.json` пересобраны из historical-basemaps (коммит `da7a4b7`, 2026-09-15) с точностью 0,01° (~1 км)
+- Контуры стран, которых нет на исторических картах (`geo/extra.json`): Natural Earth 1:10m
 - Тексты, хронологии и списки правителей обобщают общеизвестные сведения из открытых источников; подготовлены с помощью ИИ и построчно не сверялись с первоисточниками.
 
 Границы условны и не являются официальными; проект не выражает позицию какого-либо государства или организации. Полный текст — в окне «О проекте» внутри атласа.
