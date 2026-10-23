@@ -1,12 +1,26 @@
 {"r": [
+{"y0":1490,"y1":1517,"n":"Ньикан","ne":"Nyikang","t":"легендарный основатель, первый рет (король) шиллук","te":"Legendary founder, first Reth (king) of the Shilluk","s":"Королевство шиллук","se":"Shilluk Kingdom","c":1},
+{"y0":1860,"y1":1905,"n":"Гбудве","ne":"Gbudwe","t":"король азанде (Западная Экватория)","te":"King of the Azande (Western Equatoria)","s":"Королевство азанде","se":"Azande Kingdom","c":1},
+{"y0":1869,"y1":1873,"n":"Сэмюэл Бейкер","ne":"Samuel Baker","t":"губернатор Экваториальной провинции","te":"Governor of Equatoria","s":"Экваториальная провинция (Тюрко-египетский Судан)","se":"Equatoria (Turco-Egyptian Sudan)"},
+{"y0":1874,"y1":1876,"n":"Чарльз Гордон","ne":"Charles Gordon","t":"губернатор Экваториальной провинции","te":"Governor of Equatoria","s":"Экваториальная провинция (Тюрко-египетский Судан)","se":"Equatoria (Turco-Egyptian Sudan)"},
+{"y0":1878,"y1":1889,"n":"Эмин-паша","ne":"Emin Pasha","t":"губернатор Экваториальной провинции","te":"Governor of Equatoria","s":"Экваториальная провинция (Тюрко-египетский Судан)","se":"Equatoria (Turco-Egyptian Sudan)"},
 {"y0":1899,"y1":1916,"n":"Реджинальд Вингейт","ne":"Reginald Wingate","t":"генерал-губернатор Судана","te":"Governor-General of the Sudan","s":"Англо-египетский Судан","se":"Anglo-Egyptian Sudan"},
 {"y0":1917,"y1":1924,"n":"Ли Стэк","ne":"Lee Stack","t":"генерал-губернатор Судана","te":"Governor-General of the Sudan","s":"Англо-египетский Судан","se":"Anglo-Egyptian Sudan"},
+{"y0":1925,"y1":1926,"n":"Джеффри Арчер","ne":"Geoffrey Archer","t":"генерал-губернатор Судана","te":"Governor-General of the Sudan","s":"Англо-египетский Судан","se":"Anglo-Egyptian Sudan"},
+{"y0":1926,"y1":1934,"n":"Джон Мэффи","ne":"John Maffey","t":"генерал-губернатор Судана","te":"Governor-General of the Sudan","s":"Англо-египетский Судан","se":"Anglo-Egyptian Sudan"},
+{"y0":1934,"y1":1940,"n":"Гарольд Макмайкл","ne":"Harold MacMichael","t":"генерал-губернатор Судана","te":"Governor-General of the Sudan","s":"Англо-египетский Судан","se":"Anglo-Egyptian Sudan"},
+{"y0":1940,"y1":1947,"n":"Хьюберт Хаддлстон","ne":"Hubert Huddleston","t":"генерал-губернатор Судана","te":"Governor-General of the Sudan","s":"Англо-египетский Судан","se":"Anglo-Egyptian Sudan"},
+{"y0":1947,"y1":1955,"n":"Роберт Хау","ne":"Robert Howe","t":"генерал-губернатор Судана","te":"Governor-General of the Sudan","s":"Англо-египетский Судан","se":"Anglo-Egyptian Sudan"},
+{"y0":1955,"y1":1956,"n":"Нокс Хелм","ne":"Knox Helm","t":"генерал-губернатор Судана","te":"Governor-General of the Sudan","s":"Англо-египетский Судан","se":"Anglo-Egyptian Sudan"},
 {"y0":1972,"y1":1978,"n":"Абель Алиер","ne":"Abel Alier","t":"председатель Высшего исполнительного совета Южного региона","te":"President of the High Executive Council of the Southern Region","s":"Южный регион (автономия в Судане)","se":"Southern Region (autonomy within Sudan)"},
+{"y0":1978,"y1":1980,"n":"Джозеф Лагу","ne":"Joseph Lagu","t":"председатель Высшего исполнительного совета Южного региона","te":"President of the High Executive Council of the Southern Region","s":"Южный регион (автономия в Судане)","se":"Southern Region (autonomy within Sudan)"},
+{"y0":1980,"y1":1982,"n":"Абель Алиер","ne":"Abel Alier","t":"председатель Высшего исполнительного совета Южного региона","te":"President of the High Executive Council of the Southern Region","s":"Южный регион (автономия в Судане)","se":"Southern Region (autonomy within Sudan)","c":1},
 {"y0":1983,"y1":2005,"n":"Джон Гаранг","ne":"John Garang","t":"лидер НОДС/А","te":"Leader of the SPLM/A","s":"Народно-освободительное движение Судана","se":"Sudan People's Liberation Movement"},
 {"y0":2005,"y1":2011,"n":"Сальва Киир","ne":"Salva Kiir","t":"президент Правительства Южного Судана","te":"President of the Government of Southern Sudan","s":"Южный Судан (автономия)","se":"Southern Sudan (autonomy)"},
 {"y0":2011,"y1":null,"n":"Сальва Киир","ne":"Salva Kiir","t":"президент","te":"President","s":"Республика Южный Судан","se":"Republic of South Sudan"},
 {"y0":2011,"y1":2013,"n":"Риек Мачар","ne":"Riek Machar","t":"вице-президент","te":"Vice President","s":"Республика Южный Судан","se":"Republic of South Sudan"},
 {"y0":2013,"y1":2016,"n":"Джеймс Ваны Игга","ne":"James Wani Igga","t":"вице-президент","te":"Vice President","s":"Республика Южный Судан","se":"Republic of South Sudan"},
 {"y0":2016,"y1":2020,"n":"Табан Денг Гай","ne":"Taban Deng Gai","t":"первый вице-президент","te":"First Vice President","s":"Республика Южный Судан","se":"Republic of South Sudan"},
-{"y0":2020,"y1":2025,"n":"Риек Мачар","ne":"Riek Machar","t":"первый вице-президент (в марте 2025 отстранён и помещён под домашний арест)","te":"First Vice President (suspended and placed under house arrest in March 2025)","s":"Республика Южный Судан","se":"Republic of South Sudan"}
+{"y0":2020,"y1":2025,"n":"Риек Мачар","ne":"Riek Machar","t":"первый вице-президент (в марте 2025 отстранён и помещён под домашний арест)","te":"First Vice President (suspended and placed under house arrest in March 2025)","s":"Республика Южный Судан","se":"Republic of South Sudan"},
+{"y0":2025,"y1":2025,"n":"Бенджамин Бол Мел","ne":"Benjamin Bol Mel","t":"вице-президент","te":"Vice President","s":"Республика Южный Судан","se":"Republic of South Sudan"}
 ]}

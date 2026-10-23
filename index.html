@@ -4402,6 +4402,9 @@ const getJSON = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null
 // все правители — один файл, грузится один раз при первом открытии сюжета
 let rulersP = null;
 const rulers = () => rulersP || (rulersP = getJSON('geo/rulers.json').then(r => r || {}));
+// списки правителей разбиты по первой букве slug (geo/r/<буква>.json), чтобы не грузить все 20 тыс. записей сразу
+const rulerChunks = new Map();
+const rulersFor = slug => { const k = slug[0]; if (!rulerChunks.has(k)) rulerChunks.set(k, getJSON(`geo/r/${k}.json`).then(r => r || {})); return rulerChunks.get(k); };
 // правители исторических держав (p:<имя на карте>) и встроенных сюжетов (e:<id>) — отдельный файл
 let rulers2P = null;
 const rulers2 = () => rulers2P || (rulers2P = getJSON('geo/rulers2.json').then(r => r || {}));
@@ -4411,7 +4414,7 @@ const histParts = p => p && ('a' in p || 'm' in p || 'h' in p) ? [p.a, p.m, p.h]
 // сюжеты, написанные прямо в коде (США, Россия, Китай): правители и древняя/средневековая часть из файла
 async function addMedieval(e, slug){
   if (e._med) return; e._med = true;
-  const [pack, rul] = await Promise.all([getHist(slug), rulers()]);
+  const [pack, rul] = await Promise.all([getHist(slug), rulersFor(slug)]);
   if (rul[slug]) e.rul = rul[slug];
   const [a, md] = histParts(pack);
   const m = {ev: [...(a?.ev || []), ...(md?.ev || [])]};
@@ -4432,7 +4435,7 @@ async function addMedieval(e, slug){
 async function buildCountry(e){
   if (!e.lazy) return;
   const slug = e.id.slice(2);
-  const [pack, rul] = await Promise.all([getHist(slug), rulers()]);
+  const [pack, rul] = await Promise.all([getHist(slug), rulersFor(slug)]);
   let [anc, med, hist] = histParts(pack);
   if (!e.lazy) return;
   if (rul[slug]) e.rul = rul[slug];
