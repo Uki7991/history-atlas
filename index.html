@@ -72,8 +72,8 @@ button{font:inherit;color:inherit}
 .mode-world .snap path:hover{fill-opacity:.85;stroke:var(--ink);stroke-width:1.2}
 /* спорные территории: штриховка поверх, пунктирный контур */
 .snap path.disp{stroke-dasharray:3 2;fill-opacity:.9}
-#disph .dbg{fill:var(--land);fill-opacity:.5}
-#disph .dln{stroke:var(--muted);stroke-width:.55}
+#disph .dbg{fill:var(--muted);fill-opacity:.28}
+#disph .dln{stroke:var(--ink-2);stroke-opacity:.45;stroke-width:1}
 .mode-entity .snap path.pol{fill-opacity:.07;stroke-opacity:.6;cursor:pointer}
 .mode-entity .snap path.zone{fill-opacity:0;stroke-opacity:.18}
 .mode-entity .snap path.pol:hover{fill-opacity:.2}
@@ -396,7 +396,7 @@ body.recexp #map{pointer-events:none}
   <defs>
     <clipPath id="landclip"><path id="landclipPath"></path></clipPath>
     <pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7"><path d="M0,7 L7,0"/></pattern>
-    <pattern id="disph" patternUnits="userSpaceOnUse" width="1.6" height="1.6" patternTransform="rotate(45)"><rect width="1.6" height="1.6" class="dbg"/><path d="M0,0 V1.6" class="dln"/></pattern>
+    <pattern id="disph" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" class="dbg"/><path d="M0,0 V6" class="dln"/></pattern>
   </defs>
 </svg>
 <div id="vignette"></div>
@@ -3630,6 +3630,11 @@ function polColor(name, zone){
 const proj0 = d3.geoNaturalEarth1().fitExtent([[0,0],[1000,520]], {type:'Sphere'});
 const path0 = d3.geoPath(proj0);
 if (path0.digits) path0.digits(2);   // короче строки путей — меньше памяти на DOM и кэш
+// дыра (внутреннее море, озеро) должна идти против внешнего кольца: сама по себе — «весь мир минус дыра»
+function holeFix(ring){
+  const r = ringFix(ring);
+  return r.reverse();
+}
 function ringFix(ring){
   const r = ring.map(c => c.slice()), a = r[0], b = r[r.length-1];
   if (a[0] !== b[0] || a[1] !== b[1]) r.push(a.slice());
@@ -3667,19 +3672,17 @@ function loadSnap(y){
 }
 function decodeSnap(js){
   const q = js.q, feats = [];
+  const dec = arr => { const out = new Array(arr.length / 2); let x = 0, y = 0; for (let i = 0, j = 0; i < arr.length; i += 2, j++){ x += arr[i]; y += arr[i+1]; out[j] = [x / q, y / q]; } return out; };
   for (const f of js.f){
     let n = f.n;
-    const rings = [];
-    for (const arr of f.r){
-      if (arr.length < 8) continue;
-      const out = new Array(arr.length / 2); let x = 0, y = 0;
-      for (let i = 0, j = 0; i < arr.length; i += 2, j++){ x += arr[i]; y += arr[i+1]; out[j] = [x / q, y / q]; }
-      rings.push(ringFix(out));
-    }
-    if (!rings.length) continue;
-    const geo = {type:'MultiPolygon', coordinates: rings.map(r => [r])};
+    // v2: f.p — многоугольники [внешнее кольцо, дыры…] (уже обрезаны по суше); v1: f.r — только внешние кольца
+    const polys = js.v === 2
+      ? f.p.map(P => P.map((arr, k) => k ? holeFix(dec(arr)) : ringFix(dec(arr))))
+      : f.r.filter(arr => arr.length >= 8).map(arr => [ringFix(dec(arr))]);
+    if (!polys.length) continue;
+    const geo = {type:'MultiPolygon', coordinates: polys};
     let big = null, bigA = -1;
-    for (const r of rings){ const g = {type:'Polygon', coordinates:[r]}; const a = path0.area(g); if (a > bigA){ bigA = a; big = g; } }
+    for (const P of polys){ const g = {type:'Polygon', coordinates:P}; const a = path0.area(g); if (a > bigA){ bigA = a; big = g; } }
     const km2 = d3.geoArea(geo) * R2;
     if (js.y === 1930 && n === 'White Russia' && km2 > 5e6) n = 'USSR';
     feats.push({n, zone: ZONE.test(n), disp: !!f.d, d: path0(geo), bb: path0.bounds(geo), c: path0.centroid(big), A: bigA, km2});
@@ -3727,7 +3730,7 @@ const defs = svg.select('defs');
 const gGrad = defs.append('g');
 
 let T = d3.zoomIdentity, W = innerWidth, H = innerHeight, homeK = 1;
-const zoom = d3.zoom().on('zoom', e => { T = e.transform; gWorld.attr('transform', T); d3.select('#hatch').attr('patternTransform', `scale(${1 / T.k})`); updateOverlay(); });
+const zoom = d3.zoom().on('zoom', e => { T = e.transform; gWorld.attr('transform', T); d3.select('#hatch').attr('patternTransform', `scale(${1 / T.k})`); d3.select('#disph').attr('patternTransform', `rotate(45) scale(${1 / T.k})`); updateOverlay(); });
 svg.call(zoom).on('dblclick.zoom', null);
 const scr = p => { const b = proj0(p); return [T.applyX(b[0]), T.applyY(b[1])]; };
 const scrB = b => [T.applyX(b[0]), T.applyY(b[1])];
@@ -3754,15 +3757,8 @@ async function showSnap(y){
   shownSnapY = y; curSnap = snap;
   gSnaps.selectAll('g.snap.leaving').interrupt().remove();   // не копим слои при быстрой перемотке
   gSnaps.selectAll('g.snap').classed('leaving', true).interrupt().transition().duration(reduced ? 0 : 700).style('opacity', 0).remove();
-  // политический слой обрезается по точной суше; мелкие острова и государства, которых нет на суше 1:50 млн, — сами по себе
-  const cid = 'sc' + String(y).replace('-', 'm');
-  defs.selectAll('clipPath.sc').filter(function(){ return this.id !== cid && !document.querySelector(`[clip-path="url(#${this.id})"]`); }).remove();
-  if (!document.getElementById(cid)){
-    const cp = defs.append('clipPath').attr('id', cid).attr('class', 'sc');
-    cp.append('use').attr('href', '#landclipPath');
-    cp.append('path').attr('d', snap.feats.filter(f => f.km2 < 6000).map(f => f.d).join(''));
-  }
-  const g = gSnaps.append('g').attr('class','snap').attr('clip-path', `url(#${cid})`).style('opacity', 0);
+  // контуры уже обрезаны по суше при сборке данных — обрезка во время показа не нужна
+  const g = gSnaps.append('g').attr('class','snap').style('opacity', 0);
   g.selectAll('path').data(snap.feats).join('path')
     .attr('class', d => d.zone ? 'zone' : d.disp ? 'pol disp' : 'pol').attr('d', d => d.d)
     .style('fill', d => d.disp ? 'url(#disph)' : polColor(d.n, d.zone));
@@ -5187,6 +5183,17 @@ let hatchCanvas = null;
 function paintFor(ctx, v, el){
   const id = urlId(v); if (!id) return v;
   const ref = document.getElementById(id); if (!ref) return 'transparent';
+  if (ref.tagName === 'pattern' && ref.id === 'disph'){
+    // спорные территории: полупрозрачный фон и тонкие диагональные штрихи постоянной толщины на экране
+    const c = document.createElement('canvas'); c.width = c.height = 12;
+    const x = c.getContext('2d'), bg = getComputedStyle(ref.querySelector('.dbg')), ln = getComputedStyle(ref.querySelector('.dln'));
+    x.globalAlpha = +bg.fillOpacity; x.fillStyle = bg.fill; x.fillRect(0, 0, 12, 12);
+    x.globalAlpha = +ln.strokeOpacity; x.strokeStyle = ln.stroke; x.lineWidth = 1.6;
+    x.beginPath(); for (const o of [-12, 0, 12]){ x.moveTo(o, 12); x.lineTo(o + 12, 0); } x.stroke();
+    const pat = ctx.createPattern(c, 'repeat'), a = Math.hypot(ctx.getTransform().a, ctx.getTransform().b) || 1;
+    pat.setTransform(new DOMMatrix().scale(EXP_S / a));
+    return pat;
+  }
   if (ref.tagName === 'pattern'){
     if (!hatchCanvas){ hatchCanvas = document.createElement('canvas'); hatchCanvas.width = hatchCanvas.height = 7; }
     const c = hatchCanvas.getContext('2d'), ln = ref.querySelector('path'), cs = ln ? getComputedStyle(ln) : null;
@@ -5307,7 +5314,9 @@ function paintOverlay(ctx, root, s){
   }
   range.detach();
 }
+let EXP_S = 1;   // масштаб кадра относительно экрана: штриховки рисуются в «экранных» пикселях
 function drawFrame(ctx, cw, ch, s){
+  EXP_S = s;
   const root = getComputedStyle(document.documentElement);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.setLineDash([]);
   ctx.fillStyle = root.getPropertyValue('--ocean').trim() || '#0a121c'; ctx.fillRect(0, 0, cw, ch);
