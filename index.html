@@ -4277,7 +4277,8 @@ async function renderEntity(anim, fly){
     if (ev.m) bs.push(path0.bounds({type:'LineString', coordinates: ev.m}));
     if (ev.p){ const p = proj0(ev.p); bs.push([[p[0]-6, p[1]-6], [p[0]+6, p[1]+6]]); }
     if (!bs.length){ for (let j = i; j >= 0; j--) if (e.ev[j].p){ const p = proj0(e.ev[j].p); bs.push([[p[0]-8, p[1]-8], [p[0]+8, p[1]+8]]); break; } }
-    const b = unionBounds(bs); if (b) flyTo(b, items.length ? 18 : 10);
+    // одна точка без территорий — не подлетаем вплотную, чтобы было видно, где это на карте
+    const b = unionBounds(bs); if (b) flyTo(b, items.length ? 18 : inv.length || ev.m || ev.am ? 10 : 5);
   }
 }
 function renderWorld(){
@@ -4395,7 +4396,8 @@ async function addMedieval(e, slug){
   const own = e.ev.map(v => v.y);
   const pre = m.ev.filter(v => v && typeof v.y === 'number' && v.t && v.d && (v.y < e.span[0] || !own.some(y => Math.abs(y - v.y) < 1))).map(v => ({
     y: v.y, yl: v.yl, k: KIND[v.k] ? v.k : 'rule', x: v.x ? 1 : 0, t: v.t, d: v.d, q: v.q, p: v.p, pl: v.pl, am: v.am,
-    b: [snaps.filter(s => s <= v.y + .5).pop() ?? snaps[0]],
+    // древнее первой карты — без политического слоя (только суша)
+    b: v.y >= snaps[0] - .5 ? [snaps.filter(s => s <= v.y + .5).pop()] : undefined,
     inv: (v.inv || []).filter(z => z.ring && z.ring.length >= 3).map(z => ({g: [z.ring], label: z.label || '', c: INV_C}))}));
   if (!pre.length) return;
   e.ev = [...pre, ...e.ev].sort((a, b) => a.y - b.y); e.ev.forEach((v, i) => v.i = i);
@@ -4458,7 +4460,7 @@ async function buildCountry(e){
       const p = Array.isArray(v.p) && v.p.length === 2 ? v.p : c.p;
       return {i, y: v.y, yl: v.yl, k: KIND[v.k] ? v.k : 'rule', x: v.x ? 1 : 0, t: v.t, d: v.d, q: v.q, p, pl: v.pl || name,
         am: Array.isArray(v.am) ? v.am.filter(a => Array.isArray(a) && Array.isArray(a[1]) && a[1].length >= 2) : undefined,
-        m: v.m, mc: v.mc, b: [Y[yi]], sides: sidesAt(yi), inv};
+        m: v.m, mc: v.mc, ...(v.y >= Y[0] - .5 ? {b: [Y[yi]], sides: sidesAt(yi)} : {}), inv};
     });
     const rel = new Set();
     for (const o of E){
