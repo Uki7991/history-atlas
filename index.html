@@ -139,7 +139,7 @@ button{font:inherit;color:inherit}
 /* ---------- chrome ---------- */
 .glass{background:var(--glass);border:1px solid var(--line);box-shadow:var(--shadow);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .top{position:fixed;z-index:6;top:calc(env(safe-area-inset-top,0px) + 14px);left:16px;right:16px;display:flex;gap:12px;align-items:stretch}
-.search{width:340px;flex:none;position:relative}
+.search{width:380px;flex:none;position:relative}
 .sfield{height:76px;border-radius:14px;display:flex;align-items:center;gap:10px;padding:0 10px 0 18px}
 .brand{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
 .brand small{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
@@ -412,6 +412,7 @@ body.recexp #map{pointer-events:none}
       <label class="brand" for="q"><small>Атлас народов и эпох</small><input id="q" type="search" autocomplete="off" placeholder="Народ, страна, личность, битва…"></label>
       <button class="iconbtn" id="recbtn" title="Режим записи (R)" aria-label="Режим записи для видео"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/><circle cx="9.5" cy="12" r="2" fill="currentColor" stroke="none"/></svg></button>
       <button class="iconbtn" id="aboutbtn" title="О проекте" aria-label="О проекте и источниках"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+      <button class="iconbtn" id="fbbtn" title="Обратная связь" aria-label="Сообщить об ошибке или написать нам"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 9.5h7M8.5 12.5h4.5"/></svg></button>
       <button class="iconbtn langbtn" id="lang" title="English" aria-label="Switch to English">EN</button>
       <button class="iconbtn" id="qclear" title="Весь мир" aria-label="Показать весь мир"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></button>
     </div>
@@ -3568,7 +3569,7 @@ const kc = k => `var(${KIND[k][1]})`;
   const NE = '<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>';
   d.querySelector('.ab').innerHTML = `<button class="iconbtn x" aria-label="${L('Закрыть', 'Close')}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>` + L(
 `<h2 id="abouth">О проекте</h2>
-<p class="sub">Некоммерческий научно-популярный атлас для самообразования. Атлас без рекламы, его можно <a href="https://boosty.to/atlasoferas" target="_blank" rel="noopener">поддержать на Boosty</a>.</p>
+<p class="sub">Некоммерческий научно-популярный атлас для самообразования. Атлас без рекламы, его можно <a href="https://boosty.to/atlasoferas" target="_blank" rel="noopener">поддержать на Boosty</a>. Нашли ошибку или есть идея? <a href="/feedback/?lang=ru" target="_blank" rel="noopener">Напишите нам</a>.</p>
 <h3>Источники</h3>
 <ul>
 <li>Исторические границы: открытый набор ${HB} (A. Ourednik и соавторы, лицензия GPL-3.0).</li>
@@ -3587,7 +3588,7 @@ const kc = k => `var(${KIND[k][1]})`;
 <h3>Права</h3>
 <p>Названия, символика и торговые марки принадлежат их владельцам и упоминаются только в справочных целях. Если вы заметили ошибку или считаете, что материал нарушает ваши права, сообщите автору, и материал будет исправлен или удалён.</p>`,
 `<h2 id="abouth">About this project</h2>
-<p class="sub">A non-commercial educational atlas for self-study. No ads; you can <a href="https://boosty.to/atlasoferas" target="_blank" rel="noopener">support it on Boosty</a>.</p>
+<p class="sub">A non-commercial educational atlas for self-study. No ads; you can <a href="https://boosty.to/atlasoferas" target="_blank" rel="noopener">support it on Boosty</a>. Found a mistake or have an idea? <a href="/feedback/?lang=en" target="_blank" rel="noopener">Write to us</a>.</p>
 <h3>Sources</h3>
 <ul>
 <li>Historical borders: the open ${HB} dataset (A. Ourednik et al., GPL-3.0).</li>
@@ -5515,11 +5516,21 @@ function urlSync(force){
   if (urlTimer) return;
   urlTimer = setTimeout(urlNow, Math.max(0, urlLast + (playing ? 1000 : 250) - Date.now()));
 }
+// Кнопка «Обратная связь» в шапке: в открытом сюжете — с его контекстом, иначе просто форма
+{ const fb = $('#fbbtn');
+  if (!REPORT_URL) fb.hidden = true;
+  fb.title = L('Обратная связь', 'Feedback'); fb.setAttribute('aria-label', L('Сообщить об ошибке или написать нам', 'Report an error or send feedback'));
+  fb.addEventListener('click', () => {
+    if (cur) return reportIssue();
+    if (/^mailto:/i.test(REPORT_URL)) { location.href = REPORT_URL; return; }
+    const u = new URL(REPORT_URL, location.href); u.searchParams.set('lang', LANG); window.open(u.href, '_blank', 'noopener');
+  });
+}
 // «Сообщить об ошибке»: mailto с темой и текстом либо новая вкладка с параметрами story, event, year, url
 function reportIssue(){
   if (!REPORT_URL || !cur) return;
   urlSync(true);
-  const ev = cur.ev[idx], f = {story: cur.name, event: ev.t, year: evYear(ev), url: location.href};
+  const ev = cur.ev[idx], f = {story: cur.name, event: ev.t, year: evYear(ev), url: location.href, lang: LANG};
   if (/^mailto:/i.test(REPORT_URL)){
     const subj = L('Ошибка в атласе: ', 'Error in the atlas: ') + f.story + ' · ' + f.event;
     const body = `${L('Сюжет', 'Story')}: ${f.story}\n${L('Событие', 'Event')}: ${f.event}\n${L('Год', 'Year')}: ${f.year}\n${L('Страница', 'Page')}: ${f.url}\n\n${L('Что не так:', 'What is wrong:')}\n`;
