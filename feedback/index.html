@@ -102,7 +102,7 @@
     ev.preventDefault();
     btn.disabled = true; msg.hidden = true;
     try {
-      const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+      const r = await fetch(f.action, { method: 'POST', body: (fd => { for (const [k, v] of [...fd]) if (v === '' && k !== '_gotcha') fd.delete(k); return fd; })(new FormData(f)), headers: { Accept: 'application/json' } });
       if (r.status === 429) throw Object.assign(new Error('limit'), { soft: true });
       if (!r.ok) throw new Error(r.status);
       f.querySelectorAll('label,textarea,input,.hint,button').forEach(el => el.hidden = true);
