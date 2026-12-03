@@ -481,9 +481,15 @@ if (ANALYTICS_TOKEN) addEventListener('load', () => {
   s.setAttribute('data-cf-beacon', JSON.stringify({token: ANALYTICS_TOKEN})); document.head.appendChild(s);
 });
 const NOW_Y = Math.max(2025, new Date().getFullYear());   // «сегодня» для лент и сюжетов
-// Язык интерфейса: сохранённый выбор, иначе по языку браузера. Смена языка перезагружает страницу.
+// Язык интерфейса: сохранённый выбор, иначе по языкам браузера. Смена языка перезагружает страницу.
+// Русский, если среди языков браузера есть хоть один из СНГ (у многих система на английском, а русский — второй).
+// Поисковым роботам — русский: в sitemap «/» объявлен русской версией, «/?lang=en» — английской.
 let LANG = 'ru';
-try { LANG = localStorage.getItem('atlas-lang') || (/^(ru|uk|be|kk|ky|uz|tg)/i.test(navigator.language || '') ? 'ru' : 'en'); } catch {}
+try {
+  const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).join(',');
+  const bot = navigator.webdriver || /bot|crawl|spider|slurp|preview|facebookexternalhit/i.test(navigator.userAgent);
+  LANG = localStorage.getItem('atlas-lang') || (bot || /(^|,)(ru|uk|be|kk|ky|uz|tg|az|hy|ka)\b/i.test(langs) ? 'ru' : 'en');
+} catch {}
 // ?lang=ru|en перекрывает сохранённый язык и запоминается
 const URLQ = new URLSearchParams(location.search), URL_LANG = /^(ru|en)$/.test(URLQ.get('lang')) ? URLQ.get('lang') : null;
 if (URL_LANG){ LANG = URL_LANG; try { localStorage.setItem('atlas-lang', LANG); } catch {} }
