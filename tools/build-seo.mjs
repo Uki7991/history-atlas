@@ -85,6 +85,7 @@ ${alt ? `<link rel="alternate" hreflang="${lang}" href="${abs}">\n<link rel="alt
 <meta property="og:locale" content="${lang === 'en' ? 'en_US' : 'ru_RU'}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="/seo.css">
 <script type="application/ld+json">${JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, '\\u003c')}</script>
