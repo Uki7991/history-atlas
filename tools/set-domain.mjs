@@ -15,7 +15,7 @@ const old = site.origin.replace(/\/$/, '');
 site.origin = origin;
 fs.writeFileSync(siteFile, JSON.stringify(site, null, 2) + '\n');
 
-const pages = ['about', 'sources', 'creators', 'schools', 'support'].map(d => `${d}/index.html`);
+const pages = ['about', 'sources', 'creators', 'schools', 'support', 'feedback'].map(d => `${d}/index.html`);
 for (const f of ['index.html', 'robots.txt', ...pages]){
   const p = path.join(ROOT, f);
   if (!fs.existsSync(p)) continue;
