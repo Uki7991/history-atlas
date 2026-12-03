@@ -1,7 +1,7 @@
 {"r": [
   {"y0":618,"y1":630,"n":"Тон-ябгу-каган","ne":"Tong Yabghu Qaghan","t":"каган (ставка — Суяб)","te":"Khagan (seat at Suyab)","s":"Западно-Тюркский каганат","se":"Western Turkic Khaganate","c":1},
   {"y0":699,"y1":706,"c":1,"n":"Учэлик (Учжэле)","ne":"Wuzhile (Üch-Elik)","t":"каган","te":"Khagan","s":"Тюргешский каганат","se":"Turgesh Khaganate"},
-  {"y0":710,"y1":750,"c":1,"n":"Барс-бег","ne":"Bars Bek","t":"каган (первый известный)","te":"Khagan (first known)","s":"Енисейские кыргызы (Кыргызский каганат)","se":"Yenisei Kyrgyz Khaganate"},
+  {"y0":700,"y1":711,"c":1,"n":"Барс-бег","ne":"Bars Bek","t":"каган (первый известный)","te":"Khagan (first known)","s":"Енисейские кыргызы (Кыргызский каганат)","se":"Yenisei Kyrgyz Khaganate"},
   {"y0":716,"y1":738,"n":"Сулу","ne":"Suluk","t":"каган","te":"Khagan","s":"Тюргешский каганат","se":"Turgesh Khaganate","c":1},
   {"y0":820,"y1":847,"c":1,"n":"Аджо (Аджо-каган)","ne":"Ajo (Azho) Khagan","t":"каган (разгромил Уйгурский каганат в 840)","te":"Khagan (destroyed the Uyghur Khaganate in 840)","s":"Енисейские кыргызы (Кыргызский каганат)","se":"Yenisei Kyrgyz Khaganate"},
   {"y0":840,"y1":893,"c":1,"n":"Билге Кюль Кадыр-хан","ne":"Bilge Kül Qadir Khan","t":"каган (основатель династии)","te":"Khagan (dynasty founder)","s":"Караханидское государство","se":"Kara-Khanid Khanate"},
@@ -63,7 +63,7 @@
   {"y0":1898,"y1":1901,"n":"Сергей Духовской","ne":"Sergey Dukhovskoy","t":"генерал-губернатор Туркестана","te":"Governor-General of Turkestan","s":"Туркестанское генерал-губернаторство (Российская империя)","se":"Governorate-General of Turkestan (Russian Empire)"},
   {"y0":1901,"y1":1904,"n":"Николай Иванов","ne":"Nikolay Ivanov","t":"генерал-губернатор Туркестана","te":"Governor-General of Turkestan","s":"Туркестанское генерал-губернаторство (Российская империя)","se":"Governorate-General of Turkestan (Russian Empire)"},
   {"y0":1904,"y1":1905,"n":"Николай Тевяшёв","ne":"Nikolay Teviashev","t":"генерал-губернатор Туркестана","te":"Governor-General of Turkestan","s":"Туркестанское генерал-губернаторство (Российская империя)","se":"Governorate-General of Turkestan (Russian Empire)"},
-  {"y0":1905,"y1":1906,"c":1,"n":"Дмитрий Субботич","ne":"Dmitry Subbotich","t":"генерал-губернатор Туркестана","te":"Governor-General of Turkestan","s":"Туркестанское генерал-губернаторство (Российская империя)","se":"Governorate-General of Turkestan (Russian Empire)"},
+  {"y0":1905,"y1":1906,"c":1,"n":"Деан Субботич","ne":"Dean Subbotich","t":"генерал-губернатор Туркестана","te":"Governor-General of Turkestan","s":"Туркестанское генерал-губернаторство (Российская империя)","se":"Governorate-General of Turkestan (Russian Empire)"},
   {"y0":1906,"y1":1908,"n":"Николай Гродеков","ne":"Nikolay Grodekov","t":"генерал-губернатор Туркестана","te":"Governor-General of Turkestan","s":"Туркестанское генерал-губернаторство (Российская империя)","se":"Governorate-General of Turkestan (Russian Empire)"},
   {"y0":1909,"y1":1914,"n":"Александр Самсонов","ne":"Alexander Samsonov","t":"генерал-губернатор Туркестана","te":"Governor-General of Turkestan","s":"Туркестанское генерал-губернаторство (Российская империя)","se":"Governorate-General of Turkestan (Russian Empire)"},
   {"y0":1914,"y1":1916,"n":"Фёдор Мартсон","ne":"Fyodor Martson","t":"и. о. генерал-губернатора","te":"Acting Governor-General","s":"Туркестанское генерал-губернаторство (Российская империя)","se":"Governorate-General of Turkestan (Russian Empire)"},

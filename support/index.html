@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тарифы и поддержка — Атлас народов и эпох</title>
+<meta name="description" content="Атлас бесплатен: тариф «Читатель» открывает всю карту, сюжеты и правителей навсегда. Тарифы «Автор» и «Школа» появятся после запуска.">
+<link rel="canonical" href="https://example.com/support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Атлас народов и эпох">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://example.com/support/">
+<meta property="og:title" content="Тарифы и поддержка — Атлас народов и эпох">
+<meta property="og:description" content="Атлас бесплатен: тариф «Читатель» открывает всю карту, сюжеты и правителей навсегда. Тарифы «Автор» и «Школа» появятся после запуска.">
+<meta property="og:image" content="https://example.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+/* Только то, чего нет в styles.css: таблица тарифов, FAQ */
+.pick-tag{display:block;margin-bottom:8px;font-size:13px;font-weight:500;line-height:1.4;text-transform:uppercase;letter-spacing:.14em;color:var(--text)}
+.pick-tag--m{display:none}
+.price{display:block;font-family:var(--font-display);font-weight:500;font-size:clamp(30px,3vw,40px);line-height:1.1;letter-spacing:-0.01em;color:var(--text)}
+.plan-name{display:block;font-family:var(--font-display);font-size:28px;font-weight:500;line-height:1.15;letter-spacing:0;text-transform:none;color:var(--text)}
+table.ruled.plans{table-layout:auto}
+table.ruled.plans td{vertical-align:top}
+table.ruled.plans thead th{vertical-align:bottom}
+table.ruled.plans td .note{display:block;margin-top:6px}
+table.ruled.plans td.feat{font-family:var(--font-display);font-size:20px;font-weight:500;line-height:1.3;color:var(--text)}
+table.ruled.plans thead th.is-pick{border-top:2px solid var(--accent);padding-top:14px}
+table.ruled.plans .btn{margin-top:4px;justify-content:flex-start}
+@media (min-width:640px){
+  table.ruled.plans th:first-child,
+  table.ruled.plans td:first-child{width:26%}
+  table.ruled.plans th:not(:first-child),
+  table.ruled.plans td:not(:first-child){width:24.66%;padding-right:32px}
+}
+@media (max-width:639px){
+  .pick-tag--m{display:block}
+  table.ruled.plans td.feat{font-size:22px;padding-bottom:12px}
+  table.ruled.plans td.feat::before{display:none}
+  table.ruled.plans .btn--primary{width:100%;justify-content:center}
+  table.ruled.plans tr{padding:22px 0}
+}
+
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{
+  display:flex;justify-content:space-between;align-items:baseline;gap:24px;
+  padding:24px 0;cursor:pointer;list-style:none;
+  font-family:var(--font-display);font-size:22px;font-weight:500;line-height:1.3;color:var(--text);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--font-body);font-size:22px;font-weight:400;line-height:1;color:var(--text)}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{color:var(--accent-text)}
+.faq details p{margin:0 0 24px;color:var(--muted)}
+
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">К&nbsp;содержанию</a>
+
+<header class="site-head">
+  <div class="container">
+    <a class="logo" href="/about/">Атлас народов и&nbsp;эпох</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="/">Карта</a></li>
+        <li><a href="/story/">Сюжеты</a></li>
+        <li><a href="/country/">Страны</a></li>
+        <li><a href="/creators/">Для&nbsp;авторов</a></li>
+        <li><a href="/schools/">Для&nbsp;учителей</a></li>
+        <li><a href="/support/" aria-current="page">Тарифы</a></li>
+        <li><a href="/sources/">Источники</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--sm" href="/">Открыть атлас</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 00. Первый экран: заголовок и кадр на одной строке, кадр ниже на 96px -->
+  <section class="hero">
+    <div class="container">
+      <p class="folio"><span class="num">00</span> Тарифы и&nbsp;поддержка · три тарифа, одна карта</p>
+
+      <div class="grid">
+        <div class="span-6 start-1 same-row">
+          <p class="eyebrow">Тарифы и&nbsp;поддержка</p>
+          <h1>Вся карта&nbsp;— <em class="block">бесплатно</em></h1>
+          <p class="lead w-440 mt-28">Тариф «Читатель» открывает атлас целиком и&nbsp;навсегда. Тарифы для&nbsp;тех, кто снимает ролики или ведёт уроки, появятся после запуска.</p>
+          <div class="actions mt-40">
+            <a class="btn btn--primary" href="/">Открыть атлас</a>
+            <a class="btn btn--ghost" href="#plans">Сравнить тарифы</a>
+          </div>
+          <p class="note mt-20">Регистрация не&nbsp;нужна.</p>
+        </div>
+
+        <figure class="span-6 start-7 same-row offset">
+          <div class="frame frame--screen">
+            <img src="/assets/img/b4-seasia-1900.png" width="1600" height="900"
+                 alt="Кадр из атласа: Юго-Восточная Азия в 1900 году">
+          </div>
+          <figcaption>Карта&nbsp;12. Юго-Восточная Азия, <span class="mono">[1900&nbsp;г.]</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01. Тарифы -->
+  <section class="section" id="plans" aria-labelledby="plans-title">
+    <div class="container">
+      <p class="folio"><span class="num">01</span> Тарифы</p>
+
+      <div class="grid">
+        <h2 id="plans-title" class="span-7">Три тарифа, <em>один атлас</em></h2>
+        <p class="lead lead--sm span-5 start-8 offset">Все три открывают одну и&nbsp;ту же&nbsp;карту. Различаются запись видео и&nbsp;то, для&nbsp;кого тариф.</p>
+      </div>
+
+      <div class="mt-72">
+        <table class="ruled plans">
+          <caption class="visually-hidden">Сравнение тарифов «Читатель», «Автор» и&nbsp;«Школа»</caption>
+          <thead>
+            <tr>
+              <th scope="col"><span class="visually-hidden">Параметр</span></th>
+              <th scope="col" id="reader"><span class="plan-name">Читатель</span></th>
+              <th scope="col" id="author" class="is-pick"><span class="pick-tag">В&nbsp;работе</span><span class="plan-name">Автор</span></th>
+              <th scope="col" id="school"><span class="plan-name">Школа</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="feat">Цена</td>
+              <td data-label="Читатель"><span class="price">Бесплатно</span><span class="note">навсегда</span></td>
+              <td data-label="Автор"><span class="price">Скоро</span><span class="note">после запуска</span></td>
+              <td data-label="Школа"><span class="price">Скоро</span><span class="note">после запуска; учителям атлас уже бесплатен</span></td>
+            </tr>
+            <tr>
+              <td class="feat">Для&nbsp;кого</td>
+              <td data-label="Читатель">Школьники, студенты и&nbsp;все, кому интересна история</td>
+              <td data-label="Автор">Авторы роликов для&nbsp;YouTube, Shorts и&nbsp;TikTok</td>
+              <td data-label="Школа">Учителя истории и&nbsp;их классы, режим урока на&nbsp;проекторе</td>
+            </tr>
+            <tr>
+              <td class="feat">Карта и&nbsp;сюжеты</td>
+              <td data-label="Читатель">45 карт границ, 166 сюжетов, 205 стран, 21&nbsp;556 правителей</td>
+              <td data-label="Автор">То же, что и&nbsp;в&nbsp;тарифе «Читатель»</td>
+              <td data-label="Школа">То же, что и&nbsp;в&nbsp;тарифе «Читатель», с&nbsp;режимом урока</td>
+            </tr>
+            <tr>
+              <td class="feat">Запись MP4</td>
+              <td data-label="Читатель">1080p, 16:9 и&nbsp;9:16</td>
+              <td data-label="Автор">4K, 16:9 и&nbsp;9:16</td>
+              <td data-label="Школа">1080p, 16:9 и&nbsp;9:16</td>
+            </tr>
+            <tr>
+              <td class="feat">Свои подписи в&nbsp;кадре</td>
+              <td data-label="Читатель">Да: название ролика и&nbsp;подпись канала, её&nbsp;можно отключить</td>
+              <td data-label="Автор">Да</td>
+              <td data-label="Школа">Да</td>
+            </tr>
+            <tr>
+              <td class="feat">Учителя</td>
+              <td data-label="Читатель">Учителям и&nbsp;классам бесплатно</td>
+              <td data-label="Автор"><span class="muted">Не&nbsp;входит</span></td>
+              <td data-label="Школа">Без&nbsp;ограничения по&nbsp;числу учителей</td>
+            </tr>
+            <tr>
+              <td class="feat"></td>
+              <td data-label="Читатель"><a class="btn btn--primary" href="/">Открыть атлас</a></td>
+              <td data-label="Автор"><a class="btn btn--ghost" href="/creators/">Для&nbsp;авторов</a></td>
+              <td data-label="Школа"><a class="btn btn--ghost" href="/schools/">Для&nbsp;учителей</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. Тёмный разворот: поддержка проекта -->
+  <section class="section night" id="support" aria-labelledby="support-title">
+    <div class="container">
+      <p class="folio"><span class="num">02</span> Поддержка</p>
+
+      <div class="grid">
+        <div class="span-5">
+          <h2 id="support-title">Поддержать <em>проект</em></h2>
+          <p class="lead lead--sm mt-28">Атлас делается без&nbsp;рекламы и&nbsp;без&nbsp;cookies. Способы поддержать проект появятся на&nbsp;этой странице после запуска.</p>
+          <!-- TODO: вставить ссылки Boosty/Ko-fi и убрать hidden -->
+          <div class="actions mt-40" hidden>
+            <a class="btn btn--primary" href="#">Boosty</a>
+            <a class="btn btn--ghost" href="#">Ko-fi</a>
+          </div>
+        </div>
+
+        <div class="span-6 start-7 offset">
+          <p class="eyebrow">На&nbsp;что пойдёт поддержка</p>
+          <ul class="ruled">
+            <li><div class="row"><span class="num">01</span><span class="ttl">Хостинг и&nbsp;трафик карт</span></div></li>
+            <li><div class="row"><span class="num">02</span><span class="ttl">Проверка фактов</span></div></li>
+            <li><div class="row"><span class="num">03</span><span class="ttl">Переводы на&nbsp;новые языки</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. Вопросы -->
+  <section class="section" aria-labelledby="faq-title">
+    <div class="container">
+      <p class="folio"><span class="num">03</span> Вопросы</p>
+
+      <div class="grid">
+        <div class="span-4">
+          <h2 id="faq-title">Вопросы <em>о&nbsp;тарифах</em></h2>
+          <p class="note mt-24">Короткие ответы о&nbsp;бесплатном доступе и&nbsp;будущих тарифах.</p>
+          <!-- TODO: вставить ссылку на форму обратной связи и убрать hidden -->
+          <div class="mt-32" hidden>
+            <a class="btn btn--ghost" href="#">Форма обратной связи</a>
+          </div>
+        </div>
+
+        <div class="span-7 start-6 offset faq">
+          <details>
+            <summary>Можно ли&nbsp;пользоваться атласом бесплатно?</summary>
+            <p>Да. Тариф «Читатель» бесплатный навсегда: вся карта, сюжеты и&nbsp;правители, запись MP4 в&nbsp;1080p. Регистрация не&nbsp;нужна, реклама и&nbsp;cookies не&nbsp;используются.</p>
+          </details>
+          <details>
+            <summary>Нужно ли&nbsp;сейчас за&nbsp;что-то платить?</summary>
+            <p>Нет. Оплата не&nbsp;подключена, и&nbsp;всё, что есть в&nbsp;атласе, доступно бесплатно.</p>
+          </details>
+          <details>
+            <summary>Чем «Автор» будет отличаться от&nbsp;«Читателя»?</summary>
+            <p>Тариф «Автор» появится после запуска. В&nbsp;нём будет запись в&nbsp;4K. Карта, сюжеты, правители, запись в&nbsp;1080p и&nbsp;свои подписи в&nbsp;кадре останутся бесплатными.</p>
+          </details>
+          <details>
+            <summary>Можно ли&nbsp;зарабатывать на&nbsp;роликах, снятых в&nbsp;атласе?</summary>
+            <p>Да, на&nbsp;любом тарифе. Условие одно: укажите источник в&nbsp;описании ролика. Строку для&nbsp;описания можно скопировать на&nbsp;странице <a href="/creators/">«Для&nbsp;авторов»</a>.</p>
+          </details>
+          <details>
+            <summary>Атлас бесплатен для&nbsp;учителей?</summary>
+            <p>Да. Учителя и&nbsp;их классы пользуются атласом бесплатно, без&nbsp;регистрации. Готовые сценарии уроков&nbsp;— на&nbsp;странице <a href="/schools/">«Для&nbsp;учителей»</a>.</p>
+          </details>
+          <details>
+            <summary>Когда появится тариф «Школа»?</summary>
+            <p>После запуска. Условия тарифа объявим на&nbsp;этой странице. До&nbsp;тех пор весь атлас доступен школам бесплатно.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Финальный призыв -->
+  <section class="section section--tight cta" aria-labelledby="cta">
+    <div class="container">
+      <div class="grid">
+        <div class="span-8">
+          <h2 id="cta">Начните с&nbsp;<em>карты</em></h2>
+          <p class="mt-28">Тариф «Читатель» не&nbsp;нужно выбирать: откройте атлас и&nbsp;начните с&nbsp;любого года, от&nbsp;1000&nbsp;г. до&nbsp;н.&nbsp;э. до&nbsp;2022-го.</p>
+          <div class="actions mt-40">
+            <a class="btn btn--primary" href="/">Открыть атлас</a>
+            <a class="btn btn--ghost" href="#author">Тариф «Автор»</a>
+          </div>
+          <p class="note mt-40">Оплата не&nbsp;подключена: сейчас всё в&nbsp;атласе бесплатно.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot night">
+  <div class="container">
+    <div class="grid">
+      <div class="span-3">
+        <p class="foot-brand">Атлас народов и&nbsp;эпох</p>
+        <p class="foot-text">Интерактивная карта мира: границы по&nbsp;годам, сюжеты народов и&nbsp;держав, списки правителей. Работает в&nbsp;браузере.</p>
+      </div>
+
+      <nav class="span-3" aria-label="Страницы сайта">
+        <h2 class="foot-title">Страницы</h2>
+        <ul class="foot-links">
+          <li><a href="/">Открыть атлас</a></li>
+          <li><a href="/story/">Сюжеты</a></li>
+          <li><a href="/country/">Страны</a></li>
+          <li><a href="/about/">О&nbsp;проекте</a></li>
+          <li><a href="/creators/">Для&nbsp;авторов</a></li>
+          <li><a href="/schools/">Для&nbsp;учителей</a></li>
+          <li><a href="/support/" aria-current="page">Тарифы</a></li>
+          <li><a href="/sources/">Источники и&nbsp;оговорки</a></li>
+        </ul>
+      </nav>
+
+      <div class="span-3">
+        <h2 class="foot-title">Источники</h2>
+        <ul class="foot-links">
+          <li><a href="/sources/#sources">historical-basemaps, GPL-3.0</a></li>
+          <li><a href="/sources/#sources">Natural Earth, общественное достояние</a></li>
+        </ul>
+      </div>
+
+      <div class="span-3">
+        <h2 class="foot-title">Оговорка</h2>
+        <p class="foot-text">Границы условны и&nbsp;не&nbsp;являются официальными. Проект не&nbsp;выражает позицию государств и&nbsp;организаций.</p>
+        <p class="lang mt-24">
+          <a href="/support/" aria-current="true" lang="ru">RU</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="/?lang=en" lang="en" hreflang="en">EN</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Атлас народов и&nbsp;эпох</span>
+      <span>Без&nbsp;регистрации, рекламы и&nbsp;cookies</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

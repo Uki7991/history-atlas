@@ -185,7 +185,7 @@
     "ev.35.pl": "Caracas",
     "ev.36.yl": "since 28 February 2026",
     "ev.36.t": "The War with Iran",
-    "ev.36.d": "The United States and Israel launch massive strikes on Iran; on the very first day Supreme Leader Ali Khamenei is killed, and his son Mojtaba Khamenei succeeds him. Iran retaliates with missile and drone strikes on Israel and American bases in the region and closes the Strait of Hormuz, through which a large share of the world’s oil trade passes. A ceasefire holds from 8 April, and from 13 April the United States blockades Iranian ports; in the summer fighting resumes. As of October 2026, talks through mediators have produced no result and shipping through the Strait of Hormuz remains disrupted.",
+    "ev.36.d": "The United States and Israel launch massive strikes on Iran; on the very first day Supreme Leader Ali Khamenei is killed, and his son Mojtaba Khamenei succeeds him. Iran retaliates with missile and drone strikes on Israel and American bases in the region and closes the Strait of Hormuz, through which a large share of the world’s oil trade passes. A ceasefire holds from 8 April, and from 13 April the United States blockades Iranian ports; in the summer fighting resumes. Talks through mediators have so far produced no result and shipping through the Strait of Hormuz remains disrupted.",
     "ev.36.inv.0.label": "Iran",
     "ev.36.pl": "Tehran"
   },
@@ -837,10 +837,10 @@
     "ev.1.d": "The explosion at Reactor No. 4 of the Chernobyl nuclear power plant is the worst accident in the history of nuclear power. Attempts to hush up its scale undermine trust in the authorities.",
     "ev.1.pl": "Chernobyl",
     "ev.2.t": "Ethnic Conflicts",
-    "ev.2.d": "The Armenian–Azerbaijani conflict over Nagorno-Karabakh begins; anti-Armenian pogroms take place in Sumgait (1988) and Baku (1990). The violent dispersal of a rally in Tbilisi (1989), the sending of troops into Baku (1990) and the clashes in Osh (1990) show that the Union is held together above all by force.",
+    "ev.2.d": "The Armenian–Azerbaijani conflict over Nagorno-Karabakh begins; anti-Armenian pogroms take place in Sumgait (1988) and Baku (1990); in 1988–1990 hundreds of thousands of Armenians leave Azerbaijan, and hundreds of thousands of Azerbaijanis leave Armenia. The violent dispersal of a rally in Tbilisi (1989), the sending of troops into Baku (1990) and the clashes in Osh (1990) show that the Union is held together above all by force.",
     "ev.2.pl": "Nagorno-Karabakh",
     "ev.3.t": "The Baltic Way",
-    "ev.3.d": "On the anniversary of the Molotov–Ribbentrop Pact, about two million people form a human chain 600 km long across Estonia, Latvia and Lithuania. In March 1990 Lithuania becomes the first to declare independence.",
+    "ev.3.d": "On the anniversary of the Molotov–Ribbentrop Pact, about two million people form a human chain about 675 km long across Estonia, Latvia and Lithuania. In March 1990 Lithuania becomes the first to declare independence.",
     "ev.3.pl": "Riga",
     "ev.4.t": "The Parade of Sovereignties",
     "ev.4.d": "On 12 June 1990 the RSFSR, followed by the other republics, adopts a declaration of state sovereignty, placing its own laws above those of the Union.",
@@ -922,7 +922,7 @@
     "ev.9.d": "The coronavirus, first identified in Wuhan, China, spreads around the world. Lockdowns bring economies to a halt; about 7 million deaths are officially recorded, while WHO estimates of excess mortality are several times higher.",
     "ev.9.pl": "Wuhan",
     "ev.10.t": "The War in Ukraine",
-    "ev.10.d": "On 24 February 2022 Russia launches a full-scale invasion of Ukraine (called a “special military operation” in Russia). It is the largest war in Europe since the Second World War: millions of refugees, hundreds of thousands killed and wounded, and a deep rift between Russia and the West. In September 2022 Russia proclaims the annexation of four Ukrainian regions, which is not recognized by Ukraine or the UN General Assembly (resolution ES-11/4). As of October 2026 the fighting continues.",
+    "ev.10.d": "On 24 February 2022 Russia launches a full-scale invasion of Ukraine (called a “special military operation” in Russia). It is the largest war in Europe since the Second World War: millions of refugees, hundreds of thousands killed and wounded, and a deep rift between Russia and the West. In September 2022 Russia proclaims the annexation of four Ukrainian regions, which is not recognized by Ukraine or the UN General Assembly (resolution ES-11/4). The fighting continues.",
     "ev.10.pl": "Kyiv"
   },
   "columbus": {

@@ -1,0 +1,397 @@
+/* =====================================================================
+   styles.css — общий стиль сайта-витрины «Атлас народов и эпох».
+   Подключается на всех пяти страницах. Верстать страницы ТОЛЬКО этими классами.
+
+   СПРАВОЧНИК КЛАССОВ
+   Токены          :root — цвета, шрифты, кегли, отступы. Менять только здесь.
+   Контейнер       .container — max 1280px, поля 48px (20px на мобильном).
+   Сетка           .grid — 12 колонок. Ячейка: .span-N (1–12) + .start-N (1–12).
+                   .offset — смещение вниз на 96px (только на десктопе).
+                   .drop — смещение кадра вниз (для заголовка, заходящего на кадр).
+                   .same-row — поставить ячейку в первую строку (для наложения).
+                   .overlap — заголовок поверх кадра (z-index выше кадра).
+   Шапка / подвал  .site-head, .logo, .site-nav (aria-current="page" у текущей),
+                   .site-foot.night, .foot-title, .foot-links, .foot-bottom, .lang
+   Кнопки          .btn — база: 56px, uppercase 13px.
+                   .btn--primary — главная, тёмная (#1B1815).
+                   .btn--on-dark — главная на тёмном фоне (внутри .night — автоматически).
+                   .btn--ghost — текстовая ссылка с линией и стрелкой →.
+                   .btn--sm — 44px, для шапки.
+                   .actions — ряд кнопок (на мобильном кнопки в столбик).
+   Рубрики         .eyebrow — рубрика над заголовком (uppercase 13px, трекинг .14em).
+                   .folio — колонтитул раздела:
+                     <p class="folio"><span class="num">02</span> Сюжеты</p>
+   Текст           h1 / h2 / h3 — Playfair 500. em внутри h1/h2 — курсив цвета акцента.
+                   .lead — лид-абзац курсивом 22–28px.
+                   .dropcap — буквица у первого абзаца (класс на абзаце).
+                   .note — мелкий приглушённый текст 13px.
+                   .muted — приглушённый цвет текста.
+   Моно и номера  .mono — моноширинный шрифт для годов, координат, номеров: [1240 г.]
+                   .num — номер 01, 02 курсивом цвета акцента.
+   Кадры           figure > .frame > img + figcaption.
+                   .frame — кадр с проявлением (opacity + scale 1.04→1, 800ms, один раз).
+                   .frame--screen — тонкая рамка 1px вокруг кадра.
+                   figcaption — подпись мелким кеглем; год в ней — <span class="mono">.
+   Поверхности     .night — тёмная секция (ночной разворот). Подвал тоже .night.
+                   .section — вертикальный ритм секции (80–170px).
+                   .section--tight — то же, но короче.
+                   .card — линейка сверху вместо карточки с фоном (колонка с номером,
+                     заголовком H3 и текстом).
+   Списки и таблицы .ruled — линейчатый список (ul.ruled > li) или таблица (table.ruled).
+                   В ul.ruled внутри li — ссылка a или div.row:
+                     .ttl — название (Playfair), .arr — стрелка →.
+                   В таблице каждая td на мобильном получает data-label="Название колонки".
+                   .stat-row — строка цифр: li > .val (моно, крупно) + .lbl.
+   Цитата          .pull-quote — blockquote: p (крупная антиква курсивом) + cite (рубрика).
+
+   Всё, что тестовое (цены, отзывы, имена), помечено в HTML комментариями.
+   ===================================================================== */
+
+/* ---------- Токены ---------- */
+:root{
+  --bg:#F5F0E8; --surface:#EBE4D8; --text:#1B1815; --muted:#6A6259; --line:#CFC6B8;
+  --accent:#94661C;          /* охра атласа: только крупный текст (от 24px) и линии */
+  --accent-text:#7E5414;     /* тот же оттенок темнее: мелкий текст, номера, ссылки (5,8:1 на бумаге) */
+  --btn-hover:#3A332C;
+  --night:#0C1117; --night-2:#141B23; --night-text:#ECE6DA; --night-muted:#8C96A3; --night-line:rgba(236,230,218,.12);
+  --gold:#DCB067;            /* акцент на тёмном */
+  --font-display:"Playfair Display",serif; --font-body:"Jost",sans-serif; --font-mono:"IBM Plex Mono",monospace;
+  --display-weight:500; --display-tracking:-0.015em; --display-leading:0.98;
+  --h1:clamp(42px,6.4vw,100px); --h2:clamp(34px,4.6vw,64px); --h3:26px; --body:18px; --small:13px;
+  --section:clamp(72px,8.5vw,120px); --edge:clamp(56px,6vw,88px); --container:1280px;
+  --gutter:48px; --gutter-m:20px; --gap:32px; --row-gap:48px;
+}
+
+/* ---------- База ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:var(--font-body);font-size:var(--body);font-weight:400;line-height:1.6;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+img{display:block;max-width:100%;height:auto}
+ul,ol{margin:0;padding:0}
+table{border-collapse:collapse}
+figure{margin:0}
+q{quotes:"«" "»" "„" "“"}
+a{color:var(--text);text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{color:var(--accent-text)}
+:focus-visible{outline:2px solid var(--accent-text);outline-offset:4px}
+p{margin:0 0 1em;max-width:62ch;text-wrap:pretty}
+h1,h2,h3{margin:0;font-family:var(--font-display);font-weight:var(--display-weight);color:var(--text);text-wrap:balance}
+h1{font-size:var(--h1);line-height:var(--display-leading);letter-spacing:var(--display-tracking);text-wrap:wrap}
+h2{font-size:var(--h2);line-height:1.04;letter-spacing:-0.01em}
+h3{font-size:var(--h3);line-height:1.2}
+em{font-style:italic}
+h1 em,h2 em{color:var(--accent)}
+.block{display:block}
+
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:var(--gutter-m);top:-100px;z-index:10;padding:12px 16px;background:var(--text);color:var(--bg);font-size:13px;text-transform:uppercase;letter-spacing:.14em;text-decoration:none}
+.skip-link:focus{top:12px}
+
+/* ---------- Контейнер и сетка ---------- */
+.container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter-m)}
+@media (min-width:768px){.container{padding-inline:var(--gutter)}}
+
+.grid{
+  display:grid;grid-template-columns:repeat(12,minmax(0,1fr));
+  column-gap:var(--gap);row-gap:var(--row-gap);align-items:start;
+}
+.grid > *{min-width:0}
+.span-1{grid-column-end:span 1}.span-2{grid-column-end:span 2}.span-3{grid-column-end:span 3}
+.span-4{grid-column-end:span 4}.span-5{grid-column-end:span 5}.span-6{grid-column-end:span 6}
+.span-7{grid-column-end:span 7}.span-8{grid-column-end:span 8}.span-9{grid-column-end:span 9}
+.span-10{grid-column-end:span 10}.span-11{grid-column-end:span 11}.span-12{grid-column-end:span 12}
+.start-1{grid-column-start:1}.start-2{grid-column-start:2}.start-3{grid-column-start:3}
+.start-4{grid-column-start:4}.start-5{grid-column-start:5}.start-6{grid-column-start:6}
+.start-7{grid-column-start:7}.start-8{grid-column-start:8}.start-9{grid-column-start:9}
+.start-10{grid-column-start:10}.start-11{grid-column-start:11}.start-12{grid-column-start:12}
+.same-row{grid-row:1}
+
+/* Смещение по сетке: соседние колонки не выровнены по верху (96px). */
+.offset{margin-top:96px}
+.drop{margin-top:clamp(160px,17vw,260px)}
+.overlap{position:relative;z-index:2}
+
+/* ---------- Рубрики, номера, моно ---------- */
+.eyebrow{
+  display:block;margin:0 0 20px;font-size:13px;font-weight:500;line-height:1.4;
+  text-transform:uppercase;letter-spacing:.14em;color:var(--muted);
+}
+.folio{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;max-width:none;
+  margin:0 0 56px;padding-top:16px;border-top:1px solid var(--line);
+  font-size:13px;font-weight:500;line-height:1.4;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);
+}
+.folio .num{font-size:20px;text-transform:none;letter-spacing:0}
+.num{
+  font-family:var(--font-display);font-style:italic;font-weight:500;
+  font-size:22px;line-height:1;color:var(--accent-text);
+}
+.mono{
+  font-family:var(--font-mono);font-size:13px;font-weight:400;line-height:1.4;
+  letter-spacing:0;white-space:nowrap;font-variant-numeric:tabular-nums;
+}
+.lead{
+  font-family:var(--font-display);font-style:italic;font-weight:500;
+  font-size:clamp(22px,2.2vw,28px);line-height:1.35;color:var(--text);max-width:34ch;text-wrap:balance;
+}
+.dropcap::first-letter{
+  float:left;font-family:var(--font-display);font-weight:500;font-size:5.2em;line-height:.8;
+  margin:.06em .12em 0 0;color:var(--accent);font-style:normal;
+}
+.note{font-size:var(--small);line-height:1.5;color:var(--muted)}
+.muted{color:var(--muted)}
+
+/* ---------- Шапка ---------- */
+.site-head{border-bottom:1px solid var(--line)}
+.site-head .container{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:12px 32px;padding-block:20px;
+}
+.logo{
+  font-family:var(--font-display);font-weight:500;font-size:22px;line-height:1.1;
+  letter-spacing:-0.01em;color:var(--text);text-decoration:none;
+}
+.site-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:0 28px}
+.site-nav a{
+  display:inline-flex;align-items:center;min-height:44px;
+  font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.14em;text-decoration:none;
+}
+.site-nav a[aria-current="page"]{color:var(--accent-text);text-decoration:underline;text-underline-offset:.4em}
+
+/* ---------- Кнопки ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:56px;padding:0 32px;border:0;border-radius:0;
+  font-family:var(--font-body);font-size:13px;font-weight:500;line-height:1;
+  text-transform:uppercase;letter-spacing:.14em;text-decoration:none;cursor:pointer;
+  transition:background-color 200ms ease,color 200ms ease;
+}
+.btn--primary{background:var(--text);color:var(--bg)}
+.btn--primary:hover{background:var(--btn-hover);color:var(--bg)}
+.btn--on-dark,
+.night .btn--primary{background:var(--night-text);color:var(--night)}
+.btn--on-dark:hover,
+.night .btn--primary:hover{background:#D9D2C4;color:var(--night)}
+.btn--sm{min-height:44px;padding:0 20px}
+
+.btn--ghost{
+  display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;border-radius:0;
+  border-bottom:1px solid var(--text);background:none;color:var(--text);
+  font-family:var(--font-body);font-size:13px;font-weight:500;line-height:1.35;
+  text-transform:uppercase;letter-spacing:.14em;text-decoration:none;cursor:pointer;
+}
+.btn--ghost::after{content:"→";margin-left:10px;transition:transform 200ms ease}
+.btn--ghost:hover{color:var(--accent-text);border-color:var(--accent-text)}
+.btn--ghost:hover::after{transform:translateX(4px)}
+
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:20px 36px}
+
+/* ---------- Кадры ---------- */
+.frame{position:relative;overflow:hidden;background:var(--surface)}
+.frame img{width:100%;height:auto}
+.frame--screen{outline:1px solid var(--line);outline-offset:12px}
+figcaption{margin-top:16px;font-size:var(--small);line-height:1.5;color:var(--muted)}
+figcaption .mono{color:var(--text)}
+@keyframes frame-in{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:no-preference){
+  .frame img{animation:frame-in 800ms cubic-bezier(.2,.6,.2,1) both}
+}
+
+/* ---------- Секции и поверхности ---------- */
+.section{padding-block:var(--section)}
+.section--tight{padding-block:clamp(64px,9vw,120px)}
+.night{background:var(--night);color:var(--night-text)}
+.night h1,.night h2,.night h3{color:var(--night-text)}
+.night h1 em,.night h2 em{color:var(--gold)}
+.night a{color:var(--night-text)}
+.night a:hover{color:var(--gold)}
+.night .lead{color:var(--night-text)}
+.night .muted,.night .note,.night .eyebrow{color:var(--night-muted)}
+.night .folio{border-color:var(--night-line);color:var(--night-muted)}
+.night .folio .num,.night .num{color:var(--gold)}
+.night .frame{background:var(--night-2)}
+.night figcaption{color:var(--night-muted)}
+.night figcaption .mono{color:var(--night-text)}
+.night .frame--screen{outline-color:var(--night-line)}
+.night .btn--ghost{color:var(--night-text);border-color:var(--night-text)}
+.night .btn--ghost:hover{color:var(--gold);border-color:var(--gold)}
+
+.card{padding:28px 28px 8px 0;border-top:1px solid var(--line)}
+.card .num{display:block;margin-bottom:24px}
+.card h3{margin-bottom:12px}
+.card p{margin-bottom:24px}
+.night .card{border-color:var(--night-line)}
+
+/* ---------- Единый ритм: между секциями одинаковый воздух ----------
+   Светлая за светлой: отступ сверху снят, остаётся нижний (--section).
+   У границы бумаги и ночи на бумажной стороне короче (--edge): иначе получается пустой экран. */
+.hero{padding-block:clamp(32px,4vw,56px) clamp(72px,9vw,128px)}
+.hero .folio{margin-bottom:clamp(32px,3.4vw,48px)}
+.hero h1 + .lead{margin-top:clamp(24px,2.4vw,32px)}
+main > section:not(.night) + section:not(.night){padding-top:0}
+main > section:not(.night):has(+ .night){padding-bottom:var(--edge)}
+main > .night + section:not(.night){padding-top:var(--edge)}
+main > .night + .night{padding-top:0}
+main > section:last-child:not(.night){padding-bottom:var(--edge)}
+.cta .container::before{content:"";display:block;margin-bottom:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+main > .night + .cta .container::before{display:none}
+
+/* Заголовок, заходящий на кадр: подложка цвета фона под строкой, чтобы курсив не терялся на тёмной карте */
+.overlap h1 em.block{width:fit-content;max-width:100%;padding:0 .14em .05em 0;background:var(--bg)}
+.night .overlap h1 em.block{background:var(--night)}
+
+/* ---------- Линейчатые списки и таблицы ---------- */
+.ruled{border-bottom:1px solid var(--line)}
+ul.ruled{list-style:none}
+ul.ruled > li{border-top:1px solid var(--line)}
+ul.ruled > li > a,
+ul.ruled > li > .row{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;
+  padding:20px 0;text-decoration:none;color:inherit;
+}
+ul.ruled > li > a:hover .ttl{color:var(--accent-text)}
+.ruled .ttl{flex:1 1 220px;font-family:var(--font-display);font-size:22px;font-weight:500;line-height:1.25}
+.ruled .mono{flex:0 0 auto;min-width:120px;color:var(--muted)}
+.ruled .arr{margin-left:auto;color:var(--accent-text);font-size:18px;line-height:1}
+.night .ruled,.night ul.ruled > li{border-color:var(--night-line)}
+.night ul.ruled .mono{color:var(--night-muted)}
+.night ul.ruled .arr{color:var(--gold)}
+
+@media (min-width:768px){
+  ul.ruled--2{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gap)}
+}
+table.ruled{width:100%}
+table.ruled th,table.ruled td{
+  padding:18px 24px 18px 0;border-top:1px solid var(--line);
+  text-align:left;vertical-align:baseline;font-size:16px;line-height:1.4;
+}
+table.ruled th{
+  padding-top:0;padding-bottom:12px;border-top:0;border-bottom:1px solid var(--line);
+  font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);
+}
+table.ruled td.mono{color:var(--muted);font-size:14px}
+
+/* Цифры в строке */
+.stat-row{
+  list-style:none;display:flex;flex-wrap:wrap;gap:20px 0;
+  margin:0;padding:20px 0 0;border-top:1px solid var(--line);
+}
+.stat-row > li{padding-right:28px;margin-right:28px;border-right:1px solid var(--line)}
+.stat-row > li:last-child{border-right:0;padding-right:0;margin-right:0}
+.stat-row .val{
+  display:block;font-family:var(--font-mono);font-size:clamp(24px,2.6vw,32px);
+  font-weight:500;line-height:1.1;color:var(--text);letter-spacing:-0.01em;white-space:nowrap;
+}
+.stat-row .lbl{display:block;margin-top:8px;font-size:13px;line-height:1.3;color:var(--muted)}
+.night .stat-row{border-color:var(--night-line)}
+.night .stat-row > li{border-color:var(--night-line)}
+.night .stat-row .val{color:var(--night-text)}
+.night .stat-row .lbl{color:var(--night-muted)}
+
+/* ---------- Цитата ---------- */
+.pull-quote{margin:0;max-width:none}
+.pull-quote p{
+  margin:0;max-width:26ch;font-family:var(--font-display);font-style:italic;font-weight:500;
+  font-size:clamp(32px,4.2vw,52px);line-height:1.15;letter-spacing:-0.01em;color:var(--text);text-wrap:balance;
+}
+.pull-quote cite{
+  display:block;margin-top:28px;font-style:normal;font-size:13px;font-weight:500;
+  text-transform:uppercase;letter-spacing:.14em;color:var(--muted);
+}
+.pull-quote cite::before{content:"— "}
+
+/* ---------- Утилиты отступов и ширины ---------- */
+.mt-20{margin-top:20px}.mt-24{margin-top:24px}.mt-28{margin-top:28px}.mt-32{margin-top:32px}
+.mt-40{margin-top:40px}.mt-56{margin-top:56px}.mt-72{margin-top:72px}
+.w-520{max-width:520px}
+.w-440{max-width:440px}
+.lead--sm{font-size:22px}
+@media (max-width:767px){.mt-72{margin-top:48px}.mt-56{margin-top:40px}}
+
+/* ---------- Подвал ---------- */
+.site-foot{padding-block:clamp(72px,9vw,112px) 32px}
+.foot-title{
+  margin:0 0 20px;font-size:13px;font-weight:500;line-height:1.4;
+  text-transform:uppercase;letter-spacing:.14em;color:var(--night-muted);
+}
+.foot-brand{font-family:var(--font-display);font-weight:500;font-size:24px;line-height:1.2;color:var(--night-text);margin-bottom:16px}
+.foot-links{list-style:none;display:grid;gap:10px}
+.foot-links a{color:var(--night-text);text-decoration:none;font-size:16px;line-height:1.5}
+.foot-links a:hover{color:var(--gold)}
+.foot-text{font-size:15px;line-height:1.6;color:var(--night-text)}
+.foot-text + .foot-text{margin-top:12px}
+.foot-bottom{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;
+  margin-top:72px;padding-top:24px;border-top:1px solid var(--night-line);
+  font-size:13px;line-height:1.5;color:var(--night-muted);
+}
+.lang{display:flex;gap:10px;margin:0;max-width:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.lang a{color:var(--night-muted);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.lang a:hover{color:var(--gold)}
+.lang [aria-current="true"]{color:var(--night-text)}
+.lang .sep{color:var(--night-muted);display:inline-flex;align-items:center;min-height:44px}
+
+/* =====================================================================
+   Планшет: до 1023px — подвал в две колонки
+   ===================================================================== */
+@media (max-width:1023px){
+  .site-foot .span-3{grid-column-end:span 6}
+}
+
+/* =====================================================================
+   Мобильный: до 767px. Сетка в один столбик, смещения сняты.
+   ===================================================================== */
+@media (max-width:767px){
+  :root{--row-gap:40px;--gap:20px}
+  .grid > *{grid-column:1 / -1 !important;grid-row:auto !important}
+  .offset,.drop{margin-top:0}
+  .folio{margin-bottom:40px}
+  .site-head .container{padding-block:16px}
+  .site-nav{order:3;width:100%}
+  .site-nav ul{gap:0 22px}
+  .site-nav a{min-height:44px}
+  .card{padding-right:0}
+  .stat-row{gap:20px 0}
+  .stat-row > li{flex:1 1 45%;padding-right:0;margin-right:0;border-right:0}
+  .stat-row .val{white-space:normal}
+  .foot-bottom{margin-top:48px}
+}
+
+/* Таблица превращается в стопку карточек без горизонтальной прокрутки */
+@media (max-width:639px){
+  table.ruled thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table.ruled,
+  table.ruled tbody,
+  table.ruled tr,
+  table.ruled td{display:block;width:100%}
+  table.ruled tr{padding:18px 0;border-top:1px solid var(--line)}
+  table.ruled tr:last-child{border-bottom:1px solid var(--line)}
+  table.ruled td{padding:4px 0;border:0;font-size:17px}
+  table.ruled td::before{
+    content:attr(data-label);display:block;margin-bottom:2px;
+    font-size:12px;font-weight:500;line-height:1.4;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);
+  }
+  table.ruled td.mono{font-size:15px}
+  table.ruled td.mono::before{display:none}
+  .night table.ruled tr{border-color:var(--night-line)}
+  .night table.ruled td::before{color:var(--night-muted)}
+  .site-head .container{gap:12px 16px}
+  .logo{font-size:18px}
+  .site-head .btn--sm{padding:0 12px;letter-spacing:.08em}
+  ul.ruled > li{position:relative}
+  .ruled .ttl{flex-basis:100%;padding-right:28px}
+  .ruled .mono{min-width:0}
+  ul.ruled .arr{position:absolute;right:0;top:22px}
+}
+
+/* Кнопки в столбик на узком экране */
+@media (max-width:519px){
+  .actions{flex-direction:column;align-items:stretch;gap:16px}
+  .actions .btn{width:100%}
+  .actions .btn--ghost{width:auto;align-self:flex-start}
+}

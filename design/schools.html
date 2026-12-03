@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Для учителей — уроки истории с картой | Атлас народов и эпох</title>
+<meta name="description" content="Сценарии уроков истории по классам: ссылка открывает карту атласа на нужном годе. Бесплатно для одного учителя, тариф «Школа» для всей школы.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Только для этой страницы: ширины колонок таблицы сценариев. */
+  table.ruled th:nth-child(1),table.ruled td:nth-child(1){width:120px}
+  table.ruled th:nth-child(2),table.ruled td:nth-child(2){width:24%}
+  table.ruled th:nth-child(4),table.ruled td:nth-child(4){width:250px}
+  table.ruled td .ttl{font-family:var(--font-display);font-size:22px;font-weight:500;line-height:1.25}
+  table.ruled td .go{
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;
+    font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.14em;
+    color:var(--text);text-decoration:none;border-bottom:1px solid var(--text);
+  }
+  table.ruled td .go:hover{color:var(--accent-text);border-color:var(--accent-text)}
+  table.ruled td .go::after{content:"→"}
+  /* Строки списка шагов на тёмном фоне: ровные отступы */
+  .steps .row .num{min-width:34px}
+  @media (max-width:639px){
+    table.ruled th:nth-child(n),table.ruled td:nth-child(n){width:auto}
+    table.ruled td .ttl{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">К&nbsp;содержанию</a>
+
+<header class="site-head">
+  <div class="container">
+    <a class="logo" href="index.html">Атлас народов и&nbsp;эпох</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="creators.html">Для&nbsp;авторов</a></li>
+        <li><a href="schools.html" aria-current="page">Для&nbsp;учителей</a></li>
+        <li><a href="support.html">Тарифы</a></li>
+        <li><a href="about.html">О&nbsp;проекте</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--sm" href="../index.html">Открыть атлас</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 00. Первый экран -->
+  <section class="hero">
+    <div class="container">
+      <p class="folio"><span class="num">00</span> Для&nbsp;учителей · уроки с&nbsp;картой</p>
+
+      <div class="grid">
+        <div class="span-7 start-1 same-row overlap">
+          <p class="eyebrow">Для&nbsp;учителей истории и&nbsp;обществознания</p>
+          <h1>Урок истории, <span class="block">который <em>видно</em></span></h1>
+          <p class="lead w-440 mt-28">Готовые сценарии уроков по&nbsp;классам. Каждая ссылка открывает атлас на&nbsp;нужном годе, остаётся только объяснить.</p>
+          <div class="actions mt-40">
+            <a class="btn btn--primary" href="../index.html?e=mongol&amp;y=1240">Попробовать на&nbsp;уроке</a>
+            <a class="btn btn--ghost" href="#lessons">Сценарии по&nbsp;классам</a>
+          </div>
+          <p class="note mt-20">Бесплатно для&nbsp;одного учителя. Регистрация не&nbsp;нужна.</p>
+        </div>
+
+        <figure class="span-6 start-7 same-row drop">
+          <div class="frame frame--screen">
+            <img src="img/shot-4-egypt.png" width="1600" height="900"
+                 alt="Кадр из атласа: битва при Кадеше на карте Ближнего Востока, 1274 год до н. э.">
+          </div>
+          <figcaption>Карта&nbsp;04. Битва при&nbsp;Кадеше, <span class="mono">[1274 до&nbsp;н.&nbsp;э.]</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01. Сценарии по классам -->
+  <section class="section" id="lessons" aria-labelledby="lessons-title">
+    <div class="container">
+      <p class="folio"><span class="num">01</span> Сценарии по&nbsp;классам</p>
+
+      <div class="grid">
+        <h2 id="lessons-title" class="span-8">Четыре урока&nbsp;— <em>четыре ссылки</em></h2>
+        <p class="span-4 start-9 offset muted">Год уже стоит в&nbsp;ссылке. Откройте её до&nbsp;звонка, и&nbsp;карта будет на&nbsp;месте, когда класс зайдёт в&nbsp;кабинет.</p>
+      </div>
+
+      <div class="grid mt-72">
+        <div class="span-12">
+          <!-- Сценарии: тексты и выбор сюжетов — авторские, даты приблизительны -->
+          <table class="ruled">
+            <caption class="visually-hidden">Сценарии уроков по&nbsp;классам</caption>
+            <thead>
+              <tr>
+                <th scope="col">Класс</th>
+                <th scope="col">Тема</th>
+                <th scope="col">Что показать на&nbsp;карте</th>
+                <th scope="col">Ссылка</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono" data-label="Класс">5&nbsp;кл.</td>
+                <td data-label="Тема"><span class="ttl">Древний Египет и&nbsp;соседи</span></td>
+                <td data-label="Что показать на карте">Карта мира около 1000&nbsp;г. до&nbsp;н.&nbsp;э.: Египет, хетты и&nbsp;ассирийцы на&nbsp;одной карте. Попросите класс найти Нил и&nbsp;сказать, где заканчиваются земли Египта.</td>
+                <td data-label="Ссылка"><a class="go" href="../index.html?y=-1000">Карта&nbsp;1000&nbsp;г. до&nbsp;н.&nbsp;э.</a></td>
+              </tr>
+              <tr>
+                <td class="mono" data-label="Класс">6&nbsp;кл.</td>
+                <td data-label="Тема"><span class="ttl">Монгольские завоевания</span></td>
+                <td data-label="Что показать на карте">Как за&nbsp;несколько десятилетий владения Чингисхана выросли от&nbsp;Монголии до&nbsp;Руси. Покажите, где проходила граница Золотой Орды, и&nbsp;сравните с&nbsp;1206 годом.</td>
+                <td data-label="Ссылка"><a class="go" href="../index.html?e=mongol&amp;y=1240">Монголы, 1240&nbsp;г.</a></td>
+              </tr>
+              <tr>
+                <td class="mono" data-label="Класс">8&nbsp;кл.</td>
+                <td data-label="Тема"><span class="ttl">Наполеоновские войны</span></td>
+                <td data-label="Что показать на карте">Европа в&nbsp;1812 году, накануне похода в&nbsp;Россию. Затем откройте 1815 год и&nbsp;сравните: что изменилось после Венского конгресса.</td>
+                <td data-label="Ссылка"><a class="go" href="../index.html?e=napoleon&amp;y=1812">Наполеон, 1812&nbsp;г.</a></td>
+              </tr>
+              <tr>
+                <td class="mono" data-label="Класс">10–11&nbsp;кл.</td>
+                <td data-label="Тема"><span class="ttl">Холодная война</span></td>
+                <td data-label="Что показать на карте">Два блока на&nbsp;одной карте в&nbsp;1962 году. Переключайте годы от&nbsp;1945-го до&nbsp;1991-го и&nbsp;обсудите, что изменилось к&nbsp;концу войны и&nbsp;почему.</td>
+                <td data-label="Ссылка"><a class="go" href="../index.html?e=coldwar&amp;y=1962">Холодная война, 1962</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. Тёмный разворот: подготовка за 5 минут -->
+  <section class="section night" aria-labelledby="prep-title">
+    <div class="container">
+      <p class="folio"><span class="num">02</span> Подготовка за&nbsp;пять минут</p>
+
+      <div class="grid">
+        <figure class="span-7">
+          <div class="frame frame--screen">
+            <img src="img/b2-europe-1700.png" width="1600" height="900" loading="lazy"
+                 alt="Карта Европы в 1700 году: границы государств показаны на тёмной карте">
+          </div>
+          <figcaption>Карта&nbsp;03. Европа, <span class="mono">[1700&nbsp;г.]</span>&nbsp;— так выглядит проекция на&nbsp;стене кабинета</figcaption>
+        </figure>
+
+        <div class="span-4 start-9 offset">
+          <h2 id="prep-title">Пять минут до&nbsp;урока&nbsp;— <em>и&nbsp;карта готова</em></h2>
+          <p class="lead lead--sm mt-28">Подготовка занимает меньше времени, чем поиск учебника. Ссылку сохраняете один раз и&nbsp;открываете в&nbsp;день урока.</p>
+        </div>
+
+        <ul class="ruled steps span-12 mt-56">
+          <li><div class="row"><span class="num">01</span><span class="ttl">Откройте ссылку из&nbsp;сценария: карта уже стоит на&nbsp;нужном годе.</span></div></li>
+          <li><div class="row"><span class="num">02</span><span class="ttl">Сохраните ссылку в&nbsp;закладки. В&nbsp;адресе хранятся и&nbsp;сюжет, и&nbsp;год.</span></div></li>
+          <li><div class="row"><span class="num">03</span><span class="ttl">Выведите экран на&nbsp;проектор и&nbsp;включите показ на&nbsp;весь экран (F11 в&nbsp;браузере).</span></div></li>
+          <li><div class="row"><span class="num">04</span><span class="ttl">Для&nbsp;вопроса «а&nbsp;что было раньше?» поменяйте год в&nbsp;адресе или на&nbsp;шкале, например 1812 на&nbsp;1805.</span></div></li>
+        </ul>
+
+        <div class="span-12">
+          <a class="btn btn--ghost" href="../index.html?e=napoleon&amp;y=1812">Попробовать на уроке</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. Отзывы. Оба отзыва тестовые: имена и города выдуманы. -->
+  <section class="section" aria-labelledby="reviews-title">
+    <div class="container">
+      <p class="folio"><span class="num">03</span> Отзывы учителей</p>
+      <h2 id="reviews-title" class="visually-hidden">Что говорят учителя</h2>
+
+      <div class="grid">
+        <blockquote class="pull-quote span-6">
+          <!-- ТЕСТОВЫЙ ОТЗЫВ (вымышленный): Марина К., учитель истории, Новосибирск -->
+          <p>Раньше про монголов рисовала карту на&nbsp;доске и&nbsp;стирала. Теперь ссылка сразу открывает 1240 год.</p>
+          <cite>Марина К., учитель истории, Новосибирск</cite>
+        </blockquote>
+
+        <blockquote class="pull-quote span-5 start-8 offset">
+          <!-- ТЕСТОВЫЙ ОТЗЫВ (вымышленный): Тимур Д., учитель истории, Павлодар -->
+          <p>Девятиклассники спорили о&nbsp;границах перед походом Наполеона. Спор кончился, когда мы открыли 1812 и&nbsp;1815 рядом.</p>
+          <cite>Тимур Д., учитель истории, Павлодар</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. Честно о датах -->
+  <section class="section section--tight" aria-labelledby="honest-title">
+    <div class="container">
+      <p class="folio"><span class="num">04</span> Честно о&nbsp;датах</p>
+
+      <div class="grid">
+        <h2 id="honest-title" class="span-5">Даты приблизительны, <em>сверяйте с&nbsp;учебником</em></h2>
+        <div class="span-6 start-7 offset">
+          <p>Тексты обобщают открытые источники и&nbsp;подготовлены с&nbsp;помощью ИИ. Построчно мы их с&nbsp;первоисточниками не&nbsp;сверяли, поэтому даты и&nbsp;имена иногда бывают неточными.</p>
+          <p>Для&nbsp;экзамена опирайтесь на&nbsp;учебник. Карта хорошо отвечает на&nbsp;вопрос «где» и&nbsp;«когда менялась граница»: этим её и&nbsp;стоит показывать.</p>
+          <div class="mt-32">
+            <a class="btn btn--ghost" href="about.html">Источники и&nbsp;лицензии</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. Тариф для школы. Цены тестовые. -->
+  <section class="section" aria-labelledby="school-title">
+    <div class="container">
+      <p class="folio"><span class="num">05</span> Для&nbsp;школы</p>
+
+      <div class="grid">
+        <h2 id="school-title" class="span-6">Для&nbsp;школы&nbsp;— <em>на&nbsp;весь год</em></h2>
+        <div class="span-5 start-8 offset">
+          <!-- ТЕСТОВАЯ ЦЕНА тарифа «Школа». Оплата пока не подключена. -->
+          <p>Тариф «Школа»: режим урока, без&nbsp;ограничений по&nbsp;числу учителей и&nbsp;приоритетная проверка исправлений. Один учитель может пользоваться атласом бесплатно.</p>
+          <p class="note">Тестовая цена. Оплата пока не&nbsp;подключена.</p>
+        </div>
+
+        <ul class="stat-row span-12 mt-56" aria-label="Тариф «Школа» в цифрах">
+          <li><span class="val">9&nbsp;900&nbsp;₽</span><span class="lbl">в&nbsp;год на&nbsp;всю школу</span></li>
+          <li><span class="val">0&nbsp;₽</span><span class="lbl">для&nbsp;одного учителя, без&nbsp;срока</span></li>
+          <li><span class="val">45</span><span class="lbl">карт границ в&nbsp;каждом уроке</span></li>
+        </ul>
+      </div>
+
+      <div class="mt-40">
+        <a class="btn btn--ghost" href="support.html#school">Тарифы для&nbsp;школы</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Финальный призыв -->
+  <section class="section section--tight cta" aria-labelledby="cta">
+    <div class="container">
+      <div class="grid">
+        <div class="span-8">
+          <h2 id="cta">Попробуйте <em>на&nbsp;ближайшем уроке</em></h2>
+          <p class="mt-28">Откройте сценарий, выведите карту на&nbsp;проектор и&nbsp;расскажите через форму обратной связи, какой класс и&nbsp;какую тему добавить. Регистрация не&nbsp;нужна.</p>
+          <div class="actions mt-40">
+            <a class="btn btn--primary" href="../index.html?e=mongol&amp;y=1240">Попробовать на&nbsp;уроке</a>
+            <a class="btn btn--ghost" href="#">Форма обратной связи</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot night">
+  <div class="container">
+    <div class="grid">
+      <div class="span-3">
+        <p class="foot-brand">Атлас народов и&nbsp;эпох</p>
+        <p class="foot-text">Интерактивная карта мира: границы по&nbsp;годам, сюжеты народов и&nbsp;держав, списки правителей. Работает в&nbsp;браузере.</p>
+      </div>
+
+      <nav class="span-3" aria-label="Страницы сайта">
+        <h2 class="foot-title">Страницы</h2>
+        <ul class="foot-links">
+          <li><a href="../index.html">Открыть атлас</a></li>
+          <li><a href="creators.html">Для&nbsp;авторов</a></li>
+          <li><a href="schools.html">Для&nbsp;учителей</a></li>
+          <li><a href="support.html">Тарифы</a></li>
+          <li><a href="about.html">О&nbsp;проекте</a></li>
+        </ul>
+      </nav>
+
+      <div class="span-3">
+        <h2 class="foot-title">Источники</h2>
+        <ul class="foot-links">
+          <li><a href="about.html">historical-basemaps, GPL-3.0</a></li>
+          <li><a href="about.html">Natural Earth, общественное достояние</a></li>
+        </ul>
+      </div>
+
+      <div class="span-3">
+        <h2 class="foot-title">Оговорка</h2>
+        <p class="foot-text">Границы условны и&nbsp;не&nbsp;являются официальными. Проект не&nbsp;выражает позицию государств и&nbsp;организаций.</p>
+        <p class="lang mt-24">
+          <a href="index.html" aria-current="true" lang="ru">RU</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="#" lang="en" hreflang="en">EN</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Атлас народов и&nbsp;эпох</span>
+      <span>Без&nbsp;регистрации, рекламы и&nbsp;cookies</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

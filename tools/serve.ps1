@@ -21,7 +21,7 @@ while ($l.IsListening) {
       $rs.StatusCode = 200; $rs.AddHeader('Access-Control-Allow-Origin', '*')
       Write-Host "saved $name ($($ms.Length) bytes)"
     } else {
-      if ($p -eq '/') { $p = '/index.html' }
+      if ($p.EndsWith('/')) { $p = $p + 'index.html' }   # как Cloudflare Pages: /story/mongol/ → story/mongol/index.html
       $f = [IO.Path]::GetFullPath((Join-Path $Root $p.TrimStart('/').Replace('/', '\')))
       if (-not ($f.StartsWith($Root + '\', [StringComparison]::OrdinalIgnoreCase))) { $rs.StatusCode = 403 }
       elseif (-not [IO.File]::Exists($f)) { $rs.StatusCode = 404 }
