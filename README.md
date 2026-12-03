@@ -41,7 +41,7 @@ npx serve .
 2. Настройки сборки: **Framework preset** — `None`, **Build command** — пусто, **Build output directory** — `/` (корень репозитория). Нажмите **Save and Deploy**.
 3. Каждый push в `main` публикует новую версию. Заголовки кэша и безопасности берутся из файла `_headers`.
 4. Свой домен: проект Pages → **Custom domains** → **Set up a custom domain**, следуйте подсказкам (DNS-запись добавится автоматически, если домен в Cloudflare).
-5. **Замените заглушку `example.com` на свой домен** в `index.html` (`canonical`, `og:image`, `twitter:image`), `sitemap.xml` и `robots.txt`.
+5. Домен сайта (сейчас `atlasoferas.com`) меняется одной командой: `node tools/set-domain.mjs <домен>`. Она обновляет `index.html`, `robots.txt`, витрину и пересобирает страницы сюжетов, стран и `sitemap.xml`.
 6. Проверьте карточку ссылки в мессенджерах (картинка `og.png` берётся по абсолютному адресу из `og:image`; мессенджеры кэшируют превью, поэтому проверяйте после замены домена).
 
 ### Настройки в `index.html`
@@ -49,7 +49,7 @@ npx serve .
 Две константы в начале основного скрипта (рядом с `NOW_Y`):
 
 - `REPORT_URL` — куда ведёт кнопка «Сообщить об ошибке» в панели сюжета. `'mailto:адрес@домен'` откроет письмо с подставленными сюжетом, событием, годом и ссылкой; обычный адрес (форма, трекер) откроется в новой вкладке с параметрами `story`, `event`, `year`, `url`. Пока строка пустая, кнопка скрыта.
-- `ANALYTICS_TOKEN` — токен [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/) (работает без cookies): Cloudflare → **Web Analytics** → **Add a site** → скопировать токен. Пока строка пустая, скрипт аналитики не загружается.
+- `ANALYTICS_TOKEN` — токен [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/) (работает без cookies): Cloudflare → **Web Analytics** → **Add a site** → скопировать токен. Пока строка пустая, скрипт аналитики не загружается. На `atlasoferas.com` аналитику подставляет сам Cloudflare (автоматическая настройка), поэтому токен оставлен пустым: иначе посещения посчитаются дважды.
 
 ### Ссылки на состояние
 
@@ -59,3 +59,7 @@ npx serve .
 
 - `tools/serve.ps1 [-Port 8766]` — статический сервер на PowerShell (без Node и Python). С ключом `-Dev` принимает `POST /__save?name=<файл>` и сохраняет файл в корень проекта; нужен только для разработки (так сделан `og.png`).
 - `vendor/` — копии d3 7.8.5, topojson 3.0.2 и mp4-muxer 5.2.1; `fonts/` — шрифты Forum, Golos Text и IBM Plex Mono (кириллица и латиница, SIL OFL). Внешних CDN сайт не использует.
+
+## Лицензия
+
+Код и данные атласа распространяются по лицензии [GNU GPL v3.0](LICENSE): исторические границы взяты из [historical-basemaps](https://github.com/aourednik/historical-basemaps), которые распространяются под GPL-3.0. Данные Natural Earth находятся в общественном достоянии.
