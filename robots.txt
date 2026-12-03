@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Замените example.com на свой домен
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://atlasoferas.com/sitemap.xml

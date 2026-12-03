@@ -29,7 +29,7 @@
 - ✅ Т7: отчёт `review/prelaunch-facts.md`, исправления внесены.
 - ✅ Т8: водяной знак — домен сайта, определяется сам.
 - ✅ Т9: меню «Поделиться».
-- Т1 — одна команда 5 декабря: `node tools/set-domain.mjs <домен>`.
+- ✅ Т1 (4 декабря): домен `atlasoferas.com` подставлен (`node tools/set-domain.mjs atlasoferas.com`). Сайт развёрнут на Cloudflare Workers.
 
 | # | Задача | Готово, когда |
 |---|---|---|
