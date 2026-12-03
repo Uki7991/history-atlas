@@ -138,11 +138,13 @@ button{font:inherit;color:inherit}
 
 /* ---------- chrome ---------- */
 .glass{background:var(--glass);border:1px solid var(--line);box-shadow:var(--shadow);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.top{position:fixed;z-index:6;top:calc(env(safe-area-inset-top,0px) + 14px);left:16px;right:16px;display:flex;gap:12px;align-items:stretch}
-.search{width:380px;flex:none;position:relative}
-.sfield{height:76px;border-radius:14px;display:flex;align-items:center;gap:10px;padding:0 10px 0 18px}
+/* шапка: сверху шкала времени на всю ширину, под ней слева поиск */
+.top{position:fixed;z-index:6;top:calc(env(safe-area-inset-top,0px) + 14px);left:16px;right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;pointer-events:none}
+.top > *{pointer-events:auto}
+.search{width:min(520px,calc(100vw - 500px));flex:none;position:relative}
+.sfield{height:60px;border-radius:14px;display:flex;align-items:center;gap:10px;padding:0 10px 0 18px}
 .brand{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
-.brand small{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.brand small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
 #q{border:0;background:transparent;font:inherit;font-size:16px;color:var(--ink);height:28px;padding:0;width:100%}
 #q:focus{outline:none}
 #q::placeholder{color:var(--muted)}
@@ -164,7 +166,7 @@ button{font:inherit;color:inherit}
 .ritem .go{margin-left:auto;font-size:11px;color:var(--accent);white-space:nowrap}
 .rempty{padding:16px 10px;color:var(--muted);line-height:1.5}
 
-.tlwrap{flex:1;min-width:0;height:76px;border-radius:14px;position:relative;overflow:hidden}
+.tlwrap{order:-1;align-self:stretch;flex:none;min-width:0;height:76px;border-radius:14px;position:relative;overflow:hidden}
 #tl{width:100%;height:100%;display:block;cursor:ew-resize;touch-action:none}
 #tl .track{fill:var(--hover)}
 #tl .fill{fill:var(--accent);opacity:.55}
@@ -301,7 +303,7 @@ button{font:inherit;color:inherit}
 
 @media (max-width:900px){
   .top{flex-direction:column;gap:8px;left:12px;right:12px}
-  .search{width:auto}
+  .search{width:auto;align-self:stretch}
   .sfield{height:54px}
   .brand small{display:none}
   .tlwrap{height:64px;flex:none}
