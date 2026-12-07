@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://atlasoferas.com/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/?lang=en"/></url>
-  <url><loc>https://atlasoferas.com/?lang=en</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/?lang=en"/></url>
-  <url><loc>https://atlasoferas.com/about/</loc></url>
+  <url><loc>https://atlasoferas.com/</loc></url>
+  <url><loc>https://atlasoferas.com/map</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/map"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/map?lang=en"/></url>
+  <url><loc>https://atlasoferas.com/map?lang=en</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/map"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/map?lang=en"/></url>
   <url><loc>https://atlasoferas.com/sources/</loc></url>
   <url><loc>https://atlasoferas.com/creators/</loc></url>
   <url><loc>https://atlasoferas.com/schools/</loc></url>

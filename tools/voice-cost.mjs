@@ -1,5 +1,5 @@
 // Сколько стоит озвучить сюжеты студийным голосом (ElevenLabs) и какой брать цену с наценкой.
-// Считает тот же текст, что читает озвучка в атласе (eventText в index.html): год, заголовок, описание, «Значение».
+// Считает тот же текст, что читает озвучка в атласе (eventText в map.html): год, заголовок, описание, «Значение».
 //
 //   node tools/voice-cost.mjs                        — все сюжеты, цены по умолчанию
 //   node tools/voice-cost.mjs --story=mongol         — один сюжет
@@ -15,7 +15,7 @@ import { loadStories, ROOT } from './stories.mjs';
 
 const arg = (k, d) => { const a = process.argv.find(s => s.startsWith(`--${k}=`)); return a ? a.split('=')[1] : d; };
 const PRICE = +arg('price', 0.08), MARGIN = +arg('margin', 0.4), TAKES = +arg('takes', 1.5), FEE = +arg('fee', 0), ONLY = arg('story', '');
-const CHARS_PER_SEC = 14.5;            // как estimateMs в index.html
+const CHARS_PER_SEC = 14.5;            // как estimateMs в map.html
 const MP3_KBPS = 64;
 if (MARGIN + FEE >= 1) throw new Error('margin + fee должны быть меньше 1');
 

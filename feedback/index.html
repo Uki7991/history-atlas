@@ -32,8 +32,8 @@
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="logo" href="/" data-home><img src="/favicon.svg" alt="" width="22" height="22"><span data-t="site">Атлас народов и эпох</span></a>
-<nav><a href="/" data-home data-t="map">Карта</a></nav>
+<a class="logo" href="/map" data-home><img src="/favicon.svg" alt="" width="22" height="22"><span data-t="site">Атлас народов и эпох</span></a>
+<nav><a href="/map" data-home data-t="map">Карта</a></nav>
 </div></header>
 <main class="wrap fb">
 <h1 data-t="h1">Сообщить об&nbsp;ошибке</h1>
@@ -61,7 +61,7 @@
 </form>
 <p class="by" id="by">Форма работает на&nbsp;<a href="https://catchform.dev/?ref=atlasoferas" target="_blank" rel="noopener">CatchForm</a> — приём форм для&nbsp;статичных сайтов.</p>
 </main>
-<footer class="foot"><div class="wrap"><p><a href="/" data-home data-t="back">← Вернуться к карте</a></p></div></footer>
+<footer class="foot"><div class="wrap"><p><a href="/map" data-home data-t="back">← Вернуться к карте</a></p></div></footer>
 <script>
 (() => {
   const q = new URLSearchParams(location.search);
@@ -79,7 +79,7 @@
     document.documentElement.lang = 'en';
     document.title = 'Report an error · Atlas of Peoples and Eras';
     document.querySelectorAll('[data-t]').forEach(el => { el.textContent = T[el.dataset.t]; });
-    document.querySelectorAll('[data-home]').forEach(a => { a.href = '/?lang=en'; });
+    document.querySelectorAll('[data-home]').forEach(a => { a.href = '/map?lang=en'; });
     document.getElementById('by').innerHTML = 'Form powered by <a href="https://catchform.dev/?ref=atlasoferas" target="_blank" rel="noopener">CatchForm</a> — form backend for static sites.';
   }
   const L = (ru, en) => EN ? en : ru;

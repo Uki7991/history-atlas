@@ -15,7 +15,7 @@ const NOW_Y = 2026;
 const E_RU = loadStories();
 const CORE_EN = rd('i18n/core-en.json');
 const E_EN = loadStories();
-for (const e of E_EN){   // как applyCore в index.html
+for (const e of E_EN){   // как applyCore в map.html
   const m = CORE_EN[e.id]; if (!m) continue;
   for (const [p, txt] of Object.entries(m)){
     const ks = p.split('.'); let o = e;
@@ -59,8 +59,8 @@ const T = {
     allStories: 'All stories', allCountries: 'All countries', storyIdx: 'Atlas stories: peoples, states, wars and people', countryIdx: 'History of the world\'s countries on the map', ruleCount: n => `${n} rulers and heads of state` },
 };
 const pre = lang => lang === 'en' ? '/en' : '';
-const home = lang => lang === 'en' ? '/?lang=en' : '/';
-const atlas = (lang, q) => `/?${q}${lang === 'en' ? '&lang=en' : ''}`;
+const home = lang => lang === 'en' ? '/map?lang=en' : '/map';
+const atlas = (lang, q) => `/map?${q}${lang === 'en' ? '&lang=en' : ''}`;
 const KC = { battle: '#b9352c', move: '#2a67ab', rule: '#2a7a4c', turn: '#a3700a', life: '#68717c' };
 
 function page(lang, { title, desc, url, alt, body, crumbs, og }){
@@ -93,7 +93,7 @@ ${alt ? `<link rel="alternate" hreflang="${lang}" href="${abs}">\n<link rel="alt
 <body>
 <header class="top"><div class="wrap">
 <a class="logo" href="${pre(lang)}/story/" aria-label="${esc(t.site)}"><img src="/favicon.svg" alt="" width="22" height="22">${esc(t.site)}</a>
-<nav><a href="${home(lang)}">${t.map}</a><a href="${pre(lang)}/story/">${t.stories}</a><a href="${pre(lang)}/country/">${t.countries}</a>${has('about/index.html') && lang === 'ru' ? `<a href="/about/">${t.about}</a>` : ''}<a class="lng" href="${alt || (lang === 'ru' ? '/en/story/' : '/story/')}" hreflang="${altL}">${t.other}</a></nav>
+<nav><a href="${home(lang)}">${t.map}</a><a href="${pre(lang)}/story/">${t.stories}</a><a href="${pre(lang)}/country/">${t.countries}</a>${lang === 'ru' ? `<a href="/">${t.about}</a>` : ''}<a class="lng" href="${alt || (lang === 'ru' ? '/en/story/' : '/story/')}" hreflang="${altL}">${t.other}</a></nav>
 </div></header>
 <main class="wrap">
 <nav class="crumbs" aria-label="breadcrumbs">${crumbs.slice(0, -1).map(([n, u]) => `<a href="${u}">${esc(n)}</a>`).join(' / ')}</nav>
@@ -217,11 +217,12 @@ for (const [url, html] of out){
   fs.mkdirSync(path.dirname(f), { recursive: true });
   fs.writeFileSync(f, html);
 }
-const extra = ['/about/', '/sources/', '/creators/', '/schools/', '/support/'].filter(u => has(u.slice(1) + 'index.html'));
+const extra = ['/sources/', '/creators/', '/schools/', '/support/'].filter(u => has(u.slice(1) + 'index.html'));
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>${ORIGIN}/</loc><xhtml:link rel="alternate" hreflang="ru" href="${ORIGIN}/"/><xhtml:link rel="alternate" hreflang="en" href="${ORIGIN}/?lang=en"/></url>
-  <url><loc>${ORIGIN}/?lang=en</loc><xhtml:link rel="alternate" hreflang="ru" href="${ORIGIN}/"/><xhtml:link rel="alternate" hreflang="en" href="${ORIGIN}/?lang=en"/></url>
+  <url><loc>${ORIGIN}/</loc></url>
+  <url><loc>${ORIGIN}/map</loc><xhtml:link rel="alternate" hreflang="ru" href="${ORIGIN}/map"/><xhtml:link rel="alternate" hreflang="en" href="${ORIGIN}/map?lang=en"/></url>
+  <url><loc>${ORIGIN}/map?lang=en</loc><xhtml:link rel="alternate" hreflang="ru" href="${ORIGIN}/map"/><xhtml:link rel="alternate" hreflang="en" href="${ORIGIN}/map?lang=en"/></url>
 ${extra.map(u => `  <url><loc>${ORIGIN}${u}</loc></url>`).join('\n')}${extra.length ? '\n' : ''}${sitemap.map(({ url, alt }) => {
   if (!alt) return `  <url><loc>${ORIGIN}${url}</loc></url>`;
   const [ru, enU] = url.startsWith('/en/') ? [alt, url] : [url, alt];
@@ -231,4 +232,4 @@ ${extra.map(u => `  <url><loc>${ORIGIN}${u}</loc></url>`).join('\n')}${extra.len
 `;
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml);
 const bytes = out.reduce((s, [, h]) => s + Buffer.byteLength(h), 0);
-console.log(`страниц: ${out.length} (${(bytes / 1e6).toFixed(1)} МБ), в sitemap: ${sitemap.length + 2 + extra.length}`);
+console.log(`страниц: ${out.length} (${(bytes / 1e6).toFixed(1)} МБ), в sitemap: ${sitemap.length + 3 + extra.length}`);

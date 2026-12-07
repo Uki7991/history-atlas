@@ -1,4 +1,4 @@
-// Достаёт встроенные сюжеты (массив E) из index.html без браузера.
+// Достаёт встроенные сюжеты (массив E) из map.html без браузера.
 // import { loadStories } from './stories.mjs';  const E = loadStories();
 import fs from 'node:fs';
 import vm from 'node:vm';
@@ -8,11 +8,11 @@ import { fileURLToPath } from 'node:url';
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export function loadStories(){
-  const lines = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').split(/\r?\n/);
+  const lines = fs.readFileSync(path.join(ROOT, 'map.html'), 'utf8').split(/\r?\n/);
   const a = lines.findIndex(l => l.startsWith('const SNAPS = ['));
   const b = lines.findIndex((l, i) => i > a && l.startsWith('const E = ['));
   let c = b; while (c < lines.length && lines[c] !== '];') c++;
-  if (a < 0 || b < 0 || c >= lines.length) throw new Error('index.html: не найден массив сюжетов');
+  if (a < 0 || b < 0 || c >= lines.length) throw new Error('map.html: не найден массив сюжетов');
   const code = 'const EN = false, L = (r, e) => r, NOW_Y = 2026;\n' + lines.slice(a, c + 1).join('\n') + '\nglobalThis.__E = E;';
   const ctx = { Math, JSON, Object, Array, Number, String, console };
   vm.createContext(ctx);
@@ -20,9 +20,9 @@ export function loadStories(){
   return ctx.__E;
 }
 
-// Русские названия держав на исторических картах (const RU = {…} и Object.assign(RU, {…}) в index.html)
+// Русские названия держав на исторических картах (const RU = {…} и Object.assign(RU, {…}) в map.html)
 export function loadRuNames(){
-  const lines = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').split(/\r?\n/);
+  const lines = fs.readFileSync(path.join(ROOT, 'map.html'), 'utf8').split(/\r?\n/);
   // блок от «const RU = {» до первой строки, которая не продолжает словарь
   const a = lines.findIndex(l => l.startsWith('const RU = {'));
   let b = a + 1;
