@@ -99,7 +99,7 @@ ${alt ? `<link rel="alternate" hreflang="${lang}" href="${abs}">\n<link rel="alt
 <nav class="crumbs" aria-label="breadcrumbs">${crumbs.slice(0, -1).map(([n, u]) => `<a href="${u}">${esc(n)}</a>`).join(' / ')}</nav>
 ${body}
 </main>
-<footer class="foot"><div class="wrap"><p>${esc(t.note)}</p><p><a href="${pre(lang)}/story/">${t.allStories}</a> · <a href="${pre(lang)}/country/">${t.allCountries}</a> · <a href="${home(lang)}">${t.map}</a> · <a href="https://boosty.to/atlasoferas" rel="noopener">${lang==='en'?'Support on Boosty':'Поддержать на Boosty'}</a></p></div></footer>
+<footer class="foot"><div class="wrap"><p>${esc(t.note)}</p><p><a href="${pre(lang)}/story/">${t.allStories}</a> · <a href="${pre(lang)}/country/">${t.allCountries}</a> · <a href="${home(lang)}">${t.map}</a> · <a href="https://boosty.to/atlasoferas" rel="noopener">${lang==='en'?'Support on Boosty':'Поддержать на Boosty'}</a> · <a href="https://t.me/atlasoferas" rel="noopener">Telegram</a></p></div></footer>
 </body>
 </html>
 `;
