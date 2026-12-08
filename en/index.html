@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+// Old atlas links pointed to the home page (/?e=mongol&y=1240, /?lang=en), so send them on to the map.
+(() => { const q = new URLSearchParams(location.search);
+  const atlas = [...q.keys()].some(k => !/^(utm_|fbclid$|gclid$|yclid$|ref$)/.test(k));
+  if (atlas) { window.__forwarding = true; location.replace('/map' + location.search + location.hash); } })();
+</script>
+<link rel="alternate" hreflang="ru" href="https://atlasoferas.com/">
+<link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://atlasoferas.com/">
+<script src="/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas of Peoples and Eras — three thousand years of history on one map</title>
+<meta name="description" content="An interactive historical map of the world: borders year by year, 166 stories, 205 countries and 21,618 rulers. Free.">
+<link rel="canonical" href="https://atlasoferas.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas of Peoples and Eras">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://atlasoferas.com/en/">
+<meta property="og:title" content="Atlas of Peoples and Eras — three thousand years of history on one map">
+<meta property="og:description" content="An interactive historical map of the world: borders year by year, 166 stories, 205 countries and 21,618 rulers. Free.">
+<meta property="og:image" content="https://atlasoferas.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/stats.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="container">
+    <a class="logo" href="/en/" aria-current="page">Atlas of Peoples and&nbsp;Eras</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="/map?lang=en">Map</a></li>
+        <li><a href="/en/story/">Stories</a></li>
+        <li><a href="/en/country/">Countries</a></li>
+        <li><a href="/en/creators/">For creators</a></li>
+        <li><a href="/en/schools/">For teachers</a></li>
+        <li><a href="/en/support/">Support</a></li>
+        <li><a href="/en/sources/">Sources</a></li>
+        <li><a href="https://t.me/atlasoferas" target="_blank" rel="noopener">Telegram</a></li>
+      </ul>
+    </nav>
+    <div class="head-act">
+      <a class="lang-switch" href="/" hreflang="ru" lang="ru" title="Русский">RU</a>
+      <a class="btn btn--primary btn--sm" href="/map?lang=en">Open the atlas</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 00. Hero: the headline overlaps the frame, which starts below the first line -->
+  <section class="hero">
+    <div class="container">
+      <p class="folio"><span class="num">00</span> Home · world map, 1000&nbsp;BC&nbsp;– 2022</p>
+
+      <div class="grid">
+        <div class="span-8 start-1 same-row overlap">
+          <p class="eyebrow">A historical map of the world</p>
+          <h1>Three thousand years of history&nbsp;— <em class="block">on one map</em></h1>
+          <p class="lead w-440">State borders year by year, the stories of peoples and empires, and lists of rulers. Pick a year and watch the map change.</p>
+          <div class="actions mt-40">
+            <a class="btn btn--primary" href="/map?lang=en">Open the atlas</a>
+            <a class="btn btn--ghost" href="#subjects">Browse the stories</a>
+          </div>
+          <p class="note mt-20">Free. New stories and videos go up on our <a href="https://t.me/atlasoferas" target="_blank" rel="noopener">Telegram channel @atlasoferas</a> (in Russian).</p>
+        </div>
+
+        <div class="span-7 start-6 same-row drop">
+          <figure>
+            <div class="frame frame--screen">
+              <img src="/assets/img/b2-europe-1700.png" width="1600" height="900"
+                   alt="Map of Europe in 1700: state borders shown on a dark map">
+            </div>
+            <figcaption>Map&nbsp;03. Europe, <span class="mono">[1700]</span></figcaption>
+          </figure>
+          <ul class="stat-row mt-40" aria-label="What's in the atlas">
+            <li><span class="val">45</span><span class="lbl">border maps</span></li>
+            <li><span class="val">166</span><span class="lbl">stories</span></li>
+            <li><span class="val">205</span><span class="lbl">countries</span></li>
+            <li><span class="val">21,618</span><span class="lbl">rulers</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01. How it works -->
+  <section class="section" aria-labelledby="how">
+    <div class="container">
+      <p class="folio"><span class="num">01</span> How it works</p>
+
+      <div class="grid">
+        <h2 id="how" class="span-8">Pick a year, a story or a ruler</h2>
+      </div>
+
+      <div class="grid mt-72">
+        <article class="card span-4">
+          <span class="num">01</span>
+          <h3>Scroll through the years</h3>
+          <p>From 1000&nbsp;BC to 2022&nbsp;— 45 border maps. Pick a year and the map shows where the borders ran and which states were there. The oldest stories go back 300,000 years.</p>
+        </article>
+        <article class="card span-4 offset">
+          <span class="num">02</span>
+          <h3>Open a story</h3>
+          <p>166 stories&nbsp;— from the Xiongnu to the European Union. Each one follows a single people or empire: where they lived, where they fought and how their borders shifted.</p>
+        </article>
+        <article class="card span-4">
+          <span class="num">03</span>
+          <h3>Look up the rulers</h3>
+          <p>21,618 rulers of 205 countries&nbsp;— from ancient kings to today's presidents and prime ministers. Each comes with a title and years in power.</p>
+        </article>
+      </div>
+
+      <div class="mt-56">
+        <a class="btn btn--ghost" href="/map?lang=en">Open the atlas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. Dark spread: stories -->
+  <section class="section night" id="subjects" aria-labelledby="subjects-title">
+    <div class="container">
+      <p class="folio"><span class="num">02</span> Stories</p>
+
+      <div class="grid">
+        <div class="span-7">
+          <figure>
+            <div class="frame frame--screen">
+              <img src="/assets/img/shot-4-egypt.png" width="1600" height="900"
+                   alt="Still from the atlas: the Battle of Kadesh on a map of the Middle East, 1274 BC">
+            </div>
+            <figcaption>Map&nbsp;04. Battle of Kadesh, <span class="mono">[1274&nbsp;BC]</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="span-5 start-8 offset">
+          <h2 id="subjects-title">Stories: <em>where to start</em></h2>
+          <p class="lead lead--sm mt-24">Ten of the 166. Each link opens the atlas right at the year that matters.</p>
+        </div>
+
+        <ul class="ruled ruled--2 span-12">
+          <li><a href="/map?e=mongol&amp;y=1240&amp;lang=en"><span class="mono">[1240]</span><span class="ttl">Mongol Empire</span><span class="arr" aria-hidden="true">→</span></a></li>
+          <li><a href="/map?e=timur&amp;y=1400&amp;lang=en"><span class="mono">[1400]</span><span class="ttl">Tamerlane</span><span class="arr" aria-hidden="true">→</span></a></li>
+          <li><a href="/map?e=rome&amp;y=117&amp;lang=en"><span class="mono">[117]</span><span class="ttl">Rome</span><span class="arr" aria-hidden="true">→</span></a></li>
+          <li><a href="/map?e=alexander&amp;y=-330&amp;lang=en"><span class="mono">[330&nbsp;BC]</span><span class="ttl">Alexander the Great</span><span class="arr" aria-hidden="true">→</span></a></li>
+          <li><a href="/map?e=vikings&amp;y=900&amp;lang=en"><span class="mono">[900]</span><span class="ttl">Vikings</span><span class="arr" aria-hidden="true">→</span></a></li>
+          <li><a href="/map?e=aztec&amp;y=1519&amp;lang=en"><span class="mono">[1519]</span><span class="ttl">Aztecs</span><span class="arr" aria-hidden="true">→</span></a></li>
+          <li><a href="/map?e=kazakh&amp;y=1771&amp;lang=en"><span class="mono">[1771]</span><span class="ttl">Kazakhs</span><span class="arr" aria-hidden="true">→</span></a></li>
+          <li><a href="/map?e=napoleon&amp;y=1812&amp;lang=en"><span class="mono">[1812]</span><span class="ttl">Napoleon Bonaparte</span><span class="arr" aria-hidden="true">→</span></a></li>
+          <li><a href="/map?e=stalingrad&amp;y=1942&amp;lang=en"><span class="mono">[1942]</span><span class="ttl">Battle of Stalingrad</span><span class="arr" aria-hidden="true">→</span></a></li>
+          <li><a href="/map?e=coldwar&amp;y=1962&amp;lang=en"><span class="mono">[1962]</span><span class="ttl">Cold War</span><span class="arr" aria-hidden="true">→</span></a></li>
+        </ul>
+
+        <div class="span-12">
+          <a class="btn btn--ghost" href="/en/story/">All 166 stories</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. Rulers -->
+  <section class="section" aria-labelledby="rulers-title">
+    <div class="container">
+      <p class="folio"><span class="num">03</span> Rulers</p>
+
+      <div class="grid">
+        <div class="span-4">
+          <h2 id="rulers-title">Rulers: <em>from khans to presidents</em></h2>
+          <p class="lead lead--sm mt-28">Kazakhstan&nbsp;— a sample from the list. Full lists of rulers for every country and every year are in the atlas.</p>
+          <div class="mt-40">
+            <a class="btn btn--ghost" href="/map?e=kazakh&amp;y=1771&amp;lang=en">Kazakhstan in the atlas</a>
+          </div>
+        </div>
+
+        <div class="span-7 start-6 offset">
+          <table class="ruled">
+            <caption class="visually-hidden">Rulers of Kazakhstan: a sample</caption>
+            <thead>
+              <tr>
+                <th scope="col">Years</th>
+                <th scope="col">Ruler</th>
+                <th scope="col">Title</th>
+                <th scope="col">State</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono" data-label="Years">1680–1715</td>
+                <td data-label="Ruler">Tauke Khan</td>
+                <td data-label="Title">khan</td>
+                <td data-label="State">Kazakh Khanate</td>
+              </tr>
+              <tr>
+                <td class="mono" data-label="Years">1771–1781</td>
+                <td data-label="Ruler">Ablai Khan</td>
+                <td data-label="Title">khan</td>
+                <td data-label="State">Kazakh Khanate</td>
+              </tr>
+              <tr>
+                <td class="mono" data-label="Years">1989–2019</td>
+                <td data-label="Ruler">Nursultan Nazarbayev</td>
+                <td data-label="Title">first secretary, president from 1990</td>
+                <td data-label="State">Kazakh SSR, then Kazakhstan</td>
+              </tr>
+              <tr>
+                <td class="mono" data-label="Years">2019–</td>
+                <td data-label="Ruler">Kassym-Jomart Tokayev</td>
+                <td data-label="Title">president</td>
+                <td data-label="State">Republic of Kazakhstan</td>
+              </tr>
+              <tr>
+                <td class="mono" data-label="Years">2024–</td>
+                <td data-label="Ruler">Olzhas Bektenov</td>
+                <td data-label="Title">prime minister</td>
+                <td data-label="State">Republic of Kazakhstan</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. Who it's for -->
+  <section class="section" aria-labelledby="who">
+    <div class="container">
+      <p class="folio"><span class="num">04</span> Who it's for</p>
+
+      <div class="grid">
+        <h2 id="who" class="span-8">Who it's for</h2>
+      </div>
+
+      <div class="grid mt-72">
+        <article class="card span-4">
+          <span class="num">01</span>
+          <h3>Students</h3>
+          <p>A map instead of a single line in the textbook. Open an empire or a war and see where the border ran in the year you need.</p>
+          <a class="btn btn--ghost" href="/map?lang=en">Open the atlas</a>
+        </article>
+        <article class="card span-4 offset">
+          <span class="num">02</span>
+          <h3>Teachers</h3>
+          <p>Lesson plans by grade: what to show on the map and in what order. A link to a given year opens the map right at that spot.</p>
+          <a class="btn btn--ghost" href="/en/schools/">For teachers</a>
+        </article>
+        <article class="card span-4">
+          <span class="num">03</span>
+          <h3>Video creators</h3>
+          <p>Recording mode moves the camera through a story on its own and saves a 1080p MP4: 16:9 for YouTube and 9:16 for Shorts and TikTok.</p>
+          <a class="btn btn--ghost" href="/en/creators/">For creators</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Large line: a fact about the atlas (the Share button) -->
+  <section class="section section--tight" aria-label="Link to the map">
+    <div class="container">
+      <div class="grid">
+        <div class="pull-quote span-9 start-2">
+          <p>The Share button gives you a link to the exact year and story you have open on screen.</p>
+          <div class="note mt-28"><a href="/map?e=mongol&amp;y=1240&amp;lang=en"><span class="mono">/map?e=mongol&amp;y=1240</span></a>&nbsp;— Mongol Empire, 1240.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. Being straight about sources -->
+  <section class="section" aria-labelledby="sources">
+    <div class="container">
+      <p class="folio"><span class="num">05</span> Sources</p>
+
+      <div class="grid">
+        <h2 id="sources" class="span-5">A straight word about sources</h2>
+        <div class="span-6 start-7 offset">
+          <p>The texts summarize open sources and were written with the help of AI. We haven't checked them line by line against primary sources, so dates and names may sometimes be off.</p>
+          <p>Borders are drawn from historical-basemaps data (GPL-3.0) and Natural Earth (public domain). Disputed territories are hatched and don't reflect the position of any state.</p>
+          <div class="mt-32">
+            <a class="btn btn--ghost" href="/en/sources/">Sources and licenses</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final call to action -->
+  <section class="section section--tight cta" aria-labelledby="cta">
+    <div class="container">
+      <div class="grid">
+        <div class="span-8 same-row">
+          <h2 id="cta">Open the map and <em>pick a year</em></h2>
+          <p class="mt-28">Start anywhere on the timeline: 1000&nbsp;BC, 1240 or 2022. It's free.</p>
+          <div class="actions mt-40">
+            <a class="btn btn--primary" href="/map?lang=en">Open the atlas</a>
+            <a class="btn btn--ghost" href="#subjects">Browse the stories</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot night">
+  <div class="container">
+    <div class="grid">
+      <div class="span-3">
+        <p class="foot-brand">Atlas of Peoples and&nbsp;Eras</p>
+        <p class="foot-text">An interactive world map: borders year by year, stories of peoples and empires, lists of rulers. Runs in your browser.</p>
+      </div>
+
+      <nav class="span-3" aria-label="Site pages">
+        <h2 class="foot-title">Pages</h2>
+        <ul class="foot-links">
+          <li><a href="/map?lang=en">Open the atlas</a></li>
+          <li><a href="/en/story/">Stories</a></li>
+          <li><a href="/en/country/">Countries</a></li>
+          <li><a href="/en/" aria-current="page">About</a></li>
+          <li><a href="/en/creators/">For creators</a></li>
+          <li><a href="/en/schools/">For teachers</a></li>
+          <li><a href="/en/support/">Support</a></li>
+          <li><a href="/en/sources/">Sources and disclaimers</a></li>
+          <li><a href="https://t.me/atlasoferas" target="_blank" rel="noopener">Telegram channel</a></li>
+        </ul>
+      </nav>
+
+      <div class="span-3">
+        <h2 class="foot-title">Sources</h2>
+        <ul class="foot-links">
+          <li><a href="/en/sources/#sources">historical-basemaps, GPL-3.0</a></li>
+          <li><a href="/en/sources/#sources">Natural Earth, public domain</a></li>
+        </ul>
+      </div>
+
+      <div class="span-3">
+        <h2 class="foot-title">Disclaimer</h2>
+        <p class="foot-text">Borders are approximate and not official. The project does not express the position of any state or organization.</p>
+        <p class="lang mt-24">
+          <a href="/" lang="ru" hreflang="ru">RU</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="/en/" aria-current="true" lang="en" hreflang="en">EN</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Atlas of Peoples and&nbsp;Eras</span>
+      <span>Free · <a href="https://t.me/atlasoferas" target="_blank" rel="noopener">Telegram channel @atlasoferas</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

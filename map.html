@@ -473,6 +473,7 @@ body.recexp #map{pointer-events:none}
   window.__rafTake = () => { const cbs = [...pend.values()]; pend.clear(); return cbs; };
 })();
 </script>
+<script src="/lang.js"></script>
 <script src="vendor/d3.min.js"></script>
 <script src="vendor/topojson.min.js"></script>
 <script>
@@ -491,17 +492,11 @@ if (ANALYTICS_TOKEN) addEventListener('load', () => {
 });
 const NOW_Y = Math.max(2025, new Date().getFullYear());   // «сегодня» для лент и сюжетов
 // Язык интерфейса: сохранённый выбор, иначе по языкам браузера. Смена языка перезагружает страницу.
-// Русский, если среди языков браузера есть хоть один из СНГ (у многих система на английском, а русский — второй).
-// Поисковым роботам — русский: в sitemap «/» объявлен русской версией, «/?lang=en» — английской.
-let LANG = 'ru';
-try {
-  const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).join(',');
-  const bot = navigator.webdriver || /bot|crawl|spider|slurp|preview|facebookexternalhit/i.test(navigator.userAgent);
-  LANG = localStorage.getItem('atlas-lang') || (bot || /(^|,)(ru|uk|be|kk|ky|uz|tg|az|hy|ka)\b/i.test(langs) ? 'ru' : 'en');
-} catch {}
+// Правило выбора языка (сохранённый выбор, иначе языки СНГ → русский, роботам — русский) — в lang.js.
+let LANG = window.atlasLang ? atlasLang.pick() : 'ru';
 // ?lang=ru|en перекрывает сохранённый язык и запоминается
 const URLQ = new URLSearchParams(location.search), URL_LANG = /^(ru|en)$/.test(URLQ.get('lang')) ? URLQ.get('lang') : null;
-if (URL_LANG){ LANG = URL_LANG; try { localStorage.setItem('atlas-lang', LANG); } catch {} }
+if (URL_LANG){ LANG = URL_LANG; window.atlasLang?.save(LANG); }
 const EN = LANG === 'en';
 const L = (ru, en) => EN ? en : ru;
 const SNAPS = [-1000,-700,-500,-400,-323,-300,-200,-100,-1,100,200,300,400,500,600,700,800,900,1000,1100,1200,1279,1300,1400,1492,1500,1530,1600,1650,1700,1715,1783,1800,1815,1880,1900,1914,1920,1930,1938,1945,1960,1994,2010,2022];
@@ -3549,7 +3544,7 @@ const kc = k => `var(${KIND[k][1]})`;
   const b = $('#lang');
   b.textContent = EN ? 'RU' : 'EN'; b.title = EN ? 'Русский' : 'English'; b.setAttribute('aria-label', EN ? 'Переключить на русский' : 'Switch to English');
   b.onclick = () => {
-    const nl = EN ? 'ru' : 'en'; try { localStorage.setItem('atlas-lang', nl); } catch {}
+    const nl = EN ? 'ru' : 'en'; window.atlasLang?.save(nl);
     if (URL_LANG) history.replaceState(null, '', location.search.replace(/([?&]lang=)(ru|en)/, '$1' + nl) + location.hash);   // иначе ссылка вернёт старый язык
     location.reload();
   };

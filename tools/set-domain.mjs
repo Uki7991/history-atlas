@@ -15,8 +15,8 @@ const old = site.origin.replace(/\/$/, '');
 site.origin = origin;
 fs.writeFileSync(siteFile, JSON.stringify(site, null, 2) + '\n');
 
-const pages = ['sources', 'creators', 'schools', 'support', 'feedback'].map(d => `${d}/index.html`);
-for (const f of ['index.html', 'map.html', 'robots.txt', ...pages]){
+const pages = ['sources', 'creators', 'schools', 'support', 'feedback'].flatMap(d => [`${d}/index.html`, `en/${d}/index.html`]);
+for (const f of ['index.html', 'en/index.html', 'map.html', 'robots.txt', ...pages]){
   const p = path.join(ROOT, f);
   if (!fs.existsSync(p)) continue;
   const s = fs.readFileSync(p, 'utf8');

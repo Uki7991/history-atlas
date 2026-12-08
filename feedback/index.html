@@ -11,6 +11,7 @@
 <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="/seo.css">
+<script src="/lang.js"></script>
 <style>
 .fb{max-width:640px}
 .fb label{display:block;font:13px/1.4 var(--f-mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:24px 0 6px}
@@ -34,7 +35,7 @@
 <body>
 <header class="top"><div class="wrap">
 <a class="logo" href="/map" data-home><img src="/favicon.svg" alt="" width="22" height="22"><span data-t="site">Атлас народов и эпох</span></a>
-<nav><a href="/map" data-home data-t="map">Карта</a></nav>
+<nav><a href="/map" data-home data-t="map">Карта</a><a class="lng" id="lng" href="?lang=en" hreflang="en">English</a></nav>
 </div></header>
 <main class="wrap fb">
 <h1 data-t="h1">Сообщить об&nbsp;ошибке</h1>
@@ -67,9 +68,10 @@
 (() => {
   const q = new URLSearchParams(location.search);
   let lang = q.get('lang');
-  if (!/^(ru|en)$/.test(lang || '')) { try { lang = localStorage.getItem('atlas-lang'); } catch {} }
-  if (!/^(ru|en)$/.test(lang || '')) lang = /(^|,)(ru|uk|be|kk|ky|uz|tg|az|hy|ka)\b/i.test((navigator.languages || [navigator.language || '']).join(',')) ? 'ru' : 'en';
+  if (!/^(ru|en)$/.test(lang || '')) lang = window.atlasLang ? atlasLang.pick() : 'ru';   // правило выбора языка — в lang.js
   const EN = lang === 'en';
+  { const u = new URL(location.href), sw = document.getElementById('lng'), to = EN ? 'ru' : 'en';   // переключатель языка, контекст ошибки сохраняется
+    u.searchParams.set('lang', to); sw.href = u.pathname + u.search; sw.hreflang = to; sw.textContent = EN ? 'Русский' : 'English'; }
   const T = {
     site: 'Atlas of Peoples and Eras', map: 'Map', h1: 'Report an error',
     lead: 'Spotted a mistake on the map, in a date or in a text? Or have a suggestion? Write to us — we read every message.',

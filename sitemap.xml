@@ -1,12 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://atlasoferas.com/</loc></url>
   <url><loc>https://atlasoferas.com/map</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/map"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/map?lang=en"/></url>
   <url><loc>https://atlasoferas.com/map?lang=en</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/map"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/map?lang=en"/></url>
-  <url><loc>https://atlasoferas.com/sources/</loc></url>
-  <url><loc>https://atlasoferas.com/creators/</loc></url>
-  <url><loc>https://atlasoferas.com/schools/</loc></url>
-  <url><loc>https://atlasoferas.com/support/</loc></url>
+  <url><loc>https://atlasoferas.com/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/"/></url>
+  <url><loc>https://atlasoferas.com/en/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/"/></url>
+  <url><loc>https://atlasoferas.com/sources/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/sources/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/sources/"/></url>
+  <url><loc>https://atlasoferas.com/en/sources/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/sources/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/sources/"/></url>
+  <url><loc>https://atlasoferas.com/creators/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/creators/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/creators/"/></url>
+  <url><loc>https://atlasoferas.com/en/creators/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/creators/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/creators/"/></url>
+  <url><loc>https://atlasoferas.com/schools/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/schools/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/schools/"/></url>
+  <url><loc>https://atlasoferas.com/en/schools/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/schools/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/schools/"/></url>
+  <url><loc>https://atlasoferas.com/support/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/support/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/support/"/></url>
+  <url><loc>https://atlasoferas.com/en/support/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/support/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/support/"/></url>
   <url><loc>https://atlasoferas.com/story/kyrgyz/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/story/kyrgyz/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/story/kyrgyz/"/></url>
   <url><loc>https://atlasoferas.com/story/kazakh/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/story/kazakh/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/story/kazakh/"/></url>
   <url><loc>https://atlasoferas.com/story/turks/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://atlasoferas.com/story/turks/"/><xhtml:link rel="alternate" hreflang="en" href="https://atlasoferas.com/en/story/turks/"/></url>

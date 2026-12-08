@@ -404,3 +404,8 @@ table.ruled td.mono{color:var(--muted);font-size:14px}
 @media (max-width:1279px){
   .site-nav{order:3;width:100%}
 }
+
+/* Переключатель языка в шапке: RU/EN рядом с кнопкой «Открыть атлас» (lang.js запоминает выбор) */
+.head-act{display:flex;align-items:center;gap:20px}
+.lang-switch{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--text);text-decoration:none}
+.lang-switch:hover{color:var(--accent-text)}

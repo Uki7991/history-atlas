@@ -89,12 +89,13 @@ ${alt ? `<link rel="alternate" hreflang="${lang}" href="${abs}">\n<link rel="alt
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="/seo.css">
 <script type="application/ld+json">${JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, '\\u003c')}</script>
+<script src="/lang.js"></script>
 <script src="/stats.js" defer></script>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="logo" href="${pre(lang)}/story/" aria-label="${esc(t.site)}"><img src="/favicon.svg" alt="" width="22" height="22">${esc(t.site)}</a>
-<nav><a href="${home(lang)}">${t.map}</a><a href="${pre(lang)}/story/">${t.stories}</a><a href="${pre(lang)}/country/">${t.countries}</a>${lang === 'ru' ? `<a href="/">${t.about}</a>` : ''}<a class="lng" href="${alt || (lang === 'ru' ? '/en/story/' : '/story/')}" hreflang="${altL}">${t.other}</a></nav>
+<nav><a href="${home(lang)}">${t.map}</a><a href="${pre(lang)}/story/">${t.stories}</a><a href="${pre(lang)}/country/">${t.countries}</a><a href="${lang === 'en' ? '/en/' : '/'}">${t.about}</a><a class="lng" href="${alt || (lang === 'ru' ? '/en/story/' : '/story/')}" hreflang="${altL}">${t.other}</a></nav>
 </div></header>
 <main class="wrap">
 <nav class="crumbs" aria-label="breadcrumbs">${crumbs.slice(0, -1).map(([n, u]) => `<a href="${u}">${esc(n)}</a>`).join(' / ')}</nav>
@@ -166,7 +167,7 @@ ${rel.length ? `<section><h2>${t.related}</h2><ul class="chips">${rel.map(r => `
   const body = `<h1>${t.storyIdx}</h1>
 ${groups.map(([k, l]) => `<section><h2>${t.types[k]}</h2><ul class="idx">${l.map(e => `<li><a href="${pre(lang)}/story/${e.id}/">${esc(e.name)}</a> <span class="num">${esc(spanTxt(e.span, en))}</span></li>`).join('')}</ul></section>`).join('\n')}`;
   out.push([url, page(lang, { title: `${t.storyIdx} · ${t.site}`, desc: cut(en ? `${groups.reduce((s, g) => s + g[1].length, 0)} stories on an interactive historical map: borders from antiquity to the present, campaigns, battles and lists of rulers.` : `${groups.reduce((s, g) => s + g[1].length, 0)} сюжетов на интерактивной исторической карте: границы от древности до наших дней, походы, сражения и списки правителей.`),
-    url, alt: en ? '/story/' : '/en/story/', body, og: { h1: t.storyIdx, img: `${ORIGIN}/og.png` }, crumbs: [[t.site, '/'], [t.stories, url]] })]);
+    url, alt: en ? '/story/' : '/en/story/', body, og: { h1: t.storyIdx, img: `${ORIGIN}/og.png` }, crumbs: [[t.site, en ? '/en/' : '/'], [t.stories, url]] })]);
   sitemap.push({ url, alt: en ? '/story/' : '/en/story/' });
 }
 
@@ -207,7 +208,7 @@ ${rulTable(lang, rul)}
   const body = `<h1>${t.countryIdx}</h1>
 ${letters.map(L => `<section><h2>${L}</h2><ul class="idx">${list.filter(c => c.name[0].toUpperCase() === L).map(c => `<li><a href="${pre(lang)}/country/${c.slug}/">${esc(c.name)}</a></li>`).join('')}</ul></section>`).join('\n')}`;
   out.push([url, page(lang, { title: `${t.countryIdx} · ${t.site}`, desc: cut(en ? `The history of ${list.length} countries on an interactive map: what states existed on their land from antiquity to the present, key events and full lists of rulers.` : `История ${list.length} стран мира на интерактивной карте: какие государства были на их земле с древности до наших дней, главные события и полные списки правителей.`),
-    url, alt: en ? '/country/' : '/en/country/', body, og: { h1: t.countryIdx, img: `${ORIGIN}/og.png` }, crumbs: [[t.site, '/'], [t.countries, url]] })]);
+    url, alt: en ? '/country/' : '/en/country/', body, og: { h1: t.countryIdx, img: `${ORIGIN}/og.png` }, crumbs: [[t.site, en ? '/en/' : '/'], [t.countries, url]] })]);
   sitemap.push({ url, alt: en ? '/country/' : '/en/country/' });
 }
 
@@ -218,13 +219,15 @@ for (const [url, html] of out){
   fs.mkdirSync(path.dirname(f), { recursive: true });
   fs.writeFileSync(f, html);
 }
-const extra = ['/sources/', '/creators/', '/schools/', '/support/'].filter(u => has(u.slice(1) + 'index.html'));
+// витрина: русская страница и её английская пара /en/…
+const extra = ['/', '/sources/', '/creators/', '/schools/', '/support/']
+  .filter(u => has(u.slice(1) + 'index.html'))
+  .flatMap(u => has('en' + u + 'index.html') ? [{ url: u, alt: '/en' + u }, { url: '/en' + u, alt: u }] : [{ url: u }]);
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>${ORIGIN}/</loc></url>
   <url><loc>${ORIGIN}/map</loc><xhtml:link rel="alternate" hreflang="ru" href="${ORIGIN}/map"/><xhtml:link rel="alternate" hreflang="en" href="${ORIGIN}/map?lang=en"/></url>
   <url><loc>${ORIGIN}/map?lang=en</loc><xhtml:link rel="alternate" hreflang="ru" href="${ORIGIN}/map"/><xhtml:link rel="alternate" hreflang="en" href="${ORIGIN}/map?lang=en"/></url>
-${extra.map(u => `  <url><loc>${ORIGIN}${u}</loc></url>`).join('\n')}${extra.length ? '\n' : ''}${sitemap.map(({ url, alt }) => {
+${[...extra, ...sitemap].map(({ url, alt }) => {
   if (!alt) return `  <url><loc>${ORIGIN}${url}</loc></url>`;
   const [ru, enU] = url.startsWith('/en/') ? [alt, url] : [url, alt];
   return `  <url><loc>${ORIGIN}${url}</loc><xhtml:link rel="alternate" hreflang="ru" href="${ORIGIN}${ru}"/><xhtml:link rel="alternate" hreflang="en" href="${ORIGIN}${enU}"/></url>`;
@@ -233,4 +236,4 @@ ${extra.map(u => `  <url><loc>${ORIGIN}${u}</loc></url>`).join('\n')}${extra.len
 `;
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml);
 const bytes = out.reduce((s, [, h]) => s + Buffer.byteLength(h), 0);
-console.log(`страниц: ${out.length} (${(bytes / 1e6).toFixed(1)} МБ), в sitemap: ${sitemap.length + 3 + extra.length}`);
+console.log(`страниц: ${out.length} (${(bytes / 1e6).toFixed(1)} МБ), в sitemap: ${sitemap.length + 2 + extra.length}`);
