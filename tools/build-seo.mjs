@@ -89,6 +89,7 @@ ${alt ? `<link rel="alternate" hreflang="${lang}" href="${abs}">\n<link rel="alt
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="/seo.css">
 <script type="application/ld+json">${JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, '\\u003c')}</script>
+<script src="/stats.js" defer></script>
 </head>
 <body>
 <header class="top"><div class="wrap">

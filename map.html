@@ -399,6 +399,7 @@ body.recexp #map{pointer-events:none}
 #recprog small{color:var(--muted)}
 #reccard kbd{font:inherit;font-size:11px;padding:1px 5px;border:1px solid var(--line);border-radius:4px}
 </style>
+<script src="/stats.js" defer></script>
 </head>
 <body>
 
@@ -4352,6 +4353,7 @@ async function select(id, i){
   if (STORY_SLUG[e.id] && !e._med){ selTok = id; await addMedieval(e, STORY_SLUG[e.id]); if (selTok !== id) return; }
   if (!e.lazy && !e.rul && !e._rq && e.type !== 'country'){ e._rq = true; selTok = id; const r2 = await rulers2(); if (r2['e:' + e.id]) e.rul = r2['e:' + e.id]; if (selTok !== id) return; }
   cur = e; tab = 'chron';
+  window.atlasTrack?.('story', {id: e.id});   // аналитика: какой сюжет открыли (stats.js)
   $('#panel').classList.remove('collapsed');
   closeResults(); $('#q').value = cur.name;
   if (i == null){ const k = lastIdxAt(cur, year); i = k >= 0 && year <= cur.span[1] ? k : 0; }
@@ -4547,6 +4549,7 @@ function openPolity(n){
   const ix = IDX.get(n); if (!ix) return;
   stop();
   const ys = ix.y, as = ix.a, mi = as.indexOf(Math.max(...as));
+  window.atlasTrack?.('polity', {name: n});   // аналитика: держава с исторической карты (stats.js)
   cur = {id:'p:' + n, type:'polity', name: ruName(n), en: n, color: polColor(n, ZONE.test(n)), span:[ys[0], ys[ys.length-1]], rel:[], own:[n], poly:true,
     sum: ZONE.test(n) ? L('Культурно-хозяйственная зона на исторических картах: область расселения народов со схожим укладом жизни.', 'A cultural and economic zone on the historical maps: an area settled by peoples with a similar way of life.') : L('Государство или народ с исторических карт. Подробной истории пока нет — показаны границы по картам разных эпох и изменение территории.', 'A state or people from the historical maps. No detailed history yet: borders from maps of different eras are shown.'),
     ev: ys.map((y, i) => ({i, y, k: i === 0 ? 'rule' : (i === ys.length - 1 && ys.length > 1 ? 'turn' : 'rule'), x: (i === 0 || i === mi || (i === ys.length - 1 && ys.length > 1)) ? 1 : 0,

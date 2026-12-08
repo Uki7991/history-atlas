@@ -27,3 +27,6 @@
 
 /i18n/*
   Cache-Control: public, max-age=86400
+
+/stats.js
+  Cache-Control: no-cache
