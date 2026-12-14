@@ -1,0 +1,38 @@
+{
+  "central-asia": {
+    "stories": [
+      "scythians",
+      "hunnu",
+      "huns",
+      "sogdiana",
+      "wusun",
+      "silk_road",
+      "turks",
+      "western_turks",
+      "uyghur_khaganate",
+      "kyrgyz",
+      "samanids",
+      "karakhanids",
+      "qara_khitai",
+      "seljuks",
+      "mongol",
+      "genghis",
+      "golden_horde",
+      "chagatai",
+      "timur",
+      "bukhara",
+      "dzungar",
+      "kazakh",
+      "kokand"
+    ],
+    "countries": [
+      "kyrgyzstan",
+      "kazakhstan",
+      "uzbekistan",
+      "tajikistan",
+      "turkmenistan",
+      "mongolia",
+      "afghanistan"
+    ]
+  }
+}

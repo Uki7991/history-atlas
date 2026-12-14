@@ -70,3 +70,13 @@ td.num{white-space:nowrap;color:var(--ink-2)}
   td:nth-child(3),td:nth-child(4){grid-column:2;font-size:14px;color:var(--muted)}
   td:empty{display:none}
 }
+/* источники и проверка фактов */
+.facts{margin:40px 0;padding-top:16px;border-top:1px solid var(--line);color:var(--ink-2);font-size:15px}
+.facts p{margin:0 0 10px}
+.fst.ok::before{content:'✓ ';color:#2a7a4c}
+.src{padding-left:20px}
+.src li{margin:4px 0}
+.fixes{list-style:none;padding:0}
+.fixes li{padding:14px 0;border-top:1px solid var(--line)}
+.fixes p{margin:0 0 6px}
+.fixes .m{font-size:14px;color:var(--muted)}

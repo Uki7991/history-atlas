@@ -1,0 +1,3634 @@
+{
+ "_ui": {
+  "ru": {
+   "title": "Источники",
+   "checked": "Сверено с научными изданиями",
+   "draft": "Ещё не сверено построчно: текст собран из открытых источников с помощью ИИ, ошибки возможны.",
+   "log": "Что уже сверено и исправлено",
+   "people": "Это сюжет о народе. Цветом на карте показаны государства, в которых он жил: расселение народа не совпадает с их границами, а археологическая культура — не то же самое, что народ.",
+   "era": "Это сюжет об эпохе или процессе, а не о государстве: на карте — державы, через которые он прошёл.",
+   "ancient": "Границы древних держав и кочевых объединений условны: это зона власти и влияния, а не линия на местности.",
+   "reviewed": "Проверено по открытым справочникам, найденные ошибки исправлены",
+   "next": "Сверка с научными изданиями — следующий шаг."
+  },
+  "en": {
+   "title": "Sources",
+   "checked": "Checked against scholarly publications",
+   "draft": "Not yet checked line by line: the text was compiled from open sources with AI help, so mistakes are possible.",
+   "log": "What has been checked and corrected",
+   "people": "This story is about a people. The map shows the states they lived in: where a people lived does not match those borders, and an archaeological culture is not the same thing as a people.",
+   "era": "This story is about an era or a process, not a state: the map shows the states it passed through.",
+   "ancient": "Borders of ancient states and nomadic confederations are approximate: they show a zone of power and influence, not a line on the ground.",
+   "reviewed": "Checked against open reference works, and the errors found were fixed",
+   "next": "Checking against scholarly publications is the next step."
+  }
+ },
+ "stories": {
+  "afghan_war": {
+   "src": [
+    {
+     "t": "Soviet Intervention in Afghanistan and Carter's Response, 1978–1980",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan",
+     "lang": "en"
+    },
+    {
+     "t": "Soviet Union Invades Afghanistan (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/soviet-union-invades-afghanistan",
+     "lang": "en"
+    }
+   ]
+  },
+  "alexander": {
+   "src": [
+    {
+     "t": "Alexander III. (the Great)",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_III",
+     "lang": "en"
+    },
+    {
+     "t": "Alexander the Great",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/alexander-great",
+     "lang": "en"
+    },
+    {
+     "t": "Alexander the Great",
+     "by": "BBC History",
+     "u": "https://www.bbc.co.uk/history/historic_figures/alexander_the_great.shtml",
+     "lang": "en"
+    },
+    {
+     "t": "Александр Великий",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9",
+     "lang": "ru"
+    }
+   ]
+  },
+  "american_revolution": {
+   "src": [
+    {
+     "t": "American Revolution",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/american-revolution",
+     "lang": "en"
+    },
+    {
+     "t": "Revolutionary War - Timeline, Facts & Battles",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/american-revolution/american-revolution-history",
+     "lang": "en"
+    },
+    {
+     "t": "The Declaration of Independence: A History",
+     "by": "U.S. National Archives",
+     "u": "https://www.archives.gov/founding-docs/declaration-history",
+     "lang": "en"
+    }
+   ]
+  },
+  "ancient_greece": {
+   "src": [
+    {
+     "t": "Древняя Греция",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/drevniaia-gretsiia-f1c75e",
+     "lang": "ru"
+    },
+    {
+     "t": "Ancient Greece, 1000 B.C.–1 A.D.",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/toah/ht/04/eusb.html",
+     "lang": "en"
+    },
+    {
+     "t": "Ancient Greek Government",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Greek_Government/",
+     "lang": "en"
+    }
+   ]
+  },
+  "arab_israeli": {
+   "src": [
+    {
+     "t": "Arab-Israeli Conflict (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/military-history-and-science/arab-israeli-conflict",
+     "lang": "en"
+    },
+    {
+     "t": "Creation of Israel, 1948",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1945-1952/creation-israel",
+     "lang": "en"
+    },
+    {
+     "t": "The Arab-Israeli War of 1948",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1945-1952/arab-israeli-war",
+     "lang": "en"
+    },
+    {
+     "t": "The 1973 Arab-Israeli War",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973",
+     "lang": "en"
+    }
+   ]
+  },
+  "aztec": {
+   "src": [
+    {
+     "t": "Aztecs: Empire, Culture & Facts",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/native-american-history/aztecs",
+     "lang": "en"
+    },
+    {
+     "t": "Ацтеки",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%90%D1%86%D1%82%D0%B5%D0%BA%D0%B8",
+     "lang": "ru"
+    },
+    {
+     "t": "Aztec Empire",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Aztec_Empire",
+     "lang": "en"
+    }
+   ]
+  },
+  "babur": {
+   "src": [
+    {
+     "t": "Babur",
+     "by": "Encyclopedia.com",
+     "u": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/babur",
+     "lang": "en"
+    },
+    {
+     "t": "Bābur | Research Starters",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/babur",
+     "lang": "en"
+    }
+   ]
+  },
+  "batu": {
+   "src": [
+    {
+     "t": "Батый",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%91%D0%B0%D1%82%D1%8B%D0%B9",
+     "lang": "ru"
+    },
+    {
+     "t": "Нашествие Батыя",
+     "by": "Российское историческое общество (histrf.ru)",
+     "u": "https://histrf.ru/read/articles/nashestvie-batyya",
+     "lang": "ru"
+    },
+    {
+     "t": "Mongols",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mongols",
+     "lang": "en"
+    },
+    {
+     "t": "Golden Horde",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/golden-horde",
+     "lang": "en"
+    }
+   ]
+  },
+  "bismarck": {
+   "src": [
+    {
+     "t": "Otto von Bismarck (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/otto-von-bismarck",
+     "lang": "en"
+    },
+    {
+     "t": "Bismarck, Otto von",
+     "by": "Encyclopedia.com (Gale)",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/bismarck-otto-von",
+     "lang": "en"
+    }
+   ]
+  },
+  "black_death": {
+   "src": [
+    {
+     "t": "Black Death",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/black-death",
+     "lang": "en"
+    },
+    {
+     "t": "Black Death: Plague Causes, Symptoms & Impact",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/middle-ages/black-death",
+     "lang": "en"
+    },
+    {
+     "t": "«Чёрная смерть»",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/chiornaia-smert-965ec8",
+     "lang": "ru"
+    }
+   ]
+  },
+  "bolivar": {
+   "src": [
+    {
+     "t": "Simón Bolívar (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/simon-bolivar",
+     "lang": "en"
+    },
+    {
+     "t": "Bolivar, Simon (Encyclopaedia Britannica, 11th ed., 1911)",
+     "by": "Encyclopaedia Britannica (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Bolivar,_Simon",
+     "lang": "en"
+    },
+    {
+     "t": "Боливар, Симон",
+     "by": "ЭСБЕ (Брокгауз и Ефрон), Викитека",
+     "u": "https://ru.wikisource.org/wiki/ЭСБЕ/Боливар,_Симон",
+     "lang": "ru"
+    }
+   ]
+  },
+  "british_empire": {
+   "src": [
+    {
+     "t": "British Empire",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/british-empire",
+     "lang": "en"
+    },
+    {
+     "t": "British Empire",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/British_Empire",
+     "lang": "en"
+    },
+    {
+     "t": "Empire and Seapower",
+     "by": "BBC History",
+     "u": "https://www.bbc.co.uk/history/british/empire_seapower/",
+     "lang": "en"
+    }
+   ]
+  },
+  "buddha": {
+   "src": [
+    {
+     "t": "Будда Шакьямуни",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/religious_studies/text/1886875",
+     "lang": "ru"
+    },
+    {
+     "t": "Life of the Buddha",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/essays/life-of-the-buddha",
+     "lang": "en"
+    },
+    {
+     "t": "The Dates of the Buddha",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/article/493/the-dates-of-the-buddha/",
+     "lang": "en"
+    },
+    {
+     "t": "Buddha (Stanford Encyclopedia of Philosophy, Winter 2018 Edition)",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "u": "https://plato.stanford.edu/archives/win2018/entries/buddha/",
+     "lang": "en"
+    }
+   ]
+  },
+  "bukhara": {
+   "src": [
+    {
+     "t": "Khanate of Bukhara",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Khanate_of_Bukhara",
+     "lang": "en"
+    },
+    {
+     "t": "Abdullah Khan II",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Abdullah_Khan_II",
+     "lang": "en"
+    },
+    {
+     "t": "Emirate of Bukhara",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Emirate_of_Bukhara",
+     "lang": "en"
+    }
+   ]
+  },
+  "byzantium": {
+   "src": [
+    {
+     "t": "Byzantine Empire",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/byzantine-empire",
+     "lang": "en"
+    },
+    {
+     "t": "Byzantine Empire: Definition, Religion & Byzantium",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/ancient-history/byzantine-empire",
+     "lang": "en"
+    },
+    {
+     "t": "Византия",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%92%D0%B8%D0%B7%D0%B0%D0%BD%D1%82%D0%B8%D1%8F",
+     "lang": "ru"
+    }
+   ]
+  },
+  "caesar": {
+   "src": [
+    {
+     "t": "ЦЕЗАРЬ",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/4673979",
+     "lang": "ru"
+    },
+    {
+     "t": "Julius Caesar",
+     "by": "Oxford Reference",
+     "u": "https://oxfordreference.com/view/10.1093/oi/authority.20110803095541196",
+     "lang": "en"
+    },
+    {
+     "t": "Julius Caesar",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/people/history/ancient-history-rome-biographies/julius-caesar",
+     "lang": "en"
+    },
+    {
+     "t": "Caesar As Dictator: His Impact on the City of Rome",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/article/112/caesar-as-dictator-his-impact-on-the-city-of-rome/",
+     "lang": "en"
+    }
+   ]
+  },
+  "caliphate": {
+   "src": [
+    {
+     "t": "Caliphate",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caliphate",
+     "lang": "en"
+    },
+    {
+     "t": "Халифат",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%A5%D0%B0%D0%BB%D0%B8%D1%84%D0%B0%D1%82",
+     "lang": "ru"
+    }
+   ]
+  },
+  "carthage": {
+   "src": [
+    {
+     "t": "Carthage (ancient city)",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Carthage_(ancient_city)",
+     "lang": "en"
+    },
+    {
+     "t": "Carthage",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/carthage",
+     "lang": "en"
+    },
+    {
+     "t": "Карфаген",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%9A%D0%B0%D1%80%D1%84%D0%B0%D0%B3%D0%B5%D0%BD",
+     "lang": "ru"
+    }
+   ]
+  },
+  "castro": {
+   "src": [
+    {
+     "t": "Castro, Fidel",
+     "by": "Encyclopedia.com (Gale)",
+     "u": "https://encyclopedia.com/people/history/cuban-history-biographies/fidel-castro",
+     "lang": "en"
+    },
+    {
+     "t": "The Cuban Missile Crisis, 1962",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+     "lang": "en"
+    }
+   ]
+  },
+  "catherine_great": {
+   "src": [
+    {
+     "t": "Catherine II",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/catherine-ii",
+     "lang": "en"
+    },
+    {
+     "t": "ЕКАТЕРИНА II",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/domestic_history/text/1976573",
+     "lang": "ru"
+    }
+   ]
+  },
+  "caucasian_war": {
+   "src": [
+    {
+     "t": "Shamyl (Encyclopaedia Britannica, 11th ed., 1911)",
+     "by": "Encyclopaedia Britannica (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Shamyl",
+     "lang": "en"
+    },
+    {
+     "t": "Шамиль",
+     "by": "ЭСБЕ (Брокгауз и Ефрон), Викитека",
+     "u": "https://ru.wikisource.org/wiki/ЭСБЕ/Шамиль",
+     "lang": "ru"
+    }
+   ]
+  },
+  "celts": {
+   "src": [
+    {
+     "t": "КЕЛЬТЫ",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/2059732",
+     "lang": "ru"
+    },
+    {
+     "t": "Ancient Celts",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/celt/",
+     "lang": "en"
+    },
+    {
+     "t": "Celts",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/celts",
+     "lang": "en"
+    }
+   ]
+  },
+  "chagatai": {
+   "src": [
+    {
+     "t": "Chagatai Khanate",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Chagatai_Khanate",
+     "lang": "en"
+    },
+    {
+     "t": "Moghulistan",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Moghulistan",
+     "lang": "en"
+    },
+    {
+     "t": "Kaidu",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kaidu",
+     "lang": "en"
+    },
+    {
+     "t": "Tarmashirin",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tarmashirin",
+     "lang": "en"
+    }
+   ]
+  },
+  "charlemagne": {
+   "src": [
+    {
+     "t": "КАРЛ I Великий",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/2047168",
+     "lang": "ru"
+    },
+    {
+     "t": "Charlemagne",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Charlemagne/",
+     "lang": "en"
+    },
+    {
+     "t": "Charlemagne",
+     "by": "Oxford Reference",
+     "u": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095603317",
+     "lang": "en"
+    },
+    {
+     "t": "Charlemagne",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/people/history/french-history-biographies/charlemagne",
+     "lang": "en"
+    }
+   ]
+  },
+  "china": {
+   "src": [
+    {
+     "t": "China",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/China",
+     "lang": "en"
+    },
+    {
+     "t": "Qin Dynasty: Achievements, Facts & Time Period",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/ancient-china/qin-dynasty",
+     "lang": "en"
+    },
+    {
+     "t": "China: Timeline",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/asian-history/china",
+     "lang": "en"
+    },
+    {
+     "t": "Китай",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%9A%D0%B8%D1%82%D0%B0%D0%B9",
+     "lang": "ru"
+    }
+   ]
+  },
+  "churchill": {
+   "src": [
+    {
+     "t": "Winston Churchill - Biographical",
+     "by": "NobelPrize.org",
+     "u": "https://www.nobelprize.org/prizes/literature/1953/churchill/biographical/",
+     "lang": "en"
+    },
+    {
+     "t": "Winston S. Churchill - Biography, Death & Speeches",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/european-history/winston-churchill",
+     "lang": "en"
+    },
+    {
+     "t": "Черчилль Уинстон",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/cherchill-uinston-7bae6e",
+     "lang": "ru"
+    }
+   ]
+  },
+  "coldwar": {
+   "src": [
+    {
+     "t": "Cold War: Summary, Events, Dates, Start & End",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/cold-war/cold-war-history",
+     "lang": "en"
+    },
+    {
+     "t": "North Atlantic Treaty Organization (NATO), 1949",
+     "by": "Office of the Historian, U.S. Department of State",
+     "u": "https://history.state.gov/milestones/1945-1952/nato",
+     "lang": "en"
+    },
+    {
+     "t": "ХОЛОДНАЯ ВОЙНА",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/domestic_history/text/4695882",
+     "lang": "ru"
+    }
+   ]
+  },
+  "colonial": {
+   "src": [
+    {
+     "t": "Age of Discovery",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/age-discovery",
+     "lang": "en"
+    },
+    {
+     "t": "Scramble for Africa",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/scramble-africa",
+     "lang": "en"
+    },
+    {
+     "t": "Колонизация",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B8",
+     "lang": "ru"
+    },
+    {
+     "t": "Colonialism",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Colonialism",
+     "lang": "en"
+    }
+   ]
+  },
+  "columbus": {
+   "src": [
+    {
+     "t": "Christopher Columbus - Facts, Voyage & Discovery",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/articles/christopher-columbus",
+     "lang": "en"
+    },
+    {
+     "t": "Колумб Христофор",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/kolumb-khristofor-737863",
+     "lang": "ru"
+    },
+    {
+     "t": "Christopher Columbus",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Christopher_Columbus/",
+     "lang": "en"
+    }
+   ]
+  },
+  "confucius": {
+   "src": [
+    {
+     "t": "Confucius (Stanford Encyclopedia of Philosophy)",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "u": "https://plato.stanford.edu/entries/confucius/",
+     "lang": "en"
+    },
+    {
+     "t": "КОНФУЦИЙ",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/philosophy/text/2094106",
+     "lang": "ru"
+    },
+    {
+     "t": "Confucius",
+     "by": "Internet Encyclopedia of Philosophy",
+     "u": "https://iep.utm.edu/confucius/",
+     "lang": "en"
+    }
+   ]
+  },
+  "cook": {
+   "src": [
+    {
+     "t": "James Cook (1728-1779)",
+     "by": "Australian Dictionary of Biography, ANU",
+     "u": "https://adb.anu.edu.au/biography/cook-james-1917",
+     "lang": "en"
+    },
+    {
+     "t": "James Cook",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/people/history/explorers-travelers-and-conquerors-biographies/james-cook",
+     "lang": "en"
+    },
+    {
+     "t": "James Cook | Research Starters",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/james-cook/",
+     "lang": "en"
+    }
+   ]
+  },
+  "crimean_war": {
+   "src": [
+    {
+     "t": "Crimean War (1853–1856) (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/crimean-war",
+     "lang": "en"
+    },
+    {
+     "t": "Siege of Sevastopol (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/siege-sevastopol",
+     "lang": "en"
+    },
+    {
+     "t": "Crimean War (Encyclopaedia Britannica, 11th ed., 1911)",
+     "by": "Encyclopaedia Britannica (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Crimean_War",
+     "lang": "en"
+    }
+   ]
+  },
+  "crusades": {
+   "src": [
+    {
+     "t": "Крестовые походы",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/krestovye-pokhody-b52098",
+     "lang": "ru"
+    },
+    {
+     "t": "Crusades",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Crusades/",
+     "lang": "en"
+    },
+    {
+     "t": "The Crusades (1096–1291)",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/crusades-1096-1291",
+     "lang": "en"
+    }
+   ]
+  },
+  "cyrus": {
+   "src": [
+    {
+     "t": "CYRUS iii. Cyrus II The Great",
+     "by": "Encyclopaedia Iranica",
+     "u": "https://www.iranicaonline.org/articles/cyrus-iii/",
+     "lang": "en"
+    },
+    {
+     "t": "КИР II",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/2065854",
+     "lang": "ru"
+    },
+    {
+     "t": "Cyrus the Great",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Cyrus_the_Great/",
+     "lang": "en"
+    }
+   ]
+  },
+  "de_gaulle": {
+   "src": [
+    {
+     "t": "Charles de Gaulle",
+     "by": "Élysée (Presidency of the French Republic)",
+     "u": "https://www.elysee.fr/en/charles-de-gaulle",
+     "lang": "en"
+    },
+    {
+     "t": "Charles de Gaulle | Research Starters",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/charles-de-gaulle",
+     "lang": "en"
+    }
+   ]
+  },
+  "decolonization": {
+   "src": [
+    {
+     "t": "Decolonization",
+     "by": "United Nations",
+     "u": "https://www.un.org/en/global-issues/decolonization",
+     "lang": "en"
+    },
+    {
+     "t": "Decolonization of Asia and Africa, 1945-1960",
+     "by": "Office of the Historian, U.S. Department of State",
+     "u": "https://history.state.gov/milestones/1945-1952/asia-and-africa",
+     "lang": "en"
+    },
+    {
+     "t": "КОЛОНИАЛИЗМ",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/2081842",
+     "lang": "ru"
+    }
+   ]
+  },
+  "delhi_sultanate": {
+   "src": [
+    {
+     "t": "ДЕЛИЙСКИЙ СУЛТАНАТ",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/1945788",
+     "lang": "ru"
+    },
+    {
+     "t": "Delhi Sultanate",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/delhi-sultanate",
+     "lang": "en"
+    },
+    {
+     "t": "South Asia: North, 1000–1400 A.D.",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/toah/ht/07/ssn.html",
+     "lang": "en"
+    }
+   ]
+  },
+  "deng": {
+   "src": [
+    {
+     "t": "Deng Xiaoping",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/deng-xiaoping",
+     "lang": "en"
+    },
+    {
+     "t": "Deng Xiaoping | Research Starters",
+     "by": "EBSCO",
+     "u": "https://ebsco.com/research-starters/history/deng-xiaoping",
+     "lang": "en"
+    }
+   ]
+  },
+  "dutch_empire": {
+   "src": [
+    {
+     "t": "1.04.02 Inventaris van het archief van de Verenigde Oost-Indische Compagnie (VOC), 1602-1795",
+     "by": "Nationaal Archief (Netherlands)",
+     "u": "https://www.nationaalarchief.nl/en/research/archive/1.04.02",
+     "lang": "en"
+    },
+    {
+     "t": "НИДЕРЛАНДСКАЯ КОЛОНИАЛЬНАЯ ИМПЕРИЯ",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/2265783",
+     "lang": "ru"
+    },
+    {
+     "t": "НИДЕРЛАНДСКАЯ ИНДИЯ",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/2265763",
+     "lang": "ru"
+    }
+   ]
+  },
+  "dzungar": {
+   "src": [
+    {
+     "t": "Zunghars",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/zunghars",
+     "lang": "en"
+    }
+   ]
+  },
+  "egypt": {
+   "src": [
+    {
+     "t": "Ancient Egypt: Civilization, Empire & Culture",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/ancient-egypt/ancient-egypt",
+     "lang": "en"
+    }
+   ]
+  },
+  "england": {
+   "src": [
+    {
+     "t": "Anglo-Saxons",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/anglo-saxons",
+     "lang": "en"
+    },
+    {
+     "t": "Magna Carta",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/magna-carta",
+     "lang": "en"
+    },
+    {
+     "t": "Великобритания. История. История Великобритании в 1066–1485",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/velikobritaniia-istoriia-istoriia-velikobritanii-v-1066-1485-gg-326129",
+     "lang": "ru"
+    }
+   ]
+  },
+  "ethiopia": {
+   "src": [
+    {
+     "t": "Aksumite Kingdom",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/aksumite-kingdom",
+     "lang": "en"
+    },
+    {
+     "t": "Aksum",
+     "by": "UNESCO World Heritage Centre",
+     "u": "https://whc.unesco.org/en/list/15/",
+     "lang": "en"
+    },
+    {
+     "t": "АКСУМСКОЕ ЦАРСТВО",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/1807586",
+     "lang": "ru"
+    }
+   ]
+  },
+  "eu": {
+   "src": [
+    {
+     "t": "History of the EU, EU pioneers",
+     "by": "European Union",
+     "u": "https://european-union.europa.eu/principles-countries-history/history-eu_en",
+     "lang": "en"
+    },
+    {
+     "t": "History of the European Union - 1945-59",
+     "by": "European Union",
+     "u": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+     "lang": "en"
+    },
+    {
+     "t": "History of the European Union - 1990-99",
+     "by": "European Union",
+     "u": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
+     "lang": "en"
+    }
+   ]
+  },
+  "franks": {
+   "src": [
+    {
+     "t": "Франкское государство",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/frankskoe-gosudarstvo-01749e",
+     "lang": "ru"
+    },
+    {
+     "t": "Franks",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Franks/",
+     "lang": "en"
+    },
+    {
+     "t": "Franks",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/modern-europe/french-history/franks",
+     "lang": "en"
+    },
+    {
+     "t": "Merovingian Dynasty",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Merovingian_Dynasty/",
+     "lang": "en"
+    }
+   ]
+  },
+  "french_empire": {
+   "src": [
+    {
+     "t": "French colonial empire",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/French_colonial_empire",
+     "lang": "en"
+    },
+    {
+     "t": "Колонии Франции",
+     "by": "Wikipedia",
+     "u": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F",
+     "lang": "ru"
+    }
+   ]
+  },
+  "french_revolution": {
+   "src": [
+    {
+     "t": "The French Revolution",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/french-revolution",
+     "lang": "en"
+    },
+    {
+     "t": "French Revolution: Timeline, Causes, Key Figures & Events",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/european-history/french-revolution",
+     "lang": "en"
+    },
+    {
+     "t": "Французская революция 18 в.",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/frantsuzskaia-revoliutsiia-18-v-551349",
+     "lang": "ru"
+    }
+   ]
+  },
+  "gandhi": {
+   "src": [
+    {
+     "t": "Mohandas Gandhi - Biography, Facts & Beliefs",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/india/mahatma-gandhi",
+     "lang": "en"
+    },
+    {
+     "t": "Indian Home Rule (Mahatma Gandhi)",
+     "by": "Project Gutenberg",
+     "u": "https://www.gutenberg.org/ebooks/40461",
+     "lang": "en"
+    },
+    {
+     "t": "Махатма Ганди",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/makhatma-gandi-a55a80",
+     "lang": "ru"
+    }
+   ]
+  },
+  "genghis": {
+   "src": [
+    {
+     "t": "Genghis Khan",
+     "by": "Wikipedia (Secret History, Dunnell, May)",
+     "u": "https://en.wikipedia.org/wiki/Genghis_Khan",
+     "lang": "en"
+    },
+    {
+     "t": "Keshig",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Keshig",
+     "lang": "en"
+    }
+   ],
+   "check": {
+    "level": "reviewed",
+    "date": "2026-12-14"
+   }
+  },
+  "german_unification": {
+   "src": [
+    {
+     "t": "Unification of Germany, 1871 (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/unification-germany-1871",
+     "lang": "en"
+    },
+    {
+     "t": "German Wars of Unification (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/german-wars-unification",
+     "lang": "en"
+    }
+   ]
+  },
+  "golden_horde": {
+   "src": [
+    {
+     "t": "Golden Horde",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Golden_Horde",
+     "lang": "en"
+    },
+    {
+     "t": "Sarai al-Jadid",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sarai_al-Jadid",
+     "lang": "en"
+    },
+    {
+     "t": "Siege of Caffa",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Siege_of_Caffa",
+     "lang": "en"
+    },
+    {
+     "t": "Tokhtamysh",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tokhtamysh",
+     "lang": "en"
+    }
+   ]
+  },
+  "gorbachev": {
+   "src": [
+    {
+     "t": "Mikhail Gorbachev - Biographical",
+     "by": "NobelPrize.org",
+     "u": "https://www.nobelprize.org/prizes/peace/1990/gorbachev/biographical/",
+     "lang": "en"
+    },
+    {
+     "t": "The Collapse of the Soviet Union",
+     "by": "Office of the Historian, U.S. Department of State",
+     "u": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+     "lang": "en"
+    },
+    {
+     "t": "ГОРБАЧЁВ",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/domestic_history/text/3275457",
+     "lang": "ru"
+    }
+   ]
+  },
+  "great_game": {
+   "src": [
+    {
+     "t": "Anglo-Afghan Wars (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/military-history-and-science/anglo-afghan-wars",
+     "lang": "en"
+    }
+   ]
+  },
+  "great_northern": {
+   "src": [
+    {
+     "t": "Great Northern War",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/great-northern-war",
+     "lang": "en"
+    },
+    {
+     "t": "СЕВЕРНАЯ ВОЙНА 1700–21",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/military_science/text/3543492",
+     "lang": "ru"
+    }
+   ]
+  },
+  "great_zimbabwe": {
+   "src": [
+    {
+     "t": "Kingdoms of southern Africa: Great Zimbabwe",
+     "by": "South African History Online",
+     "u": "https://sahistory.org.za/af/article/kingdoms-southern-africa-great-zimbabwe",
+     "lang": "en"
+    },
+    {
+     "t": "Great Zimbabwe (essay)",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/essays/great-zimbabwe",
+     "lang": "en"
+    }
+   ]
+  },
+  "greco_persian": {
+   "src": [
+    {
+     "t": "ГРЕКО-ПЕРСИДСКИЕ ВОЙНЫ",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/2377602",
+     "lang": "ru"
+    },
+    {
+     "t": "Greece i. Greco-Persian Political Relations",
+     "by": "Encyclopaedia Iranica",
+     "u": "https://www.iranicaonline.org/articles/greece-i/",
+     "lang": "en"
+    },
+    {
+     "t": "Persian Wars",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Persian_Wars/",
+     "lang": "en"
+    }
+   ]
+  },
+  "habsburgs": {
+   "src": [
+    {
+     "t": "Rudolf I of Germany",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany",
+     "lang": "en"
+    },
+    {
+     "t": "Mary of Burgundy",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mary_of_Burgundy",
+     "lang": "en"
+    },
+    {
+     "t": "Charles V, Holy Roman Emperor",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+     "lang": "en"
+    },
+    {
+     "t": "Battle of Mohács",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs",
+     "lang": "en"
+    }
+   ],
+   "check": {
+    "level": "reviewed",
+    "date": "2026-12-14"
+   }
+  },
+  "haiti_revolution": {
+   "src": [
+    {
+     "t": "Haitian Revolution: Overview",
+     "by": "Encyclopedia.com",
+     "u": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/haitian-revolution-overview",
+     "lang": "en"
+    },
+    {
+     "t": "Wars of Toussaint-Louverture | Research Starters",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/wars-toussaint-louverture",
+     "lang": "en"
+    }
+   ]
+  },
+  "hannibal": {
+   "src": [
+    {
+     "t": "Hannibal (general)",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hannibal_(general)",
+     "lang": "en"
+    },
+    {
+     "t": "Hannibal",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/hannibal",
+     "lang": "en"
+    },
+    {
+     "t": "Hannibal - Carthage, General & Alps",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/ancient-rome/hannibal",
+     "lang": "en"
+    },
+    {
+     "t": "Аннибал, сын Амилькара",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%90%D0%BD%D0%BD%D0%B8%D0%B1%D0%B0%D0%BB,_%D1%81%D1%8B%D0%BD_%D0%90%D0%BC%D0%B8%D0%BB%D1%8C%D0%BA%D0%B0%D1%80%D0%B0",
+     "lang": "ru"
+    }
+   ]
+  },
+  "hellenistic": {
+   "src": [
+    {
+     "t": "Эллинизм",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/4930920",
+     "lang": "ru"
+    },
+    {
+     "t": "Art of the Hellenistic Age and the Hellenistic Tradition",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/TOAH/hd/haht/hd_haht.htm",
+     "lang": "en"
+    },
+    {
+     "t": "Wars of the Diadochi",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Wars_of_the_Diadochi/",
+     "lang": "en"
+    }
+   ]
+  },
+  "hitler": {
+   "src": [
+    {
+     "t": "Adolf Hitler",
+     "by": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+     "u": "https://encyclopedia.ushmm.org/content/en/article/adolf-hitler",
+     "lang": "en"
+    },
+    {
+     "t": "Adolf Hitler",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/adolf-hitler",
+     "lang": "en"
+    },
+    {
+     "t": "Adolf Hitler",
+     "by": "BBC History",
+     "u": "https://www.bbc.co.uk/history/historic_figures/hitler_adolf.shtml",
+     "lang": "en"
+    },
+    {
+     "t": "Adolf Hitler: Rise to Power, Impact & Death",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/world-war-ii/adolf-hitler",
+     "lang": "en"
+    }
+   ]
+  },
+  "holocaust": {
+   "src": [
+    {
+     "t": "Introduction to the Holocaust: What was the Holocaust?",
+     "by": "United States Holocaust Memorial Museum",
+     "u": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust",
+     "lang": "en"
+    },
+    {
+     "t": "Documenting Numbers of Victims of the Holocaust and Nazi Persecution",
+     "by": "United States Holocaust Memorial Museum",
+     "u": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution",
+     "lang": "en"
+    }
+   ]
+  },
+  "hre": {
+   "src": [
+    {
+     "t": "СВЯЩЕННАЯ РИМСКАЯ ИМПЕРИЯ",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/3542313",
+     "lang": "ru"
+    },
+    {
+     "t": "Holy Roman Empire",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Holy_Roman_Empire/",
+     "lang": "en"
+    },
+    {
+     "t": "Holy Roman Empire",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/modern-europe/german-history/holy-roman-empire",
+     "lang": "en"
+    }
+   ]
+  },
+  "hundred_years": {
+   "src": [
+    {
+     "t": "Hundred Years War",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/hundred-years-war",
+     "lang": "en"
+    },
+    {
+     "t": "Hundred Years’ War",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/middle-ages/hundred-years-war",
+     "lang": "en"
+    },
+    {
+     "t": "Столетняя война 1337–1453",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/4167281",
+     "lang": "ru"
+    }
+   ]
+  },
+  "hunnu": {
+   "src": [
+    {
+     "t": "史記 卷110 匈奴列傳 (Shiji ch. 110, original text with Modu's letter)",
+     "by": "Wikisource",
+     "u": "https://zh.wikisource.org/wiki/史記/卷110",
+     "lang": "en"
+    },
+    {
+     "t": "Xiongnu",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Xiongnu",
+     "lang": "en"
+    },
+    {
+     "t": "Modu Chanyu",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Modu_Chanyu",
+     "lang": "en"
+    },
+    {
+     "t": "Battle of Mobei",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Mobei",
+     "lang": "en"
+    }
+   ],
+   "check": {
+    "level": "reviewed",
+    "date": "2026-12-14"
+   }
+  },
+  "huns": {
+   "src": [
+    {
+     "t": "Huns",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Huns",
+     "lang": "en"
+    },
+    {
+     "t": "Attila (cites Priscus, Jordanes, Marcellinus Comes)",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Attila",
+     "lang": "en"
+    },
+    {
+     "t": "Battle of the Catalaunian Plains",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_the_Catalaunian_Plains",
+     "lang": "en"
+    },
+    {
+     "t": "Battle of Nedao",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Nedao",
+     "lang": "en"
+    }
+   ],
+   "check": {
+    "level": "reviewed",
+    "date": "2026-12-14"
+   }
+  },
+  "ibn_sina": {
+   "src": [
+    {
+     "t": "Ibn Sina [Avicenna]",
+     "by": "Stanford Encyclopedia of Philosophy",
+     "u": "https://plato.stanford.edu/entries/ibn-sina/",
+     "lang": "en"
+    }
+   ]
+  },
+  "inca": {
+   "src": [
+    {
+     "t": "Inca: Empire, Religion & Civilization",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/south-american-history/inca",
+     "lang": "en"
+    },
+    {
+     "t": "Инки",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%98%D0%BD%D0%BA%D0%B8",
+     "lang": "ru"
+    },
+    {
+     "t": "Inca Empire",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Inca_Empire",
+     "lang": "en"
+    }
+   ]
+  },
+  "india_ancient": {
+   "src": [
+    {
+     "t": "Индия (исторический очерк)",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/indiia-47b8bb",
+     "lang": "ru"
+    },
+    {
+     "t": "Ancient India",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/india/",
+     "lang": "en"
+    },
+    {
+     "t": "Mauryan Empire",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/mauryan-empire",
+     "lang": "en"
+    }
+   ]
+  },
+  "industrial_revolution": {
+   "src": [
+    {
+     "t": "Industrial Revolution",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/industrial-revolution",
+     "lang": "en"
+    },
+    {
+     "t": "Industrial Revolution: Definition, Inventions & Dates",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/european-history/industrial-revolution",
+     "lang": "en"
+    }
+   ]
+  },
+  "iran_revolution": {
+   "src": [
+    {
+     "t": "Revolution: Islamic Revolution in Iran",
+     "by": "Encyclopedia.com (Gale)",
+     "u": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/revolution-islamic-revolution-iran",
+     "lang": "en"
+    },
+    {
+     "t": "Khomeini, Ruhollah Musavi",
+     "by": "Encyclopaedia Iranica",
+     "u": "https://www.iranicaonline.org/articles/khomeini/",
+     "lang": "en"
+    }
+   ]
+  },
+  "israel_ancient": {
+   "src": [
+    {
+     "t": "ИЗРАИЛЬСКОЕ ЦАРСТВО",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/2003776",
+     "lang": "ru"
+    },
+    {
+     "t": "ИУДЕЙСКОЕ ЦАРСТВО",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/2028066",
+     "lang": "ru"
+    },
+    {
+     "t": "Kingdom of Israel",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Kingdom_of_Israel/",
+     "lang": "en"
+    },
+    {
+     "t": "The Two Kingdoms of Israel",
+     "by": "Jewish Virtual Library",
+     "u": "https://jewishvirtuallibrary.org/jsource/History/Kingdoms1.html",
+     "lang": "en"
+    }
+   ]
+  },
+  "italian_unification": {
+   "src": [
+    {
+     "t": "Italian unification (Risorgimento) (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/italian-unification-risorgimento",
+     "lang": "en"
+    },
+    {
+     "t": "Italian Wars of Unification (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/italian-wars-unification",
+     "lang": "en"
+    },
+    {
+     "t": "Garibaldi, Giuseppe (Encyclopaedia Britannica, 11th ed., 1911)",
+     "by": "Encyclopaedia Britannica (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Garibaldi,_Giuseppe",
+     "lang": "en"
+    }
+   ]
+  },
+  "ivan_terrible": {
+   "src": [
+    {
+     "t": "Ivan IV",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ivan-iv",
+     "lang": "en"
+    },
+    {
+     "t": "ИВАН IV ВАСИЛЬЕВИЧ",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/domestic_history/text/3789529",
+     "lang": "ru"
+    }
+   ]
+  },
+  "japan": {
+   "src": [
+    {
+     "t": "Япония. История. История страны с 7 в.",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/iaponiia-istoriia-territoriia-strany-s-7-v-8a5965",
+     "lang": "ru"
+    },
+    {
+     "t": "Ancient Japan",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Ancient_Japan/",
+     "lang": "en"
+    },
+    {
+     "t": "Heian Period (794–1185)",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/toah/hd/heia/hd_heia.htm",
+     "lang": "en"
+    },
+    {
+     "t": "Shogun",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Shogun/",
+     "lang": "en"
+    }
+   ]
+  },
+  "japan_empire": {
+   "src": [
+    {
+     "t": "The Meiji Restoration and Modernization",
+     "by": "Columbia University, Asia for Educators",
+     "u": "https://afe.easia.columbia.edu/special/japan_1750_meiji.htm",
+     "lang": "en"
+    },
+    {
+     "t": "Japan, China, the United States and the Road to Pearl Harbor, 1937-41",
+     "by": "Office of the Historian, U.S. Department of State",
+     "u": "https://history.state.gov/milestones/1937-1945/pearl-harbor",
+     "lang": "en"
+    },
+    {
+     "t": "МЭЙДЗИ ИСИН",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/2241647",
+     "lang": "ru"
+    },
+    {
+     "t": "Япония. История. История страны с 7 в.",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/iaponiia-istoriia-territoriia-strany-s-7-v-8a5965",
+     "lang": "ru"
+    }
+   ]
+  },
+  "joan_of_arc": {
+   "src": [
+    {
+     "t": "Joan of Arc",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/joan-arc-0",
+     "lang": "en"
+    },
+    {
+     "t": "Joan of Arc: Facts, Passion, Death & Sainthood",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/articles/saint-joan-of-arc",
+     "lang": "en"
+    },
+    {
+     "t": "ЖАННА Д’АРК",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/1979685",
+     "lang": "ru"
+    }
+   ]
+  },
+  "karakhanids": {
+   "src": [
+    {
+     "t": "Founding of the First Two Turkic Islamic States (Berzin)",
+     "by": "Study Buddhism",
+     "u": "https://studybuddhism.com/en/advanced-studies/history-culture/buddhism-islam-advanced/buddhist-muslim-interaction-later-abbasid-period/founding-of-the-first-two-turkic-islamic-states",
+     "lang": "en"
+    },
+    {
+     "t": "Kara-Khanid Khanate",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Karakhanid_Khanate",
+     "lang": "en"
+    },
+    {
+     "t": "Battle of Qatwan",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Qatwan",
+     "lang": "en"
+    },
+    {
+     "t": "Kutadgu Bilig",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kutadgu_Bilig",
+     "lang": "en"
+    }
+   ]
+  },
+  "kazakh": {
+   "src": [
+    {
+     "t": "Kazakh Khanate",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kazakh_Khanate",
+     "lang": "en"
+    },
+    {
+     "t": "Kazakh–Dzungar Wars",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kazakh%E2%80%93Dzungar_Wars",
+     "lang": "en"
+    },
+    {
+     "t": "Kenesary Kasymov",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kenesary_Kasymov",
+     "lang": "en"
+    },
+    {
+     "t": "Kazakh famine of 1930-1933",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kazakh_famine_of_1930%E2%80%931933",
+     "lang": "en"
+    }
+   ]
+  },
+  "khmer": {
+   "src": [
+    {
+     "t": "КАМБУДЖАДЕША",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/2038172",
+     "lang": "ru"
+    },
+    {
+     "t": "Khmer Empire",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Khmer_Empire/",
+     "lang": "en"
+    },
+    {
+     "t": "Khmer Empire",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/khmer-empire",
+     "lang": "en"
+    }
+   ]
+  },
+  "khwarezm": {
+   "src": [
+    {
+     "t": "Khwarazm",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/khwarazm",
+     "lang": "en"
+    },
+    {
+     "t": "KHWARAZMSHAHS iii. The Line of Anuštigin",
+     "by": "Encyclopaedia Iranica",
+     "u": "https://www.iranicaonline.org/articles/khwarazmshah/iii-the-line-of-anustigin/",
+     "lang": "en"
+    }
+   ]
+  },
+  "kievan_rus": {
+   "src": [
+    {
+     "t": "Kievan Rus",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kievan-rus",
+     "lang": "en"
+    },
+    {
+     "t": "Kyiv: Saint-Sophia Cathedral and Related Monastic Buildings, Kyiv-Pechersk Lavra",
+     "by": "UNESCO World Heritage Centre",
+     "u": "https://whc.unesco.org/en/list/527/",
+     "lang": "en"
+    },
+    {
+     "t": "Россия. История. Древнерусское государство",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/rossiia-istoriia-drevnerusskoe-gosudarstvo-f41276",
+     "lang": "ru"
+    }
+   ]
+  },
+  "kokand": {
+   "src": [
+    {
+     "t": "Khanate of Kokand",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Khanate_of_Kokand",
+     "lang": "en"
+    },
+    {
+     "t": "Кокандское ханство",
+     "by": "Википедия",
+     "u": "https://ru.wikipedia.org/wiki/Кокандское_ханство",
+     "lang": "ru"
+    },
+    {
+     "t": "Bishkek",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Bishkek",
+     "lang": "en"
+    },
+    {
+     "t": "Alim Khan of Kokand",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alim_Khan_of_Kokand",
+     "lang": "en"
+    }
+   ],
+   "check": {
+    "level": "reviewed",
+    "date": "2026-12-14"
+   }
+  },
+  "korea": {
+   "src": [
+    {
+     "t": "КОРЕЯ",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/geography/text/2096962",
+     "lang": "ru"
+    },
+    {
+     "t": "Ancient Korea",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Korea/",
+     "lang": "en"
+    },
+    {
+     "t": "Korea, 1000–1400 A.D.",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/toah/ht/07/eak.html",
+     "lang": "en"
+    }
+   ]
+  },
+  "korea_war": {
+   "src": [
+    {
+     "t": "Korean War - Causes, Timeline & Veterans",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/korea/korean-war",
+     "lang": "en"
+    },
+    {
+     "t": "Korean War and Japan's Recovery",
+     "by": "Office of the Historian, U.S. Department of State",
+     "u": "https://history.state.gov/milestones/1945-1952/korean-war",
+     "lang": "en"
+    },
+    {
+     "t": "КОРЕЙСКАЯ ВОЙНА 1950–53",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/military_science/text/2096372",
+     "lang": "ru"
+    }
+   ]
+  },
+  "kublai": {
+   "src": [
+    {
+     "t": "ХУБИЛАЙ",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/4672025",
+     "lang": "ru"
+    },
+    {
+     "t": "Kublai Khan",
+     "by": "Oxford Reference",
+     "u": "https://www.oxfordreference.com/view/10.1093/oi/authority.20110803100044556",
+     "lang": "en"
+    },
+    {
+     "t": "Kublai Khan",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/people/history/chinese-and-taiwanese-history-biographies/kublai-khan",
+     "lang": "en"
+    },
+    {
+     "t": "Yuan Dynasty",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Yuan_Dynasty/",
+     "lang": "en"
+    }
+   ]
+  },
+  "kurmanjan": {
+   "src": [
+    {
+     "t": "Who Was Kurmanjan Datka And What Does She Mean To The Kyrgyz People?",
+     "by": "RFE/RL",
+     "u": "https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html",
+     "lang": "en"
+    },
+    {
+     "t": "Epic Nation",
+     "by": "AramcoWorld",
+     "u": "https://www.aramcoworld.com/articles/2016/epic-nation",
+     "lang": "en"
+    }
+   ]
+  },
+  "kursk": {
+   "src": [
+    {
+     "t": "Battle of Kursk: Key Tank Battle of World War II",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/world-war-ii/battle-of-kursk",
+     "lang": "en"
+    },
+    {
+     "t": "КУРСКАЯ БИТВА",
+     "by": "Российское историческое общество (histrf.ru)",
+     "u": "https://histrf.ru/read/articles/kurskaya-bitva",
+     "lang": "ru"
+    },
+    {
+     "t": "Battle of Kursk",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Kursk",
+     "lang": "en"
+    }
+   ]
+  },
+  "kushan": {
+   "src": [
+    {
+     "t": "Kanishka | Research Starters",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/kanishka",
+     "lang": "en"
+    },
+    {
+     "t": "KUSHAN DYNASTY i. Kushan history",
+     "by": "Encyclopaedia Iranica",
+     "u": "https://www.iranicaonline.org/articles/kushan-dynasty-i",
+     "lang": "en"
+    }
+   ]
+  },
+  "kyrgyz": {
+   "src": [
+    {
+     "t": "Yenisei Kyrgyz (Wikipedia, cites Drompp, Golden)",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Yenisei_Kyrgyz",
+     "lang": "en"
+    },
+    {
+     "t": "Kyrgyz Khaganate (cites Drompp 1999, Golden 2011, Cambridge History of Early Inner Asia)",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kyrgyz_Khaganate",
+     "lang": "en"
+    },
+    {
+     "t": "Енисейские кыргызы (война с уйгурами 20 лет; 1207 Джучи; угон 1703)",
+     "by": "Википедия",
+     "u": "https://ru.wikipedia.org/wiki/Енисейские_кыргызы",
+     "lang": "ru"
+    },
+    {
+     "t": "Battle of Sayan Mountains",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Sayan_Mountains",
+     "lang": "en"
+    }
+   ]
+  },
+  "latin_independence": {
+   "src": [
+    {
+     "t": "Latin American Wars of Independence (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/latin-american-wars-independence",
+     "lang": "en"
+    },
+    {
+     "t": "South American Wars of Independence (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/south-american-wars-independence",
+     "lang": "en"
+    },
+    {
+     "t": "San Martin, José de (Encyclopaedia Britannica, 11th ed., 1911)",
+     "by": "Encyclopaedia Britannica (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/San_Martin,_José_de",
+     "lang": "en"
+    }
+   ]
+  },
+  "lenin": {
+   "src": [
+    {
+     "t": "Vladimir Lenin: Quotes, Death & Body",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/russia/vladimir-lenin",
+     "lang": "en"
+    },
+    {
+     "t": "Lenin Internet Archive",
+     "by": "Marxists Internet Archive",
+     "u": "https://www.marxists.org/archive/lenin/",
+     "lang": "en"
+    },
+    {
+     "t": "Ленин Владимир Ильич",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/domestic_history/text/3793734",
+     "lang": "ru"
+    }
+   ]
+  },
+  "lincoln": {
+   "src": [
+    {
+     "t": "Lincoln, Abraham (Encyclopaedia Britannica, 11th ed., 1911)",
+     "by": "Encyclopaedia Britannica (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Lincoln,_Abraham",
+     "lang": "en"
+    },
+    {
+     "t": "Abraham Lincoln | Free to Use and Reuse",
+     "by": "Library of Congress",
+     "u": "https://www.loc.gov/free-to-use/abraham-lincoln/",
+     "lang": "en"
+    },
+    {
+     "t": "Линкольн, Авраам",
+     "by": "ЭСБЕ (Брокгауз и Ефрон), Викитека",
+     "u": "https://ru.wikisource.org/wiki/ЭСБЕ/Линкольн,_Авраам",
+     "lang": "ru"
+    }
+   ]
+  },
+  "louis_xiv": {
+   "src": [
+    {
+     "t": "Louis XIV",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/louis-xiv",
+     "lang": "en"
+    },
+    {
+     "t": "Louis XIV",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/people/history/french-history-biographies/louis-xiv",
+     "lang": "en"
+    },
+    {
+     "t": "Louis XIV: Sun King, Spouse & Versailles",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/european-history/louis-xiv",
+     "lang": "en"
+    }
+   ]
+  },
+  "magellan": {
+   "src": [
+    {
+     "t": "Ferdinand Magellan - Early Years, Expedition & Legacy",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/articles/ferdinand-magellan",
+     "lang": "en"
+    },
+    {
+     "t": "The first voyage round the world, by Magellan: translated from the accounts of Pigafetta, and other contemporary writers",
+     "by": "Project Gutenberg",
+     "u": "https://www.gutenberg.org/ebooks/74723",
+     "lang": "en"
+    },
+    {
+     "t": "МАГЕЛЛАН МАГАЛЬЯЙНШ ФЕРНАН",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/geography/text/2151845",
+     "lang": "ru"
+    }
+   ]
+  },
+  "mali_empire": {
+   "src": [
+    {
+     "t": "Mali Empire",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mali-empire",
+     "lang": "en"
+    },
+    {
+     "t": "МАЛИ (государство мандингов XIII–XV вв.)",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/geography/text/2169142",
+     "lang": "ru"
+    },
+    {
+     "t": "СУНДЬЯТА КЕЙТА",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/4173605",
+     "lang": "ru"
+    }
+   ]
+  },
+  "mandela": {
+   "src": [
+    {
+     "t": "Biography of Nelson Mandela",
+     "by": "Nelson Mandela Foundation",
+     "u": "https://www.nelsonmandela.org/biography",
+     "lang": "en"
+    }
+   ]
+  },
+  "mao": {
+   "src": [
+    {
+     "t": "Mao Zedong - Death, Cold War & Significance",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/china/mao-zedong",
+     "lang": "en"
+    },
+    {
+     "t": "Reference Archive: Mao Zedong",
+     "by": "Marxists Internet Archive",
+     "u": "https://www.marxists.org/reference/archive/mao/",
+     "lang": "en"
+    }
+   ]
+  },
+  "marco_polo": {
+   "src": [
+    {
+     "t": "ПОЛО МАРКО",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/geography/text/3155390",
+     "lang": "ru"
+    },
+    {
+     "t": "Marco Polo",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Marco_Polo/",
+     "lang": "en"
+    },
+    {
+     "t": "The Travels of Marco Polo.",
+     "by": "Library of Congress",
+     "u": "https://www.loc.gov/item/2021668052/",
+     "lang": "en"
+    },
+    {
+     "t": "Marco Polo",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/people/history/explorers-travelers-and-conquerors-biographies/marco-polo",
+     "lang": "en"
+    }
+   ]
+  },
+  "maya": {
+   "src": [
+    {
+     "t": "Ancient Maya | Research Starters",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/ancient-maya/",
+     "lang": "en"
+    }
+   ]
+  },
+  "mesopotamia": {
+   "src": [
+    {
+     "t": "Mesopotamia: Civilization, Map, Religion, Gods, Ur",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/ancient-history/mesopotamia",
+     "lang": "en"
+    }
+   ]
+  },
+  "mongol": {
+   "src": [
+    {
+     "t": "Largest contiguous empire (c. 1279, 24 million km2)",
+     "by": "Guinness World Records",
+     "u": "https://www.guinnessworldrecords.com/world-records/86621-largest-empire-contiguous",
+     "lang": "en"
+    },
+    {
+     "t": "Mongol Empire",
+     "by": "Wikipedia (infobox, Morgan 1986 refs)",
+     "u": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "lang": "en"
+    },
+    {
+     "t": "Mongol invasion of Europe",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mongol_invasion_of_Europe",
+     "lang": "en"
+    },
+    {
+     "t": "Siege of Baghdad (1258)",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)",
+     "lang": "en"
+    }
+   ],
+   "check": {
+    "level": "reviewed",
+    "date": "2026-12-14"
+   }
+  },
+  "moscow1941": {
+   "src": [
+    {
+     "t": "Battle of Moscow",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/military-history-and-science/battle-moscow",
+     "lang": "en"
+    },
+    {
+     "t": "Битва за Москву",
+     "by": "Российское историческое общество (histrf.ru)",
+     "u": "https://histrf.ru/read/articles/bitva-za-moskvu",
+     "lang": "ru"
+    },
+    {
+     "t": "Battle of Moscow",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
+     "lang": "en"
+    }
+   ]
+  },
+  "mughal": {
+   "src": [
+    {
+     "t": "Могольская империя",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/2221427",
+     "lang": "ru"
+    },
+    {
+     "t": "Mughal Empire",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/asia-and-africa/south-asian-history/mughal",
+     "lang": "en"
+    },
+    {
+     "t": "Mughal Empire",
+     "by": "Oxford Reference",
+     "u": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100214613",
+     "lang": "en"
+    }
+   ]
+  },
+  "napoleon": {
+   "src": [
+    {
+     "t": "Napoleon I.",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleon_I.",
+     "lang": "en"
+    },
+    {
+     "t": "Napoleon I",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/napoleon-i",
+     "lang": "en"
+    },
+    {
+     "t": "Napoleon Bonaparte: Biography, Facts & Death",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/european-history/napoleon",
+     "lang": "en"
+    },
+    {
+     "t": "Наполеон I",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%9D%D0%B0%D0%BF%D0%BE%D0%BB%D0%B5%D0%BE%D0%BD_I",
+     "lang": "ru"
+    }
+   ]
+  },
+  "native_americans": {
+   "src": [
+    {
+     "t": "Native Americans",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/united-states-and-canada/north-american-indigenous-peoples/native-americans",
+     "lang": "en"
+    },
+    {
+     "t": "North America, 1000-1400 A.D. (Heilbrunn Timeline of Art History)",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/toah/ht/07/na.html",
+     "lang": "en"
+    }
+   ]
+  },
+  "opium_wars": {
+   "src": [
+    {
+     "t": "Opium Wars (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/opium-wars",
+     "lang": "en"
+    },
+    {
+     "t": "The Opening to China Part I: the First Opium War, the United States, and the Treaty of Wangxia, 1839–1844",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1830-1860/china-1",
+     "lang": "en"
+    }
+   ]
+  },
+  "ottoman": {
+   "src": [
+    {
+     "t": "Rise of the Ottoman Empire",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/rise-ottoman-empire",
+     "lang": "en"
+    },
+    {
+     "t": "Ottoman Empire - WWI, Decline & Definition",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/middle-ages/ottoman-empire",
+     "lang": "en"
+    },
+    {
+     "t": "Turkey",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Turkey",
+     "lang": "en"
+    }
+   ]
+  },
+  "peloponnesian": {
+   "src": [
+    {
+     "t": "ПЕЛОПОННЕССКАЯ ВОЙНА",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/2709759",
+     "lang": "ru"
+    },
+    {
+     "t": "Peloponnesian War",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Peloponnesian_War/",
+     "lang": "en"
+    },
+    {
+     "t": "Peloponnesian War",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/ancient-greece-and-rome/ancient-history-greece/peloponnesian-war",
+     "lang": "en"
+    }
+   ]
+  },
+  "persia_achaemenid": {
+   "src": [
+    {
+     "t": "АХЕМЕНИДОВ ГОСУДАРСТВО",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/1842313",
+     "lang": "ru"
+    },
+    {
+     "t": "ACHAEMENID DYNASTY ii. The Empire",
+     "by": "Encyclopaedia Iranica",
+     "u": "https://www.iranicaonline.org/articles/achaemenid-dynasty/achaemenid-dynasty-ii-the-empire/",
+     "lang": "en"
+    },
+    {
+     "t": "Achaemenid Empire",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/Achaemenid_Empire/",
+     "lang": "en"
+    },
+    {
+     "t": "Achaemenids",
+     "by": "Livius.org",
+     "u": "https://www.livius.org/articles/dynasty/achaemenids",
+     "lang": "en"
+    }
+   ]
+  },
+  "peter_great": {
+   "src": [
+    {
+     "t": "Peter I",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/peter-i",
+     "lang": "en"
+    },
+    {
+     "t": "ПЁТР I",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/domestic_history/text/3826088",
+     "lang": "ru"
+    }
+   ]
+  },
+  "phoenicia": {
+   "src": [
+    {
+     "t": "Phoenicia, Phoenicians",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/phoenicia-phoenicians",
+     "lang": "en"
+    },
+    {
+     "t": "ФИНИКИЙЦЫ",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/4713924",
+     "lang": "ru"
+    },
+    {
+     "t": "The Phoenicians (1500–300 B.C.)",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/essays/the-phoenicians-1500-300-b-c",
+     "lang": "en"
+    },
+    {
+     "t": "Tyre",
+     "by": "UNESCO World Heritage Centre",
+     "u": "https://whc.unesco.org/en/list/299/",
+     "lang": "en"
+    }
+   ]
+  },
+  "poland_lithuania": {
+   "src": [
+    {
+     "t": "Lithuania, Grand Duchy of, to 1569",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lithuania-grand-duchy-1569",
+     "lang": "en"
+    },
+    {
+     "t": "РЕЧЬ ПОСПОЛИТА",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/3508305",
+     "lang": "ru"
+    }
+   ]
+  },
+  "polynesians": {
+   "src": [
+    {
+     "t": "Settlement of the South Pacific Islands",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/settlement-south-pacific-islands/",
+     "lang": "en"
+    },
+    {
+     "t": "Polynesia in the Ancient World",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/polynesia-ancient-world/",
+     "lang": "en"
+    },
+    {
+     "t": "Pacific migrations",
+     "by": "Te Ara: The Encyclopedia of New Zealand",
+     "u": "https://teara.govt.nz/en/pacific-migrations",
+     "lang": "en"
+    }
+   ]
+  },
+  "portuguese_empire": {
+   "src": [
+    {
+     "t": "ПОРТУГАЛИЯ (Большая российская энциклопедия)",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/geography/text/5741395",
+     "lang": "ru"
+    },
+    {
+     "t": "Португальское освоение Бразилии",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/portugal-skoe-osvoenie-brazilii-0b8ad9",
+     "lang": "ru"
+    }
+   ]
+  },
+  "postcw": {
+   "src": [
+    {
+     "t": "The Breakup of Yugoslavia, 1990-1992",
+     "by": "Office of the Historian, U.S. Department of State",
+     "u": "https://history.state.gov/milestones/1989-1992/breakup-yugoslavia",
+     "lang": "en"
+    },
+    {
+     "t": "ХОЛОДНАЯ ВОЙНА",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/domestic_history/text/4695882",
+     "lang": "ru"
+    }
+   ]
+  },
+  "prehistory": {
+   "src": [
+    {
+     "t": "Introduction to Human Evolution",
+     "by": "Smithsonian Institution Human Origins Program",
+     "u": "https://humanorigins.si.edu/education/introduction-human-evolution",
+     "lang": "en"
+    },
+    {
+     "t": "Human Evolution Interactive Timeline",
+     "by": "Smithsonian Institution Human Origins Program",
+     "u": "https://humanorigins.si.edu/evidence/human-evolution-timeline-interactive",
+     "lang": "en"
+    },
+    {
+     "t": "Human evolution",
+     "by": "Natural History Museum, London",
+     "u": "https://www.nhm.ac.uk/discover/human-evolution.html",
+     "lang": "en"
+    }
+   ]
+  },
+  "punic": {
+   "src": [
+    {
+     "t": "Punic Wars",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Punic_Wars",
+     "lang": "en"
+    },
+    {
+     "t": "Punic Wars",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/military-history-and-science/punic-wars",
+     "lang": "en"
+    },
+    {
+     "t": "Punic Wars: Definition, Scipio & Carthage",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/ancient-history/punic-wars",
+     "lang": "en"
+    },
+    {
+     "t": "Пунические войны",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%9F%D1%83%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B",
+     "lang": "ru"
+    }
+   ]
+  },
+  "qara_khitai": {
+   "src": [
+    {
+     "t": "Ляоши (История Ляо), гл. 30, раздел о Елюй Даши",
+     "by": "Тото и др.",
+     "u": "https://zh.wikisource.org/wiki/遼史/卷30",
+     "lang": "zh"
+    },
+    {
+     "t": "Цзиньши (История Цзинь), гл. 121, раздел о Няньхэ Ханну",
+     "by": "Тото и др.",
+     "u": "https://zh.wikisource.org/wiki/金史/卷121",
+     "lang": "zh"
+    },
+    {
+     "t": "Юаньши (История Юань), гл. 1 «Тайцзу бэньцзи»",
+     "by": "Сун Лянь и др.",
+     "u": "https://zh.wikisource.org/wiki/元史/卷001",
+     "lang": "zh"
+    },
+    {
+     "t": "Юаньши, гл. 120, раздел о Хас-Малике (Кухасмалик)",
+     "by": "Сун Лянь и др.",
+     "u": "https://zh.wikisource.org/wiki/元史/卷120",
+     "lang": "zh"
+    }
+   ]
+  },
+  "reconquista": {
+   "src": [
+    {
+     "t": "Реконкиста",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/3504724",
+     "lang": "ru"
+    }
+   ]
+  },
+  "reformation": {
+   "src": [
+    {
+     "t": "Reformation",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/reformation",
+     "lang": "en"
+    },
+    {
+     "t": "The Reformation",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/reformation/reformation",
+     "lang": "en"
+    },
+    {
+     "t": "Реформация",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/reformatsiia-31e0c9",
+     "lang": "ru"
+    }
+   ]
+  },
+  "renaissance": {
+   "src": [
+    {
+     "t": "Renaissance",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/renaissance",
+     "lang": "en"
+    },
+    {
+     "t": "Renaissance Period: Timeline, Art & Facts",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/renaissance/renaissance",
+     "lang": "en"
+    },
+    {
+     "t": "Возрождение",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/vozrozhdenie-e215d6",
+     "lang": "ru"
+    }
+   ]
+  },
+  "revolutions_1848": {
+   "src": [
+    {
+     "t": "European Revolutions of 1848 (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/european-revolutions-1848",
+     "lang": "en"
+    }
+   ]
+  },
+  "rome": {
+   "src": [
+    {
+     "t": "Ab urbe condita",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ab_urbe_condita",
+     "lang": "en"
+    },
+    {
+     "t": "Roman Empire",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "lang": "en"
+    },
+    {
+     "t": "Roman Republic",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Roman_Republic",
+     "lang": "en"
+    },
+    {
+     "t": "Edict of Milan",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Edict_of_Milan",
+     "lang": "en"
+    }
+   ]
+  },
+  "roosevelt": {
+   "src": [
+    {
+     "t": "Franklin D. Roosevelt",
+     "by": "Miller Center, University of Virginia",
+     "u": "https://millercenter.org/president/fdroosevelt",
+     "lang": "en"
+    },
+    {
+     "t": "Franklin D. Roosevelt | Research Starters",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/politics-and-government/franklin-d-roosevelt",
+     "lang": "en"
+    }
+   ]
+  },
+  "russia": {
+   "src": [
+    {
+     "t": "Russia",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Russia",
+     "lang": "en"
+    },
+    {
+     "t": "Россия",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F",
+     "lang": "ru"
+    }
+   ]
+  },
+  "russian_civil_war": {
+   "src": [
+    {
+     "t": "Russian Revolution of 1917 (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/russian-revolution-1917",
+     "lang": "en"
+    },
+    {
+     "t": "Russian Civil War (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/russian-civil-war",
+     "lang": "en"
+    }
+   ]
+  },
+  "russo_japanese": {
+   "src": [
+    {
+     "t": "The Treaty of Portsmouth and the Russo-Japanese War, 1904–1905",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty",
+     "lang": "en"
+    },
+    {
+     "t": "Russo-Japanese War",
+     "by": "Encyclopedia.com (Gale)",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/russo-japanese-war",
+     "lang": "en"
+    },
+    {
+     "t": "Battle of Tsushima (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/battle-tsushima",
+     "lang": "en"
+    },
+    {
+     "t": "Russo-Japanese War (Encyclopaedia Britannica, 11th ed., 1911)",
+     "by": "Encyclopaedia Britannica (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Russo-Japanese_War",
+     "lang": "en"
+    }
+   ]
+  },
+  "safavid": {
+   "src": [
+    {
+     "t": "Abbas I",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abbas-i",
+     "lang": "en"
+    },
+    {
+     "t": "СЕФЕВИДЫ",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/3659711",
+     "lang": "ru"
+    }
+   ]
+  },
+  "saladin": {
+   "src": [
+    {
+     "t": "Saladin",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/people/history/egyptian-history-biographies/saladin",
+     "lang": "en"
+    },
+    {
+     "t": "Saladin - Background, Crusades & Facts",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/crusades/saladin",
+     "lang": "en"
+    },
+    {
+     "t": "Салах ад-Дин",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/3528859",
+     "lang": "ru"
+    }
+   ]
+  },
+  "samanids": {
+   "src": [
+    {
+     "t": "Samanid Mausoleum (892-943), Bukhara",
+     "by": "Leiden University, Iran-Turan project",
+     "u": "https://iranturan.leiden.edu/cities/bukhara/samanid-mausoleum-892-943-bukhara/",
+     "lang": "en"
+    },
+    {
+     "t": "Samanid dirhams in the Baltic and Russia (search results: Oxford ORA, Uppsala)",
+     "by": "academic papers via search",
+     "u": "https://www.uu.se/en/centre/centre-for-the-world-in-the-viking-age-wiva/themes-and-study-areas/central-asia",
+     "lang": "en"
+    },
+    {
+     "t": "Samanid Empire",
+     "by": "Wikipedia (dated chronology, locator for Bosworth/Iranica)",
+     "u": "https://en.wikipedia.org/wiki/Samanid_Empire",
+     "lang": "en"
+    },
+    {
+     "t": "Nasr I",
+     "by": "Wikipedia (cites Frye, Bosworth, Iranica)",
+     "u": "https://en.wikipedia.org/wiki/Nasr_I",
+     "lang": "en"
+    }
+   ],
+   "check": {
+    "level": "reviewed",
+    "date": "2026-12-14"
+   }
+  },
+  "scramble": {
+   "src": [
+    {
+     "t": "Африка. Исторический очерк",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/afrika-istoricheskii-ocherk-0bbcb6",
+     "lang": "ru"
+    },
+    {
+     "t": "КОЛОНИАЛИЗМ",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/world_history/text/2081842",
+     "lang": "ru"
+    }
+   ]
+  },
+  "scythians": {
+   "src": [
+    {
+     "t": "Herodotus, Histories (Gutenberg), 1.105-106, 1.205-214, 4.120-134",
+     "by": "Project Gutenberg",
+     "u": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+     "lang": "en"
+    },
+    {
+     "t": "Scythians",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Scythians",
+     "lang": "en"
+    },
+    {
+     "t": "Issyk kurgan",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Issyk_kurgan",
+     "lang": "en"
+    },
+    {
+     "t": "Scythian Neapolis",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Scythian_Neapolis",
+     "lang": "en"
+    }
+   ]
+  },
+  "seljuks": {
+   "src": [
+    {
+     "t": "Seljuk Empire",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Seljuk_Empire",
+     "lang": "en"
+    },
+    {
+     "t": "Battle of Dandanaqan",
+     "by": "Wikipedia (cites Bosworth, Peacock)",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Dandanaqan",
+     "lang": "en"
+    },
+    {
+     "t": "Tughril",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tughril",
+     "lang": "en"
+    },
+    {
+     "t": "Nizam al-Mulk",
+     "by": "Wikipedia (cites Iranica)",
+     "u": "https://en.wikipedia.org/wiki/Nizam_al-Mulk",
+     "lang": "en"
+    }
+   ],
+   "check": {
+    "level": "reviewed",
+    "date": "2026-12-14"
+   }
+  },
+  "silk_road": {
+   "src": [
+    {
+     "t": "Zhang Qian",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Zhang_Qian",
+     "lang": "en"
+    },
+    {
+     "t": "War of the Heavenly Horses",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/War_of_the_Heavenly_Horses",
+     "lang": "en"
+    },
+    {
+     "t": "Gan Ying",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gan_Ying",
+     "lang": "en"
+    },
+    {
+     "t": "Battle of Talas",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Talas",
+     "lang": "en"
+    }
+   ]
+  },
+  "slave_trade": {
+   "src": [
+    {
+     "t": "SlaveVoyages (Trans-Atlantic Slave Trade Database)",
+     "by": "SlaveVoyages",
+     "u": "https://www.slavevoyages.org/",
+     "lang": "en"
+    },
+    {
+     "t": "Работорговля",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/3487310",
+     "lang": "ru"
+    }
+   ]
+  },
+  "sogdiana": {
+   "src": [
+    {
+     "t": "The Castle on Mount Mugh and Its Documents (Lurje)",
+     "by": "Smithsonian, Sogdians exhibition",
+     "u": "https://sogdians.si.edu/sidebars/the-castle-on-mount-mugh-and-its-documents-exemplified-by-letter-v-18",
+     "lang": "en"
+    },
+    {
+     "t": "Sogdia",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sogdia",
+     "lang": "en"
+    },
+    {
+     "t": "Palace of Darius at Susa (charter DSf)",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Palace_of_Darius_at_Susa",
+     "lang": "en"
+    },
+    {
+     "t": "Qutayba ibn Muslim",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Qutayba_ibn_Muslim",
+     "lang": "en"
+    }
+   ]
+  },
+  "songhai": {
+   "src": [
+    {
+     "t": "Songhai Empire | Research Starters",
+     "by": "EBSCO",
+     "u": "https://ebsco.com/research-starters/history/songhai-empire",
+     "lang": "en"
+    },
+    {
+     "t": "The Songhai Empire (Heilbrunn Timeline of Art History)",
+     "by": "The Metropolitan Museum of Art",
+     "u": "https://www.metmuseum.org/toah/hd/sghi/hd_sghi.htm",
+     "lang": "en"
+    }
+   ]
+  },
+  "space_race": {
+   "src": [
+    {
+     "t": "Sputnik, 1957",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1953-1960/sputnik",
+     "lang": "en"
+    },
+    {
+     "t": "Sputnik's 1957 Launch Sparked the Space Race and Led to NASA",
+     "by": "NASA",
+     "u": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/",
+     "lang": "en"
+    }
+   ]
+  },
+  "spanish_civil_war": {
+   "src": [
+    {
+     "t": "Spanish Civil War (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/spanish-civil-war",
+     "lang": "en"
+    }
+   ]
+  },
+  "spanish_empire": {
+   "src": [
+    {
+     "t": "Spanish Empire",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/spanish-empire",
+     "lang": "en"
+    },
+    {
+     "t": "Spain",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spain",
+     "lang": "en"
+    },
+    {
+     "t": "Испания",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F",
+     "lang": "ru"
+    },
+    {
+     "t": "Spanish Empire",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Spanish_Empire",
+     "lang": "en"
+    }
+   ]
+  },
+  "stalin": {
+   "src": [
+    {
+     "t": "Joseph Stalin",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/joseph-stalin",
+     "lang": "en"
+    },
+    {
+     "t": "Joseph Stalin: Death, Quotes & Facts",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/russia/joseph-stalin",
+     "lang": "en"
+    },
+    {
+     "t": "Joseph Stalin: Hero or murderer?",
+     "by": "BBC History",
+     "u": "https://www.bbc.co.uk/history/historic_figures/stalin_joseph.shtml",
+     "lang": "en"
+    }
+   ]
+  },
+  "stalingrad": {
+   "src": [
+    {
+     "t": "Battle of Stalingrad",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/military-history-and-science/battle-stalingrad",
+     "lang": "en"
+    },
+    {
+     "t": "Battle of Stalingrad - Definition, Dates & Significance",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/world-war-ii/battle-of-stalingrad",
+     "lang": "en"
+    },
+    {
+     "t": "Сталинградская битва",
+     "by": "Российское историческое общество (histrf.ru)",
+     "u": "https://histrf.ru/read/articles/stalingradskaya-bitva",
+     "lang": "ru"
+    }
+   ]
+  },
+  "suleiman": {
+   "src": [
+    {
+     "t": "Suleiman I",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/suleiman-i",
+     "lang": "en"
+    },
+    {
+     "t": "Сулейман I Кануни",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/suleiman-i-kanuni-571801",
+     "lang": "ru"
+    }
+   ]
+  },
+  "thirty_years": {
+   "src": [
+    {
+     "t": "Thirty Years War",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/thirty-years-war",
+     "lang": "en"
+    },
+    {
+     "t": "Thirty Years’ War",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/european-history/thirty-years-war",
+     "lang": "en"
+    },
+    {
+     "t": "ТРИДЦАТИЛЕТНЯЯ ВОЙНА 1618–48",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/world_history/text/4203551",
+     "lang": "ru"
+    }
+   ]
+  },
+  "timur": {
+   "src": [
+    {
+     "t": "Timur (Wikipedia, with references to Encyclopaedia Iranica and Britannica)",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Timur",
+     "lang": "en"
+    }
+   ]
+  },
+  "turkey_ataturk": {
+   "src": [
+    {
+     "t": "Atatürk, Ghazi Mustapha Kemal (1881–1938)",
+     "by": "Encyclopedia.com (Gale)",
+     "u": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/ataturk-ghazi-mustapha-kemal-1881-1938",
+     "lang": "en"
+    }
+   ]
+  },
+  "turks": {
+   "src": [
+    {
+     "t": "First Turkic Khaganate",
+     "by": "Wikipedia (locates primary references)",
+     "u": "https://en.wikipedia.org/wiki/First_Turkic_Khaganate",
+     "lang": "en"
+    },
+    {
+     "t": "Second Turkic Khaganate",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Second_Turkic_Khaganate",
+     "lang": "en"
+    },
+    {
+     "t": "Zemarchus",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Zemarchus",
+     "lang": "en"
+    },
+    {
+     "t": "Орхонские надписи",
+     "by": "Русская Википедия (ссылается на Эргина)",
+     "u": "https://ru.wikipedia.org/wiki/Орхонские_надписи",
+     "lang": "ru"
+    }
+   ],
+   "check": {
+    "level": "reviewed",
+    "date": "2026-12-14"
+   }
+  },
+  "ulugbek": {
+   "src": [
+    {
+     "t": "Ulugh Beg (1394 - 1449) - Biography",
+     "by": "MacTutor History of Mathematics, University of St Andrews",
+     "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Ulugh_Beg/",
+     "lang": "en"
+    },
+    {
+     "t": "Ulugh Beg: Muhammad Taraghay ibn Shahrukh ibn Timur",
+     "by": "McGill University, Rare Astronomical Instruments / Biographical Encyclopedia of Astronomers",
+     "u": "https://islamsci.mcgill.ca/RASI/BEA/Ulugh_Beg_BEA.htm",
+     "lang": "en"
+    }
+   ]
+  },
+  "us_civil_war": {
+   "src": [
+    {
+     "t": "U.S. Civil War (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/us-civil-war",
+     "lang": "en"
+    },
+    {
+     "t": "Civil War Diplomacy: Union Efforts to Isolate the Confederacy, 1861–1865",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1861-1865/foreword",
+     "lang": "en"
+    }
+   ]
+  },
+  "usa": {
+   "src": [
+    {
+     "t": "United States, The",
+     "by": "Encyclopaedia Britannica, 11th ed. (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/United_States",
+     "lang": "en"
+    },
+    {
+     "t": "Соединенные Штаты Северной Америки",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5_%D0%A8%D1%82%D0%B0%D1%82%D1%8B_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B8",
+     "lang": "ru"
+    },
+    {
+     "t": "Louisiana Purchase, 1803",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1801-1829/louisiana-purchase",
+     "lang": "en"
+    },
+    {
+     "t": "Louisiana Purchase",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/louisiana-purchase",
+     "lang": "en"
+    }
+   ]
+  },
+  "ussr_collapse": {
+   "src": [
+    {
+     "t": "The Collapse of the Soviet Union",
+     "by": "Office of the Historian, U.S. Department of State",
+     "u": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+     "lang": "en"
+    },
+    {
+     "t": "Soviet Union - Countries, Cold War & Collapse",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/cold-war/fall-of-soviet-union",
+     "lang": "en"
+    },
+    {
+     "t": "Россия. История. СССР. Перестройка (1985–1991)",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/rossiia-istoriia-sssr-perestroika-1985-1991-0cba44",
+     "lang": "ru"
+    }
+   ]
+  },
+  "uyghur_khaganate": {
+   "src": [
+    {
+     "t": "Tamim ibn Bahr's Journey to the Uyghur Khaganate (translation of Minorsky)",
+     "by": "cartographer.substack.com",
+     "u": "https://cartographer.substack.com/p/tamim-ibn-bahrs-journey-to-the-uyghur",
+     "lang": "en"
+    },
+    {
+     "t": "Uyghur Khaganate",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Uyghur_Khaganate",
+     "lang": "en"
+    },
+    {
+     "t": "Ordu-Baliq",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ordu-Baliq",
+     "lang": "en"
+    },
+    {
+     "t": "Уйгурский каганат",
+     "by": "Русская Википедия",
+     "u": "https://ru.wikipedia.org/wiki/Уйгурский_каганат",
+     "lang": "ru"
+    }
+   ]
+  },
+  "vasco": {
+   "src": [
+    {
+     "t": "Vasco da Gama - Biography, Voyages & Legacy",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/articles/vasco-da-gama",
+     "lang": "en"
+    },
+    {
+     "t": "A Journal of the First Voyage of Vasco da Gama 1497-1499 (Alvaro Velho et al.)",
+     "by": "Project Gutenberg",
+     "u": "https://www.gutenberg.org/ebooks/46440",
+     "lang": "en"
+    },
+    {
+     "t": "Васко да Гама",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/vasko-da-gama-bf6f65",
+     "lang": "ru"
+    }
+   ]
+  },
+  "venice": {
+   "src": [
+    {
+     "t": "Venice",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/venice",
+     "lang": "en"
+    },
+    {
+     "t": "Venice and its Lagoon",
+     "by": "UNESCO World Heritage Centre",
+     "u": "https://whc.unesco.org/en/list/394/",
+     "lang": "en"
+    },
+    {
+     "t": "ВЕНЕЦИЯ",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/geography/text/1907564",
+     "lang": "ru"
+    }
+   ]
+  },
+  "victoria": {
+   "src": [
+    {
+     "t": "Queen Victoria (r. 1837–1901)",
+     "by": "The Royal Family (royal.uk)",
+     "u": "https://royal.uk/queen-victoria",
+     "lang": "en"
+    },
+    {
+     "t": "Queen Victoria (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/queen-victoria",
+     "lang": "en"
+    },
+    {
+     "t": "Victoria, Queen (Encyclopaedia Britannica, 11th ed., 1911)",
+     "by": "Encyclopaedia Britannica (1911), via Wikisource",
+     "u": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Victoria,_Queen",
+     "lang": "en"
+    }
+   ]
+  },
+  "vietnam_war": {
+   "src": [
+    {
+     "t": "French Phase of Vietnam War Begins (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/french-phase-vietnam-war-begins",
+     "lang": "en"
+    },
+    {
+     "t": "Vietnam War in the 1960s (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/military-history-and-science/vietnam-war-1960s",
+     "lang": "en"
+    },
+    {
+     "t": "The Fall of French Indochina: Dien Bien Phu, 1954",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+     "lang": "en"
+    },
+    {
+     "t": "Nixon's Strategy for Ending the Vietnam War, 1969–1973",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1969-1976/ending-vietnam",
+     "lang": "en"
+    }
+   ]
+  },
+  "vikings": {
+   "src": [
+    {
+     "t": "Vikings",
+     "by": "BBC History",
+     "u": "https://www.bbc.co.uk/history/ancient/vikings/",
+     "lang": "en"
+    },
+    {
+     "t": "Vikings facts and information",
+     "by": "National Geographic",
+     "u": "https://www.nationalgeographic.com/history/article/vikings",
+     "lang": "en"
+    },
+    {
+     "t": "Vikings: Origins & Tactics",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/vikings/vikings-history",
+     "lang": "en"
+    },
+    {
+     "t": "Норманны",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%9D%D0%BE%D1%80%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B",
+     "lang": "ru"
+    }
+   ]
+  },
+  "war1812": {
+   "src": [
+    {
+     "t": "Отечественная война 1812 года",
+     "by": "Энциклопедический словарь Брокгауза и Ефрона (ЭСБЕ), через Викитеку",
+     "u": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%9E%D1%82%D0%B5%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%B2%D0%BE%D0%B9%D0%BD%D0%B0",
+     "lang": "ru"
+    },
+    {
+     "t": "Отечественная война 1812",
+     "by": "Российское историческое общество (histrf.ru)",
+     "u": "https://histrf.ru/read/articles/otechestvennaya-voyna-1812",
+     "lang": "ru"
+    },
+    {
+     "t": "Napoleonic Wars",
+     "by": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/napoleonic-wars",
+     "lang": "en"
+    },
+    {
+     "t": "French invasion of Russia",
+     "by": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
+     "lang": "en"
+    }
+   ]
+  },
+  "washington": {
+   "src": [
+    {
+     "t": "George Washington",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/people/history/us-history-biographies/george-washington",
+     "lang": "en"
+    },
+    {
+     "t": "George Washington: Facts, Revolution & Presidency",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/early-us/george-washington",
+     "lang": "en"
+    }
+   ]
+  },
+  "western_turks": {
+   "src": [
+    {
+     "t": "Суйшу (История Суй), гл. 84, раздел о тюрках",
+     "by": "Вэй Чжэн и др.",
+     "u": "https://zh.wikisource.org/wiki/隋書/卷84",
+     "lang": "zh"
+    },
+    {
+     "t": "Цзю Тан шу (Старая история Тан), гл. 194 вторая часть, раздел о западных тюрках",
+     "by": "Лю Сюй и др.",
+     "u": "https://zh.wikisource.org/wiki/舊唐書/卷194下",
+     "lang": "zh"
+    },
+    {
+     "t": "Синь Тан шу (Новая история Тан), гл. 215 вторая часть, раздел о западных тюрках",
+     "by": "Оуян Сю, Сун Ци",
+     "u": "https://zh.wikisource.org/wiki/新唐書/卷215下",
+     "lang": "zh"
+    },
+    {
+     "t": "Цзычжи тунцзянь, гл. 193 (628 г.)",
+     "by": "Сыма Гуан",
+     "u": "https://zh.wikisource.org/wiki/資治通鑑/卷193",
+     "lang": "zh"
+    }
+   ]
+  },
+  "wusun": {
+   "src": [
+    {
+     "t": "Ханьшу (История Хань), гл. 96 «Западный край», раздел об усунях",
+     "by": "Бань Гу и др.; текст по китайской Википедии (Викитека, вычитка не закончена)",
+     "u": "https://zh.wikisource.org/wiki/漢書/卷096下",
+     "lang": "zh"
+    },
+    {
+     "t": "Ханьшу, гл. 61 «Чжан Цянь, Ли Гуанли»",
+     "by": "Бань Гу и др.",
+     "u": "https://zh.wikisource.org/wiki/漢書/卷061",
+     "lang": "zh"
+    },
+    {
+     "t": "Шицзи (Исторические записки), гл. 123 «Дае»",
+     "by": "Сыма Цянь",
+     "u": "https://zh.wikisource.org/wiki/史記/卷123",
+     "lang": "zh"
+    },
+    {
+     "t": "Вэйшу, гл. 102, раздел об усунях",
+     "by": "Вэй Шоу",
+     "u": "https://zh.wikisource.org/wiki/魏書/卷102",
+     "lang": "zh"
+    }
+   ]
+  },
+  "ww1": {
+   "src": [
+    {
+     "t": "World War I: Summary, Causes & Facts",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/world-war-i/world-war-i-history",
+     "lang": "en"
+    },
+    {
+     "t": "The Paris Peace Conference and the Treaty of Versailles",
+     "by": "Office of the Historian, U.S. Department of State",
+     "u": "https://history.state.gov/milestones/1914-1920/paris-peace",
+     "lang": "en"
+    },
+    {
+     "t": "ПЕРВАЯ МИРОВАЯ ВОЙНА 1914–18",
+     "by": "БРЭ",
+     "u": "https://old.bigenc.ru/military_science/text/2711149",
+     "lang": "ru"
+    }
+   ]
+  },
+  "ww2": {
+   "src": [
+    {
+     "t": "World War II: Causes, Timeline, Key Battles, Facts & Legacy",
+     "by": "HISTORY (history.com)",
+     "u": "https://www.history.com/topics/world-war-ii/world-war-ii-history",
+     "lang": "en"
+    },
+    {
+     "t": "World War II Dates and Timeline",
+     "by": "United States Holocaust Memorial Museum",
+     "u": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+     "lang": "en"
+    },
+    {
+     "t": "Вторая мировая война 1939–1945",
+     "by": "БРЭ",
+     "u": "https://bigenc.ru/c/vtoraia-mirovaia-voina-1939-1945-480c9b",
+     "lang": "ru"
+    }
+   ]
+  },
+  "yugoslav_wars": {
+   "src": [
+    {
+     "t": "The Breakup of Yugoslavia, 1990–1992",
+     "by": "U.S. Department of State, Office of the Historian",
+     "u": "https://history.state.gov/milestones/1989-1992/breakup-yugoslavia",
+     "lang": "en"
+    },
+    {
+     "t": "Civil War Begins in Yugoslavia (EBSCO Research Starters)",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/ethnic-and-cultural-studies/civil-war-begins-yugoslavia",
+     "lang": "en"
+    }
+   ]
+  },
+  "zheng_he": {
+   "src": [
+    {
+     "t": "The Seven Voyages of Zheng He",
+     "by": "World History Encyclopedia",
+     "u": "https://www.worldhistory.org/article/1334/the-seven-voyages-of-zheng-he/",
+     "lang": "en"
+    },
+    {
+     "t": "Zheng He",
+     "by": "Oxford Reference",
+     "u": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803133445858",
+     "lang": "en"
+    },
+    {
+     "t": "Zheng He (Cheng Ho)",
+     "by": "Encyclopedia.com",
+     "u": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/zheng-he-cheng-ho",
+     "lang": "en"
+    }
+   ]
+  },
+  "zhukov": {
+   "src": [
+    {
+     "t": "Zhukov, Georgy Konstantinovich",
+     "by": "Encyclopedia.com",
+     "u": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/zhukov-georgy-konstantinovich",
+     "lang": "en"
+    },
+    {
+     "t": "Georgy Zhukov | Research Starters",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/georgy-zhukov",
+     "lang": "en"
+    }
+   ]
+  },
+  "zulu": {
+   "src": [
+    {
+     "t": "The Zulu kingdom and the colony of Natal",
+     "by": "South African History Online",
+     "u": "https://www.sahistory.org.za/article/zulu-kingdom",
+     "lang": "en"
+    },
+    {
+     "t": "Shaka | Research Starters",
+     "by": "EBSCO",
+     "u": "https://www.ebsco.com/research-starters/history/shaka",
+     "lang": "en"
+    }
+   ]
+  }
+ }
+}

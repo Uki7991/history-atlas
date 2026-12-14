@@ -1,5 +1,7 @@
 // Статичные страницы для поисковиков и превью ссылок:
-//   /story/<id>/, /country/<slug>/ (+ /en/… для переведённых), оглавления /story/, /country/ и sitemap.xml.
+//   /story/<id>/, /country/<slug>/ (+ /en/… для переведённых), оглавления /story/, /country/,
+//   журнал проверки /corrections/, регион /central-asia/ и sitemap.xml.
+//   Источники, статус проверки и журнал исправлений — data/sources.json и data/corrections.json (их же читает атлас).
 // Запуск: node tools/build-seo.mjs   (домен берётся из tools/site.json)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -24,6 +26,9 @@ for (const e of E_EN){   // как applyCore в map.html
   }
 }
 const RU = loadRuNames();
+const FACTS = rd('data/sources.json');
+const FIXES = rd('data/corrections.json').items || [];
+const REGIONS = rd('data/regions.json');
 const LIN = rd('geo/lineage.json');
 const RUL2 = rd('geo/rulers2.json');
 const rulChunk = new Map();
@@ -58,6 +63,8 @@ const T = {
     note: 'Texts summarise open sources and may contain inaccuracies. Borders follow the historical-basemaps maps (GPL-3.0) and Natural Earth.',
     allStories: 'All stories', allCountries: 'All countries', storyIdx: 'Atlas stories: peoples, states, wars and people', countryIdx: 'History of the world\'s countries on the map', ruleCount: n => `${n} rulers and heads of state` },
 };
+Object.assign(T.ru, { fix: 'Проверка фактов', ca: 'Центральная Азия' });
+Object.assign(T.en, { fix: 'Fact-checking', ca: 'Central Asia' });
 const pre = lang => lang === 'en' ? '/en' : '';
 const home = lang => lang === 'en' ? '/map?lang=en' : '/map';
 const atlas = (lang, q) => `/map?${q}${lang === 'en' ? '&lang=en' : ''}`;
@@ -101,7 +108,7 @@ ${alt ? `<link rel="alternate" hreflang="${lang}" href="${abs}">\n<link rel="alt
 <nav class="crumbs" aria-label="breadcrumbs">${crumbs.slice(0, -1).map(([n, u]) => `<a href="${u}">${esc(n)}</a>`).join(' / ')}</nav>
 ${body}
 </main>
-<footer class="foot"><div class="wrap"><p>${esc(t.note)}</p><p><a href="${pre(lang)}/story/">${t.allStories}</a> · <a href="${pre(lang)}/country/">${t.allCountries}</a> · <a href="${home(lang)}">${t.map}</a> · <a href="https://boosty.to/atlasoferas" rel="noopener">${lang==='en'?'Support on Boosty':'Поддержать на Boosty'}</a> · <a href="https://t.me/atlasoferas" rel="noopener">Telegram</a></p></div></footer>
+<footer class="foot"><div class="wrap"><p>${esc(t.note)}</p><p><a href="${pre(lang)}/story/">${t.allStories}</a> · <a href="${pre(lang)}/country/">${t.allCountries}</a> · <a href="${pre(lang)}/central-asia/">${t.ca}</a> · <a href="${pre(lang)}/corrections/">${t.fix}</a> · <a href="${home(lang)}">${t.map}</a> · <a href="https://boosty.to/atlasoferas" rel="noopener">${lang==='en'?'Support on Boosty':'Поддержать на Boosty'}</a> · <a href="https://t.me/atlasoferas" rel="noopener">Telegram</a></p></div></footer>
 </body>
 </html>
 `;
@@ -129,6 +136,18 @@ ${rows}
 </tbody></table></div></section>`;
 }
 
+// источники и статус проверки сюжета (тексты пояснений — в data/sources.json → _ui)
+const dateTxt = d => d.split('-').reverse().join('.');
+function factsBlock(lang, e){
+  const u = FACTS._ui[lang], f = FACTS.stories[e.id] || {}, src = f.src || [];
+  const notes = [e.type === 'people' && u.people, e.type === 'era' && u.era, e.span[0] < 500 && u.ancient].filter(Boolean);
+  return `<section class="facts"><h2>${esc(u.title)}</h2>
+${notes.map(n => `<p>${esc(n)}</p>`).join('')}
+<p class="fst${f.check ? ' ok' : ''}">${esc(f.check ? `${u[f.check.level]} · ${dateTxt(f.check.date)}.${f.check.level === 'reviewed' ? ' ' + u.next : ''}` : u.draft)} <a href="${pre(lang)}/corrections/">${esc(u.log)}</a></p>
+${src.length ? `<ol class="src">${src.map(x => `<li><a href="${esc(x.u)}" rel="noopener">${esc(x.t)}</a> — ${esc(x.by)}</li>`).join('')}</ol>` : ''}
+</section>`;
+}
+
 const ogImg = key => has(`og/${key}.png`) ? `${ORIGIN}/og/${key}.png` : `${ORIGIN}/og.png`;
 const out = [];   // [путь, html]
 const sitemap = [];   // {url, alt}
@@ -153,6 +172,7 @@ for (const lang of ['ru', 'en']){
 <p><a class="btn" href="${atlas(lang, `e=${e.id}`)}">${t.open}</a></p>
 <h2>${t.events}</h2>
 ${evList(lang, e.ev, `e=${e.id}`)}
+${factsBlock(lang, e)}
 ${rulTable(lang, rul)}
 ${rel.length ? `<section><h2>${t.related}</h2><ul class="chips">${rel.map(r => `<li><a href="${pre(lang)}/story/${r.id}/">${esc(r.name)}</a></li>`).join('')}</ul></section>` : ''}
 </article>`;
@@ -165,6 +185,7 @@ ${rel.length ? `<section><h2>${t.related}</h2><ul class="chips">${rel.map(r => `
   const groups = ['people', 'state', 'war', 'person', 'era'].map(k => [k, E.filter(e => e.type === k && ok(e)).sort((a, b) => a.span[0] - b.span[0])]).filter(g => g[1].length);
   const url = `${pre(lang)}/story/`;
   const body = `<h1>${t.storyIdx}</h1>
+<p><a href="${pre(lang)}/central-asia/">${t.ca}</a> · <a href="${pre(lang)}/corrections/">${t.fix}</a></p>
 ${groups.map(([k, l]) => `<section><h2>${t.types[k]}</h2><ul class="idx">${l.map(e => `<li><a href="${pre(lang)}/story/${e.id}/">${esc(e.name)}</a> <span class="num">${esc(spanTxt(e.span, en))}</span></li>`).join('')}</ul></section>`).join('\n')}`;
   out.push([url, page(lang, { title: `${t.storyIdx} · ${t.site}`, desc: cut(en ? `${groups.reduce((s, g) => s + g[1].length, 0)} stories on an interactive historical map: borders from antiquity to the present, campaigns, battles and lists of rulers.` : `${groups.reduce((s, g) => s + g[1].length, 0)} сюжетов на интерактивной исторической карте: границы от древности до наших дней, походы, сражения и списки правителей.`),
     url, alt: en ? '/story/' : '/en/story/', body, og: { h1: t.storyIdx, img: `${ORIGIN}/og.png` }, crumbs: [[t.site, en ? '/en/' : '/'], [t.stories, url]] })]);
@@ -212,8 +233,90 @@ ${letters.map(L => `<section><h2>${L}</h2><ul class="idx">${list.filter(c => c.n
   sitemap.push({ url, alt: en ? '/country/' : '/en/country/' });
 }
 
+// ---------- проверка фактов: /corrections/ ----------
+const CX = {
+  ru: { h1: 'Проверка фактов и журнал исправлений',
+    lead: 'Тексты атласа собраны из открытых источников с помощью ИИ. Теперь они сверяются с энциклопедиями и научными работами — сюжет за сюжетом. Каждое исправление записывается сюда: что было, что стало и на каком источнике это основано.',
+    stat: (c, k, n, s, f) => `Проверено: ${c} из ${n} сюжетов, из них сверено с научными изданиями: ${k}. Источники указаны у ${s} сюжетов. Исправлений: ${f}.`,
+    how: 'Как проверяем', howL: ['События сверяются с энциклопедиями и первоисточниками. У каждого сюжета указаны источники; каждая ссылка проверена.', 'Даты древней и кочевой истории часто условны — они помечены «ок.» или веком. Спорное помечается как спорное.', 'Две ступени. «Проверено по открытым справочникам» — события сверены с энциклопедическими статьями и первоисточниками в открытом доступе, найденные ошибки исправлены. «Сверено с научными изданиями» — следующая ступень: проверка по научным книгам и статьям.'],
+    done: 'Проверенные сюжеты', none: 'Пока нет.', log: 'Журнал исправлений', noFix: 'Исправлений пока нет.',
+    was: 'Было', now: 'Стало', why: 'Почему', src: 'Источник', sum: 'описание сюжета', ev: t => `событие «${t}»`, reader: 'по сообщению читателя',
+    found: 'Нашли ошибку?', foundP: 'Напишите через форму — исправление появится в этом журнале.', form: 'Сообщить об ошибке', title: 'Проверка фактов и журнал исправлений' },
+  en: { h1: 'Fact-checking and corrections log',
+    lead: 'The atlas texts were compiled from open sources with AI help. They are now being checked against encyclopedias and scholarly works, story by story. Every correction is recorded here: what it said, what it says now, and the source behind the change.',
+    stat: (c, k, n, s, f) => `Checked: ${c} of ${n} stories, of which checked against scholarly publications: ${k}. Sources listed for ${s} stories. Corrections: ${f}.`,
+    how: 'How we check', howL: ['Events are checked against encyclopedias and primary sources. Every story lists its sources, and every link has been checked.', 'Dates in ancient and nomadic history are often conventional — they are marked "c." or by century. Disputed points are marked as disputed.', 'Two levels. "Checked against open reference works" means the events were compared with encyclopedia articles and openly available primary sources, and the errors found were fixed. "Checked against scholarly publications" is the next level: checking against academic books and articles.'],
+    done: 'Checked stories', none: 'None yet.', log: 'Corrections log', noFix: 'No corrections yet.',
+    was: 'Was', now: 'Now', why: 'Why', src: 'Source', sum: 'story summary', ev: t => `event “${t}”`, reader: 'reported by a reader',
+    found: 'Found a mistake?', foundP: 'Tell us through the form — the fix will appear in this log.', form: 'Report a mistake', title: 'Fact-checking and corrections log' },
+};
+for (const lang of ['ru', 'en']){
+  const en = lang === 'en', t = T[lang], c = CX[lang];
+  const E = en ? E_EN : E_RU, byId = Object.fromEntries(E.map(e => [e.id, e]));
+  const ok = e => !en || CORE_EN[e.id];
+  const ckOf = e => FACTS.stories[e.id]?.check;
+  const list = E.filter(e => ok(e) && ckOf(e)).sort((a, b) => ckOf(b).date.localeCompare(ckOf(a).date) || a.name.localeCompare(b.name, lang));
+  const strong = list.filter(e => ckOf(e).level === 'checked').length;
+  const withSrc = E.filter(e => ok(e) && (FACTS.stories[e.id]?.src || []).length).length;
+  const place = x => { const e = byId[x.id]; if (!e) return ''; const m = /^ev\.(\d+)\./.exec(x.where); return m && e.ev[+m[1]] ? c.ev(e.ev[+m[1]].t) : c.sum; };
+  const fixes = [...FIXES].filter(x => byId[x.id] && ok(byId[x.id])).sort((a, b) => b.d.localeCompare(a.d));
+  const url = `${pre(lang)}/corrections/`;
+  const body = `<article>
+<h1>${c.h1}</h1>
+<p class="lead">${c.lead}</p>
+<p><b>${c.stat(list.length, strong, E.filter(ok).length, withSrc, fixes.length)}</b></p>
+<h2>${c.how}</h2><ul>${c.howL.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+<h2>${c.done}</h2>
+${list.length ? `<ul class="idx">${list.map(e => `<li><a href="${pre(lang)}/story/${e.id}/">${esc(e.name)}</a> <span class="num">${dateTxt(ckOf(e).date)}</span></li>`).join('')}</ul>` : `<p>${c.none}</p>`}
+<h2>${c.log}</h2>
+${fixes.length ? `<ol class="fixes">${fixes.map(x => `<li><p class="m"><span class="num">${dateTxt(x.d)}</span> · <a href="${pre(lang)}/story/${x.id}/">${esc(byId[x.id].name)}</a>, ${esc(place(x))}${x.from === 'reader' ? ` · ${c.reader}` : ''}</p>
+<p><b>${c.was}:</b> ${esc(x.was[lang])}</p><p><b>${c.now}:</b> ${esc(x.now[lang])}</p><p><b>${c.why}:</b> ${esc(x.why[lang])}${x.src ? ` <a href="${esc(x.src)}" rel="noopener">${c.src}</a>` : ''}</p></li>`).join('')}</ol>` : `<p>${c.noFix}</p>`}
+<h2>${c.found}</h2><p>${c.foundP} <a href="/feedback/${en ? '?lang=en' : ''}">${c.form}</a></p>
+</article>`;
+  out.push([url, page(lang, { title: `${c.title} · ${t.site}`, desc: cut(c.lead), url, alt: en ? '/corrections/' : '/en/corrections/', body, og: { h1: c.h1, img: `${ORIGIN}/og.png` }, crumbs: [[t.site, en ? '/en/' : '/'], [c.h1, url]] })]);
+  sitemap.push({ url, alt: en ? '/corrections/' : '/en/corrections/' });
+}
+
+// ---------- регион: /central-asia/ (состав — data/regions.json) ----------
+const RX = {
+  ru: { h1: 'История Центральной Азии на карте', title: 'История Центральной Азии на карте: сюжеты, страны и правители',
+    lead: n => `От скифов и хунну до Казахского и Кокандского ханств: ${n} сюжетов на живой карте и история стран региона со всеми правителями.`,
+    open: 'Открыть Шёлковый путь на карте', st: 'Сюжеты', co: 'Страны региона', checked: 'проверено',
+    dist: 'Что важно различать', distL: ['Государство — кто контролировал территорию.', 'Народ — кто её населял. Под одной властью обычно жили разные народы.', 'Археологическая культура — набор находок. Она не всегда совпадает с одним народом.', 'Генетическое происхождение современного населения — отдельный вопрос, его не решают ни границы, ни названия.'],
+    prim: 'Первоисточники по истории региона', primP: 'На эти хроники опираются энциклопедии и исследования, с которыми сверяются сюжеты атласа.',
+    primL: [['Сыма Цянь, «Ши цзи»', 'ок. 100 до н. э.', 'хунну, усуни, Давань (Фергана)'], ['Бань Гу, «Хань шу»', 'I век', 'хунну и Западный край'], ['Орхонские надписи в честь Кюль-тегина и Бильге-кагана', 'VIII век', 'Тюркский каганат о себе'], ['«Синь Тан шу»', 'XI век', 'уйгуры и енисейские кыргызы'], ['Махмуд Кашгари, «Диван лугат ат-тюрк»', '1070-е', 'тюркские народы и их языки'], ['Ала ад-Дин Джувейни, «История завоевателя мира»', 'XIII век', 'монгольские завоевания'], ['Рашид ад-Дин, «Джами ат-таварих»', 'начало XIV века', 'монголы и тюркские племена'], ['Мухаммад Хайдар Дулати, «Тарих-и Рашиди»', 'XVI век', 'Моголистан и начало Казахского ханства'], ['Захир ад-Дин Бабур, «Бабур-наме»', 'XVI век', 'Фергана и Мавераннахр']] },
+  en: { h1: 'History of Central Asia on the map', title: 'History of Central Asia on the map: stories, countries and rulers',
+    lead: n => `From the Scythians and the Xiongnu to the Kazakh and Kokand khanates: ${n} stories on a live map, plus the history of the region's countries with all their rulers.`,
+    open: 'Open the Silk Road on the map', st: 'Stories', co: 'Countries of the region', checked: 'checked',
+    dist: 'What to tell apart', distL: ['A state — who controlled the land.', 'A people — who lived on it. Different peoples usually lived under one rule.', 'An archaeological culture — a set of finds. It does not always match a single people.', 'The genetic origin of today\'s population is a separate question that neither borders nor names settle.'],
+    prim: 'Primary sources for the region\'s history', primP: 'These chronicles underlie the encyclopedias and studies the atlas stories are checked against.',
+    primL: [['Sima Qian, Shiji (Records of the Grand Historian)', 'c. 100 BC', 'the Xiongnu, the Wusun, Dayuan (Ferghana)'], ['Ban Gu, Book of Han', '1st century', 'the Xiongnu and the Western Regions'], ['Orkhon inscriptions for Kul Tigin and Bilge Khagan', '8th century', 'the Turkic Khaganate in its own words'], ['New Book of Tang', '11th century', 'the Uyghurs and the Yenisei Kyrgyz'], ['Mahmud al-Kashgari, Dīwān Lughāt al-Turk', '1070s', 'the Turkic peoples and their languages'], ['Ata-Malik Juvayni, History of the World Conqueror', '13th century', 'the Mongol conquests'], ['Rashid al-Din, Jami al-tawarikh', 'early 14th century', 'the Mongols and the Turkic tribes'], ['Mirza Muhammad Haidar Dughlat, Tarikh-i Rashidi', '16th century', 'Moghulistan and the rise of the Kazakh Khanate'], ['Zahir al-Din Babur, Baburnama', '16th century', 'Ferghana and Transoxiana']] },
+};
+for (const lang of ['ru', 'en']){
+  const en = lang === 'en', t = T[lang], r = RX[lang], R = REGIONS['central-asia'];
+  const E = en ? E_EN : E_RU, byId = Object.fromEntries(E.map(e => [e.id, e]));
+  const st = R.stories.map(id => byId[id]).filter(e => e && (!en || CORE_EN[e.id])).sort((a, b) => a.span[0] - b.span[0]);
+  const co = R.countries.map(sl => COUNTRIES.find(c => c.slug === sl)).filter(c => c && has(en ? `geo/en/${c.slug}.json` : `geo/hist/${c.slug}.json`));
+  const url = `${pre(lang)}/central-asia/`;
+  const body = `<article>
+<h1>${r.h1}</h1>
+<p class="lead">${esc(r.lead(st.length))}</p>
+<p><a class="btn" href="${atlas(lang, 'e=silk_road')}">${r.open}</a></p>
+<h2>${r.st}</h2>
+<ul class="idx">${st.map(e => `<li><a href="${pre(lang)}/story/${e.id}/">${esc(e.name)}</a> <span class="num">${esc(spanTxt(e.span, en))}</span>${FACTS.stories[e.id]?.check ? ` · ✓ ${r.checked}` : ''}</li>`).join('')}</ul>
+<h2>${r.co}</h2>
+<ul class="chips">${co.map(c => `<li><a href="${pre(lang)}/country/${c.slug}/">${esc(en ? c.en : c.ru)}</a></li>`).join('')}</ul>
+<h2>${r.dist}</h2><ul>${r.distL.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+<h2>${r.prim}</h2><p>${r.primP}</p>
+<ul>${r.primL.map(([n, y, w]) => `<li><b>${esc(n)}</b> (${esc(y)}) — ${esc(w)}</li>`).join('')}</ul>
+<p><a href="${pre(lang)}/corrections/">${t.fix}</a></p>
+</article>`;
+  out.push([url, page(lang, { title: `${r.title} · ${t.site}`, desc: cut(r.lead(st.length)), url, alt: en ? '/central-asia/' : '/en/central-asia/', body, og: { h1: r.h1, img: ogImg('story-silk_road') }, crumbs: [[t.site, en ? '/en/' : '/'], [r.h1, url]] })]);
+  sitemap.push({ url, alt: en ? '/central-asia/' : '/en/central-asia/' });
+}
+
 // ---------- запись ----------
-for (const dir of ['story', 'country', 'en/story', 'en/country']) fs.rmSync(path.join(ROOT, dir), { recursive: true, force: true });
+for (const dir of ['story', 'country', 'en/story', 'en/country', 'corrections', 'en/corrections', 'central-asia', 'en/central-asia']) fs.rmSync(path.join(ROOT, dir), { recursive: true, force: true });
 for (const [url, html] of out){
   const f = path.join(ROOT, url, 'index.html');
   fs.mkdirSync(path.dirname(f), { recursive: true });
