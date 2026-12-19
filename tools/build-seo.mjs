@@ -50,7 +50,34 @@ const spanTxt = ([a, b], en) => {
   if (a < 0 && b < 0) return en ? `${-Math.floor(a)}–${-Math.floor(b)} BC` : `${-Math.floor(a)}–${-Math.floor(b)} до н. э.`;
   return `${fmtY(a, en)} – ${end}`;
 };
-const cut = (s, n = 158) => { s = String(s || '').replace(/\s+/g, ' ').trim(); if (s.length <= n) return s; const t = s.slice(0, n); return t.slice(0, t.lastIndexOf(' ')).replace(/[,;:—–-]$/, '') + '…'; };
+const cut = (s, n = 158) => { s = String(s || '').replace(/\s+/g, ' ').trim(); if (s.length <= n) return s; const t = s.slice(0, n); const w = t.slice(0, t.lastIndexOf(' ')); return /\.$/.test(w) ? w : w.replace(/[,;:—–-]$/, '') + '…'; };
+// ---------- заголовки и описания для поиска (одно место для всех страниц сюжетов и стран) ----------
+const plRu = (n, one, few, many) => { const a = n % 10, h = n % 100; return `${n} ${a === 1 && h !== 11 ? one : a >= 2 && a <= 4 && (h < 12 || h > 14) ? few : many}`; };
+const plEn = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+const spanShort = (s, en) => spanTxt(s, en).replace(/^(\d+) – (\d+)$/, '$1–$2');
+// что именно показывает страница: по этим словам ищут («карта монгольской империи», «ход войны»)
+function storyAngle(e, en){
+  const n = E_RU.find(x => x.id === e.id)?.name || e.name;   // род сюжета определяем по русскому имени и для английской страницы
+  if (e.type === 'war') return /битв/i.test(n) ? (en ? 'course of the battle' : 'ход битвы') : /револю/i.test(n) ? (en ? 'key events' : 'ход событий') : (en ? 'course of the war' : 'ход войны');
+  if (e.type === 'state') return /^[А-ЯЁ][а-яё-]+[ыи]$/.test(n) && n !== 'Византия' ? (en ? 'lands by year' : 'владения по годам') : (en ? 'borders by year' : 'границы по годам');
+  if (e.type === 'person') return en ? 'biography' : 'биография';
+  if (e.type === 'people') return /^Народы/.test(n) ? (en ? 'history' : 'история') : (en ? 'history of the people' : 'история народа');
+  return en ? 'key events' : 'главные события';
+}
+// бренд в конце — только если заголовок короткий: Google показывает ~60 знаков
+const withSite = (s, site) => s.length + site.length + 3 <= 65 ? `${s} · ${site}` : s;
+function storyTitle(e, name, lang){
+  const en = lang === 'en', sp = spanShort(e.span, en), a = storyAngle(e, en);
+  const core = e.type === 'person' || e.type === 'people' ? `${name}: ${a} ${en ? 'on the map' : 'на карте'}, ${sp}` : `${name} ${en ? 'on the map' : 'на карте'}: ${a}, ${sp}`;
+  // длинное имя: уточнение убираем, чтобы заголовок не обрезался в выдаче
+  return withSite(core.length > 65 ? `${name} ${en ? 'on the map' : 'на карте'}, ${sp}` : core, T[lang].site);
+}
+function storyDesc(e, nRul, lang){
+  const en = lang === 'en', n = e.ev.length;
+  const what = en ? `${plEn(n, 'event')} on an interactive map${nRul ? `, list of ${plEn(nRul, 'ruler')}` : ''}.` : `${plRu(n, 'событие', 'события', 'событий')} на интерактивной карте${nRul ? `, список правителей (${nRul})` : ''}.`;
+  return cut(`${what} ${e.sum}`);
+}
+const countryTitle = (name, lang) => withSite(lang === 'en' ? `${name}: history on the map and list of rulers` : `${name}: история страны на карте и список правителей`, T[lang].site);
 const T = {
   ru: { site: SITE.name.ru, map: 'Карта', stories: 'Сюжеты', countries: 'Страны', about: 'О проекте', open: 'Открыть на карте', onMap: 'на карте', rulers: 'Правители', years: 'Годы', ruler: 'Имя', title: 'Титул', state: 'Государство', events: 'События', related: 'Связанные сюжеты', present: 'н. в.', approx: 'ок. ', other: 'English',
     types: { people: 'Народы', state: 'Государства', person: 'Личности', war: 'Войны', era: 'Эпохи' }, type1: { people: 'Народ', state: 'Государство', person: 'Личность', war: 'Война', era: 'Эпоха' },
@@ -176,8 +203,8 @@ ${factsBlock(lang, e)}
 ${rulTable(lang, rul)}
 ${rel.length ? `<section><h2>${t.related}</h2><ul class="chips">${rel.map(r => `<li><a href="${pre(lang)}/story/${r.id}/">${esc(r.name)}</a></li>`).join('')}</ul></section>` : ''}
 </article>`;
-    const title = en ? `${e.name}: history on the map, ${sp} · ${t.site}` : `${e.name}: история на карте, ${sp} · ${t.site}`;
-    out.push([url, page(lang, { title, desc: cut(e.sum), url, alt, body, og: { h1: e.name, img: ogImg('story-' + e.id), article: true },
+    const title = storyTitle(e, e.name, lang);
+    out.push([url, page(lang, { title, desc: storyDesc(e, rul.length, lang), url, alt, body, og: { h1: e.name, img: ogImg('story-' + e.id), article: true },
       crumbs: [[t.site, home(lang)], [t.stories, `${pre(lang)}/story/`], [e.name, url]] })]);
     sitemap.push({ url, alt });
   }
@@ -216,7 +243,7 @@ for (const lang of ['ru', 'en']){
 ${parts.map((p, i) => p && p.ev && p.ev.length ? `<h2>${t.parts[i]}</h2>${p.sum && p.sum !== sum ? `<p>${esc(p.sum)}</p>` : ''}\n${evList(lang, [...p.ev].sort((a, b) => a.y - b.y), q)}` : '').join('\n')}
 ${rulTable(lang, rul)}
 </article>`;
-    const title = en ? `${name}: history on the map and list of rulers · ${t.site}` : `${name}: история страны на карте и список правителей · ${t.site}`;
+    const title = countryTitle(name, lang);
     out.push([url, page(lang, { title, desc: cut(sum), url, alt, body, og: { h1: name, img: ogImg('country-' + c.slug), article: true },
       crumbs: [[t.site, home(lang)], [t.countries, `${pre(lang)}/country/`], [name, url]] })]);
     sitemap.push({ url, alt });
