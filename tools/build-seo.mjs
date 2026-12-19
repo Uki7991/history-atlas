@@ -37,9 +37,16 @@ const STORY_SLUG = { usa: 'united-states', china: 'china', russia: 'russia' };
 const slugOf = n => n.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
 const storyNames = new Map(E_RU.map(e => [e.name, e.id]));
+// современные названия для показа (адреса страниц не меняются: slug строится из имени в historical-basemaps)
+const NAME_FIX = {
+  'Gambia, The': ['The Gambia'], 'Korea, Republic of': ['South Korea'], "Korea, Democratic People's Republic of": ['North Korea'],
+  'Tanzania, United Republic of': ['Tanzania'], Byelarus: ['Belarus'], Burma: ['Myanmar', 'Мьянма'], Swaziland: ['Eswatini'],
+  Macedonia: ['North Macedonia', 'Северная Македония'], 'Ivory Coast': ["Côte d'Ivoire"], Trinidad: ['Trinidad and Tobago'],
+};
 const COUNTRIES = LIN.c.filter(c => !/administered/.test(c.n)).map(c => {
   const slug = slugOf(c.n);
-  return { slug, en: c.n, ru: RU[c.n] || c.n, story: { 'United States': 'usa', China: 'china', Russia: 'russia' }[c.n] || storyNames.get(RU[c.n] || c.n) || null };
+  const fx = NAME_FIX[c.n] || [];
+  return { slug, en: fx[0] || c.n, ru: fx[1] || RU[c.n] || c.n, story: { 'United States': 'usa', China: 'china', Russia: 'russia' }[c.n] || storyNames.get(RU[c.n] || c.n) || null };
 }).filter(c => has(`geo/hist/${c.slug}.json`));
 
 // ---------- оформление ----------
@@ -77,7 +84,21 @@ function storyDesc(e, nRul, lang){
   const what = en ? `${plEn(n, 'event')} on an interactive map${nRul ? `, list of ${plEn(nRul, 'ruler')}` : ''}.` : `${plRu(n, 'событие', 'события', 'событий')} на интерактивной карте${nRul ? `, список правителей (${nRul})` : ''}.`;
   return cut(`${what} ${e.sum}`);
 }
-const countryTitle = (name, lang) => withSite(lang === 'en' ? `${name}: history on the map and list of rulers` : `${name}: история страны на карте и список правителей`, T[lang].site);
+// страна: «Франция на карте: история с древности и правители»; хвосты — только если есть что показать
+function countryTitle(name, parts, nRul, lang){
+  if (lang === 'en'){   // «History of France…», с артиклем там, где он нужен
+    const the = /^The /.test(name) ? name.replace(/^The /, 'the ') : /^(United |Netherlands|Bahamas|Philippines|Maldives|Comoros|Seychelles|Czech Republic|Dominican Republic|Central African Republic|Solomon Islands|Marshall Islands)/.test(name) ? 'the ' + name : name;
+    const s = `History of ${the} on the map${nRul ? ' and list of rulers' : ''}`;
+    return withSite(s.length > 65 ? `History of ${the} on the map` : s, T.en.site);
+  }
+  const s = `${name} на карте: ${parts[0]?.ev?.length ? 'история с древности' : 'история по эпохам'}${nRul ? ' и правители' : ''}`;
+  return withSite(s.length > 65 ? `${name} на карте: история и правители` : s, T.ru.site);
+}
+function countryDesc(sum, parts, nRul, lang){
+  const en = lang === 'en', n = parts.reduce((s, p) => s + (p?.ev?.length || 0), 0);
+  const what = en ? `${plEn(n, 'event')} on an interactive map${nRul ? `, list of ${plEn(nRul, 'ruler')}` : ''}.` : `${plRu(n, 'событие', 'события', 'событий')} на интерактивной карте${nRul ? `, список правителей (${nRul})` : ''}.`;
+  return cut(`${what} ${sum}`);
+}
 const T = {
   ru: { site: SITE.name.ru, map: 'Карта', stories: 'Сюжеты', countries: 'Страны', about: 'О проекте', open: 'Открыть на карте', onMap: 'на карте', rulers: 'Правители', years: 'Годы', ruler: 'Имя', title: 'Титул', state: 'Государство', events: 'События', related: 'Связанные сюжеты', present: 'н. в.', approx: 'ок. ', other: 'English',
     types: { people: 'Народы', state: 'Государства', person: 'Личности', war: 'Войны', era: 'Эпохи' }, type1: { people: 'Народ', state: 'Государство', person: 'Личность', war: 'Война', era: 'Эпоха' },
@@ -243,8 +264,8 @@ for (const lang of ['ru', 'en']){
 ${parts.map((p, i) => p && p.ev && p.ev.length ? `<h2>${t.parts[i]}</h2>${p.sum && p.sum !== sum ? `<p>${esc(p.sum)}</p>` : ''}\n${evList(lang, [...p.ev].sort((a, b) => a.y - b.y), q)}` : '').join('\n')}
 ${rulTable(lang, rul)}
 </article>`;
-    const title = countryTitle(name, lang);
-    out.push([url, page(lang, { title, desc: cut(sum), url, alt, body, og: { h1: name, img: ogImg('country-' + c.slug), article: true },
+    const title = countryTitle(name, parts, rul.length, lang);
+    out.push([url, page(lang, { title, desc: countryDesc(sum, parts, rul.length, lang), url, alt, body, og: { h1: name, img: ogImg('country-' + c.slug), article: true },
       crumbs: [[t.site, home(lang)], [t.countries, `${pre(lang)}/country/`], [name, url]] })]);
     sitemap.push({ url, alt });
     list.push({ name, slug: c.slug, n: rul.length });
