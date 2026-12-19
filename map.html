@@ -5600,8 +5600,17 @@ function curUrl(){
   if (URLQ.has('rec')) q.push('rec');
   return location.pathname + '?' + q.join('&');
 }
+// каноническая ссылка: вид сюжета на карте → его статическая страница; иначе сама карта нужного языка.
+// Без этого Google индексирует тысячи адресов /map?e=…&y=… как отдельные страницы.
+const STORY_TYPES = new Set(['people','state','person','war','era']);
+function canonSync(){
+  const el = document.querySelector('link[rel="canonical"]'); if (!el) return;
+  const en = URL_LANG === 'en', pre = 'https://atlasoferas.com' + (en ? '/en' : '');   // язык адреса, а не интерфейса: /map — русская страница, ?lang=en — английская
+  const h = cur && STORY_TYPES.has(cur.type) && E.includes(cur) ? `${pre}/story/${cur.id}/` : 'https://atlasoferas.com/map' + (en ? '?lang=en' : '');
+  if (el.href !== h) el.href = h;
+}
 function urlNow(){
-  urlTimer = null; urlLast = Date.now();
+  urlTimer = null; urlLast = Date.now(); canonSync();
   const u = curUrl();
   if (u !== location.pathname + location.search) try { history.replaceState(null, '', u); } catch {}
 }

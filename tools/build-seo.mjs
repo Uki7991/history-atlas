@@ -118,7 +118,7 @@ const evList = (lang, evs, q) => `<ol class="tl">${evs.filter(v => v && v.t).map
 <li><div class="y"><span class="dot" style="background:${KC[v.k] || KC.rule}"></span>${esc(v.yl || fmtY(v.y, lang === 'en'))}</div><div class="b">
 <h3>${esc(v.t)}</h3>
 ${v.d ? `<p>${esc(v.d)}</p>` : ''}${v.q ? `<p class="q">${esc(v.q)}</p>` : ''}
-<p class="m">${v.pl ? `<span>${esc(v.pl)}</span>` : ''}<a href="${atlas(lang, `${q}&y=${Math.floor(v.y)}`)}">${T[lang].onMap} →</a></p>
+<p class="m">${v.pl ? `<span>${esc(v.pl)}</span>` : ''}<a rel="nofollow" href="${atlas(lang, `${q}&y=${Math.floor(v.y)}`)}">${T[lang].onMap} →</a></p>
 </div></li>`).join('')}
 </ol>`;
 
