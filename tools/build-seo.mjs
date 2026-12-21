@@ -29,6 +29,8 @@ const RU = loadRuNames();
 const FACTS = rd('data/sources.json');
 const FIXES = rd('data/corrections.json').items || [];
 const REGIONS = rd('data/regions.json');
+const NAMES_EN = rd('data/names-en.json');   // как сюжет чаще называют по-английски: title — для заголовка, aka — другие названия
+for (const id of Object.keys(NAMES_EN)) if (!E_EN.some(e => e.id === id)) throw new Error(`names-en.json: нет сюжета ${id}`);
 const LIN = rd('geo/lineage.json');
 const RUL2 = rd('geo/rulers2.json');
 const rulChunk = new Map();
@@ -61,7 +63,7 @@ const cut = (s, n = 158) => { s = String(s || '').replace(/\s+/g, ' ').trim(); i
 // ---------- заголовки и описания для поиска (одно место для всех страниц сюжетов и стран) ----------
 const plRu = (n, one, few, many) => { const a = n % 10, h = n % 100; return `${n} ${a === 1 && h !== 11 ? one : a >= 2 && a <= 4 && (h < 12 || h > 14) ? few : many}`; };
 const plEn = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
-const spanShort = (s, en) => spanTxt(s, en).replace(/^(\d+) – (\d+)$/, '$1–$2');
+const spanShort = (s, en) => spanTxt(s, en).replace(/^(\d+) – (\d+)$/, (m, a, b) => a === b ? a : `${a}–${b}`);
 // что именно показывает страница: по этим словам ищут («карта монгольской империи», «ход войны»)
 function storyAngle(e, en){
   const n = E_RU.find(x => x.id === e.id)?.name || e.name;   // род сюжета определяем по русскому имени и для английской страницы
@@ -73,16 +75,21 @@ function storyAngle(e, en){
 }
 // бренд в конце — только если заголовок короткий: Google показывает ~60 знаков
 const withSite = (s, site) => s.length + site.length + 3 <= 65 ? `${s} · ${site}` : s;
-function storyTitle(e, name, lang){
-  const en = lang === 'en', sp = spanShort(e.span, en), a = storyAngle(e, en);
-  const core = e.type === 'person' || e.type === 'people' ? `${name}: ${a} ${en ? 'on the map' : 'на карте'}, ${sp}` : `${name} ${en ? 'on the map' : 'на карте'}: ${a}, ${sp}`;
+function storyTitle(e, lang){
+  const en = lang === 'en', sp = spanShort(e.span, en), alt = en && NAMES_EN[e.id]?.title, name = alt || e.name;
+  const realm = alt && /(Empire|Khanate)$/.test(alt);   // «Aztec Empire» — это уже государство, а не народ
+  const a = realm ? 'borders by year' : storyAngle(e, en);
+  const core = !realm && (e.type === 'person' || e.type === 'people') ? `${name}: ${a} ${en ? 'on the map' : 'на карте'}, ${sp}` : `${name} ${en ? 'on the map' : 'на карте'}: ${a}, ${sp}`;
   // длинное имя: уточнение убираем, чтобы заголовок не обрезался в выдаче
   return withSite(core.length > 65 ? `${name} ${en ? 'on the map' : 'на карте'}, ${sp}` : core, T[lang].site);
 }
+// все названия сюжета, кроме основного: строка «Also known as» на странице
+const otherNames = (e, lang) => lang === 'en' && NAMES_EN[e.id] ? [NAMES_EN[e.id].title, ...(NAMES_EN[e.id].aka || [])].filter(Boolean) : [];
 function storyDesc(e, nRul, lang){
   const en = lang === 'en', n = e.ev.length;
   const what = en ? `${plEn(n, 'event')} on an interactive map${nRul ? `, list of ${plEn(nRul, 'ruler')}` : ''}.` : `${plRu(n, 'событие', 'события', 'событий')} на интерактивной карте${nRul ? `, список правителей (${nRul})` : ''}.`;
-  return cut(`${what} ${e.sum}`);
+  const aka = en && NAMES_EN[e.id]?.aka?.[0];
+  return cut(`${what}${aka ? ` Also known as ${aka}.` : ''} ${e.sum}`);
 }
 // страна: «Франция на карте: история с древности и правители»; хвосты — только если есть что показать
 function countryTitle(name, parts, nRul, lang){
@@ -217,14 +224,14 @@ for (const lang of ['ru', 'en']){
 <p class="eyebrow">${t.type1[e.type] || ''} · <span class="num">${esc(sp)}</span></p>
 <h1>${esc(e.name)}</h1>
 <p class="lead">${esc(e.sum)}</p>
-<p><a class="btn" href="${atlas(lang, `e=${e.id}`)}">${t.open}</a></p>
+${otherNames(e, lang).length ? `<p>Also known as: ${esc(otherNames(e, lang).join(', '))}</p>\n` : ''}<p><a class="btn" href="${atlas(lang, `e=${e.id}`)}">${t.open}</a></p>
 <h2>${t.events}</h2>
 ${evList(lang, e.ev, `e=${e.id}`)}
 ${factsBlock(lang, e)}
 ${rulTable(lang, rul)}
 ${rel.length ? `<section><h2>${t.related}</h2><ul class="chips">${rel.map(r => `<li><a href="${pre(lang)}/story/${r.id}/">${esc(r.name)}</a></li>`).join('')}</ul></section>` : ''}
 </article>`;
-    const title = storyTitle(e, e.name, lang);
+    const title = storyTitle(e, lang);
     out.push([url, page(lang, { title, desc: storyDesc(e, rul.length, lang), url, alt, body, og: { h1: e.name, img: ogImg('story-' + e.id), article: true },
       crumbs: [[t.site, home(lang)], [t.stories, `${pre(lang)}/story/`], [e.name, url]] })]);
     sitemap.push({ url, alt });
