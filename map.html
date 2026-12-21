@@ -6,7 +6,6 @@
 <title>Атлас народов и эпох</title>
 <meta name="description" content="Интерактивная историческая карта мира: границы государств от древности до наших дней, сюжеты народов и стран, битвы, походы и правители. Есть английская версия.">
 <meta name="theme-color" content="#0a121c">
-<link rel="canonical" href="https://atlasoferas.com/map">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Атлас народов и эпох">
 <meta property="og:title" content="Атлас народов и эпох — интерактивная историческая карта">
@@ -5603,12 +5602,15 @@ function curUrl(){
 // каноническая ссылка: вид сюжета на карте → его статическая страница; иначе сама карта нужного языка.
 // Без этого Google индексирует тысячи адресов /map?e=…&y=… как отдельные страницы.
 const STORY_TYPES = new Set(['people','state','person','war','era']);
-function canonSync(){
-  const el = document.querySelector('link[rel="canonical"]'); if (!el) return;
+// canonical ставит только скрипт: в исходном HTML его нет, иначе Google оставляет /map и индексирует /map?e=… вместо страницы сюжета
+function canonSync(s = cur){
+  let el = document.querySelector('link[rel="canonical"]');
+  if (!el){ el = document.createElement('link'); el.rel = 'canonical'; document.head.append(el); }
   const en = URL_LANG === 'en', pre = 'https://atlasoferas.com' + (en ? '/en' : '');   // язык адреса, а не интерфейса: /map — русская страница, ?lang=en — английская
-  const h = cur && STORY_TYPES.has(cur.type) && E.includes(cur) ? `${pre}/story/${cur.id}/` : 'https://atlasoferas.com/map' + (en ? '?lang=en' : '');
+  const h = s && STORY_TYPES.has(s.type) && E.includes(s) ? `${pre}/story/${s.id}/` : 'https://atlasoferas.com/map' + (en ? '?lang=en' : '');
   if (el.href !== h) el.href = h;
 }
+canonSync(byId[URLQ.get('e')]);   // сразу, не дожидаясь загрузки карты и сюжета
 function urlNow(){
   urlTimer = null; urlLast = Date.now(); canonSync();
   const u = curUrl();
