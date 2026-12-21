@@ -29,8 +29,8 @@ const RU = loadRuNames();
 const FACTS = rd('data/sources.json');
 const FIXES = rd('data/corrections.json').items || [];
 const REGIONS = rd('data/regions.json');
-const NAMES_EN = rd('data/names-en.json');   // как сюжет чаще называют по-английски: title — для заголовка, aka — другие названия
-for (const id of Object.keys(NAMES_EN)) if (!E_EN.some(e => e.id === id)) throw new Error(`names-en.json: нет сюжета ${id}`);
+const NAMES = rd('data/story-names.json');   // распространённые названия сюжетов по языкам: title — для заголовка, aka — другие названия
+for (const lang of ['ru', 'en']) for (const id of Object.keys(NAMES[lang])) if (!E_RU.some(e => e.id === id)) throw new Error(`story-names.json: нет сюжета ${id} (${lang})`);
 const LIN = rd('geo/lineage.json');
 const RUL2 = rd('geo/rulers2.json');
 const rulChunk = new Map();
@@ -76,20 +76,21 @@ function storyAngle(e, en){
 // бренд в конце — только если заголовок короткий: Google показывает ~60 знаков
 const withSite = (s, site) => s.length + site.length + 3 <= 65 ? `${s} · ${site}` : s;
 function storyTitle(e, lang){
-  const en = lang === 'en', sp = spanShort(e.span, en), alt = en && NAMES_EN[e.id]?.title, name = alt || e.name;
-  const realm = alt && /(Empire|Khanate)$/.test(alt);   // «Aztec Empire» — это уже государство, а не народ
-  const a = realm ? 'borders by year' : storyAngle(e, en);
+  const en = lang === 'en', sp = spanShort(e.span, en), alt = NAMES[lang][e.id]?.title, name = alt || e.name;
+  const realm = alt && /(Empire|Khanate)$|империя|каганат|государство/i.test(alt);   // «Aztec Empire» — это уже государство, а не народ
+  const a = realm ? (en ? 'borders by year' : 'границы по годам') : storyAngle(e, en);
   const core = !realm && (e.type === 'person' || e.type === 'people') ? `${name}: ${a} ${en ? 'on the map' : 'на карте'}, ${sp}` : `${name} ${en ? 'on the map' : 'на карте'}: ${a}, ${sp}`;
   // длинное имя: уточнение убираем, чтобы заголовок не обрезался в выдаче
   return withSite(core.length > 65 ? `${name} ${en ? 'on the map' : 'на карте'}, ${sp}` : core, T[lang].site);
 }
-// все названия сюжета, кроме основного: строка «Also known as» на странице
-const otherNames = (e, lang) => lang === 'en' && NAMES_EN[e.id] ? [NAMES_EN[e.id].title, ...(NAMES_EN[e.id].aka || [])].filter(Boolean) : [];
+// все названия сюжета, кроме основного: строка «Другие названия» / «Also known as» на странице
+const otherNames = (e, lang) => [NAMES[lang][e.id]?.title, ...(NAMES[lang][e.id]?.aka || [])].filter(Boolean);
+const akaLabel = (e, lang, n) => lang === 'en' ? 'Also known as' : e.type === 'person' ? (n > 1 ? 'Другие имена' : 'Другое имя') : (n > 1 ? 'Другие названия' : 'Другое название');
 function storyDesc(e, nRul, lang){
   const en = lang === 'en', n = e.ev.length;
   const what = en ? `${plEn(n, 'event')} on an interactive map${nRul ? `, list of ${plEn(nRul, 'ruler')}` : ''}.` : `${plRu(n, 'событие', 'события', 'событий')} на интерактивной карте${nRul ? `, список правителей (${nRul})` : ''}.`;
-  const aka = en && NAMES_EN[e.id]?.aka?.[0];
-  return cut(`${what}${aka ? ` Also known as ${aka}.` : ''} ${e.sum}`);
+  const aka = NAMES[lang][e.id]?.aka?.[0];
+  return cut(`${what}${aka ? ` ${akaLabel(e, lang, 1)}${en ? '' : ':'} ${aka}.` : ''} ${e.sum}`);
 }
 // страна: «Франция на карте: история с древности и правители»; хвосты — только если есть что показать
 function countryTitle(name, parts, nRul, lang){
@@ -224,7 +225,7 @@ for (const lang of ['ru', 'en']){
 <p class="eyebrow">${t.type1[e.type] || ''} · <span class="num">${esc(sp)}</span></p>
 <h1>${esc(e.name)}</h1>
 <p class="lead">${esc(e.sum)}</p>
-${otherNames(e, lang).length ? `<p>Also known as: ${esc(otherNames(e, lang).join(', '))}</p>\n` : ''}<p><a class="btn" href="${atlas(lang, `e=${e.id}`)}">${t.open}</a></p>
+${otherNames(e, lang).length ? `<p>${akaLabel(e, lang, otherNames(e, lang).length)}: ${esc(otherNames(e, lang).join(', '))}</p>\n` : ''}<p><a class="btn" href="${atlas(lang, `e=${e.id}`)}">${t.open}</a></p>
 <h2>${t.events}</h2>
 ${evList(lang, e.ev, `e=${e.id}`)}
 ${factsBlock(lang, e)}
