@@ -5603,14 +5603,15 @@ function curUrl(){
 // Без этого Google индексирует тысячи адресов /map?e=…&y=… как отдельные страницы.
 const STORY_TYPES = new Set(['people','state','person','war','era']);
 // canonical ставит только скрипт: в исходном HTML его нет, иначе Google оставляет /map и индексирует /map?e=… вместо страницы сюжета
-function canonSync(s = cur){
+function canonSync(id = cur?.id){
   let el = document.querySelector('link[rel="canonical"]');
   if (!el){ el = document.createElement('link'); el.rel = 'canonical'; document.head.append(el); }
   const en = URL_LANG === 'en', pre = 'https://atlasoferas.com' + (en ? '/en' : '');   // язык адреса, а не интерфейса: /map — русская страница, ?lang=en — английская
-  const h = s && STORY_TYPES.has(s.type) && E.includes(s) ? `${pre}/story/${s.id}/` : 'https://atlasoferas.com/map' + (en ? '?lang=en' : '');
+  const s = byId[id], c = /^c-([a-z0-9-]+)$/.exec(id || '');   // «c-ireland» → /country/ireland/; страны появляются в byId позже, поэтому узнаём их по id
+  const h = c ? `${pre}/country/${c[1]}/` : s && STORY_TYPES.has(s.type) ? `${pre}/story/${s.id}/` : 'https://atlasoferas.com/map' + (en ? '?lang=en' : '');
   if (el.href !== h) el.href = h;
 }
-canonSync(byId[URLQ.get('e')]);   // сразу, не дожидаясь загрузки карты и сюжета
+canonSync(URLQ.get('e'));   // сразу, не дожидаясь загрузки карты и сюжета
 function urlNow(){
   urlTimer = null; urlLast = Date.now(); canonSync();
   const u = curUrl();
